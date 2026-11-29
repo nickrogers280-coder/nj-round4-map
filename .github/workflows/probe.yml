@@ -1,0 +1,17 @@
+name: Probe layers
+on:
+  push:
+    branches: [probe-layers]
+    paths: [probe/layers.sh]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash probe/layers.sh
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe/out && git commit -q -m "probe output" && git push -q
