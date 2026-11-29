@@ -15668,7 +15668,7 @@
    "plan_doc": "Moorestown Township Amended Fourth Round HEFSP (3/5/2026; adopted and endorsed 3/9/2026)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/moorestown-twp/AmendedMoorestown4thRdHEFSPAdoptedEndorsed3.9.26wappendicesPart1.pdf?VersionId=S5GytATggxx_RUzDjSuxXG19HE9XJmzS",
    "plan_page": "37, 41",
-   "notes": "Plan text: \"150 family units and 30 affordable units\"; total_units assumes 180 in all.",
+   "notes": "Plan text: \"150 family units and 30 affordable units\"; total_units assumes 180 in all. The plan says the lots are now consolidated into one parcel, so the old lot numbers may not be in the parcel layer.",
    "zone": {
     "zone_id": "moorestown-amf3",
     "county": "Burlington",
