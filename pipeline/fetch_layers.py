@@ -38,8 +38,8 @@ OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.sy
             "https://overpass.private.coffee/api/interpreter"]
 
 
-def http(url: str, data: bytes | None = None, timeout: int = 180) -> bytes:
-    req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept": "*/*"})
+def http(url: str, data: bytes | None = None, timeout: int = 180, ua: str = UA) -> bytes:
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": ua, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
@@ -125,7 +125,8 @@ def build_oz2() -> tuple[dict, str]:
 def overpass(query: str) -> list[dict]:
     for url in OVERPASS:
         try:
-            d = json.loads(http(url, urllib.parse.urlencode({"data": query}).encode(), timeout=300))
+            d = json.loads(http(url, urllib.parse.urlencode({"data": query}).encode(), timeout=300,
+                                ua="nj-round4-map/1.0 (+https://github.com/nickrogers280-coder/nj-round4-map)"))
             return d.get("elements", [])
         except Exception as e:
             print("overpass", url, e, file=sys.stderr)
@@ -134,7 +135,7 @@ def overpass(query: str) -> list[dict]:
 
 
 def pt(lat, lng, kind, name, line=""):
-    return [round(float(lat), 5), round(float(lng), 5), kind, (name or "").strip(), (line or "").strip()]
+    return [round(float(lat), 5), round(float(lng), 5), kind, str(name or "").strip(), str(line or "").strip()]
 
 
 def build_transit() -> tuple[list, list, dict]:
@@ -147,12 +148,11 @@ def build_transit() -> tuple[list, list, dict]:
         rail.append(pt(c[1], c[0], "lightrail", p.get("STATION"), p.get("LINE_CODE")))
     notes["njt_rail_lightrail"] = len(rail)
     # PATH stations, ferry terminals and anything rail-like NJ Transit's layers miss (Amtrak-only, PATCO, NYC subway near NJ)
-    els = overpass('[out:json][timeout:240];'
-                   '(area["ISO3166-2"="US-NJ"];area["ISO3166-2"="US-NY"]["admin_level"="4"];)->.a;'
-                   '(nwr["amenity"="ferry_terminal"](40.45,-74.35,41.0,-73.9);'
-                   'nwr["amenity"="ferry_terminal"](area.a)(38.9,-75.6,41.36,-73.88);'
-                   'nwr["railway"="station"]["network"~"PATH|PATCO"](38.9,-75.6,41.36,-73.88);'
-                   'nwr["railway"="station"]["operator"~"Port Authority Trans-Hudson|PATCO|Delaware River Port"](38.9,-75.6,41.36,-73.88);'
+    # bbox: NJ plus the NYC/Philadelphia waterfronts that NJ ferries and PATH/PATCO serve
+    els = overpass('[out:json][timeout:180][bbox:38.9,-75.6,41.36,-73.88];'
+                   '(nwr["amenity"="ferry_terminal"];'
+                   'nwr["railway"="station"]["network"~"PATH|PATCO"];'
+                   'nwr["railway"="station"]["operator"~"Port Authority Trans-Hudson|PATCO|Delaware River Port"];'
                    ');out center tags;')
     seen = set()
     for e in els:

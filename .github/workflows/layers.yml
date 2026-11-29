@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/oz1.geojson docs/data/oz2.geojson docs/data/transit_rail.json docs/data/transit_bus.json docs/data/layers_meta.json 2>/dev/null || true
+          for f in oz1.geojson oz2.geojson transit_rail.json transit_bus.json layers_meta.json; do [ -f docs/data/$f ] && git add docs/data/$f; done
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Update map layers (Opportunity Zones, transit)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
