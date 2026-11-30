@@ -1,69 +1,2931 @@
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 1 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 2 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 3 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 4 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 5 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 6 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 7 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 8 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 9 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 10 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 11 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 12 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 13 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 14 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 15 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 16 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 17 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 18 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 19 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 20 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 21 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 22 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 23 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 24 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 25 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 26 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 27 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 28 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 29 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 30 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 31 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 32 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 33 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 34 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 35 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 36 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 37 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 38 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 39 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 40 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 41 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 42 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 43 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 44 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 45 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 46 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 47 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 48 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 49 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 50 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 51 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 52 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 53 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 54 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 55 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 56 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 57 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 58 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 59 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 60 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 61 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 62 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 63 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 64 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 65 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 66 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 67 of 68 Trans ID: LCV20251399123
-BER-L-000400-25 05/14/2025 3:10:43 PM Pg 68 of 68 Trans ID: LCV20251399123
+         BER-L-000400-25           05/14/2025 3:10:43 PM        Pg1of68   Trans ID: LCV20251399123
+
+
+
+                             Community Planning                                                            Principals:
+                             Land Development and Design                                    Joseph H. Burgis PP, AICP
+                             Landscape Architecture                                 Edward Snieckus, Jr. PP, LLA, ASLA
+
+
+
+oe
+
+
+BURGIS
+ASSOCIATES,        INC
+
+
+
+
+2025 HOUSING ELEMENT AND FAIR SHARE PLAN
+
+
+BOROUGH OF CRESSKILL
+BERGEN COUNTY, NEW JERSEY
+
+
+
+PREPARED FOR:
+
+
+
+
+MAYOR AND COUNCIL AND THE PLANNING BOARD OF THE BOROUGH OF CRESSKILL
+BA# 4135.01
+
+
+
+
+                                                  Approved May 13, 2025
+                                                      April 28, 2025
+
+25 Westwood Avenue                                                                              Phone (201) 666-1811
+Westwood, New Jersey 07675                                                                        Fax (201) 666-2599
+www.burgis.com                                                                                        jhb @burgis.com
+         BER-L-000400-25        05/14/2025 3:10:48 PM      Pg 2of68   Trans ID: LCV20251399123
+
+
+
+
+2025 HOUSING ELEMENT AND FAIR SHARE PLAN
+
+
+BOROUGH OF CRESSKILL
+BERGEN COUNTY, NEW JERSEY
+
+
+
+
+PREPARED FOR:
+
+
+MAYOR AND COUNCIL AND THE PLANNING BOARD OF THE BOROUGH OF CRESSKILL
+BA# 4135.01
+
+
+
+
+The original document was appropriately signed and sealed on April 28, 2025 in accordance with Chapter 41
+of Title 13 of the State Board of Professional Planners.
+
+
+
+
+              Lo.    -4
+Steven M. Lydon, 7-P.\AICP
+Professional Pla          972
+BER-L-000400-25   05/14/2025 3:10:43 PM    Pg 3of68     Trans ID: LCV20251399123
+
+
+
+
+       MEMBERS OF THE BOROUGH OF CRESSKILL PLANNING BOARD
+
+                        Simone Tsigounis, Chairperson
+                      Robert Rummell, Vice Chairperson
+                           Dr. John Morgan, Mayor
+                    Kathy Schultz-Rummel, Councilperson
+                            Bobbi Bauer, Secretary
+                                  Cheryl Furio
+                                 Elliott Malone
+                                 Philip Philliou
+                                  Robert Ross
+                               Robert Ulshoefer
+
+
+
+
+                           Planning Board Attorney
+                       Constantine “Dean” Stamos, Esq.
+
+
+
+
+                        Borough Planning Consultant
+                        Joseph H. Burgis, P.P., A.IL.C.P.
+                        Steven M. Lydon, P.P., A.I.C.P.
+                            Burgis Associates, Inc.
+        BER-L-000400-25         05/14/2025 3:10:43 PM   Pg4of68       Trans ID: LCV20251399123
+
+
+
+
+                                             TABLE OF CONTENTS
+
+
+Introduction
+
+
+Section |: Housing Element
+
+
+Section Il: Fair Share Obligation                                                                23
+
+
+Section Ill: Fair Snare Plan                                                                     33
+
+
+Appendices                                                                                       Al
+
+
+                                                LIST OF TABLES
+
+
+Table 1: Existing Land Use                                                                        OV
+
+
+Table 2: Dwelling Units (1960 to 2024)                                                            ©
+
+                                                                                                  oO
+Table 3: Housing Units by Tenure and Occupancy Status (2000 to 2023)
+Table 4: Units in Structure (2000 to 2023)                                                        WO
+
+
+Table 5: Number of Bedrooms in Housing Units (2000 to 2023)                                      10
+Table 6: Year Structure Built                                                                    10
+Table 7: Occupants Per Room (2000 to 2023)                                                       11
+Table 8: Equipment and Plumbing Facilities (2000 to 2023)                                        11
+Table 9: Gross Rent of Renter-Occupied Housing Units (2000 to 2023)                              12
+Table 10: Value of Owner-Occupied Housing Units (2000 to 2023)                                   13
+Table 11: Population Growth (1920 to 2023)                                                       14
+Table 12: Age Characteristics (2000 to 2023)                                                     15
+
+Table 13: Average Household Size (1980 to 2023)                                                  16
+Table 14: Household Income (1999 to 2023)                                                        16
+Table 15: Housing Cost as Percentage of Income (1990 to 2023)                                    17
+Table 16: Employment Status, Population 16 and Over (2000 to 2023)                               18
+Table 17: Employed Residents Age 16 and Over, By Occupation (2000 to 2023)                       18
+Table 18: Employed Residents Age 16 and Over, By Industry (2000 to 2023)                         19
+Table 19: Covered Employment Trends (2004-2023)                                                  20
+
+Table 20: Non-Residential Space Authorized by Building Permit (2014-2023)                        21
+Table 21: Trends in Residential Development Analysis (2014 to 2023)                              22
+Table 22: Vacant Land Assessment                                                                 30
+Table 23: Completed Developments Contributing to Prior Round RDP                                 36
+Table 24: Proposed Activities Contributing to Third Round RDP                                    37
+Table 25: Plan Components to Address Unmet Need                                                  40
+       BER-L-000400-25      05/14/2025 3:10:43 PM      Pg5of68     Trans ID: LCV20251399123
+
+
+
+
+                                             LIST OF MAPS
+
+
+Vacant Land Assessment Map                                                                   Following 32
+
+
+
+                                              APPENDICES
+
+
+A-1 Fully Executed Settlement Agreement Between Cresskill and FSHC.
+A-2 Final Unconditional Declaratory Judgement of Compliance and Repose
+A-3 Community Grants, Planning and Housing Monitoring Report
+A-4 Ordinance No. 18-23-1511 A creating the Affordable Housing Site II zone.
+A-5 Ordinance No. 19-21-1503 A rezones Block 181 Lot1 as Townhouse Residence Zone.
+A-6 Ordinance No. 19-01-1533 allows for construction of deed-restricted accessory apartments.
+A-7 Ordinance No. 17-16-1510 creates mandatory setaside provisions in larger developments.
+A-8 Ordinance No. 18-22-1508A establishes Unmet Need Overlay provisions.
+        BER-L-000400-25      05/14/2025 3:10:43 PM      Pg 6of68    Trans ID: LCV20251399123
+
+
+
+
+INTRODUCTION
+
+
+It has been over seven years since the Cresskill Planning Board adopted the Borough's Third Round
+Housing Element and Fair Share Plan. After adoption by the planning board, the Housing Element
+and Fair Share Plan was presented to the Mayor and Council, who subsequently endorsed the
+adopted master.plan element. Upon endorsement, the Housing Element and Fair Share Plan was
+the subject of a court hearing with the Honorable Gregg A. Padovano, J.S.C. presiding. After
+hearing all the testimony, including both a written and verbal report from the Special Adjudicator
+assigned to Cresskill’s case, on February 18, 2021, Judge Padovano granted Cresskill Final
+Unconditional Declaratory Judgement of Compliance and Repose for and to the locally adopted
+and endorsed Housing Element and Fair Share Plan.
+
+
+Significantly, the Final Unconditional Declaratory Judgement of Compliance and Repose issued by
+Judge Padovano endorsed and approved Cresskill vacant land adjustment analysis. The basis for
+this judicial finding was Cresskill lacked sufficient land resources to fully satisfy the Prospective Need
+obligation assigned to Cresskill. This was demonstrated to the Court through mapping and analysis
+which demonstrated that of the very few vacant parcels located in Cresskill, most were either very
+small, environmentally constrained, or both.
+
+
+In 2025, the affordable housing framework bears little resemblance to the Third Round framework
+Cresskill navigated to secure its Third Round Final Unconditional Declaratory Judgement which is
+continuing in full force and effect. The main change agent was the adoption of amendments to the
+Fair Housing Act. These amendments were signed into law by Governor Murphy in March 2024.
+
+
+
+The Borough's Historic Response to Its’ Affordable Housing Obligations
+
+
+The Borough of Cresskill has prepared a number of Housing Elements and Fair Share Plans over the
+years to address its continuing affordable housing obligation. The Council on Affordable Housing
+("COAH"), had adopted first in 1987 and again in 1994 a ‘fair share’ methodology to determine
+housing-need numbers for all municipalities in the state, and then adopted, combined first and
+second round housing need numbers for Cresskill covering the years 1987-1999.
+
+
+The Borough Planning Board adopted its Second Round plan in June 1995 and received substantive
+certification from COAH in February of 2000. Cresskill subsequently received Third Round substantive
+certification from COAH on September 8, 2010.
+
+
+Cresskill’s fair share plan certified by COAH in 2010, detailed mechanisms to fully address the
+Borough’s total 1987-2018 affordable housing obligation as that obligation had been determined by
+COAH.
+        BER-L-000400-25      05/14/2025 3:10:43 PM     Pg7of68      Trans ID: LCV20251399123
+
+
+
+
+The Borough's planning response to its affordable housing obligation was to designate the
+Hoke/Daibes Park site for production of 18 affordable rental units capable of generating 18 rental
+bonus credits. In addition, the Borough entered into and fully funded two Regional Contribution
+Agreements ("RCA"), one that transferred 8 units of new construction obligation to Weehawken, the
+second agreement transferred 26 units to the City of Bayonne. These actions fully satisfied Cresskill’s
+70-unit new construction affordable housing obligation.
+
+
+Cresskill also participated in the rehabilitation of 26 dwellings occupied by income qualified
+households, thus fully satisfying the rehabilitation portion of the Borough's affordable housing
+obligation.
+
+
+Cresskill also responded affirmatively to address COAH's Third Round housing cycle. To achieve
+compliance, Cresskill proposed a number of sites and activities to fully address the prospective need
+obligation. Cresskill Plaza, Sunrise Assisted Living, Wolfe, North Jersey Community Bank, accessory
+apartments and rental bonuses were all slated to fully satisfy the Third Round housing obligation as
+established pursuant to COAH's adopted regulations.
+
+
+The rules and regulations adopted by COAH in 2008 were challenged, and in an October 2010
+decision the Appellate Division invalided COAH's growth share methodology. Further, the Court
+directed COAH to adopt Third Round rules consistent with the fair share methodology previously
+found acceptable by the Court as a way of determining and distributing affordable housing
+obligations among the municipalities.
+
+
+COAH ultimately failed to adopt Third Round regulations that could survive judicial review. This led
+to a March 2015 Supreme Court decision finding that COAH was effectively dysfunctional, and
+consequently, The Supreme Court returned jurisdiction over matters of affordable housing back to
+the trial courts where it had resided prior to the passage of the Fair Housing Act and the creation of
+COAH in 1986.
+
+
+On July 6, 2015, the Borough filed with the Court a Declaratory Judgement motion. One component
+of the motion was the recognition that a new HE&FSP, which was intended to address the Borough's
+third round affordable housing obligation through 2025, would be prepared.
+
+With the aid of a Special Adjudicator, Cresskill was able to successfully negotiate with the Fair Housing
+Center. This negotiation resulted in a Settlement Agreement which was presented to the Superior
+Court for its approval. This Court approved Settlement Agreement, formed the foundation upon
+which Cresskill prepared an updated Third Round affordable housing plan. A copy of this settlement
+agreement is attached as Appendix A-1.                                                                 |
+        BER-L-000400-25     05/14/2025 3:10:43 PM       Pg 8of68   Trans ID: LCV20251399123
+
+
+
+
+Both Fair Share Housing Center and more importantly, the Superior Court reviewed and then agreed
+Cresskill did not have the land capacity to fully satisfy the affordable housing prospective need
+obligation established for the Borough in the Third Round. This continues to be true today and is the
+underlying basis as to why Cresskill has prepared an updated Vacant Land Adjustment for the Fourth
+Round affordable housing cycle.
+
+
+Fourth Round Affordable Housing Obligation
+
+
+Recognizing the Third Round affordable housing cycle was drawing to a close, the state legislature
+drafted, passed and sent Fair Housing Act amendments to the Governor. In March of 2024,
+Governor Murphy signed these amendments into law.
+
+
+The adopted amendments to the Fair Housing Act empowered and directed the Department of
+Community Affairs (‘DCA“) to calculate each municipality's affordable housing obligations for the
+Fourth Round. These numbers were published in October 2024. Each municipality was assigned a
+Present Need obligation which is sometimes called the rehabilitation component. DCA established
+Cresskill’s assigned Present Need obligation at zero (0) housing units.
+
+
+The remaining obligation established in the October DCA report addressed the municipal
+Prospective Need. DCA established Cresskill’s Prospective Need obligation as 155 affordable
+housing dwelling units.
+
+
+Pursuant to the Fair Housing Act amendments, prior to addressing the Fourth Round affordable
+housing obligation municipalities must review their past affordable housing efforts. The
+amendments require:
+
+       As part of its housing element and fair share plan, the municipality shall include
+       an assessment of the degree to which the municipality has met its fair share
+       obligation from the prior rounds of affordable housing as established by prior court
+       approval, or approval by the council, and determine to what extend this obligation
+       is unfulfilled or whether the municipality has credits in excess of its prior round obligations.
+
+The remaining sections of this document will provide the mandatory components of a housing
+element and fair share plan. A wealth of information on Cresskill’s people, housing stock and
+employment characteristics will be detailed. Past affordable housing activities and mechanisms will
+be briefly discussed as will Cresskill's affordable housing status. The document will then provide a
+pathway by which Cresskill will demonstrate to both the affordable housing program and the
+county housing judge compliance with all Fourth Round affordable housing cycle requirements.
+This plan has been designed to achieve a compliance certification from the affordable housing
+program and continued immunity from builder's remedy lawsuits for the duration of the Fourth
+
+                                                    3
+        BER-L-000400-25    05/14/2025 3:10:43 PM   Pg9of68   Trans ID: LCV20251399123
+
+
+
+
+Round affordable housing cycle.
+      BER-L-000400-25   05/14/2025 3:10:43 PM   Pg 10o0f68   Trans ID: LCV20251399123
+
+
+
+
+SECTION |: HOUSING ELEMENT
+       BER-L-000400-25          05/14/2025 3:10:43 PM                Pg 11 o0f68      Trans ID: LCV20251399123
+
+
+
+
+A. COMMUNITY OVERVIEW
+
+
+The Borough of Cresskill occupies an area of 2.1 square miles (1,200 acres) in the eastern portion of
+Bergen County. It is bordered by Demarest to the north, Alpine to the east, Tenafly to the south,
+and Dumont to the west.
+
+
+Cresskill is predominantly a residential community, with 2,812 residential parcels and just 70 vacant
+parcels in 2023 as reflected in Table 1 below. Most of the vacant parcels are either small,
+environmentally constrained or both. Cresskill's development pattern consists primarily of detached
+single-family dwellings with three apartment developments. Residential development accounts for
+92.2% of the Borough's total assessed value. Commercial development is limited to just 74 parcels.
+There are only 2 industrial parcels in the Borough.
+
+                                                 Table 1: 2023 Land Use
+                                                   Cresskill, New Jersey
+
+                  Land Classification                   # of Parcels                      Value
+                      Residential                           2,812                               500
+                                                                                       $2,246,386,
+                   Commercial Parcels                           74                       $153,045,200
+                    Industrial Parcels                          2                         $11,395,100
+                         Apartment                              3                         $9,785,200
+                       Vacant Parcels                           70                        $16,102,500
+                             Total                            2,961                     $2,436,714,500
+               Source: NJDCA Division of Local Government Services, 2023 figures and values
+
+
+The 2024 amendments to the Fair Housing Act require each municipality to perform an analysis of
+the extent to which municipal ordinances and other local factors advance or detract from the goal
+of preserving multigenerational family continuity as expressed in the recommendations of the
+Multigenerational Family Housing Continuity Commission.
+
+
+Regardless of our firm’s inability to find a report from, or recommendations of, the
+Multigenerational Family Housing Continuity Commission, we have examined Cresskill’s Zoning
+Ordinance. This review indicates the Borough's Zoning Ordinance neither specifically discourages
+nor encourages multigenerational family continuity. We do note that Cresskill’s Third Round
+affordable housing plan and this, the Fourth Round plan, do propose as one of several compliance
+mechanism, the creation of 9 (nine) accessory apartments. Accessory apartments represent a
+flexible mechanism to produce affordable housing and in fact, accessory apartments can be used
+to accommodate aging parents or even young adults in the family homestead. So, the use of
+accessory apartment as endorsed in this housing plan is one concrete implementation response to
+encourage multigenerational housing in the Borough.
+
+                                                                 6
+        BER-L-000400-25     05/14/2025 3:10:43 PM    Pg 12o0f68    Trans ID: LCV20251399123
+
+
+
+
+It is further noted however, that many dwellings in Cresskill are quite large and can and in fact do
+accommodate family members who might not necessarily fit within the modern definition of a
+nuclear family. There are many instances of retired parents living with a child and his or her family.
+There are also numerous examples of older adult children, some with children of their own, who
+continue to reside in the family home in Cresskill. In this regard multigenerational family continuity
+is occurring and continues to be practiced in Cresskill even in the absence of specific governmental
+steps, outside the accessory apartment program, to foster such an environment.
+          BER-L-000400-25       05/14/2025 3:10:43 PM            Pg 13o0f68       Trans ID: LCV20251399123
+
+
+
+
+B.   INVENTORY OF MUNICIPAL HOUSING STOCK
+
+This section of the Housing Element provides an inventory of the Borough's housing stock, as
+required by the Municipal Land Use Law. The inventory details housing characteristics such as age,
+condition, purchase/rental value, and occupancy. It also details the number of affordable units
+available to low-and moderate-income households and the number of substandard housing units
+capable of being rehabilitated.
+
+     1.   Number of Dwelling Units. Beginning in the year 2020, Cresskill has experienced a significant
+          reduction in construction activity as compared to construction activity recorded for earlier
+          years. The housing stock has remained fairly static since 2020, as only 38 new dwelling units
+          have received certificates of occupancy this decade.
+
+                             Table 2: Year Structure Constructed (1960 to 2024)
+                                         Borough of Cresskill, New Jersey
+                         Year                  Total Dwelling Units                  Percent Change
+                         1960                              532                                 -
+                         1970                              216                               16.6
+                         1980                              266                                6.7
+                         1990                               90                                2.8
+                         2000                              377                                11.8
+                         2010                              262                                8.2
+                         2020                               12                                0.3
+                         2021                                1                               0.03
+                         2022                                5                                0.1
+                         2023                               19                                9.5
+                 2024 (through Nov.)                         1
+                                  Sources: 2003 Bergen County Data Book, U.S. Census — 1990 & 2000,
+                                   *American Community Survey 5-Year Estimates. 2020- 2024 DCA Construction Reporter.
+
+
+
+          The following table provides additional detail regarding the tenure and occupancy of the
+          Borough's housing stock. As shown below, nearly 81% of Cresskill’s housing stock was
+          estimated to be owner-occupied in 2023, a slight decrease from the 84.8% recorded in 2010,
+          and down from the 89.1% recorded in 2000. The number of rental units in the community
+          has increased from 287 in 2000, increasing to 479 in 2010 before further increasing by 118 to
+          597 dwelling units in 2023.
+     BER-L-000400-25           05/14/2025 3:10:43 PM              Pg 140f68         Trans ID: LCV20251399123
+
+
+
+
+                   Table 3: Housing Units by Tenure and Occupancy Status (2000 to 2023)
+                                          Borough of Cresskill, New Jersey
+                                              2000                  2010                2023
+            Category                                              ;                     ;
+                                     No. Units | Percent | No. Units | Percent | No. Units | Percent
+     Owner-Occupied Units                  2,343        89.1%            2,667        84.8%              2,488        80.6
+
+     Renter-Occupied Units                   28/7 |     10.9%              479         15.2%              597 |      19.4%
+
+     Vacant Units                                72      2.1%               153         4.6%               115        3.6%
+
+     Total Units                           2,702 | 100.0%                3,299 | 100.0%                  3,200 | 100.0%
+                        Sources: U.S, Census — 1990 & 2000, American Community Survey 5-Year Estimates
+
+
+
+
+2.   Housing Characteristics.             The following tables provide additional information on the
+     characteristics of the Borough's housing stock, including data on the number of units in
+     structures and the number of bedrooms. As shown below, the housing stock is predominantly
+     characterized by single-family detached units, which represented nearly 80% of all dwelling
+     units in 2023. This is a slight decrease from previous periods and reflects the creation of
+     additional multi-family units in varied housing types since 2000. Nearly 70% of the dwellings
+     in Cresskill contain either 3 or 4 bedrooms. An additional 10% of dwellings contain 5 or more
+     bedrooms.
+
+
+
+                                    Table 4: Units in Structure (2000 to 2023)
+                                          Borough of Cresskill, New Jersey
+
+     Units in Structure                      au Percent                       au                                 Ae
+                                   Number |                         Number | Percent | Number |                       Percent
+]-unit, detached                        2,416          89.4%             2,749          83.3%             2,551         79.7%
+]-unit, attached                           105           3.9%              201            6.1%              181          5.7%
+2 units                                     87           3.2%                67           2.0%               47           1.5%
+3 or 4 units                                49           1.8%                17           0.5%               48           1.5%
+5 to 9 units                                21           0.8%                26           0.8%                   0       0.0%
+10 to 19 units                               0           0.0%                92           2.8%               58           1.8%
+20 or more units                            16           0.6%              147            45%               310          9.7%
+Mobile home                                  8           0.3%                 0           0.0%                   5       0.2%
+Boat, RV, van, etc.                          0           0.0%                 0           0.0%                   0       0.0%
+           Total                        2,702         100.0%             3,299         100.0%             3,200        100.0%
+                        Sources: U.S, Census — 1990 & 2000, American Community Survey 5-Year Estimates
+    BER-L-000400-25         05/14/2025 3:10:43 PM                Pg 15o0f68      Trans ID: LCV20251399123
+
+
+
+
+                  Table 5: Number of Bedrooms in Housing Units (2000 to 2023)
+                                       Borough of Cresskill, New Jersey
+
+      Number of                    2000                              2010                              2023
+      Bedrooms           Number | Percent | Number | Percent                               Number             Percent
+      Zero                        14             0.5               38           1.2%                  104        3.3%
+      One                        110             AO                137         42%                 245           11%
+      Two                       279            10.32              323          9.8%                293           9.2%
+      Three                    1,318          48.77              1,385        42.0%               1,081         33.8%
+      Four                       679           25.12              898         21.2%               1,154         36.1%
+      Five or More              302             11.71              518        15.7%                323           10.1%
+
+      Total                   2,702            100%              3,299       100.0%               3,147        100.0%
+                     Sources: U.S, Census — 1990 & 2000, American Community Survey 5-Year Estimates
+
+
+
+
+3. Housing Age. The following table details the age of the Borough's housing stock. As shown,
+   just 1.1% of the Borough’s housing units were constructed since 2020. The Census data reports
+   44 2% of the Borough's housing stock was constructed prior to 1960.
+
+
+                                          Table 6: Year Structure Built
+                                       Borough of Cresskill, New Jersey
+
+                                Year Built              Number
+                                                          Units
+                                                                el             Percent
+                              2020 to 2024                           38                 1.1%
+
+                              2010 to 2019                          262                8.2%
+
+                              2000 to 2009                          377                11.8%
+
+                              1990 to 1999                           90                2.8%
+
+                              1980 to 1989                          266                8.3%
+
+                              1970 to 1979                          216                6.8%
+
+                              1960 to 1969                          532              16.6%
+
+                              1950 to 1959                          644              20.1%
+
+                              1940 to 1949                          3/6                11.8%
+
+                              1939 or earlier                       392              12.3%
+                              Total                               3,200             100.0%
+                        Sources: U.S. Census — 2014 American Community Survey 5-Year Estimates,
+
+
+
+
+                                                            10
+      BER-L-000400-25         05/14/2025 3:10:43 PM                 Pg 160f68         Trans ID: LCV20251399123
+
+
+
+
+      Housing Conditions. An inventory of the Borough's housing conditions is presented in the
+      following tables. The first table identifies the extent of overcrowding in the Borough, defined
+      as housing units with more than one occupant per room. The data indicates that the number
+      of occupied housing units considered overcrowded is negligible (0.5%) but has fluctuated
+      since 2000. It is noted in 2023, only 0.5% of the dwellings, representing
+                                                                            just 14 housing units
+      had more than 1.01 occupants per room.
+
+
+                                 Table 7: Occupants Per Room (2000 to 2023)
+                                          Borough of Cresskill, New Jersey
+
+       Occupants Per                   2000                             2010                            2023
+
+              Room          Number | Percent | Number | Percent | Number | Percent
+           1.00 or less          2,247              96.8%           3,137            99.7%           3,071            99.5%
+
+           1.01 to 1.50              55              2.1%               0            0.0%               14             0.5%
+           1.51 or more              28              1.1%               )            0.3%                0             0.0%
+
+           Total                 2,630          100.0%              3,146       100.0%               3,085        100.0%
+                            Sources: U.S. Census 2000, American Community Survey 5-Year Estimates.
+
+
+
+
+      The table below presents other key characteristics of housing conditions, including the
+      presence of complete plumbing and kitchen facilities and the type of heating equipment used.
+      As shown, the percentage of units lacking complete kitchen and plumbing facilities has
+      remained a nearly insignificant percentage of occupied housing units between 2000 and
+      2023. All dwellings in Cresskill were equipped with standard heating systems.
+
+                          Table 8: Equipment and Plumbing Facilities (2000 to 2023)
+                                          Borough of Cresskill, New Jersey
+             Faciities                         2000                             2010                             2023
+                                     Number            Percent        Number           Percent         Number           Percent
+Kitchen:                                                       5                                7                                °
+With Complete Facilities                  2,621             99.7%           3,134            99 6%           3,064            99.3%
+
+Lacking Complete Facilities                    9            0.3%               12            0.4%               21             0.7%
+
+Plumbing:         -
+With Complete Facilities
+                                          2.630             100%            3724]            99.3%           3.085            100%
+Lacking Complete Facilities                    0            0.0%               22             0.7%               0            0.0%
+Heating Equipment:                                             6                                7                                5
+Standard Heating Facilities               2,630             100%            3,146        100.0%              3,085            100%
+
+Other Means, No Fuel Used                      @)           0.0%                @)            0.0%               @)           0.0%
+                           Sources: U.S. Census -2000, American Community Survey 5-Year Estimates
+
+
+
+
+                                                               1
+  BER-L-000400-25        05/14/2025 3:10:43 PM                Pg17o0f68       Trans ID: LCV20251399123
+
+
+
+
+  Purchase and Rental Values. As shown in the following table, 24.2% of Cresskill’s rental
+  housing stock had monthly rents under $1,000 in 2000. By 2023, only 1.2% of renters were
+  paying less than $1,000 rent per month. In 2023, over 41% of renters were paying $3,000
+  per month or more for rent. Interestingly, there has been a reported doubling in the
+  number of households that paid no cash rent from 2010 to 2023.
+
+               Table 9: Gross Rent of Renter-Occupied Housing Units (2000 to 2023)
+                                 Borough of Cresskill, New Jersey
+                              2000                         2010                                2023
+   Gross Rent
+                     Number | Percent | Number | Percent | Gross Rent | Number | Percent
+
+  Less than $200               0!       0.0%               0]       0.0% a                               0!    0.0%
+  $200 to $299                 @)       0.0%               0        0.0% | $500-$999                     7     1.2%
+
+  $300 to $499                 0        0.0%             20!        43% a ie                          142|    24.9%
+  $500 to $749                 g|       28%              2|         26% Fag
+                                                                        1
+                                                                            to                          52]    9.1%
+  $750 to $999                61}      21.4%               0}       0.0%’ sooo 0                      135 | 23.7%
+  $1,000 to                                ;                      oy | $2,900 to                                 °
+ 51405                       59|       20.7%            132 | 28.3% | 95399                              0      0%
+
+
+$1,500 or More              141|      49.4%            302 | 64.8% _ ann                            234]      411%
+  No Cash Rent               16}        5.6%              3                 NO cash
+                                                                     ao, |) rent                        27      --%
+  Total                    285 | 100.0%                466 | 100.0%                                 570 | 100.0%
+vecien Gross                 $1,571                      $2,000                                $2,311
+Bergen County
+Median Gross                  $872                        $1,236                               $2,455
+Rent
+                      Sources: U.S. Census -2000, American Community Survey 5-Year Estimates
+
+
+  Table 10 on the next page shows that less than 7% of Cresskill’s owner-occupied units had a
+  value of $499,000 or less in 2023. By far the largest segment of Cresskill homes (72%) are
+  worth between $500,000 and $999,999. Over 20% of owner-occupied dwellings in Cresskill
+  were worth over $1,000,000 in 2023. This is by far the second largest value range in Cresskill.
+  This is just around double the percentage of homes that were worth over $1,000,000 just 13
+  years earlier in 2010, whereas in 2000, only slightly more than 11% of Cresskill’s owner-
+  occupied units had a value of $500,000 or more. This substantial increase is in part a function
+  of the increase in values that occurred throughout the region prior to the recession in 2008.
+  The median value of Cresskill’s owner-occupied housing stock is now significantly higher than
+                                                         12
+    BER-L-000400-25        05/14/2025 3:10:43 PM                Pg 18o0f68      Trans ID: LCV20251399123
+
+
+
+
+    Bergen County as a whole.
+
+
+
+
+   Table 10: Value of Owner-Occupied Housing Units (2000 to 2023)
+                                      Borough of Cresskill, New Jersey
+
+                                      2000                             2010                         2023
+         Value Range
+                            Number | Percent              | Number | Percent              | Number |       Percent
+ Less than $50,000                   60           2.1%                33           1.2%             5         0.2%
+
+ $50,000 to $99,999                    8          0.4%                 7           0.3%             Q         0.0%
+ $100,000 to $149,999                33            1.5%                            0.0%             0         0.0%
+ $150,000 to $199,999               181            8.1%                            0.0%            QO         0.0%
+ $200,000 to $299,999            1,049          46.9%                 19           0.7%            11         0.4%
+ $300,000 to $499,999              646          28.9%               853          32.0%            150         6.0%
+
+ $500,000 to $999,999               12/           5.7%            1,472          55.2%          1,809        721%
+ $1,000,000 or More                 133           5.9%              283           10.6%           513        20.6%
+ Total                           2,237         100.0%             2,667         100.0%          2,488       100.0%
+ Median Value                       $281,100                        $592,800                     $764,800
+
+ ail aed                            $250,300                        $482,300                     $650,000
+                        Sources: U.S. Census 2000, American Community Survey 5-Year Estimates
+
+
+
+6. Number of Units Affordable to Low- and Moderate-Income Households. Cresskill is within
+   affordable housing Region No. 1, which consists of Bergen, Passaic, Hudson and Sussex.
+   Counties. Based on generally recognized regional income limits updated on April 12, 2024,
+   the median household income for a three-person household in Region 1, is $108,371. A three-
+   person moderate-income household, defined as 80% of the median income, would have an
+   income not exceeding $86,697.
+
+   Pursuant to applicable New Jersey affordable housing regulations, N.J.A.C. 5:80-26.6 Price
+   restrictions for ownership units, a moderate-income household should not be spending more
+   than 28% of eligible monthly income on taxes, mortgage, homeowner association and private
+   mortgage insurance fees. An affordable sales price for a three-person moderate-income
+   household earning 80% of the median income is estimated at approximately $303,439. In
+   2023, the last year for which data has been published, the percentage of housing units in the
+   Borough valued at less than $300,000 was 0.6%. According to the data, there were 16 homes
+   in Cresskill with a value of $300,000 or less.
+
+
+   For renter-occupied housing, an affordable monthly rent for a three-person household is
+   estimated at approximately $2,167, approximately 30% of the household's gross monthly
+                                                           13
+          BER-L-000400-25     05/14/2025 3:10:43 PM               Pg 190f68   Trans ID: LCV20251399123
+
+
+
+
+          income. According to the most recent U.S. Census data, just over 35.2% of the Borough's
+          rental units had a gross rent less than $2,000. There were 201 rental units in Cresskill at or
+          below this price point.
+
+
+          Substandard Housing Capable of Being Rehabilitated. The number of units in a community
+          that are in need of rehabilitation and are not likely to experience “spontaneous rehabilitation"
+          has been provided by the New Jersey Department of Community Affairs in its October 2024
+          report. Cresskill’s rehabilitation obligation has been estimated to be zero (0) units.
+
+
+
+C.   POPULATION ANALYSIS
+
+
+The MLUL requires that a Housing Element provide data on the municipality's population, including
+population size, age and income characteristics.
+
+     1.   Population Size. As seen in the table below, the Borough experienced its greatest population
+          growth in the 1950s and 1960s. Cresskill’s population then declined for twenty years before
+          rebounding in 2000. Census data from 2020 indicates the Borough had 9,155 residents,
+          representing a 6.8% increase over the 2010 Census figure, while the available estimated data
+          for 2023 reveals this figure has decreased by 54 residents to 9,101 residents in 2023.
+
+                                    Table 11: Population Growth (1920 to 2023)
+                                         Borough of Cresskill, New Jersey
+
+                      Year            Population         Population Change |     Percent Change
+
+                      1920               942                                           -
+
+                      1930               1,924                     982               104.2%
+
+                      1940              2,246                      322               16.7%
+
+                      1950               3,534                     1,288             57.3%
+
+                      1960              7,290                      3,756             106.2%
+                      1970               8,298                     1,008             13.82%
+
+                      1980               7,609                     -689              -8.30%
+
+                      1990              7,558                       -51              -0.6%
+
+                     2000                7,146                     188               24%
+
+                      2010               8,573                     827               10.6%
+
+                     2020                9,155                     582               6.8%
+
+                     2023                9,101                      -54              -0.58
+                                                   Sources: U.S. Census
+
+
+
+
+                                                             14
+     BER-L-000400-25    05/14/2025 3:10:43 PM                  Pg 20 0f 68        Trans ID: LCV20251399123
+
+
+
+
+2.   Aqe Characteristics. The Borough's age characteristics are outlined in the table below. As
+     shown, the Borough's population is growing older, consistent with suburban national trends.
+     Cresskill’s median age has increased since 2000 from 40.9 to 43.7 years in 2010, before
+     increasing to 45 years in 2023. The number of children under the age of 19 years of age
+     increased between 2000 and 2010 before experiencing a minor drop by 2023. The under 19-
+     age cohort has remained in the 20% of Cresskill’s population.
+
+                               Table 12: Age Characteristics (2000 to 2023)
+                                   Borough of Cresskill, New Jersey
+        Age                    2000                                 2010                          2023
+                      Number           Percent           Number             Percent      Number           Percent
+ Under 5 years          530               6.8               372                 4.3        366             4.0
+ 5 to 19 years         1,609             20.8             2,098                 245       2,032            22.3
+ 20 to 24 years         263               3.4               289                 3.4        484              5.3
+ 25 to 34 years         680               8.8               A457                5.3        525              5.8
+ 35 to 44 years        1,365              17.6             1,313                15.3      1,147            12.6
+ 45 to 54 years        1,204              15.5             1,478                17.2      1,682            18.5
+ 55 to 64 years         187               10.1             1,078                13.8      1,190            12.8
+
+ 65 to /4 years         644               8.3               635                 14         809              8.9
+ 75 to 84 years         A87               6.3               523                 6.1        328              3.6
+
+ —        and           177               2.3               330                 3.8        538              5.9
+ Total Population              7,146                                8,573                         9,101
+ Median Age                     40.9                                43.7                          45.0
+                                       Source: U.S. Census — 1990, 2000, 2010
+
+
+
+
+3. Average Household Size. The average household size for the Borough has declined in
+   Cresskill as reflected in Table 13 below. In 1980, the average household size in Cresskill
+   included 3.19 people. Since the 1990 census, the average household size has never exceeded
+   2.95 and has often been slightly smaller. The American Community Survey data reflects an
+     average household size of 2.90 for the year 2023.
+
+
+
+
+                                                          15
+       BER-L-000400-25        05/14/2025 3:10:43 PM                  Pg 21 of 68     Trans ID: LCV20251399123
+
+
+
+
+                              Table 13: Average Household Size (1980 to 2023)
+                                         Borough of Cresskill, New Jersey
+                      Year                  Total                Number of                Average
+                                         Population              Households            Household Size
+                      1980                  7,609                     2,357                    3.19
+
+                      1990                     7,558                  2,53/                    2.95
+
+                      2010                     8,573                  3,002                    2.84
+
+                      2020                     9,155                  3,102                    2.84
+                      2023                     9,101                  3,085                    2.90
+                     Sources: U.S. Census — 1980, 2000, 2010 2023 American Community Survey 5-Year est.
+
+
+
+
+4. Household Income. Detailed household income figures are shown in the table below. As
+   shown, nearly 60% of the Borough’s households had an income of $150,000 or more in 2023
+   which is a significant increase in median income reported for earlier years. The Borough's
+   median household income in 2023 ($173,293) was substantially greater than the median
+   household income of Bergen County ($116,709) as a whole.
+
+                                 Table 14: Household Income (1999 to 2023)
+                                         Borough of Cresskill, New Jersey
+
+   nccene Category                         1999                               2010                             2023
+                                Number             Percent           Number | Percent | Number |                      Percent
+Less than $10,000                        97             3.6%               116           3.7%                 31          1.0%
+$10,000 to $14,999                        A]             1.5%              95            3.0%                34           1.1%
+$15,000 to $24,999                      115             43%               144            4.6%                23          0.7%
+$25,000 to $34,999                      188              71%              182            5.8%               107          3.5%
+$35,000 to $49,999                     220              8.3%               191            6.1%              310          10.0%
+$50,000 to $74,999                     A99              18.7%             389           12.4%               295          9.6%
+$75,000 to $99,999                      A17             15.7%             335           10.6%                101         3.3%
+$100,000 to $149,999                    547            20.5%              605           19.2%               339          11.0%
+$150,000 to $199,999                    191             712%             445            14.1%               506          16.4%
+$200,000 or more                       348              13.1%            644           20.5%              1,339         43.4%
+Total                                 2663             100.0%           3,146         100.0%              3,007         100.0%
+
+hiss      nousero                        $84,692                          $105,625                          $173,293
+Bergen County Median                     $57,640                           $81,708                           $116,709
+                      Sources: U.S. Census — 1990 & 2000, American Community Survey 5-Year Estimates
+             Note: 1990 Census Survey did not include categories for “$150,000 to $199,999” or “$200,000 or more”
+
+
+
+                                                                16
+       BER-L-000400-25   05/14/2025 3:10:43 PM   Pg 22 0f 68   Trans ID: LCV20251399123
+
+
+
+
+SECTION III: FAIR SHARE PLAN
+
+
+
+
+                                            33
+          BER-L-000400-25      05/14/2025 3:10:43 PM      Pg 23 0f 68   Trans ID: LCV20251399123
+
+
+
+
+A.   FOURTH ROUND PLAN SUMMARY
+
+
+The HE&FSP identifies the manner in which the Borough's fair share affordable housing obligations
+— inclusive of an assigned O-unit rehabilitation obligation, a fully implemented 41-unit Prior Round
+obligation, and a 155-unit DCA assigned prospective need Fourth Round housing obligation — are
+to be addressed. This is summarized below.
+
+
+     1.   Rehabilitation Share. Cresskill has been assigned a zero (0) rehabilitation or Present Need
+          obligation for the Fourth Round. Since there is no obligation to be met, Cresskill need not do
+          anything to address Fourth Round Present Need.
+
+
+          Prior Round Obligation. The Prior Round new construction affordable housing obligation
+          assigned to Cresskill by means of the Court-approved Settlement Agreement was 230-units
+          of new affordable housing. This affordable housing obligation was subsequently adjusted
+          downward based on a Court-approved vacant land adjustment. After completing the vacant
+          land adjustment, Cresskill’s Court approved Realistic Development Potential was forty-one
+          (41) affordable housing units. The Borough has more than fully satisfied this affordable
+          housing obligation through a combination of activities both within and outside its Court
+          approved Housing Element and Fair Share Plan. These activities included construction of
+          several inclusionary housing developments, a municipally sponsored 100% affordable
+          development and implementation of the Borough's mandatory setaside ordinance.
+
+          Even though the accessory apartment program has not borne fruit yet, and one development
+          produced one less affordable unit than projected, Cresskill still achieved compliance with its
+          Court approved forty-one (41) unit RDP.
+
+
+          Construction of a limited number of deed-restricted accessory apartments continues to
+          remain a viable affordable housing option. In a community with as little vacant and
+          developable land as Cresskill, new affordable housing construction opportunities are
+          extremely limited. With this continuing and significant limitation in mind, Cresskill proposes to
+          continue the accessory apartment program in the Fourth Round. The Borough will continue
+          to earmark funds in its Spending Plan to continue this program. Cresskill continues to seek
+          nine (9) units of affordable housing credits. The existing accessory apartment ordinance, Ord.
+          No. 18-22-1508A which is to be continued is included as Appendix A-6 at the end of this
+          document. Credits earned from the accessory apartment ordinance may be assigned to solve
+          future affordable housing obligations.
+
+
+          Fourth Round Prospective Need Housing Obligation. The October report generated by DCA
+          assigned Cresskill a Prospective Need obligation of 155 affordable units for the next ten (10)
+
+                                                     34
+          BER-L-000400-25     05/14/2025 3:10:43 PM      Pg 24o0f68   Trans ID: LCV20251399123
+
+
+
+
+          year housing cycle. In response to this affordable housing obligation, Burgis on behalf of the
+          Borough prepared a Vacant Land Assessment in accordance with the applicable affordable
+          housing regulations. Based on Cresskill’s Vacant Land Assessment, the Borough's RDP is
+          established at zero (0) units. This analysis also establishes the Borough’s Unmet Need
+          obligation to be 155 units.
+
+
+     4. To fully comply with the Unmet Need obligation, Cresskill will fully maintain each of the
+        programs established during the Third Round housing cycle. These include a mandatory
+        setaside aside program requiring the establishment of deed restricted affordable dwellings
+        whenever five (5) or more market-rate housing units are proposed. A copy of this adopted
+          ordinance is included as Appendix A-8.
+
+
+     5. The Borough will also continue the existing overlay zoning provisions drafted and adopted
+        during the prior housing cycle. The previously adopted zoning ordinance, Ord. No.19-01-
+        1533, is included as Appendix A-9 to this Housing Element and Fair Share plan.
+
+
+
+As detailed above, the HE&FSP can accommodate the entirety of the community's adjusted housing
+obligation through 2035 in a manner that affirmatively addresses affordable housing needs while at
+the same time maintaining the overall character and environment attributes of the community. Each
+of the mechanisms used to achieve compliance with the affordable housing obligation is identified
+below.
+
+
+It is recognized that the amendments to the Fair Housing Act are new and untested. These
+amendments establish new substantive and procedural requirements on how municipalities achieve
+constitutional compliance. Understanding the unsettled nature of affordable housing, this plan may
+require adjustment and refinement prior to the end of the Fourth Round housing cycle.
+
+
+
+C.   PLAN COMPONENTS
+
+
+This section of the plan details the projects, mechanisms and funding sources which will be used to
+meet the Borough's affordable housing obligations, as discussed above.
+
+     1.   Rehabilitation Share. The Borough has been assigned a rehabilitation share or Present Need
+          obligation by the Department of Community Affairs. This obligation is zero (0) units.
+          Therefore, there is no Present Need obligation upon the Borough.
+
+
+     2. Prior Round Obligation. As previously identified in this plan, a number of affordable
+        developments were completed in accordance with the Borough's Third Round Plan.
+                                                    35
+  BER-L-000400-25     05/14/2025 3:10:43 PM        Pg 25o0f68    Trans ID: LCV20251399123
+
+
+
+
+  The existing and proposed plan components addressing the Borough's 41-unit Prior Round
+  RDP obligation are identified in the table below.
+
+
+_ Prior Round RDP Obligation. The Borough satisfied its 41-unit Prior Round RDP with a
+  combination of completed and proposed projects. To date, four projects containing
+  affordable housing dwellings have been completed and are listed in Table 24 below.
+
+                                                   Table 23:
+                               Completed Developments Contributing to
+                                   Satisfaction of the Prior Round RDP
+                                    Borough of Cresskill, New Jersey
+                Name of              Number of                  Status of     Available Credits
+             Development          Affordable Units             Development
+             Cresskill Plaza              6                     Complete              6
+           Wolfer Mixed Use               1                     Complete              1
+               Riverview
+               Associates                 1                     Complete              1
+              North Jersey
+           Community Bank                 1                     Complete              1
+          (now Connect One
+                 Bank)
+            Sunrise Assisted
+                 Living                  10                     Complete             10
+                 Total                   19                                          19
+
+
+
+ To achieve 41 affordable housing credits during the Prior Round housing cycle, Cresskill
+ proposed to rely upon proposed developments, bonus credits and an accessory apartment
+ program. These authorized mechanisms are detailed in the table on the following page.
+
+
+
+
+                                              36
+   BER-L-000400-25       05/14/2025 3:10:43 PM         Pg 260f68    Trans ID: LCV20251399123
+
+
+
+
+                                            Table 24:
+                              Proposed Affordable Housing Activities
+                                Contributing to Satisfaction of The
+                                        Third Round RDP
+                                 Borough of Cresskill, New Jersey
+                    Name of             Number of                  Status of     Available Credits
+              Development             Affordable Units        Development
+                S&K Auto                     1                     Pending               1
+                Accessory
+                Apartment                    9                     Pending              9
+                    Program
+               Rental Bonus
+                    Credits                  11                    Pending              11
+                     Total                   21                                         21
+
+
+   The S&K Auto site is a large and underutilized site that has been rezoned into a new
+   Affordable Housing II zone. This zone will permit 15 dwelling units per acre, require a 15% or
+   20% affordable housing setaside depending on ownership model and be structured so no
+   more fewer than 50% of the affordable housing units are available to low-income households,
+   with 13% of all affordable units being available to very low-income households. This rezoning
+   represents a realistic opportunity to create on-site affordable housing. The Affordable
+   Housing II zone will be retained as currently exists for the duration of the Fourth Round
+   housing cycle.
+
+
+   The Borough through its Administrative Agent will market and fund an accessory apartment
+   program using a portion of its development fee money. Pursuant to NJ.A.C 5:93-5.9 (a)é,
+   Cresskill will provide a minimum subsidy of $10,000 for each accessory apartment created
+   under this program that is appropriately affirmatively marketed, appropriately priced and
+   deed restricted for a minimum of 10 years. Cresskill’s Spending Plan earmarks $30,000 on
+   average to fund the creation of accessory apartments.
+
+
+   Due to the multiple factors that must be taken into account with each proposed accessory
+   apartment, the Borough recognizes that while some apartments may be created at a lesser
+   cost, some may require additional subsidy. The plan will provide spending flexibility, subject
+   to the sound discretion of the Administrative Agent and Borough, to provide additional
+   subsidy, if necessary and cost-effective. This accessory apartment program is projected to
+   fund a maximum of nine (9) accessory apartments during the Fourth Round housing cycle.
+
+4. Unmet Need. Cresskill undertook several actions to address its affordable housing Unmet
+
+                                                  37
+BER-L-000400-25      05/14/2025 3:10:43 PM       Pg 27 0f 68   Trans ID: LCV20251399123
+
+
+
+
+Need obligation as that obligation was determined for the Third Round. Cresskill adopted an
+amendment to its land use ordinance requiring all approved residential developments
+containing five or more dwelling units to reserve 20% of the development for deed restricted
+affordable housing. This mandatory setaside ordinance did effectuate the construction of a
+single affordable housing at 478 Knickerbocker Road. Without having the mandatory setaside
+ordinance in place, this affordable housing unit would not have been constructed. Cresskill
+will maintain this ordinance during the balance of the Fourth Round housing cycle. A copy of
+the approved ordinance is attached as Appendix A-7.
+
+
+To create additional realistic opportunities for the creation of affordable housing to be
+allocated toward fulfillment of its Unmet Need obligation, Cresskill rezoned several parcels
+for inclusionary development. Each of these parcels subject to an affordable housing rezoning
+are in or adjacent to Cresskill’s central business district and well-buffered from existing single-
+family neighborhoods. Further, future residents of these areas subject to rezoning will enjoy
+proximity and easy access to stores, restaurants, government services and other amenities of
+modern life likely minimizing the traffic generating potential and future parking needs of
+households occupying the affordable housing.
+
+
+Consistent with applicable rules, each of these selected sites proposed will have a maximum
+density of 15 units per acre and a uniform 20% affordable housing setaside for sale units and
+a 15% affordable housing setaside for affordable rental units. Affordable units will be deed
+restricted and affirmatively marketed throughout the region. Project sponsors will be required
+to comply with bedroom distribution ratios pursuant to the Uniform Housing Affordability
+Controls (N.J.A.C.5:80-26.1 et seq.). Table 25 below provides a list of the selected sites.
+
+In addition, to maximize opportunities to address the unmet need obligation, Cresskill will
+consider establishing a market-to affordable program or a municipally sponsored group
+home through either purchase of an existing dwelling(s) using affordable housing trust fund
+money for the purposes of conversion to a group home for special needs residents. At the
+time Cresskill uses affordable housing trust fund money to establish one or more group
+homes or implements a market-to-affordable program, full compliance with provisions of the
+New Jersey Barrier Free Subcode will be required prior to the issuance of a certificate of
+occupancy for the dwelling. All such programs will be run by the Borough's Administrative
+Agent.
+
+
+Cresskill includes both mechanisms in this HE&FSP to better respond to local housing needs
+and local market conditions, recognizing that it may implement one or the other program or
+both or neither. Cresskill anticipates the market-to-affordable program will target existing
+apartments or condominium units for acquisition. If a group home is purchased a home with
+
+                                            38
+BER-L-000400-25      05/14/2025 3:10:43 PM       Pg 280f 68   Trans ID: LCV20251399123
+
+
+
+
+three (3) or four (4) bedrooms will be targeted. Borough officials will consider a dwelling for
+group home purchase with fewer bedrooms if the property has expansion potential. The
+Spending Plan allocates $500,000 for supportive and special needs housing and an additional
+$600,000 for the potential market-to-affordable program. Cresskill recognizes it may spend
+more, it may spend less or it may not spend any development fee money in support of these
+programs. Cresskill reserves the right to fund one program or the other and, upon motion to
+the Court, to amend the Spending Plan to shift funds among the two programs, if desirable.
+
+Funding for these potential programs will draw only from the affordable housing trust fund.
+The general revenues of the Borough will not be used to fund either a group home or market-
+to-affordable program.
+
+
+Cresskill has adopted various operating manuals to guide and regulate the accessory
+apartment program, the marketing of affordable housing units, tenant selection, price and
+rents levels and other aspects of implementing an affordable housing program. All of these
+approvals and adoptions will continue and be effective through the end of the Fourth Round.
+Cresskill will retain an Administrative Agent to ensure compliance with all applicable
+regulations. The Municipal Housing Liaison will also continue to have responsibilities for initial
+contact with affordable housing developers and potential occupants of affordable housing
+dwellings. The Municipal Housing Liaison is also responsible for the submission of annual
+reports.
+
+
+
+Cresskill's affirmative marketing plan has been designed to reach income eligible households
+throughout the four counties comprising Region 1. This regional marketing strategy will
+continue to be implemented by the Administrative Agent and is designed to target those
+potentially eligible households least likely to apply for affordable housing units in the region.
+It remains an on-going and continuing program. A multi-media approach to capture the
+attention of the targeted audience will be implemented.
+
+
+
+
+                                            39
+    BER-L-000400-25         05/14/2025 3:10:43 PM      Pg 290f68   Trans ID: LCV20251399123
+
+
+
+
+                           Table 25: Plan Components to Address Unmet Need
+                                       Borough of Cresskill, New Jersey
+    Property/ Approach                      Lot Size                 Density         Zone Type
+         Block 181 Lot 1                    2.57 ac                 15/DU/Ac.        New zone
+      Block 182 Lots 18-28                    0.50                  15 DU/Ac         New Zone
+     Block 182 Lots 29 & 30                 1.29 ac.                1SDU/ACc.      Overlay zone
+
+      Block 184 Lots 1,                     0.32 ac.                15DU/Ac.       Overlay zone
+     Commercial Zone                         Varies                 15DU/Ac       Amended zone,
+                                                                                  affordable units
+                                                                                    limited to 2"°
+                                                                                     floor only.
+      Group Home(s)                           N/A                    Existing            N/A
+Market-to-Affordable Program                  N/A                    Existing           N/A
+
+
+
+
+                                                 40
+       BER-L-000400-25   05/14/2025 3:10:43 PM     Pg 300f68   Trans ID: LCV20251399123
+
+
+
+
+Appendix 1: Settlement Agreement between Cresskill and Fair Share Housing Center
+
+
+
+
+                                              41
+_ BER-L-000400-25     05/14/2025 3:10:43 PM         Pg 31 of 68    Trans ID: LCV20251399123
+
+
+     BER-L-006274-15 07/03/2018 3:49:13 PM Pg 8 of 43 Trans ID: LCV20181164201
+
+
+
+
+                                        i: BOROUGH OF CRESSKILL
+
+
+
+                      RE: In the Matter of the Borough of Cresskill, County of Bergen
+                           Docket No. L-6274-15
+
+        The following memorializes the terms of an agreement reached between the Borough of Cresskill
+        (the “Borough” or “Cresskil]"’), the declaratory judgment plaintiff, and Fair Share Housing Center
+          SHC), a Supreme Court-designaied interested party in this matter in accordance with In re
+        (FSH
+        NJAC. 5:96 and 3:97, 221 N.J. 1, 30 (2015) (Moum Laure! IV) and, through this settlement, a
+        defendant in this proceeding.
+
+       Background
+
+       Cresskill filed the above-captioned matter on July 6, 2015 seeking a declaration of its compliance
+       with the Mount Laure] doctrine and Fair Housing Act of 1985, NS.A. 52:27D-301 et seq, in
+       accordance with In reNJAC. 5:96 and 5:97, supra. The Honorable Menelaos W. Toskos, J.S.C.
+       granted the Borough Initial immunity from builder remedy lawsuits and appointed Shiley M.
+       Bishop, P.P., LLC to serve as Special Master. The Borough and FSHC agreed to settle the litigation
+       and to present that settlement to the trial court with jurisdiction over this matter lo review,
+       recognizing that the settlement of Mount Laurel litigation is favored because it avoids delays and the
+       expense of trial and results more quickly in the construction of homes for lower-income households.
+
+       Settlement Terms
+
+
+       The Borough and FSHC hereby agrees to the following terms:
+
+               1. Cresskill, through the adoption of a revised Housing Element and Fair Share Plan
+                  including a spending plan, an Affordable Housing Ordinance including other necessary
+                  ordinances, Affirmative Marketing Plan and Resolution of Intent to Bond within 120
+                  days, and the implementation of the Plan and this agreement, satisfies its obligations
+                   under the Mount Laurel doctrine and Fair Housing Act of 1985, N.J.S.A. 52:27D-301 et
+                  seq., for the Prior Round (1987-1999) and Third Round (1999-2025). The revised
+                  Housing Element and Fair Share Plan will delete the Townhouse Residence zone as
+                  applied to Block 88 Lots 2 & 3 and apply the former zone designation. The revised plan
+                  will take this action as these lots no longer represent a realistic opportunity for the
+                  constuction of low-and moderate-income housing.
+
+              2. At this time and at this particular point in the process resulting from the Supreme
+                  Court's Mount Laurel IV decision, when fair share obligations have yet to be
+                  definitively determined, it is appropriate for the parties to arrive at a settlement
+                  regarding a municipality's Third Round present and prospective need instead of doing
+                  so through plenary adjudication of the present and prospective need.
+_ BER-L-000400-25       05/14/2025 3:10:43 PM          Pg 32o0f 68        Trans ID: LCV20251399123
+
+
+     BER-L-006274-15 07/03/2018 3:49:13 PM Pg 9 of 43 Trans ID: LCV20181164201
+
+
+
+
+               3),    FHSC and Cresskill hereby agree that Cresskill’s affordable housing obligations ate as
+                      follows:
+
+                           | Rehabilitation   Snare (per Structural Conditions |       4
+                            Survey)                    ees
+                            Prior Round Obligation (pursuant to NJA.C. 5:93) |        70
+                                                                                              |
+                          | Third Round Prospective Need (per Kinsey Report, as |
+                          | adjusted through this settlement agreement)             } 230
+
+                     FHSC and Cresskill agree that Cresskill does not accept the basis of the methodology or
+                     calculations proffered by FSHC’s consultant, David N. Kinsey PhD, P.P..F.A.LC.P. The
+                     parties agree to the terms in this Agreement solely for the purposes of settlement of the
+                     within action. Although Cresskill does not accept the basis of the methodology or
+                     calculations proffered by FSHC’s consultant, FHSC contends (and is free to take the
+                     position before the Court) that the 230 unit obligation should be accepted by the Court
+                     because it is based om the Prior Round methodology and reflects the 30% reduction of Dr.
+                     Kinsey’s calculation of Cresskill’s Third Round fair share obligation.
+
+              4. For purposes of this agreement, the Third Round Prospective Need shall be deemed to
+                 include the Gap Period Present Need, which is a measure of households formed from
+                 1999-2015 that need affordable housing, that was recognized by the Supreme Court in
+                 its January 18, 2017 decision in In re Declaratory Judzmeat Actions Filed By Various
+                 Municipalities,    NJ.___, 2017 WL 192895 (Jan. 18, 2017).
+
+                     The Borough's efforts to meet its present need through a municipally-sponsored
+                     rehabilitation program to rehabilitate existing, dilapidated dwellings occupied by low or
+                     moderate income households wil! be administered by an experienced rehabilitation
+                     consultant, the Borough will have an executed contract in place prior to the Compliance
+                     Hearing. Cresskill’s affordable housing trust fund has a current balance of
+                     $1,100,100,00 as of December 31, 2016. Cresskili understands and is aware it must
+                     spend or commit its affordable housing trust money within four (4) years of receiving a
+                     Judgement of Repose. The cost of implementing the rehabilitation program will be
+                     offset by the use of the affordable housing trust fund.
+
+                 As nated above, CresskilJ has a Prior Round prospective need of 70 affordable housing
+                 units. It is noted that this obligation has been fully discharged. The mechanisms
+                 employed to fulfill this obligation include:
+
+            Daibes Park/Hoke Site                                              18 affordable dwellings
+
+
+            Regional Contribution Agreement with the City of
+            Bayonne                                                            26 units transferred
+
+
+            Regional Contribution Agreement with the Township
+            of Weehawken                                                       8 units transferred
+
+
+            Rental Bonus credits from Daibes/Hoke Site                         18
+_ BER-L-000400-25    05/14/2025 3:10:43 PM           Pg 33 0f 68    Trans ID: LCV20251399123
+
+
+    BER-L-006274-15 07/03/2018 3:49:13 PM Pg 10 of 43 Trans ID: LCV20181164201
+
+
+
+
+              TOTAL CREDITS FOR AFFORDABLE HOUSING ACTIVITY = 70
+
+               J. The Borough will retain the services of an experienced Administrative Agent (AA) to
+                  handle the advertising, affirmative marketing and income qualifying of prospective
+                  households, I addition, the AA will update the CTM system and insure that all re-
+                  rentals have affordable rents. Copies of the deed restrictions for all restriction units
+                    should be included.
+
+              8. Cresskill is a fully developed suburban community and has completed a vacant Jand
+                 analysis pursuant to Second Round COAH rules which determined that there are 8.62
+                 developable acres in the Borough. Vacant Land Inventory and Map are allached hereto
+                 as Exh. A. To attempt to capture potential redevelopment activity and affordable
+                 housing activity undertaken since satisfaction of the Prior Round obligation, Cresskill
+                 has determined its Realistic Development Potential (“RDP") is 41 affordable housing
+                 units. Cresskill will satisfy the RDP obligation by a combination of sites as detailed
+                    below:
+
+
+             Name of Development                      # of Family Units                  Status of Sife
+
+             Cresskul Plaza                           6                                  Complete
+             Wolfer Mixed Use                         ]                                  Cormplete
+             Riverview Associates                     1                                  Complete
+             North Jersey Community Bank              2                                  Pending
+             S&K Auto                                 1                                  Pending
+             Rental Bonus Credits                     Il                                 Pending
+             Accessory Apartments                     9                                  Pending
+             Sunrise Assisted Living                  10                                 Complete
+
+             TOTAL                                    4}
+
+             9. The RDP of 41 units, subtracted from the FSHC adjusted Third Round obligation of 230
+                results in an Unmet Need obligation of 189 units. Cresskill will address its unmet need
+                through:
+                           P and L Professional Office and Research, Design, and Development
+                           Laboratories Zone (Block 182, Lots 29 and 30 — 1.29 acres) which will
+                           allow a density of 15 units per acre and a 15% set-aside for a rental project
+                           and a 20% set-aside in a for-sale project.
+                      e    Hamrah’s Site — Block 184, Lots 1, 2-7 — This overlay zoning will allow a
+                           density of 15 units per acre and a 15% set-aside for a rental project and a
+                           20% set-aside in a for-sale project.
+                          Downtown Commercial Zone -The Borough has rezoned much of the downtown
+                          (over 16 acres) to permit 2° and 3 Floor apartments over commercial space. The
+                          Borough is hopeful that the overlay zoning will incentivize the redevelopment of
+                          many storefronts in the downtown and create affordable housing opportunities.
+                          The parties agree that the standards and requirements in the current zoning,
+                          including mandatory parking requirements, may be cost-generative and
+_ BER-L-000400-25      05/14/2025 3:10:43 PM             Pg 340f68   Trans ID: LCV20251399123
+
+
+     BER-L-006274-15 07/03/2018 3:49:13 PM Pg 11 of 43 Trans ID: LCV20181 164201
+
+
+
+
+                           preventing affordable housing construction, New standards and requirements for
+                           this zoning will be provided with the adoption of the Housing Element and Fair
+                           Share Plan.
+                          Crestron Electronics -The adoption of overlay zoning on Block 181 Lot 1 on the
+                          north side of Broadway. This lot totals 2.57 acres. The overlay zoning wil! permit
+                           15 units per acre and a 15% set-aside for rental units or 20% set-aside for for-sale
+                          units.
+                          The parties recognize that the Borough currently holds $1,100,100.00 in its
+                          affordable housing trust fund which needs to be committed or spent within four
+                          (4) years of receiving its final judgment. The Borough proposes to meet a portion
+                          of its unmet need through use of its trust funds to support additional affordable
+                          housing either through a market to affordable program, providing funds for a
+                          group home, or additional accessory apartments. The Borough's exact use of
+                          these funds will be provided with the adoption of the Housing Element and Fair
+                          Share Plan and Spending Plan.
+                          Cresskill will seek to capture additional affordable housing opportunities by
+                          requiring through an amendment to its Affordable Housing ordinance, all future
+                          developments of greater than 5 units to clude an affordable housing set aside of
+                          20% of the total dwelling count. The affordable units genetated under this
+                          provision will be family style units. This provision does not give any developer
+                          the right to any rezoning, variance or other relief, or establish any obligation on
+                          the part of Cresskilt or its Boards and agencies to grant such rezoning, variance or
+                          other relief ta a developer.
+
+
+             10. The parties agree that many standards and requirements included in the existing zoning
+                   ordinance need to be updated including; permitted densitics, affordable housing set-
+                   aside requirements, breakdown of affordable units, height limits, and mandatory parking
+                   requirements. These changes will be included m the adoption of the fina] Housing
+                   element and Fair Share Plan. Among the revisions to Cresskill's HE&FSP, will be a
+                   provision that the Very Low Income affordable housing obligation will be complied
+                   with as affordable units are created through the unmet need mechanisms detailed
+                   elsewhere herein.
+
+             11, Cresskill agrees to require 13% of all units referenced in this plan, with the exception of
+                units constructed as of July 1, 2008, and units subject to preliminary or final site plan
+                approval, to be very low income units, with half of the very low income units being
+                available to families. Cresskill will meet this by requiring 13% of units as very low-
+                income for any units created through the overlay zoning listed in Paragraph 8 and as
+               further detailed in Paragraph 10 above.
+
+            12. Cresskill shal! meet its Third Round Prospective Need in accordance with the following
+               standards as agreed to by the Parties and reflected in the table in paragraph 6 above.
+
+              a.    Third Round bonuses will be applied in accordance with N.J.A.C. 5:93-5.15(d)
+_BER-L-000400-25        05/14/2025 3:10:43 PM          Pg 35 of 68     Trans ID: LCV20251399123
+
+
+    BER-L-006274-15 07/03/2018 3:49:13 PM Pg 12 of 43 Trans ID: LCV20181164201
+
+
+
+
+                   b.    At least 50 percent of the units addressing the Third Round Prospective Need shall be
+                         affordable to very-low income and low-income households with the remainder
+                         affordable to moderate-income households.
+
+                c. At least twenty-five percent of the Third Round Prospective Need shall be met
+                        through rental units, including at least half in rental units available to families.
+
+                d. At least half of the units addressing the Third Round Prospective Need in total must
+                        be available to families.
+
+                e, The Borough agrees to comply with the age-restricted cap of 25% and to not request a
+                   waiver of that requirement. This shall be understood to mean that in no circumistance
+                        may the municipality claim credit toward its fair share obligation for age-restricted
+                        units that exceed 25% of all units developed or planned to meet its cumulative prior
+                        round and third round fair share obligation.
+
+             13. The Borough shall add to the list of community and regional organizations in its
+                affirmative marketing plan, pursuant to N.J.A.C. 5:80-26.15(f)5), Fair Share Housing
+                Center, the New Jersey State Conference of the NAACP, the Bergen County NAACP,
+                Bergen Urban League, Bergen County Housing Coalition, and the Latino Action
+                Network and shall, as part of its regional affirmative marketing strategies during its
+                implementation of this plan, provide notice to those organizations of all available
+                affordable housing units. The Borough also agrees to require any other entities,
+                including developers or persons or compantes retained to do affirmative marketing, to
+                comply with this paragraph.
+
+             14, All units shall include the required bedroom distribution, be governed by controls on
+                affordability and affirmatively marketed in conformance with the Uniform Housing
+                Affardahility Contrals, N.LA.C. 5:80-26.1 et. seq. or any successor regulation, with the
+               exception that in lieu of 10 percent of affordable units in rental] projects being required
+               to be at 35 percent of median income, 13 percent of affordable units in such projects
+               shall be required to be at 30 percent of median income, and all other applicable law.
+               Cresskill, as part of its HEFSP shall adopt and/or update appropriate implementing
+               ordinances in conformance with standard ordinances and guidelines developed by
+               COAH to ensure that this provision is satisfied.
+
+            15. A) new construction units shall be adaptable in conformance with P.L. 2005,
+               c.350/N,J.$.A, 52:27D-311a and 311b and all other applicable law.
+
+            16. As an essential term of this settlement, within one hundred and twenty (120) days of
+                Court's approval of this Settlement Agreement, the Borough shall introduce an
+                ordinance providing for the amendment of the Borough’s Affordable Housing Ordinance
+                and Zoning Ordinance to implement the terms of this settlement agreement and the
+              zoning contemplated herein.
+BER-L-000400-25     05/14/2025 3:10:43 PM        Pg 36 0f68      Trans ID: LCV20251399123
+
+
+   BER-L-006274-15 07/03/2018 3:49:13 PM Pg 13 of 43 Trans ID: LCV20181164201
+
+
+
+
+             17. The partics   agree that if a decision of a court of competent jurisdiction in Bergen
+                   County, or a determination by an administrative agency responsible for implementing
+                    the Fair Housing Act, or an action by the New Jersey Legislature, would resull in a
+                   calculation of an obligation for the Borough for the period 1999-2025 that would be
+                   lower by more than twenty (20%) percent that the total prospective Third Round need
+                   obligation established in this agreement, and if that calculation is memorialized in an
+                   unappealable final judgment, the Borough may seck to amend the judgment in this
+                   matter to reduce its fair share obligation accordingly. Notwithstanding any such
+                   reduction, the Borough shall be obligated to implement the fair share plan attached
+                   hereto, including by leaving in place any site specific zoning adopted or relied upon in
+                   connection with the Plan approved pursuant to this settlement agreement; taking al] steps
+                  necessary to support the development of any 100% affordable developments referenced
+                  herein; maintaining all mechanisms to address unmet need; and otherwise fulfilling fully
+                  the fair share obligations as established herein. The reduction of the Borough’s
+                  obligation below that established in this agreement does not provide a basis for seeking
+                  leave to amend this agreement or seeking leave to amend an order or judgment pursuant
+                  to R. 4:50-1. If the Borough prevails in reducing its prospective need for the Third
+                  Round, the Borough may carry over any resulting extra credits to future rounds m
+                  conformance with the then-applicable law.
+
+            18. Cresskill   will prepare a spending plan which shall be included within the Housing
+                  Element  and Fair Share Plan, which will be reviewed before adoption by FSHC and the
+                  Special Master.  The parties to this agreement agree that this spending plan, will be
+                  prepared in accordance with accepted standards to be approved by the Court, and that
+                  the expenditures of funds contemplated under the agreement constitute “commitment”
+               for expenditure pursuant to N.J.S.A. 52:270-329,.2 and -329.3, with the four-year time
+               period for expenditure designated pursuant to those provisions beginning to run with the
+               entry of a final judgement approving this setdement in accordance with the provisions
+               of Inve Th. OF Monroe, 442 NJ. Super 565 Claw Div. 2015) (aff'd 442 NJ. Super 563).
+               On the first anniversary of the execution of this agreement, and every anniversary
+              thereafter through the end of this agreement, the Borough agrees to provide annual
+              reporting of trust fund activity to the New Jersey Department of Community Affairs,
+              COAH, or Local Govemment Services, or other entity designated by the State of New
+              Jersey, with a copy provided to Fair Share Housing Center using forms developed for
+              this purpose by the New Jersey Department of Community Affairs, COAH, or Local
+              Government Services. The reporting shall include an accounting of all housing trust
+              fund activity, including the source and amount of funds collected and the amount and
+              purpose for which any funds have been expended.
+
+           19, On  the first anniversary of the execution of this agreement, and every anniversary
+              thereafter through the end of this agreement, the Borough agrees to provide annual
+              reporting of the status of all affordable housing activity within the municipality through
+              posting on the municipal website with a copy provided to FSHC, using forms previously
+              developed for this purpose by COAH or any other forms endorsed by the Special Master
+             and FSHC.
+_ BER-L-000400-25     05/14/2025 3:10:43 PM         Pg 37 of 68     Trans ID: LCV20251399123
+
+
+     BER-L-006274-15 07/03/2018 3:49:13 PM Pg 14 of 43 Trans ID: LCV20181164201
+
+
+
+
+                20. The Fair Housing Act includes two provisions regarding action to be taken by the
+                    Borough during the ten-year period of protection provided in this agreement. Cresskill
+                    aprees to comply with those provisions as follows:
+
+                     a. For the midpoint realistic opportunity review due on July 1, 2020, as required
+                        pursuant to N.J.S.A. 52:270-313, the Borough will post on its municipal website, with
+                        a copy provided to Fair Share Housing Center, a status report as to its implementation
+                        of its Plan and an analysis of whether any unbuilt sites or unfulfilled mechanisms
+                        continue to present a realistic opportunity and whether any mechanisms to meet
+                        unmet need should be revised or supplemented. Such posting shall invite any
+                        interested party to submit comments to the municipality, with a copy to Fair Share
+                        Housing Center, regarding whether any sites no longer present a realistic opportunity
+                       and should be replaced and whether any mechanisms to meet unmet need should be
+                       revised or supplemented. Any interested party may by motion request a hearing
+                       before the court regarding these issues.
+
+
+                    b. For the review of very low income housing requirements required by N.J.S.A.
+                       52:270-329.1, within 30 days of the third anniversary of this agreement, and every
+                       thitd year thereafter, the Borough will post on its municipal website, with a copy
+                       provided to Fair Share Housing Center, a status report as to its satisfaction of its very
+                       low income requirements, including the family very low income requirements
+                       referenced herein. Such posting shall invite any interested party to submit comments
+                       to the municipality and Fair Share Housing Center on the issue of whether the
+                       municipality has complied with its very low income housing obligation under the
+                       terms of this setulement.
+
+
+              21. FSHC is hereby deemed to have party status in this matter and to have intervened im this
+                  matter as a defendant without the need to file a motion to intervene or an answer or other
+                  pleading. The parties to this agreement agree to request the Court to enter an order
+                    declaring FSHC is an intervenor, but the absence of such an order shall not impact
+                    FSHC’s nights.
+
+
+              22. This settlement agreement must be approved by the Court following a fairness hearing
+                  as required by Morris Cty. Fair Hous. Council v. Boonton Twp., 197 NJ. Super. 359,
+                367-69 (Law Div. 1984), affd o.b., 209 NJ. Super. 108 (App. Div. 1986); East /West
+                Venture v. Borourh of Fort Lec, 286 N.J. Super. 311, 328-29 (App. Div. 1996). The
+                Borough shall present its planner as a witness at this hearing. FSHC agrees not to
+                challenge the drafi Plan) at the faimess hearing. In the event FSHC contends that the
+                municipality should receive “the judicial equivalent of substantial certification and
+                accompanying protection as provided under the FHA”, Cresskill contends that it is
+                entitled to a Judgment of Compliance and Repose for a period of not less than ten (10)
+                years. Both parties agree to let the trial judge make a final determination as to the form
+                of judgment entered at the fairness hearing, which shall in either form extend Cresskill’s
+                immunity from “builders remedy” Jawsuits through July 1, 2025, and not appeal any
+                determination. If this settlement agreement is rejected by the Court at a faimmess hearing,
+                it shall be null and void,
+-BER-L-000400-25     05/14/2025 3:10:43 PM         Pg 38 of 68     Trans ID: LCV20251399123
+
+
+    BER-L-006274-15 07/03/2018 3:49:13 PM Pg 15 of 43 Trans ID: LCV20181164201
+
+
+
+
+               23. If an appeal is filed of the Court's approval or rejection of the Settlement Agreement, the
+                   Parties agree to defend the Agreement on appeal, including in proceedings before the
+                   Superior Court, Appellate Division aad New Jersey Supreme Court, and to continue to
+                   implement the terms of the Settlement Agreement if the Agreement is approved before
+                   the trial court unless and until an appeal of the trial court’s approval is successful at
+                   which point, the Parties reserve their right to rescind any action taken in anticipation of
+                   the trial court’s approval. All Parties shal] have an obligation to fulfill the intent and
+                    purpose of this   Apreement.
+
+
+              24. This settlement agreement may be enforced through a motion to enforce litigant's rights
+                   or a separate action filed in Superior Court, Bergen County. A prevailing movant or
+                   plaintiff in such a motion or separate action shal] be enutled to reasonable attomey's fees.
+
+             25. Unless otherwise specified, it is intended that the provisions of this Agreement are ta be
+                   severable. The validity of any article, section, clause or provision of this Agreement shall
+                 not affect the validity of the remaining articles, sections, clauses or provisions hereof. If
+                 any section of this Agreement shall be adjudged by a court to be invalid, illegal, or
+                 unenforceable in any respect, such determination shall not affect the remaining sections,
+
+             26, This Agreement shal] be governed by and construed by the Jaws of the State of New
+                Jersey.
+
+
+             27. This Agreement may not be modified, amended or altered in any way except by a writing
+                signed by each of the Parties.
+
+
+            28. This Agreement may be executed in any number of counterparts, each of which shall be
+                an original and al] of which together shall constitute but one and the same Agreement.
+
+            29. The Parties acknowledge that each has entered into this Agreement on its own volition
+               without coercion or duress after consulting with its counsel, that each party is the proper
+               person and possess the authority to sign the Agreement, that this Agrecment contains the
+               entire understanding of the Parties and that there are no representations, warranties,
+               covenants or undertakings other than those expressly set forth herein.
+
+            30. Each of the Parties hereto acknowledges that this Agreement was not drafted by any one
+               of the Parties, but was drafted, negotiated and reviewed by all Parties and, therefore, the
+               presumption of resolving ambiguities against the drafter shal] not apply. Each of the
+               Parties expressly represents to the other Parties that: (i) it has been represented by counsel
+               in connection with negotiating the terms of this Agreement; and (ii) it has conferred due
+               authority for execution of this Agreement upon the persons executing it.
+
+
+           31. Any and all Exhibits and Schedules annexed to this Agreement are hereby made a part of
+              this Agreement by this reference thereto. Any and all Exhibits and Schedules now and/or
+              in the future are hereby made or will be made a part of this Agreement with prior written
+              approval of both Parties.
+_   BER-L-000400-25      05/14/2025 3:10:43 PM        Pg 390f68      Trans ID: LCV20251399123
+
+
+       BER-L-006274-15 07/03/2018 3:49:13 PM Pg 16 of 43 Trans ID: LCV20181164201
+
+
+
+
+                 30.    This Agreement constitutes the entire Agreement between the Parties hereto and
+                       supersedes all prior oral and written agreements betwecn the Parties with respect to the
+                       subject matter hereof except as otherwise provided hercin,
+
+                 31. No member, official or employee of the Borough shall have any direct or indirect interest
+                     in this Settlement Agreement, nor participate in any decision relating to the Agreement
+                     which is prohibited by law, absent the need to invoke the rule of necessity.
+
+                32. Anything herein contained to the contrary notwithstanding, the effective date of this
+                    Agreement shal! be the daté upon which all of the Parties hereto have executed and
+                       delivered this Agreement.
+
+
+                33. All notices required under this Agreement (‘‘Notice{s]”) shall be written and shall be
+                    served upon the respective Parties by certified mail, retum receipt requested, or by a
+                    recognized overnight or by a personal carrier. In addition, where feasible (for example,
+                    transmittals of less than fifty pages) shall be served by facsimue or e-mail, All Notices
+                    shal] be deemed received upon the date of delivery. Delivery shall be affected as follows,
+                   subject to change as to the person(s) to be notified and/or their respective addresses upon
+                   ten (10) days’ notice as provided herein:
+
+
+          TO FSHC:
+
+
+                         Kevin D. Walsh, Esq.
+                         Fair Share Housing Center
+                         510 Park Boulevard
+                         Cherry Hill, NJ 08002
+                         Phone: (856) 663-8182
+                         Telecopier: (856) 663-8182
+
+
+
+         TO CRESSKILL:
+
+
+                         Vincent M. Salvatore, Esq.
+                        260 Columbia Avenue
+                        P.O, Box 3240
+                        Fort Lee, NJ 07024
+                        Phone; (201) 224-0330
+                        Telecopier: (201) 224-0572
+                        E-mail: vsalvat7d0@ aol.com
+
+
+
+
+        WITH A COPY TO THE MUNICIPAL CLERK:
+BER-L-000400-25    05/14/2025 3:10:43 PM         Pg 40 o0f 68   Trans ID: LCV20251399123
+
+
+   BER-L-006274-15 07/03/2018 3:49:13 PM Pg 17 of 43 Trans ID: LCV20181164201
+
+
+
+
+                      Barbara A. Nasuto
+                      67 Union Avenue
+                      Cresskill, NJ 07626
+                      Phone: (201) 569-5400
+                      Telecopier: (201) 569-3714
+                      E-mail: bnasule@ eres skitlbo vary
+
+
+
+
+       FAIR SHARE HOUSING CENTER
+                  -
+
+
+
+
+      Gn behalf of the Borough of Cresskill, with the authorization
+      of the Governing Body and Planning Board.
+
+
+
+      BOROUGH OF CRESSKILL
+
+
+
+      BY: 2                         >
+            Benedict Romeo, Mayor
+       BER-L-000400-25   05/14/2025 3:10:43 PM    Pg 41 of 68   Trans ID: LCV20251399123
+
+
+
+
+Appendix 2: Final Unconditional Declaratory Judgement of Compliance and Repose
+
+
+
+
+                                             42
+  BER-L-000400-25        05/14/2025 3:10:43 PM        Pg 42 0f68   Trans ID: LCV20251399123
+
+      BER-L-006274-15                                                  °
+
+
+
+
+Christine Gillen, Esq. — 016551989                            FILED
+                                                                    a
+DIKTAS GILLEN, P.C.
+596 Anderson Avenue, Suite 301                                 FEB 1© 2071
+P.O. Box     2199
+       7Park, New Jersey 07010                            GREGG A, PADOVANO, J.S.C.
+Cliffside
+Attorneysfor Plaintiff/Petitioner
+           Borough of Cresskill
+
+                                              X SUPERIOR COURT OF NEW JERSEY
+                                                LAW DIVISION — BERGEN COUNTY
+                                               82
+
+
+
+                                               &2
+
+
+
+
+ IN THE MATTER OF THE                          3&     DOCKET NO.: BER-L-6274-15
+ APPLICATION OF THE BOROUGH                    S82
+
+
+
+
+ OF CRESSKILL, a Municipal                     ses»   CIVIL ACTION
+ Corporation of the State of New Jersey,       »*F    (Mount Laurel)
+                                               »
+
+
+
+
+                                                      FINAL UNCONDITIONAL
+                          Plaintiff/Petitioner. : DECLARATORY JUDGMENT OF
+                                              X COMPLIANCE AND REPOSE
+
+        THIS MATTER having been opened to the Court by Plaintiff/Petitioner Borough of
+Cresskill (Christine Gillen, Esq., of Diktas Gillen, P.C. appearing), in the presence of the Court-
+appointed Special Master, Shirley M. Bishop, P.P., and Joshua D. Bauers, Esq., attorney for
+Intervenor/Defendant Fair Share Housing Center, Inc. ("FSHC"); and the parties having signed a
+                                                                                            4
+Settlement Agreement on May 1, 2017 which permits Plaintiff to request that the Court enter
+Judgment of Compliance and Repose with immunity through July 1, 2025 at a Compliance
+Hearing, in accordance with East/West Venture v. Borough of Fort Lee, 286 N.J. Super 311
+(App. Div. 1996); and the Court having conducted a Compliance Hearing on May 21, 2018, and
+having determined for the reasons set forth on the record on May 21, 2018 that all criteria set
+forth in East/West Venture have been satisfied and that Plaintiff's compliance plan, Housing
+Element and Fair Share Plan, adopted by the Planning Board on February 27, 2018 and endorsed
+by the Mayor and Council on March 14, 2018 (2018 HEFSP"), along with various attachments,
+                                                                                             er
+as well as the various implementing ordinances and resolutions (all such documents togeth
+      BER-L-006274-15 am
+   BER-L-000400-25
+                         ar chah o ON P rE eevee
+                                      Pg 43 of 68
+                           05/14/2025 3:10:43 P M
+                             TU:                                          Trans ID:
+
+
+
+
+                                                                                         h in the Special
+referred to as the "2018 Compliance Plan"), subject to the conditions set fort
+     er's Repo rt, crea te the real istic opportun  ity to achi eve Plaintif f Bor oug h of Cresskill's
+Mast
+                                                                                      ifically under the
+Affordable Housing Obligations under the Mount Laurel doctrine and spec
+     edur es set fort h in In the Matt  er of the  Ado pti on of N.J A.C  . 5:96  and  5:97, 221 N.J. 30
+proc
+                                                                                            nt of Compliance
+ (2015) (Mount Laurel IV); and the Court having entered a Declaratory Judgme
+              Wit  h Cond itio ns on  Mar  ch  19,  201 9 (the “Con diti onal  Judgment  ”);  and  the Court
+ and Repose
+                                                                                    Supplemental
+ having entered a Declaratory Judgment of Compliance and Repose with
+                                                                                             in lieu of the
+ Conditions on May 31, 2019 (the “Supplemental Conditional Judgment”); and
+           of Prof essi onal Serv ices Agr eement between the Boroug h’s Admi nistrati ve            Agent and
+execut ion
+                                                                                              plemental
+ the owner of the Subject Property ‘dentified in condition number 3 of the Sup
+              Jud  gme nt, said cond itio n has  bee n sati sfie d  by the cert ific atio n conf erre d by Rutgers
+ Conditional
+                                                                                             certification
+ University upon staff employed by the owner of the Subject Property which
+                                                                                       and the Special Master.
+ qualifies staff to serve as Administrative Agent of the Subject property,
+                                                                                      set forth in the
+ having reported to the Court on December 15, 2020 that all conditions
+                                                                                              n satisfied; and the
+  Conditional Judgment and the Supplemental Conditional Judgment have bee
+                   hav ing rec omm end  ed  in her  Dec emb  er    15, 202 0 repo rt  that  a Fina l Jud gme nt of
+  Special Master
+         anc e and  Rep  ose wit hou t Con dit ion s be ente red;    and the Cou rt  hav  ing  considered the
+  Compli
+                                                                           cause shown;
+ report and recommendation of the Special Master and for good
+      IT IS THEREFORE, ON THIS /@ DAY OF feBtviy 2021,
+                                                    4
+
+
+
+                                                              skill has fully
+      ADJUDGED, DECLARED AND ORDERED that the Borough of Cres
+                     itio ns imp ose d by the Cond itional Jud gme nt and the Sup ple men tal Cond itio nal
+  satisfied the cond
+  Judgment; and it is further
+  BER-L-000400-25 05/1 4/2025 3:10:43 PM Pg 44 of 68 Trans |D: LCV20251399123
+     BER-L-006274-15           :           <<                    J
+
+
+
+                                                         l Declaratory
+   ADJUDGED, DECLARED AND ORDERED that Final Unconditiona
+                                                                               of Cresskill
+Judgment of Compliance and Repose be and is hereby entered in favor of Borough
+pursuant to the judicial standards established in East/West Venture v. cr  of Fort Lee and
+the Mount Laurel line of cases and shall remain in effect through July 1, Re2 the “Judgment
+Period”; and is further
+
+                                                                            Period the
+   ADJUDGED, DECLARED AND ORDERED that during the Judgment
+                                                                              nary zoning
+Borough of Cresskill shall have repose and immunity from any and all exclusio
+                                                                               “builder’s
+lawsuits including but not limited to “constitutional compliance” lawsuits and
+remedy” lawsuits; and it is further
+                                                                                     the Law
+    ORDERED that if a court of competent jurisdiction in Bergen County (i.e.,
+                                                                                     Court, or the
+Division of Bergen County, the Appellate Division of the New Jersey Superior
+                                                                                        ting the Fair
+New Jersey Supreme Court) or an administrative agency responsible for implemen
+                                                                                         l would
+Housing Act and COAH regulations makes a decision which, if applied to Cresskil
+                                                                                        d Number of
+reduce its obligation more than twenty (20%) percent of the total Prospective Nee
+                                                                                          the terms of
+230, as agreed to in the Settlement Agreement, the Borough may move pursuant to
+                                                                                     ce its fair share
+the Settlement Agreement to amend this Final Unconditional Judgment to redu
+                                                                                      be obligated to
+obligation. Notwithstanding any such reduction, the Borough of Cresskill shall
+                                                                                      with the plan
+complete and leave in place any site-specific zone changes made in connection
+      oved purs uant to the Sett leme nt Agreemen t and othe rwis e cont inue to impl ement all aspects
+ appr
+                                                                                Judgment. The
+ of the plan approved pursuant to the Settlement Agreement and this Final
+                                                                                 is further
+ Borough may carry over any resulting extra credits to future rounds; and it
+     BER-L-006274-15 Skee SEE PMP OTN                                      LIOETS es
+   BER-L-000400-25      05/14/2025 3:10:43 PM     Pg   45 of 68    Trans ID: LCV2
+
+
+
+
+                                                                                           ce
+   ORDERED that a copy of this Final Unconditional Declaratory Judgment of Complian
+                                                                                       er via
+and Repose be served upon all interested parties via eCourts and upon the Special Mast
+electronic mail.
+
+
+                                                                  . PADOVANO, J.S.C.
+       BER-L-000400-25   05/14/2025 3:10:43 PM   Pg 46 0f68   Trans ID: LCV20251399123
+
+
+
+
+Appendix 3: Monitoring Report from Community Grants, Planning and Housing-4 Operating
+
+
+
+
+                                            43
+   S|t1243d.                                                                                                                                                                                                                                                                                                                                                              Moderate-Income Low-Income
+                                                                                                                                                                                                                                                                                                                                                                          Very-Low-Income
+   S|t2341d.
+   S|t2341d.
+     St1234d.|
+   S|t4123d.                                                                                                                                                                                               2025.
+                                                                                                                                                                                                                                                                                                                                                                          Distribution
+                                                                                                                                                                                                                                                                                                                                                                                                                         BER-L-000400-25
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                         05/14/2025 3:10:43 PM
+                                           oc7bu/lmart1iNcge/a2hotnsi0tyvo2len5. jersey.com/
+thtpsN:J/Cwrawn6b.ua4rf-y2,o76r39d0,a1,b(l6Se0u9hi)otem0eR8so5na1ed2w,htps:N/JCwrwan.6bauf4rf-yo2,r7d63a90b,1l,(e6Sh0uo9im)tes0nR8eo5wa1]d2},hrougNhJsBartui4ns8fsi5we-id0cf7ku5,l6lE,yai(st73o62b0)l2i05g8,atBi1o6nx,
+ CIncaEmBe/f|efdRr.aom oNntr2i/8bu6tAion VVaSNBLtrlio/&euoctsAkus
+       prRiovgeraRemSn.otuHatlohFm1ae2m4iGl9rRyeoLInutCpc,aloYCufeFsGaiafPromas&NnivaH/lo1y,rA0toRievnedrReSanovtuoatrlhFw1ial2mi4Bl9RyoeLrInotCuc,aglYCuheFsGaaiTdProm.as&niBtaH.le1rDy.,0oPPvreOorgSrceaorvmipcRlesht,aebAidcltuiintoiantsiCoaondmdHYiVoetuaauirnrsosiinota1nulgy0s RoNu2on/td2e/sP2rRNSi0C/oeArA0 Round1N2oP/rti1eo/sr1RNS9fC/o9eAArUADTnfgayifeptonesretdoPaAfrbdolTmjlyiepncttieysotfrLateinvgeth
+                                                                                                                             Program
+       iAnfpourrdsaubeldebTeoiMnPgaronkpoeotstCeuCdrr/erZsesonktnilelyld:tAopcarretamteedntbeAcnPrehsaapvoersyeUdnC/irteZssonNkeiold31/23/20P2r1o.gcroammplReetheaCdboumHnpoilutes5titenhdgunits8For$160,W0e00hTarCwaonkmsepflneerRtreCeddAUnits26For$520,00BTarCyaonmnspfleerRrteCeddANSNottaetmsuesUPnirtosgram/Site
+                                                                                                                                                                                                                                                                   BPM(ron1j3PJ2ietcau-0otr/ngU2i),ei4gt CoeCrouesgnketihlny,
+                                                                                                                                                                                                                                                                                                                                                                                                                         Pg 47 of 68
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                         Trans ID: LCV20251399123
+                                                                                                                                                                                                                                                                                                                                          Moderate-Income
+                                                                                                                                                                                                                                                                                                                                          Low-income
+             EB|fR.
+    St1234d.| EB|ffR.
+St1234d.| EB|ffR.
+St341d2.| EB|ffR.     t hL
+                         r i
+                           e n
+                             o
+                             c eun
+                                 w s
+                                   gehd
+             EB|fR. 6/Rce8bo/n2ufe0inr2mt0ed.
+                                  jersey.com/
+                                               ConNtri/butAion                                       Jersey.com/
+                                                                                                                                                              234 1 |Std. 4/30/2021                                                                                               s e l fa- d m
+                                                                                                                                                                                                                                                                                              r i n iest
+                                                                                                                                                                                                                                                                        S|t1234d. TMouah1tndihesto0nysr. r i n g . D
+                                                                                                                                                                                                                                                                                                                   8
+                                                                                                                                                                                                                                                                                                                   s i
+                                                                                                                                                                                                                                                                                                                     /
+                                                                                                                                                                                                                                                                                                                     a 2
+                                                                                                                                                                                                                                                                                                                       g/1n2R
+                                                                                                                                                                                                                                                                                                                            e0
+                                                                                                                                                                                                                                                                                                                             d 1 4
+                                                                                                                                                                                                                                                                                                                                          Very-Low-income
+                                                                                                                                                                                                                                                                                                                                           Distribution income/Bedrom
+                                                                                                                                                                                                                                                                                                                                           Notes Units                                BER-L-000400-25
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                      05/14/2025 3 10: 43 PM
+htps:/ww.afordablehomesnew
+ htps:/ww.afordablehomesnew (60864-52017692,) CrR3SaoNn0ubalu1drtJy,e  (06864-50217962,) CRr3SaoNn0ubaiu1drtJy,e                                                  (8712-0301,)                          E(0dg782eN0w4a2t01eJr-,)
+                                                                                                                                                                                                         E(0d7g82eN04w2a0t1Je-,r)                     0 50,                                                             0 50,
+
+                                                                                                                                                                                                                                                                                                                                            Contrals                                  Pg 48of68
+                              RBreon1at0da/wl2aF5ya/3m21i0-l13y29AvenRueenUtna8il/oF7na/3m25i0-l13y59EastDrivLeivPia1nr0gk/AT2es9ns/aik2si0tleld33EastDrivePaRrekn1Tt0ea/nla3kF1ia/llm2iO0lny2eAvenueCR/MeOandt6ia/ls1oF3na/m62i0&l11y40UDnaittesofType
+    RiverReSnotuatlhF1a2mi4l9yLICnCc,olYmCuepsGaliProes&ntaHe3r,0dyRiverReSnotuatlhF1am2i4l9yLICnCc,olmYCuepsGaliProes&ntaH3er,0dyTenLaikvilnlg3AsCrseistkeidlI,CnocPoflemurSspulienotrnuieasrledyDriRven,tPaolrFtasmidiely1I0nC0colmYuDepsalilroebsntea3esr,0dyDriRven,tPaolrFtasmidiely1I0Cn0co0lYmueDpsaliroebsntea3esr0,dyASTftgyaepotnreutdsPaArbdoimjlienctiysotfrLateinvgeth
+             BrRoia3vderwvai9ye:w                                                                                                                                                 Living)
+                                                              8/7/2015C/Owit(hWo1l2f/e1r4//K1e5arDn/eRy:)07626,NJCreskil,East,AvenuePark6/H(oOkwense)r:(DEaaisbtesPaArvkeTMenaadkiislon1
+                                                                                      UA3vn5ein-u3oe9:n                                                                                                                               BuNioldritnhg                                                                                          PrNSogai/rmtaem                          Trans ID: LCV20251399123
+   "“.--1----11----1----22-Low-Income
+  htps:/ww.afordablehomesnew
+htps:/ww.afordablehomesnew   6(0846-52017962,) CR3rSao0nuNbai1utdrJ,ye
+
+HoADfuowsonritdoanbwglneH(aFPmiLoera2mohue)nCtr-
+                                                                            jersey.com/
+
+                                                                                       Approval Aproval                                                                     CJBoemarunsiekty)
+                                                                     RentalFamily RentalFamily RentalFamily RentalFamilyCounRentyalNBedrsgSpecnialBorUonuitgshof,TypCeresskill     (60864-52017692,)                        jersey.com/                                                                                            6(0486-52071692,)                        jersey.com/
+ 4B-RB3.RB2.RB1-RYe|ars|ES3ft-d0..||B4-RN|JCBr3-RanburyB,2-R301,SBu1-iRtYe|aRros|aES3fdt-d,0..|IhBt4-RpsN:|J/CBw3r-Rawnb.|uarfyfB,12oRr3d01a|,blSBeu1-hiRtoYeem|aeRrsoSnaEtefd3-dw,0.]||hBt4-RpsN:|J/CBwr3-Rawn6b.|ua4rf-yfB2,2o7-Rr639d0,1a,b(l6SBe0u1-9hiR)toYem0|aeR8rso5sSna1Etefd32-df1611 w,0,..|||uBfna4o-iRdrtuslh,t|osh.moBedu3-iRsgiarnb|golueapdfB2b-dRoervdearlbolBep41mR2eY4nea||taduraslStEntsf3-dy9,fd0..|VIDUAiennfsricftyoors-rimdLbAeauofb/twiBi-aloeIrindtdnyarcboolfmoeemLTeontgatlh
+                                                                                                                                                                                                                                                                                                                                               EClrectsrtornoincs                                                                                     640&AutoS&KBroadway:38
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           jersey.com/
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                Transportation
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           htps:/bergenunltedway.org/2J01e-7N2r961s-e54025w0y, PA2aFSrvoauermi0u.ts,te                                                                       Controls
+         bRivRerRzeSontuiatnlhgF1a2F2miP(ni4r1aD9o,lyA2RpL1-oHoI72aOnsC/dLc,)e2oldPt0CuOsi/s/G:veZi2PerBoo0rmN&:nn1ol1/aHe7na8rA,d-t4yyNoIrsRtiuvhed(rRLfeP:Sone4ort7ruma.mte0li3hrCtF/o1BanBBm2aus:4nit79l4Arkyduv4LiCceI7nton.Cgic4u,ol17ennuC;2esU/GLUcin:7Pnoit/7N&ndoO24/aHne1rAB,r-ey1:elboewR.tiovdReiSrsRaztelSreointb8iaulntohgirFo1aFnR2miPei4Rrnae9tolynapBtL1lIora2nsoCl6/c,eaL2lcPdd:C0uro1w/s/Ges/aZi2aPyBoo0itN&:nnbe11/aHld708rAe.,d-1yRiverReSnotDuaitlshtFr1ai2mPbi4urlt9oyiLpoL:3IBn1nsCr)8cP,eo-lr2aduC8o(d/s/GpwZiTPoaBo.Ns&:nyBn/1ea.H38rDdAg,28y.e2aRp0ean2rt6tda4RmilWsesaNnby3terl,isecddUt3sinJdoiefSntuvpcDeeAndoclevnioeeCsapniodlmsuutie-eCnn9Mct/oyMlaam2udPlpBo5srillei/osyorj2oNnget0fin/aceoe2rAttrEnd3y.oriNCAnDSSTNogtaynatarepetemnersuteitPUbAr/PnudoirLmjtiooiesjotgcnntire&sactmBrla/ot/cSikiUvteneit   BER-L-000400-25
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               05/14/2025 3 10: 43 PM
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Pg 49o0f68
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Trans ID: LCV20251399123
+                                                                                                                                                       BER-L-000400-25         05/14/2025 3:10:43 PM        Pg 50 o0f 68              Trans ID: LCV20251399123
+
+
+
+
+                                                                                                                                                                                                                                                                                        B
+                                                                                                                                                                                                                                                                                        C o
+                                                                                                                                                                                                                                                                                          eCruo
+                                                                                                                                                                                                                                                                                              e g
+                                                                                                                                                                                                                                                                                                n
+                                                                                                                                                                                                                                                                                                s k
+                                                                                                                                                                                                                                                                                                  e
+                                                                                                                                                                                                                                                                                                  thinl
+                                                                                                                                                                                                                                                                                                      y
+                                                                                                                                                                                                                                                                                                      ,
+                                                                                                                          Moderate-Income Low-Income
+
+
+
+
+BR|BR|BR|BR|Ef.|BR|BRBRBR|Eff.|BR|BRBR|BR|Ef.|BR|BR|BR|BR|Ef.|BR|BR|BR|BR|Ef.Income/Bedrom           Very-Low-Income
+
+                                                    4 3 2 1Std.||4 3 2 1|Std.|4 3 2 1|Std.|4 3 2 1|Std.|4 3 2 1|Std.|Distribution
+                                                                                                                      HousingAfordableDowntown                           rsa2en0tla%del
+
+
+                                                                                                                                                                                          ConNtri/butAion
+                                                                                                                                                                                                                           Controls
+
+                                                                                                                                                                                                                                                                                  OvZeorlnaey
+
+                                                                                                                                                                                                            a6(0846-52017692,)CR3rSao0Nnubali1udrtJ,ye AZpopnriovneagdl LeDLr2givoe3Cn:
+                                                                                                                                                                                                                                                          LDerg2ivo3en
+
+
+                                                                                                                                                                                                                                                                                                KnR4ickoe7rbaock8der
+       BER-L-000400-25    05/14/2025 3:10:43 PM   Pg 51 of 68     Trans ID: LCV20251399123
+
+
+
+
+Appendix 4: Ordinance No. 18-23-1511A creating AH Site II zone.
+BER-L-000400-25            05/14/2025 3:10:43 PM              Pg 52o0f68       Trans ID: LCV20251399123
+
+  ‘
+
+
+
+
+                                        BOROUGH OF CRESSKILL
+                                       ORDINANCE NO. 18-23-1511A
+
+
+
+       AN ORDINANCE TO CREATE AN AFFORDABLE HOUSING SITE II ZONE AND APPLY
+        SAID ZONE TO BLOCK 182 LOTS 18-28 AND TO AMEND THE ZONING MAP OF THE
+                             BOROUGH OF CRESSKILL, BERGEN COUTY, NJ
+
+
+
+      BE IT ORDAINED by the Mayor and Council of the Borough of Cresskill in the County of
+      Bergen and State of New Jersey, as follows:
+
+      SECTION I:
+
+
+      Cresskill, as a municipality that received Substantive Certification from COAH, has been
+      determined to be a “participating municipality” pursuant to In re Adoption of the N.J.A.C. 5:96 &
+      5:97 by N.J. Council on Affordable Housing, 221 N.J. 1 (2015) (Mount Laurel IV).
+
+      Cresskill is desirous of securing a Judgement of Compliance and Repose through 2025 and has
+      prepared a Housing Element and Fair Share Plan (“FSP”) to achieve this goal. Cresskill lacks
+      adequate land resources to fully satisfy its estimated affordable housing obligation of 230 affordable
+      housing units. According to the Superior Court approved Settlement Agreement, Cresskill’s
+      Realistic Development Potential is 41 affordable housing units and its Unmet Need obligation is
+      189 affordable housing units.
+
+      SECTION II:
+
+
+      Section UI: Cresskill is constitutionally obligated to provide a reasonable opportunity to comply with
+      its affordable housing obligation. Creating an new affordable housing zone and applying said zone
+      to Block 182 Lots 18-28 creates a reasonable opportunity for the construction of affordable housing.
+
+      SECTION Ll:
+
+      Article III. §275-4. Zones established is hereby revised to include:
+                             Affordable Housing Site H Zone
+
+
+      Article X. is hereby amended by the inclusion of the following sections and subsections.
+
+      §275-40.8. AFFORDABLE HOUSING SITE IT ZONE.
+      §275-40.9 Permitted Uses.
+
+      No building or premises shall be used and no building or part of a building shall be erected which is
+      arranged, intended or designed to be used, in whole or in part, for any purpose, except the following.
+      Such approval shall also be required for the erection or enlargement of all related accessory
+      structures and prior to issuance of certificates of occupancy for a change of use. Permitted uses are
+      as follows:
+
+
+      A. Residential market rate and affordable dwelling units specifically including multi-family
+         buildings at the density, height and bulk prescribed below. Affordable housing units shall be
+         constructed, marketed and deed restricted in strict conformance to Cresskill’s Affordable
+         Housing Ordinance, Council on Affordable Housing regulations and all requirements contained
+         within the Uniform Housing Affordability Controls as these documents may be amended,
+         revised and supplemented.
+
+
+      §275-40.10 Storage permitted.
+
+      No person in the Affordable Housing Site zone shall store, place, deposit, or permit the continuation
+      of storage, placement, or deposit of, upon any premises, any unregistered motor vehicle or any
+BER-L-000400-25         05/14/2025 3:10:43 PM              Pg 53o0f68          Trans ID: LCV20251399123
+                                                                                                              t
+
+
+
+
+    machinery, equipment, lumber, building materials or supplies or parts thereof; provided, however,
+    that unless otherwise prohibited, it shall not be unlawful to store, place or deposit the foregoing
+    items in a fully enclosed structure upon such premises. Nothing herein contained shall be deemed to
+    authorize the erection of a structure or structures not otherwise authorized to be so erected.
+
+
+
+    §275-40.11 Prohibited uses.
+
+
+    All uses not listed in §275-40.9 are prohibited.
+
+
+
+    §275-40.12 Performance standards.
+
+    All uses are subject to performance standards as set forth in Article XIV.
+
+
+
+    §275-40.13 Site development plan approval.
+
+    Site development plan approval, in accordance with Chapter 218, Site Development Plan, shall be
+   required prior to the issuance of construction permits for the erection or enlargement of all structures
+   and related accessory structures. Such approval shall also be required prior to the issuance of
+   certificates of occupancy for a change of use.
+
+    §275-40.14 The following area and bulk standards are applicable in the Affordable Housing Site II
+   zone:
+
+
+
+       A. Regulations                                              Inclusionary Developments
+           Lot area                                                10,000 square feet
+           Lot frontage                                            100 feet
+            Lot depth                                              100 feet
+            Minimum required
+                  Front Yards                                      15 feet
+                  Side Yards                                        6 feet
+                  Rear Yard                                        15 feet
+            Parking                                        Not permitted in req. front yard
+           Maximum Permitted
+                Building Height
+                Stories                                            3 stories
+                Feet                                              41
+                Building Coverage (%)                             40
+
+       B. Additional Regulations
+           (1) In recognition of the requirement to minimize or remove unnecessary development cost-
+               generating requirements, the following minimum parking standards are applicable in the
+               Affordable Housing Site II zone.
+                   Affordable Dwelling Unit               1.25 parking spaces per dwelling.
+                   Market rate Dwelling Unit              RSIS requirements apply
+
+           (2) All developments constructed within the Affordable Housing Site II zone shall be
+               structured so that no less than twenty (20) percent of the entire development are COAH
+               credit-worthy units if these units are to be offered for sale. A rental community shall be
+               required to have a fifteen (15) percent affordable housing setaside. No less than fifty
+               (50) percent of all COAH credit-worthy units shall be affordable to low-income
+               households, with 13% of all affordable units available to very low-income family
+               households. The balance can be affordable to moderate-income households.
+
+           (3) Affordable housing in the zone shall be structured so no more than twenty (20) percent
+               of the units are studio or one-bedroom units, at least thirty (30) percent are two
+BER-L-000400-25            05/14/2025 3:10:43 PM               Pg 540f68         Trans ID: LCV20251399123
+
+   ,
+
+
+
+
+                   bedrooms and no fewer than twenty (20) percent are three-bedroom units. Bedroom
+                   count for the remainder of the affordable units is at the discretion of the developer.
+
+               (4) Density for the Affordable Housing Site II zone shall be no greater than fifteen (15)
+                  units per acre.
+
+
+               (5) All affordable dwelling units shall be constructed and maintained in compliance with the
+                  requirements of the New Jersey Council on Affordable Housing, and the Uniform
+                  Housing Affordability Controls before certificates of occupancy will be issued. The
+                  developer shall include all facilities required by law which are necessary to be
+                  maintained as part of an inclusionary development so that COAH restrictions are legally
+                  enforceable. ‘Furthermore, all such developments shall conform to Article XXIX,
+                  Special Mount Laurel Requirements, of the Borough of Cresskill Municipal Code.
+
+
+
+       SECTION IV:
+
+
+       The Zoning Map of the Borough of Cresskill is and shall be amended to depict and reflect Block
+       182 Lots 18-28 are and shall be in the Affordable Housing Site II zone.
+
+       SECTION V:
+
+
+       All Ordinances of the Borough of Cresskill which are inconsistent with the provisions of this
+       Ordinance, are hereby repealed to the extent of such conflict.
+
+             VI
+       SECTION
+
+       If any section, subsection, sentence, clause or phrase of this Ordinance is for any reason held to
+       be unconstitutional or invalid such decision shall not affect the remaining of this Ordinance.
+
+       SECTION VII
+
+
+       This Ordinance shall take effect upon final passage, approval and publication as provided by law.
+       BER-L-000400-25   05/14/2025 3:10:43 PM   Pg 55o0f68   Trans ID: LCV20251399123
+
+
+
+
+Appendix 5: Ordinance No. 19-21-1503A establishes the Townhouse Residence Zone
+
+
+
+
+                                            45
+BER-L-000400-25         05/14/2025 3:10:43 PM              Pg 56 0f68        Trans ID: LCV20251399123
+
+
+
+
+                                          BOROUGH OF CRESSKILL
+                                         ORDINANCE NO. 18-21-1503
+                                                                 A
+
+
+       AN ORDINANCE TO REZ
+                                ONE BLOCK 181, LOT 1 AND
+                                                         AMEND THE ZONING MAP
+                         THE BOROUGH OF CRESSKIL                              OF
+                                                 L, BERGEN COUNTY, NJ
+
+
+
+      BE IT ORDAINED by the Mayo
+                                      r and Council of the Borough of
+                                                                      Cresskill in the County of
+      Bergen and State of New Jerse
+                                    y, as follows:
+
+      SECTION I
+
+
+     Cresskill, as a municipality that
+                                       received Substantive Certificat
+                                                                       ion from COAH, has been
+     determined to be a “participating
+                                        municipality” pursuant to In re
+                                                                         Adoption of the N.JLA.C.5-96 &
+     5:97 by N.J. Council on Affor
+                                    dable Housing, 221 NJ. | (2015
+                                                                     ) (Mount Laurel IV).
+
+     Cresskill is desirous of securing
+                                         a Judgment of Compliance and
+                                                                        Repose through 2025 and has
+     prepared a Housing Element
+                                   and Fair Shae Plan (“FSP")
+                                                                 to achieve this goal. Cresskill
+    adequate land resources to fully                                                             lacks
+                                     satisty its estimated affordable
+                                                                      housing obligation of 230
+    affordable housing units. Acco
+                                   rding to the FSP’s Vacant Land
+                                                                      Analysis, the Borough's Reali
+    Development Potential is 41 affor                                                               stic
+                                       dable housing units and its Unme
+                                                                         t Need obligation is 189
+    affordable housing units.
+
+
+    SECTION II
+
+
+    Cresskill is constitutionally oblig
+                                        ated to provide a reasonable
+                                                                      Opportunity to comply with its
+    affordable housing obligation
+                                  . Rezoning Block 181, Lot
+                                                                1 to the Townhouse Residenc
+    (“TR”) creates a reasonable                                                             e Zone
+                                    opportunity for the constructi
+                                                                   on of affordable housing in
+    Borough.                                                                                    the
+
+
+   SECTION IIT
+
+   The Zoning Map of the Boro
+                                ugh of Cresskill is and shall be
+                                                                 amended to depict and reflect
+   181, Lot 1 as being in the Town                                                             Block
+                                   house Residence Zone.
+
+   SECTION IV
+
+
+   All ordinances of the Borough
+                                 of Cresskill which are inconsiste
+                                                                   nt with the provisions of this
+   Ordinance are hereby repealed
+                                 to the extent of such inconsiste
+                                                                  ncy.
+
+   SECTION V
+
+
+  If any section, subsection, sente
+                                    nce, clause or phrase of this Ordi
+                                                                       nance is for any reason held to
+  be unconstitutional or invalid, such
+                                        decision shall not affect the remai
+  Ordinance.                                                               ning portions of this
+
+
+  SECTIO
+       VIN
+
+  This Ordinance shall take
+                            effect immediately upon final
+                                                          passage, approval and publi
+  according to law.                                                                   cation
+       BER-L-000400-25    05/14/2025 3:10:43 PM     Pg 57 of 68   Trans ID: LCV20251399123
+
+
+
+
+Appendix 6: Ordinance No. 19-01-1533 provides opportunities for deed restricted accessory
+apartments.
+
+
+
+
+                                               46
+BER-L-000400-25     05/14/2025 3:10:43 PM      Pg 58 of 68   Trans ID: LCV20251399123
+                                                                      ro«-
+
+
+
+
+                                                                  .
+
+                                                                 ~~
+
+
+
+
+                             BOROUGH OF CRESSKILL
+
+                            ORDINANCE NO. 19-01-1533
+
+  AN ORDINANCE TO AMEND CHAPTER 275 TO REPEAL AND REPLACE
+  THEPROVISIONS OF ARTICLE XXXV OF ORDINANCES RELATING TO THE
+  ACCESSORY APARTMENT PROGRAM OF THE BOROUGH OF CRESSKILL
+
+  BEIT ORDAINED by the Mayor and Council of the Borough of Cresskill in the County
+  of Bergen, State of New Jersey:
+
+  Article XXXV of the Ordinances of the Borough of Cresskill is hereby repealed in its
+  entirety and replaced with the following provisions:
+
+  § 275-153 Purpose.
+
+
+  The purpose of this article is to assist the Borough in meeting its state-mandated
+  affordable housing obligation by creation of opportunities to provide for very low, low-
+  and moderate-income housing.
+
+  § 275-154 Definitions.
+
+  For the purpose of this article, the following terms shall have the meanings indicated:
+
+  ACCESSORY APARTMENT
+
+ A second dwelling unit on a lot containing a single-family dwelling, which existed at the
+ time of the adoption of this article, which second unit may be located within a principal
+ structure, added to a principal structure or located in a separate accessory building. The
+ creation of such a dwelling unit shall be clearly incidental to the primary use of the
+ property as a single-family dwelling and shall in no way confer upon the property owner
+ any future rights to subdivide the existing lot in order to place each unit on a separate lot
+ such a subdivision and the structures involved could conform to all municipal zoning
+ standards. Accessory apartments shall conform to the requirements of the New jersey
+ Council on Affordable Housing.
+
+ § 275-155 Development Standards.
+
+ All accessory apartments shall comply with the following:
+
+ A.      Accessory apartments shall be permitted accessory use in the R-10 Zone only.
+BER-L-000400-25     05/14/2025 3:10:43 PM       Pg 59o0f68   Trans ID: LCV20251399123
+
+
+
+
+  B.    Accessory apartments shall conform to all of the bulk requirements of the R-190
+        zone. For the purposes of this article, detached accessory apartments shall be
+        considered structures and accessory apartments attached to a principal dwelling
+        shall be considered a principal structure.
+
+  C.    The minimum lot size for accessory apartments shall be 10,000 square feet,
+        except that where a property which is less than 10,000 square feet already
+        contains an existing accessory structure which can be converted into an otherwise
+        conforming accessory apartment without increase in its building footprint, such a
+        unit can be counted as a qualifying accessory apartment, subject to all of the
+        provisions and limitations specified herein.
+
+  D.   Accessory apartments shall comply with all applicable codes and standards of the
+       State of New Jersey and the Borough of Cresskill. Each apartment shall contain at
+       least 500 square feet of gross floor area, a minimum of two rooms and shall also
+       contain a bathroom and kitchen facilities. Accessory apartments shall also have a
+       separate entrance and, where attached to a principal structure, shall not have direct
+       internal access between the dwelling units.
+ E.    At the time of initial occupancy, accessory apartments shall be rented only to a
+       household which is either a very low, low- or moderate-income household in
+       accordance with the rules and definitions of the New Jersey Council on
+       Affordable Housing (COAH). Rents shall be affordable to very low, low- and
+       moderate-income households and include appropriate utility allowances, in
+       accordance with COAH regulations. Cresskill Borough’s current obligation is
+       nine accessory apartments.
+
+
+ F.    Properties containing accessory apartments shall be deed-restricted to ensure that
+       the accessory apartment shall be rented only to an income eligible household for a
+       period of at least 10 years from issuance of a certificate of occupancy for the
+       accessory apartment. Said deed restriction shall run with the land and shall be
+       assignable to all successors or heirs.
+
+ G.    Each accessory apartment shall be connected to adequate potable water and
+       sewage disposal systems.
+
+
+ H.    Accessory apartments shall be affirmatively marketed in accordance with the
+       Uniform Housing Affordability Controls (UHAC) regulations and Cresskill’s
+       Affirmative Marketing Plan. Within the housing region of the Borough of
+       Cresskill.
+
+ I.    The maximum height of any detached accessory structure containing an accessory
+       apartment shall not exceed the maximum height permitted for accessory structures
+       in the zone. However, if the detached accessory structure lies fully within the
+       legal building envelope (i.e., not within any yard setback) for a principal structure
+BER-L-000400-25    05/14/2025 3:10:43 PM      Pg 60 0f 68   Trans ID: LCV20251399123
+
+
+
+
+         then its maximum height shall not exceed the maximum height permitted for
+         principal structures in the zone.
+
+  J.     The Borough of Cresskill accessory apartment program shall not restrict the
+         number of bedrooms in any accessory apartment. [Amended 7-13-2011 by Ord.
+        No. 11-08-1410]
+
+
+  K.    In no case shall a detached accessory structure be located closer to a public street
+        than the principal structure, except in the case of the existing accessory structure
+        where no expansion is required.
+
+  L.    A minimum of one off-street parking space shall be provided for an accessory
+        apartment, in addition to the off-street parking already provided on site for the
+        principal structure.
+
+
+  M.    No accessory apartment created as a result of this article or these regulations shall
+        exceed the gross floor area of the existing principal dwelling on the lot.
+
+
+  § 275-156 Administrative requirements.
+
+  A.    The Borough of Cresskill hereby designates its administrative agent to administer
+        the accessory apartment program.
+
+
+        (1)     The Borough or its assignee shall administer the accessory apartment
+                program, including advertising, income-qualifying prospective renters,
+                setting rents and annual rent increases, maintaining a waiting list,
+                distributing the subsidy, securing certificates of occupancy, qualifying
+                properties, handling application forms, filing deed restrictions and
+                Monitoring reports and affirmatively marketing the accessory apartment
+                program. These activities shall conform to the Borough of Cresskill
+                affirmative marketing plan and the accessory apartment operating manual.
+
+        (2)     The Borough shall only deny an application for an accessory apartment if
+                the project is not in conformance with the applicable regulations, the
+                municipal development ordinance or this article.
+
+        (3)     In accordance with N.J.A.C. 5:97-6.8 of the COAH regulations, the
+                Borough shall provide $20,000 to subsidize the physical creation of a
+                moderate-income accessory apartment, and $25,000 to subsidize the
+                physical creation of a low-income accessory apartment, and $35,000 to
+                subsidize the physical creation of a very low-income accessory apartment,
+                provided they conform to the requirements of this section and all other
+                applicable requirements. Prior to the grant of such a subsidy and prior to
+     BER-L-000400-25       05/14/2025 3:10:43 PM       Pg 61 of 68   Trans ID: LCV20251399123
+
+
+
+
+                       the issuance of a building permit, the owner shall enter into a written
+                       agreement with the Borough of Cresskill insuring that the subsidy will be
+                       used to create the accessory apartment and/or provide a subsidy for the
+                       reduced rental rate and that the apartment shall meet the requirements of
+                        this article and applicable regulations.
+
+        B.      Applicants seeking to create an accessory apartment shall submit the following
+                documents prior to the issuance of a building permit:
+
+                (1)    Asketch showing floor plans depicting the size and location of the rooms
+                       within the accessory structure and its relationship to the principal
+                       structure.
+
+
+               (2)     Asite plan on a current survey depicting the location of all existing and
+                       proposed structures on site, parking and driveways, and clearly indicating
+                       all dimensions.
+
+
+               (3)     Building elevations showing all exterior building modifications proposed,
+                       including specifying materials, colors and window locations.
+
+        § 275-157 Sunset clause.
+
+        The provisions of this article accessory apartments shall become null and void, having no
+       further force or effect, upon the issuance of a building permit for the ninth accessory
+       apartment within the Borough of Cresskill, provided at least one of those units is rented
+       to a very-low income household. The administrative provisions shal] remain in full force
+       and effect, unless otherwise modified, until the last deed restriction expires.
+
+
+SECTION I
+
+All other Ordinances of the Borough, or parts thereof, which are in conflict with this Ordinance,
+are hereby repealed to the extent of such conflict.
+
+SECTION If
+
+If any section, subsection, paragraph, subdivision, or sentence of this Ordinance is adjudged
+unconstitutional or invalid by a court of competent jurisdiction, such decision shall apply only to
+the section, subsection, paragraph, subdivision, sentence, clause, phrase or provision so
+adjudged, and the remainder of this Ordinance shall be deemed valid and effective.
+
+SECTION Ill
+   BER-L-000400-25        05/14/2025 3:10:43 PM     Pg 62 o0f68   Trans ID: LCV20251399123
+
+
+
+
+This Ordinance shall take effect immediately upon final passage and publication according to
+law.
+
+                                          BOROUGH OF CRESSKILL
+
+
+                                              RESOLUTION
+
+
+
+
+       BE IT RESOLVED by the Mayor and Council of the Borough of Cresskill in the County
+       of Bergen and State of New Jersey, that Ordinance No. 19-01-1533, entitled:
+
+
+
+       AN ORDINANCE TO AMEND CHAPTER 275 TO REPEAL AND REPLACE
+       THEPROVISIONS OF ARTICLE XXXV OF ORDINANCES RELATING TO THE
+       ACCESSORY APARTMENT PROGRAM OF THE BOROUGH OF CRESSKILL
+
+       does now pass on first reading and remain on file with the Borough Clerk for public
+       inspection until public hearing thereon and further consideration thereof.
+
+       Such hearing shall be held at the Borough Hall in Cresskill on Wednesday, February 6,
+       2019 at 7:30 P.M., or as soon thereafter as it can be reached, at which time and place all
+       persons interested in said ordinance will be heard.
+
+       The Borough Clerk is hereby directed to publish said ordinance in full, with the notice of
+       hearing thereon, in an official newspaper according to law, also to mail copies of said
+       ordinance when and as required by law.
+
+
+
+
+       January 16, 2019
+       BER-L-000400-25    05/14/2025 3:10:43 PM    Pg 63 o0f68   Trans ID: LCV20251399123
+
+
+
+
+A-7 Ordinance No. 17-16-1510 requires in large developments mandatory setasides of affordable
+housing dwellings.
+
+
+
+
+                                              47
+BER-L-000400-25         05/14/2025 3:10:43 PM             Pg 640f 68        Trans ID: LCV20251399123
+
+
+
+
+                                        BOROUGH OF CRESSKILL
+
+
+                                       ORDINANCE NO. 17-16-1510
+
+
+
+          AN ORDINANCE TO AMEND, SUPPLEMENT AND REVISE THE CODE OF THE
+           BOROUGH OF CRESSKILL, LAND USE, CHAPTER 275 ENTITLED “ZONING
+                           ORDINANCE OF THE BOROUGH OF CRESSKILL”
+
+
+
+    BE IT ORDAINED by the Mayor and Council of the Borough of Cresskill in the County of
+    Bergen and State of New Jersey, that the following amendments and revisions are made to the
+    Revised General Ordinances of the Borough of Cresskill, Chapter 275 entitled “Zoning
+    Ordinance of the Borough of Cresskill”.
+
+
+    SECTION I
+
+
+    ARTICLE III Zones and Zoning Map is hereby amended and supplemented by inserting the
+    following provision:
+
+
+    Section 275-7. Effect of Establishment of Zones.
+
+
+    E. Every new development that creates or generates five (5) or more residential units shall deed
+    restrict at least 20% of the total number of housing units in a for-sale development as housing
+    affordable to|low-and moderate-income households as these terms are defined in N.J.A.C.5:93.
+   The affordable housing rental setaside is hereby established at 15% of the total number of
+   housing units. This requirement is unwaivable. Any effort on the part of a developer to produce
+   less than a 20% affordable housing setaside for future developments not in the Settlement
+   Agreement or Fair Share Plan is contrary to the public good and is a prima facie basis for the
+   reviewing board to deny the development application in full. All such affordable housing
+   generated pursuant to this provision shall fully comply with Cresskill’s Affordable Housing
+   Ordinance and the Uniform Housing Affordability Controls miles (N_J.A.C. 5:80-26.1 et seq.)
+   with the understanding that 13% of all affordable units must be offered to households earning
+   30% or less of regional median income. This provision does not give any developer the right to
+   any rezoning, variance or other relief, or establish any obligation on the part of Cresskill or its
+   Boards or agencies to grant such rezoning, variance or other relief to a developer.
+
+   SECTION II
+
+
+   All other Ordinances of the Borough, or parts thereof, which are in conflict with this Ordinance,
+   are hereby repealed to the extent of such conflict.
+
+   SECTION Ii
+
+   If any section, subsection, paragraph, subdivision, or sentence of this Ordinance is adjudged
+   unconstitutional or invalid by a court of competent jurisdiction, such decision shall apply only to
+   the section, sibsection, paragraph, subdivision, sentence, clause, phrase or provision so
+   adjudged, and the remainder of this Ordinance shall be deemed valid and effective.
+
+   SECTION IV
+
+   This Ordinance shall take effect immediately upon final passage and publication according to
+   law.
+
+
+
+
+   ATITEST:                                               BOROUGH OF CRESSKILL
+                                                          COUNTY OF BERGEN
+                                                          STATE OF NEW JERSEY
+
+
+
+   Barbara A. Nasuto, Borough Clerk                       Benedict Romeo, Mayor
+      BER-L-000400-25   05/14/2025 3:10:43 PM   Pg 65o0f68   Trans ID: LCV20251399123
+
+
+
+
+Appendix 8: Ordinance N. 18-22-1508 A UnMet Need Overlay ordinance
+
+
+
+
+                                           48
+BER-L-000400-25         05/14/2025 3:10:43 PM                  Pg 66 of 68    Trans ID: LCV20251399123
+
+
+
+
+                                         BOROUGH OF CRESSKILL
+                                       ORDINANCE NO, 18-22-1508A
+
+
+
+          AN ORDINANCE TO AMEND ORDINANCE PROVISIONS RELATING TO THE
+          COMMERCIAL ZONE AND ARTICLE VII AND X — AFFORDABLE HOUSING,
+                           BOROUGH OF CRESSKILL, BERGEN COUNTY, NJ
+
+    BE IT ORDAINED by the Mayor and Council of the Borough of Cresskill in the County of
+    Bergen and State of New Jersey,
+
+
+          I:
+    SECTION
+
+    Cresskill, as a municipality that received Substantive Certification from COAH, has been
+    determined to be a “participating municipality” pursuant to In re Adoption of the N.LA.C. 5:96 &
+    5:97 by N.J. Council on Affordable Housing, 221 N.J. 1 (2015) (Mount Laurel IV).
+
+    Cresskill is desirous of securing a Final Judgement of Compliance and Repose through 2025 and
+    has prepared a Housing Element and Fair Share Plan (“FSP”) to achieve this goal. Cresskill lacks
+    adequate land resources to fully satisfy its estimated affordable housing obligation of 230 affordable
+    housing units. According to the Superior Court approved Settlement Agreement, Cresskill’s
+    Realistic Development Potential is 41 affordable housing units and its Unmet Need obligation is
+    189 affordable housing units.
+
+    SECTION II:
+
+
+    Article VII. §275-19 Commercial Zone is and shall be amended in the following particulars only.
+
+    §275-19. Permitted Uses
+
+
+    H.      Multi-family dwellings, both market rate and affordable restricted to the second and third
+    floors only. Within the Commercial Zone, only permitted non-residential uses shall occupy the
+    ground level or first floor in a mixed-use building.
+
+    §275-23.1. Conditional uses.
+    This subsection is and shall be deleted in its entirety.
+
+    SECTION II:
+
+
+    Article X. §275-38 Commercial Zone is and shall be amended in the following particulars only.
+
+    §275-38. Commercial Zone.
+
+    In the Commercial Zone, the following regulations shall apply:
+
+    B.      Regulations                                              Applicable to mixed-use
+                                                                     multi-family buildings only
+            Minimum required
+            Lot area                                                 7,500 square feet
+            Lot frontage                                                75 feet
+            Lot depth                                                  100 feet
+            Front Yard                                                  10 feet
+            Rear Yard                                                   10 feet
+            Maximum Permitted
+                    Building Height
+                    Stories                                               3 stones
+                   Feet                                                  41
+            Building Coverage (%)                                       50
+BER-L-000400-25         05/14/2025 3:10:43 PM              Pg 67of68         Trans ID: LCV20251399123
+
+
+
+
+    Cc.     Additional regulations
+
+            1. Parking shall not be developed or constructed in the front yard. Off-street parking
+               requirements apply to both the residential and non-residential portions of all mixed-use
+               developments. Parking standards listed elsewhere in the ordinance shall apply to the
+               non-residential portion of a mixed-use development. In recognition of the requirement to
+               minimize or remove unnecessary development cost-generating requirements, the
+               following minimum parking standards are applicable to the residential component of a
+                mixed-use development in the Commercial zone.
+
+                    Dwelling Unit                           1.25 parking spaces per dwelling.
+
+           2. All residential developments constructed within the Commercial zone shall be structured
+              so that COAH credit-worthy dwellings comprise no less than twenty (20) percent of the
+              residential development if residential units are to be offered for sale. A rental
+              community shall be required to have a fifteen (15) percent affordable housing setaside.
+              No less than fifty (50) percent of all COAH credit-worthy units shall be affordable to
+              low-income households, with 13% of the affordable housing units offered to very low-
+              income family households. The balance can be affordable to moderate-income
+               households.
+
+
+            3. Affordable housing proposed in the Commercial zone shall be structured so no more
+               than twenty (20) percent of the units are studio or one-bedroom units, at least thirty (30)
+               percent are two bedrooms and no fewer than twenty (20) percent are three-bedroom
+               units. Bedroom count for the remainder of the affordable units is at the discretion of the
+                developer.
+
+
+           4. Residential density in the Commercial zone shall be no greater than fifteen (15) units per
+                acre.
+
+
+
+            5. All affordable dwelling units shall be constructed and maintained in compliance with the
+                requirements of the New Jersey Council on Affordable Housing and the Uniform
+               Housing Affordability Controls before certificates of occupancy will be issued. The
+               developer shall include all facilities required by law which are necessary to be
+               maintained as a Superior Court or COAH certifiable rental or sales unit included as part
+               of an inclusionary development so that COAH restrictions are legally enforceable.
+               Furthermore, all such developments shall conform to Article XXIX, Special Mount
+               Laurel Requirements of the Borough of Cresskill Municipal Code.
+
+    §275-38.1 Storage permitted.
+
+    No person in the Commercial zone shall store, place, deposit, or permit the continuation of storage,
+    placement, or deposit of, upon any premises, any unregistered motor vehicle or any machinery,
+    equipment, lumber, building materials or supplies or parts thereof; provided, however, that unless
+    otherwise prohibited, it shall not be unlawful to store, place or deposit the foregoing items in a fully
+    enclosed structure upon such premises. Nothing herein contained shall be deemed to authorize the
+    erection of a structure or structures not otherwise authorized to be so erected.
+
+    §275-38.2 Prohibited uses.
+
+    All uses not listed in §275-19 are prohibited.
+
+    §275-38.3 Performance standards.
+
+    All uses are subject to performance standards as set forth in Article XIV.
+
+    §275-38.4 Site development plan approval.
+BER-L-000400-25         05/14/2025 3:10:43 PM              Pg 68 of 68       Trans ID: LCV20251399123
+
+
+
+
+    Site development plan approval, in accordance with Chapter 218, Site Development Plan, shall be
+    required prior to the issuance of construction permits for the erection or enlargement of all structures
+    and related accessory structures. Such approval shall also be required prior to the issuance of
+    certificates of occupancy for a change of use.
+
+    SECTION IV
+
+
+    All Ordinances of the Borough of Cresskill which are inconsistent with the provisions of this
+    Ordinance, are hereby repealed to the extent of such inconsistency.
+
+    SECTION V
+
+    If any section, subsection, sentence, clause or phrase of this Ordinance is for any reason held to
+    be unconstitutional or invalid, such decision shall not affect the remaining portions of this
+    Ordinance..
+
+
+          VI
+    SECTION
+
+    This Ordinance shall take effect upon final passage, approval and publication as provided by law.
+
+
+
+    ATTEST:                                            BOROUGH OF CRESSKILL
+                                                       COUNTY OF BERGEN
+                                                       STATE OF NEW JERSEY
+
+
+
+
+                                                         By:
+    Francesca Maragliano, Borough Clerk                        Benedict Romeo, Mayor
 
