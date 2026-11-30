@@ -6,7 +6,7 @@ Output: <out>/texts/<county>/<mun_code>-<town>/<file>.txt and <out>/index.csv, w
         checkout of the `court-texts` branch. Scanned PDFs are OCR'd (ocrmypdf) while time allows.
 
 Runs in GitHub Actions (court-filings.yml). Needs poppler-utils, ocrmypdf.
-usage: python pipeline/fetch_court_texts.py --out DIR [--minutes 45] [--ocr-max 12]
+usage: python pipeline/fetch_court_texts.py --out DIR [--minutes 45] [--ocr-max 40]
 """
 from __future__ import annotations
 
@@ -65,6 +65,28 @@ def to_text(pdf: Path) -> str:
         return ""
 
 
+# NJ Courts e-filing adds a text stamp to every page ("CPM-L-000034-25 03/09/2026 8:54:17 AM Pg 3 of 49
+# Trans ID: LCV2026564474"), so a scanned PDF still has a little text. Ignore those stamps (and their
+# garbled overlaps) when deciding whether a file is really readable.
+_STAMP = re.compile(r"[A-Z]{3}-L-\d{4,6}-\d{2}|Trans\s*ID|LCV\d{6,}|\bPg\s*\d|\bof\s*Pg|\d{1,2}:\d{2}:\d{2}|"
+                    r"\b\d{2}/\d{2}/\d{4}\b|\bPM\d|\bAM\d|^\W*(Trans|ID:?|of|\d+)\W*$", re.I)
+
+
+def real_chars(text: str) -> int:
+    """Letters and digits on lines that are not e-filing stamps."""
+    n = 0
+    for line in text.splitlines():
+        if _STAMP.search(line):
+            continue
+        n += sum(ch.isalnum() for ch in line)
+    return n
+
+
+def readable(text: str, pages: int) -> bool:
+    """True when a text has real content: at least ~100 non-stamp characters a page (min 400)."""
+    return real_chars(text) >= max(400, 100 * max(pages, 1))
+
+
 POSTED: dict[str, str] = {}
 
 
@@ -75,7 +97,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
     ap.add_argument("--minutes", type=float, default=45)
-    ap.add_argument("--ocr-max", type=int, default=12)
+    ap.add_argument("--ocr-max", type=int, default=40)
     a = ap.parse_args()
     out = Path(a.out)
     idx_path = out / "index.csv"
@@ -85,13 +107,21 @@ def main():
             index[(r["mun_code"], r["role"])] = r
     extracted = set()
     if LOG.exists():
-        extracted = {(r["county"], r["municipality"]) for r in csv.DictReader(open(LOG, newline="", encoding="utf-8"))}
+        # towns already extracted go last, unless the extractor is waiting on OCR or a partial plan
+        extracted = {(r["county"], r["municipality"]) for r in csv.DictReader(open(LOG, newline="", encoding="utf-8"))
+                     if r.get("status") not in ("needs OCR", "partial")}
 
     todo = []
     for t in csv.DictReader(open(STATUS, newline="", encoding="utf-8")):
         for role, url, posted in docs_for(t):
             old = index.get((t["mun_code"], role))
             needs_ocr = old and old["method"] == "needs_ocr"
+            if old and old["method"] in ("text", "ocr") and not needs_ocr:
+                # earlier runs called stamp-only scans "text"/"ocr"; re-check the saved text
+                saved = out / old["text_path"]
+                if saved.exists() and not readable(saved.read_text(encoding="utf-8", errors="ignore"),
+                                                   int(old.get("pages") or 0)):
+                    needs_ocr = True
             if old and old["url"] == url and not needs_ocr and old["method"] != "error":
                 continue
             # towns not yet on the map first, then plans before compliance orders
@@ -127,15 +157,16 @@ def main():
             pages = pages_of(pdf)
             text = to_text(pdf)
             method = "text"
-            if len(text.strip()) < max(500, 150 * max(pages, 1)):  # scanned / image PDF
+            if not readable(text, pages):  # scanned / image PDF (maybe with e-filing stamps only)
                 if ocr_left > 0 and time.time() + 60 < deadline:
                     ocr_left -= 1
                     ocrd = Path(td) / "ocr.pdf"
                     try:
-                        run(["ocrmypdf", "--skip-text", "--jobs", "4", "-l", "eng", "--output-type", "pdf",
+                        # --force-ocr: the court's stamp text would make --skip-text skip every page
+                        run(["ocrmypdf", "--force-ocr", "--jobs", "4", "-l", "eng", "--output-type", "pdf",
                              "--optimize", "0", str(pdf), str(ocrd)], int(max(120, deadline - time.time())))
                         text = to_text(ocrd) if ocrd.exists() else text
-                        method = "ocr" if len(text.strip()) > 500 else "needs_ocr"
+                        method = "ocr" if readable(text, pages) else "needs_ocr"
                     except Exception as e:
                         print("ocr failed", fname, e)
                         method = "needs_ocr"

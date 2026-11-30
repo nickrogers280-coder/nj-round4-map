@@ -67,7 +67,7 @@ jobs:
             printf "# Plan text from NJ Courts\n\nMade by pipeline/fetch_court_texts.py. See index.csv.\n" > README.md
           fi
       - name: Download plans and save text
-        run: python pipeline/fetch_court_texts.py --out ct --minutes 50 --ocr-max 12
+        run: python pipeline/fetch_court_texts.py --out ct --minutes 50 --ocr-max 40
       - name: Push texts
         run: |
           cd ct

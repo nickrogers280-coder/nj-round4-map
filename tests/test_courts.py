@@ -43,3 +43,13 @@ def test_plan_parts_and_ordinances():
     import fetch_court_texts as f
     roles = [r for r, _, _ in f.docs_for({**s, "compliance_url": "c"})]
     assert roles == ["plan", "plan-2", "compliance", "ordinance-1"]
+
+
+def test_stamp_only_text_is_not_readable():
+    import fetch_court_texts as f
+    stamps = "\n".join(f"CPM-L-000034-25 03/09/2026 8:54:17 AM Pg {i} of 49 Trans ID: LCV2026564474" for i in range(1, 50))
+    assert f.real_chars(stamps) == 0 and not f.readable(stamps, 49)
+    garbled = "      CUM-L-000093-25\n                      04/15/2026\n           6:10:02Pg\n   PM1 ofPg\n  10 ID:\n   LCV20261216034\n"
+    assert f.real_chars(garbled) == 0
+    page = "The Borough adopted an affordable housing overlay over Block 145 Lots 4.02 and 5 at 18 units per acre.\n" * 6
+    assert f.readable((page + "CPM-L-000038-25 06/11/2025 Pg 1 of 1 Trans ID: LCV2025\n"), 1)
