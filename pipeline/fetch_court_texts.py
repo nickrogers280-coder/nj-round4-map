@@ -69,7 +69,7 @@ def to_text(pdf: Path) -> str:
 # Trans ID: LCV2026564474"), so a scanned PDF still has a little text. Ignore those stamps (and their
 # garbled overlaps) when deciding whether a file is really readable.
 _STAMP = re.compile(r"[A-Z]{3}-L-\d{4,6}-\d{2}|Trans\s*ID|LCV\d{6,}|\bPg\s*\d|\bof\s*Pg|\d{1,2}:\d{2}:\d{2}|"
-                    r"\b\d{2}/\d{2}/\d{4}\b|\bPM\d|\bAM\d|^\W*(Trans|ID:?|of|\d+)\W*$", re.I)
+                    r"\b\d{2}/\d{2}/\d{4}\b|\bPM\d|\bAM\d|^(?:\W|\d|Trans|ID|of|Pg|PM|AM)*$", re.I)
 
 
 def real_chars(text: str) -> int:
