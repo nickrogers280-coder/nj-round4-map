@@ -25,8 +25,21 @@ LOG = ROOT / "data" / "extraction_log.csv"
 INDEX_FIELDS = ["mun_code", "county", "municipality", "role", "posted", "file_name", "url", "text_path",
                 "pages", "chars", "method", "fetched"]
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 nj-round4-map"
-ROLES = [("plan", "plan_url", "plan_posted"), ("base", "base_plan_url", "base_plan_posted"),
-         ("compliance", "compliance_url", "compliance_posted")]
+def docs_for(t: dict) -> list[tuple[str, str, str]]:
+    """(role, url, posted) for every file the extractor needs: each part of the operative plan,
+    each part of the base plan, the compliance order, and every implementing ordinance."""
+    out = []
+    parts = [u for u in (t.get("plan_part_urls") or t.get("plan_url") or "").split(" | ") if u]
+    for i, u in enumerate(parts, 1):
+        out.append(("plan" if i == 1 else f"plan-{i}", u, t.get("plan_posted", "")))
+    bparts = [u for u in (t.get("base_part_urls") or t.get("base_plan_url") or "").split(" | ") if u]
+    for i, u in enumerate(bparts, 1):
+        out.append(("base" if i == 1 else f"base-{i}", u, t.get("base_plan_posted", "")))
+    if t.get("compliance_url"):
+        out.append(("compliance", t["compliance_url"], t.get("compliance_posted", "")))
+    for i, u in enumerate([u for u in (t.get("ordinance_urls") or "").split(" | ") if u], 1):
+        out.append((f"ordinance-{i}", u, ""))
+    return out
 
 
 def slug(s: str) -> str:
@@ -52,7 +65,13 @@ def to_text(pdf: Path) -> str:
         return ""
 
 
+POSTED: dict[str, str] = {}
+
+
 def main():
+    filings = ROOT / "data" / "court_filings.csv"
+    if filings.exists():
+        POSTED.update({r["url"]: r["posted"] for r in csv.DictReader(open(filings, newline="", encoding="utf-8"))})
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
     ap.add_argument("--minutes", type=float, default=45)
@@ -70,17 +89,14 @@ def main():
 
     todo = []
     for t in csv.DictReader(open(STATUS, newline="", encoding="utf-8")):
-        for role, ukey, pkey in ROLES:
-            url = t.get(ukey) or ""
-            if not url:
-                continue
+        for role, url, posted in docs_for(t):
             old = index.get((t["mun_code"], role))
             needs_ocr = old and old["method"] == "needs_ocr"
             if old and old["url"] == url and not needs_ocr and old["method"] != "error":
                 continue
             # towns not yet on the map first, then plans before compliance orders
-            todo.append(((t["county"], t["municipality"]) in extracted, role != "plan", bool(needs_ocr),
-                         t, role, url, t.get(pkey, "")))
+            todo.append(((t["county"], t["municipality"]) in extracted, role.startswith("ordinance"), bool(needs_ocr),
+                         t, role, url, posted))
     todo.sort(key=lambda x: x[:3])
     print(f"{len(todo)} documents to fetch")
 
@@ -88,6 +104,8 @@ def main():
     ocr_left = a.ocr_max
     done = 0
     for *_, t, role, url, posted in todo:
+        if not posted:  # ordinances: posted date from the filings index
+            posted = POSTED.get(url, "")
         if time.time() > deadline:
             break
         fname = url.split("?")[0].rsplit("/", 1)[-1]

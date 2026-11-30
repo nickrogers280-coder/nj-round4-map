@@ -12,6 +12,7 @@ on:
     paths:
       - pipeline/crawl_courts.py
       - pipeline/fetch_court_texts.py
+      - pipeline/audit_extractions.py
       - .github/workflows/court-filings.yml
 
 permissions:
@@ -31,11 +32,13 @@ jobs:
           python-version: "3.12"
       - name: Index NJ Courts filings
         run: python pipeline/crawl_courts.py
+      - name: Audit extracted towns for missed documents
+        run: python pipeline/audit_extractions.py
       - name: Commit index
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/court_filings.csv data/court_status.csv
+          git add data/court_filings.csv data/court_status.csv data/audit_queue.csv
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Update NJ Courts filings index"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

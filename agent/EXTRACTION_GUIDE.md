@@ -46,6 +46,27 @@ the court posting), use the newer one and say so in the log. Record the court UR
 
 Where to find them, in order:
 
+### Read every part, and the ordinances (the Glen Rock rule, Nick 2026-11-29)
+
+Glen Rock was mapped from Part 1 of its plan only, and missed the overlay zones (AHO-2A, AHO-3,
+AHO-4) its 2026 ordinances created. Never extract from one file when the town has more:
+
+- **Every plan part.** Courts often post a plan as several files (Part 1/Part 2, exhibits, appendices).
+  The court-texts index has them as roles `plan`, `plan-2`, `plan-3`… (and `base`, `base-2`… for the
+  base plan). Read all of them; the site tables are often in one part and the ordinances in another.
+- **Every implementing ordinance** (roles `ordinance-1`, `ordinance-2`…; doc type "IMPLEMENTING
+  ORDINANCES & RESOLUTION"). The adopted ordinance is the final word on an overlay: its block/lots,
+  density, unit caps, set-aside and bulk standards override the plan's summary. Ordinances often add
+  zones or lots the plan only described; add them.
+- **The compliance order.** Its conditions can add, drop or change sites; reflect them in `notes`.
+- **Documents outside the court.** If the plan, an ordinance list, minutes or your own log mention a
+  newer amendment or ordinance that is not on NJ Courts (as Glen Rock's Ords. 1956/1957 were), search
+  the town website and its code on ecode360 / generalcode for it before marking the town `partial`.
+- In the log's `plan_docs`, list every file you read (plan parts, base, ordinances, order).
+
+`data/audit_queue.csv` lists towns extracted before this rule whose documents were incomplete
+(highest `priority` first, with `reasons`). Re-extract them completely, replacing all their rows.
+
 0. The `court-texts` branch above (fastest; no PDF reading).
 1. Nick's newest Drive folder **"HEFSP 2026 Project"** (`1JtzRft5m9lTz2l_i4ibE1uGRpUO_CoL8`,
    county folders under its `hefsp` subfolder `18G6iDpVJMxssM-fO6rkp4KA-PSm0WNPz`). Check it first;

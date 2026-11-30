@@ -41,7 +41,9 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 FILING_FIELDS = ["county", "court_name", "municipality", "mun_code", "doc_type", "posted", "file_name", "url"]
 STATUS_FIELDS = ["county", "municipality", "mun_code", "court_name", "court_status", "plan_posted", "plan_url",
                  "plan_kind", "base_plan_posted", "base_plan_url", "compliance_posted", "compliance_url",
-                 "hefsp_count", "doc_count", "page_url"]
+                 "hefsp_count", "doc_count", "page_url", "plan_part_urls", "base_part_urls", "ordinance_urls",
+                 "ordinance_count", "newest_posted"]
+# multi-file fields hold several URLs joined by " | "
 
 # Court names our matcher can't resolve: a typo on the court page, and Fanwood, whose code is
 # mislabeled in the parcel layer's name list.
@@ -99,22 +101,43 @@ def is_2026(r: dict) -> bool:
     return (r["posted"] >= "2025-12-01") or "amend" in t or "2026" in t
 
 
+def is_ordinance(r: dict) -> bool:
+    return "ordinance" in (r["doc_type"] + " " + r["file_name"]).lower()
+
+
+def days(a: str, b: str) -> int:
+    try:
+        return abs((datetime.strptime(a, "%Y-%m-%d") - datetime.strptime(b, "%Y-%m-%d")).days)
+    except ValueError:
+        return 0
+
+
+def same_vintage(docs: list[dict], ref: dict) -> list[dict]:
+    """All files of one plan (plans are often posted in parts: Part 1, Part 2, exhibits, appendices)."""
+    return [d for d in docs if is_2026(d) == is_2026(ref) and days(d["posted"], ref["posted"]) <= 60]
+
+
 def town_status(docs: list[dict]) -> dict:
     hefsp = sorted([d for d in docs if is_hefsp(d)], key=lambda d: d["posted"] or "0")
     comp = sorted([d for d in docs if is_compliance(d)], key=lambda d: d["posted"] or "0")
+    ords = sorted([d for d in docs if is_ordinance(d)], key=lambda d: d["posted"] or "0")
     out = {"hefsp_count": len(hefsp), "doc_count": len(docs), "plan_posted": "", "plan_url": "", "plan_kind": "",
-           "base_plan_posted": "", "base_plan_url": "", "compliance_posted": "", "compliance_url": ""}
+           "base_plan_posted": "", "base_plan_url": "", "compliance_posted": "", "compliance_url": "",
+           "plan_part_urls": "", "base_part_urls": "", "ordinance_urls": " | ".join(d["url"] for d in ords),
+           "ordinance_count": len(ords), "newest_posted": max((d["posted"] for d in docs), default="")}
     if comp:
         out.update(compliance_posted=comp[-1]["posted"], compliance_url=comp[-1]["url"])
     if not hefsp:
         out["court_status"] = "No plan on NJ Courts"
         return out
     latest = hefsp[-1]
-    out.update(plan_posted=latest["posted"], plan_url=latest["url"], plan_kind=latest["doc_type"])
+    out.update(plan_posted=latest["posted"], plan_url=latest["url"], plan_kind=latest["doc_type"],
+               plan_part_urls=" | ".join(d["url"] for d in same_vintage(hefsp, latest)))
     if is_2026(latest):
         base = [d for d in hefsp if not is_2026(d)]
         if base:
-            out.update(base_plan_posted=base[-1]["posted"], base_plan_url=base[-1]["url"])
+            out.update(base_plan_posted=base[-1]["posted"], base_plan_url=base[-1]["url"],
+                       base_part_urls=" | ".join(d["url"] for d in same_vintage(base, base[-1])))
         out["court_status"] = "2026 / amended plan"
     elif comp:
         out["court_status"] = "2025 plan, compliant"

@@ -30,3 +30,16 @@ def test_town_status_rules():
     assert s["court_status"] == "2026 / amended plan" and s["plan_url"] == "u2" and s["base_plan_url"] == "u1"
     assert c.town_status([])["court_status"] == "No plan on NJ Courts"
     assert c.parse_date(" Sept. 30, 2026") == "2026-09-30"
+
+
+def test_plan_parts_and_ordinances():
+    docs = [{"doc_type": "HOUSING ELEMENT AND FAIR SHARE PLAN", "posted": "2025-06-19", "file_name": "ExBPt1.pdf", "url": "p1"},
+            {"doc_type": "HOUSING ELEMENT AND FAIR SHARE PLAN", "posted": "2025-06-20", "file_name": "ExBPt2.pdf", "url": "p2"},
+            {"doc_type": "IMPLEMENTING ORDINANCES & RESOLUTION", "posted": "2026-03-25", "file_name": "Ord1957.pdf", "url": "o1"},
+            {"doc_type": "Order/Certificate Of Compliance", "posted": "2026-10-22", "file_name": "GR.pdf", "url": "c"}]
+    s = c.town_status(docs)
+    assert s["plan_part_urls"] == "p1 | p2" and s["ordinance_urls"] == "o1" and s["ordinance_count"] == 1
+    assert s["court_status"] == "2025 plan, compliant" and s["newest_posted"] == "2026-10-22"
+    import fetch_court_texts as f
+    roles = [r for r, _, _ in f.docs_for({**s, "compliance_url": "c"})]
+    assert roles == ["plan", "plan-2", "compliance", "ordinance-1"]
