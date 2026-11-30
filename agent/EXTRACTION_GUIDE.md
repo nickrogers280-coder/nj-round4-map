@@ -180,3 +180,33 @@ python -m pytest -q tests
 
 Both must pass. Pushing to `main` starts the **Map sites** workflow, which matches lots and
 updates the live map within a few minutes.
+
+## 6. Track what wasn't found (Nick, 2026-11-29)
+
+Every run adds to `data/not_found.csv`, one row per gap, and never deletes rows. When a gap is
+fixed, update that row's `status` and `finding` instead.
+Columns: `county,municipality,site_id,item_type,missing,tried,finding,status,next_step,updated_on`.
+
+- `item_type`: `lot not on tax map`, `no block/lot`, `address ambiguous`, `standards not found`,
+  `document unreadable`, `document not available`, `document not in index`, `date not found`, `verify`.
+- `status`: `open`, `needs OCR`, or `resolved`.
+- Log every site without a block/lot, every lot the Map sites workflow reports in
+  `docs/data/unmatched.csv`, every scanned or unreadable court document (plan parts, ordinances,
+  compliance orders), every missing plan part, and every Round 4 zone whose standards weren't found.
+  Say what you tried, e.g. court text, web fetch of the court PDF, Drive, the town website or ecode360.
+- Before adding a row, check whether the item is already in the file. Update the existing row
+  rather than adding a duplicate.
+
+**Lots missing from the current tax map.** Tax maps change after plans are written: lots get merged
+or subdivided. For each "Lot not found on block" in `docs/data/unmatched.csv`, list that block's
+current lots from the parcel layer, for example with a web fetch of
+`https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0/query?where=PCL_MUN='<mun_code>'+AND+PCLBLOCK='<block>'&outFields=*&f=json`
+(keep the URL short; the fetch proxy rejects long ones).
+
+- If the lot is gone but the lots around it still exist, it was probably merged. Drop it from
+  `blocks_lots`, keep the site's other lots, and say so in `notes`. Then mark the row `resolved`.
+- If the block has new suffixed lots, such as 8 and 8.01 where the plan says 8.02, it was probably
+  subdivided or renumbered. Don't pick one: leave the row as written and mark it `open`.
+- If the plan gives only an address and the tax map has exactly one lot with that exact address,
+  use that lot and say so in `notes`. A likely parcel that no document confirms goes in `finding`
+  only, not in `blocks_lots`.
