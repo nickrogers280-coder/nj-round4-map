@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29",
+ "built": "2026-12-01",
  "sources": {
   "oz1": "CDFI Fund Opportunity Zones (2018 designations)",
   "oz2": "Gov. Sherrill's 2026 nominations (https://www.nj.gov/dca/dlps/pdf/Opportunity_Zone_Selections.pdf); 2020 tract shapes from Census TIGERweb",
@@ -10,7 +10,7 @@
   "oz1": 169,
   "oz2": 130,
   "njt_rail_lightrail": 229,
-  "osm_path_ferry": 101,
+  "osm_path_ferry": 0,
   "njt_bus_stops": 31132
  }
 }
