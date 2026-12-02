@@ -1,64 +1,3611 @@
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 1 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 2 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 3 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 4 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 5 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 6 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 7 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 8 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 9 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 10 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 11 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 12 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 13 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 14 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 15 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 16 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 17 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 18 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 19 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 20 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 21 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 22 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 23 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 24 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 25 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 26 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 27 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 28 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 29 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 30 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 31 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 32 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 33 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 34 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 35 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 36 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 37 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 38 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 39 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 40 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 41 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 42 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 43 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 44 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 45 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 46 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 47 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 48 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 49 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 50 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 51 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 52 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 53 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 54 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 55 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 56 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 57 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 58 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 59 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 60 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 61 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 62 of 63 Trans ID: LCV2026644662
-WRN-L-000041-25 03/12/2026 12:40:55 PM Pg 63 of 63 Trans ID: LCV2026644662
+WRN-L-000041-25       03/12/2026 12:40:55 PM       Pg1of63      Trans ID: LCV2026644662
+
+
+                                       LAW OFFICES
+                                ERIK C. PETERSON
+                                 A Limited Liability Company
+                                49-51 Main Street, Suite 2
+                                  Clinton, New Jersey 08800
+                                  Telephone (908) 894.5269
+                                   exp
+                                   @hunterdonlaw.com
+
+
+                                                               March 11, 2026
+VIA E-COURTS
+Honorable William G. Mennen, J.S.C.
+Somerset County Superior Court
+20 N. Bridge Street
+Somerville, New Jersey 08876
+
+Re: In the Matt
+              ofer
+                 the Application of the Borof
+                                            oug
+                                              Washingth
+                                                      on, County                of Warren
+    Docket No.: WRN-L-41-25
+
+
+Dear Judge Mennen:
+
+        Please be advised that this office represents the Plaintiff Borough of Washington
+in the above referenced matter. Pursuant to the Court’s January 30, 2026 Consent
+                                                                                    Order,
+please find annexed to this correspondence a Certified Resolution of the Borough
+                                                                                  's
+Resolution 2026-42 adopting an updated Affordable Housing Spending Plan.
+
+
+                                                      Respectfully submitted
+
+
+
+                                                      Erik Peterson
+
+Encl.
+Ce: Joshua Bauers, Esq., FSHA via ¢-courts
+ WRN-L-000041-25      03/12/2026 12:40:55 PM     Pg 2of63    Trans ID: LCV2026644662
+
+
+
+
+                                  RESOLUTION NO. 2026-42
+
+  A RESOLUTION OF THE BOROUGH MAYOR AND COUNC
+                                             IL OF THE
+  BOROUGH OF WASHINGTON, COUNTY OF WARREN AND
+                                              STATE OF
+    NEW JERSEY ADOPTING THE FOURTH ROUND AFFOR
+                                               DABLE
+            HOUSING TRUST FUND SPENDING PLAN
+
+
+
+        WHEREAS, the Borough of Washington, County of Warren,
+                                                              and State            of New Jersey
+
+(“the Borough”) in accordance with the State of New Jersey's Afforda
+                                                                    ble Housing Law, filed
+
+suite for declaratory judgment under Docket No, WRN-L-41-2
+                                                               5 captioned In
+                                                                           Matthe ter
+                                                                                    of
+
+
+
+
+        WHEREAS, the Borough settled its affordable housing litigation
+                                                                            with the Fair Share
+
+Housing Center; and
+
+        WHEREAS, a Consent order was entered by the Court on January
+                                                                              30, 2026 resolving
+
+the matter subject to the Borough’s compliance with affordable
+                                                                 housing regulations; and
+
+        WHEREAS, as part of the regulations require the Borough update
+                                                                            and adopt its new
+
+Affordable Housing Spending Plan; and
+
+
+        WHEREAS, a copy of the Spending Plan is attached hereto
+                                                                     and is on file in the office of
+
+the Borough Clerk and can be viewed during normal business
+                                                              hours.
+
+       NOW THEREFORE BE IT RESOLVED this 1 |" day of
+                                                                    March, 2026, by the Mayor
+
+and Borough Council of the Borough of Washington, County
+                                                              of Warren, and State of New
+
+Jersey as follows:
+
+
+                 a      The Borough hereby adopts the Affordable Housing Trust Fund
+                                                                                            Fourth
+
+         Round Spending Plan, a copy of which is on file in the office
+                                                                         of the Borough Clerk and
+
+         can be viewed during normal business hours.
+WRN-L-000041-25           03/12/2026 12:40:55 PM        Pg 3of63      Trans ID: LCV2026644662
+
+
+
+
+                    2.      A certified copy of this Resolution shall be forwarded
+                                                                                            by the Borough
+
+             Clerk to the following:
+
+
+                            (a) Louann Cox, Mayor
+
+
+                            (b) Brian Bond, Borough Administrator
+
+                            (c) Kevin Smith, PE, Borough Engineer
+
+
+                            (d) Susan Gruel, Borough Affordable Housing Planne
+                                                                               r
+
+                            (c) Erik Peterson, Esq., Borough Attorney
+
+Certification
+f, Laurie A Courter, Clerk of the Borough af Washingtan, County
+tha the foregoing Resolution i a true and exact copy ofa Resolutionofodopted
+                                                                      W.     ,         New Jersey, do hereby
+                                                                              by the Borough Core of he pea
+                                                                                                             }
+of Wash on
+       in  March
+             gt  !1,on
+                     2026
+
+                                                 Gh
+                                            acetre
+                                                    A. Courter
+                                                             RMC
+                                                               ,
+                                                Borough Clerk
+IN WITNESS WHEREOF, | have hereunto set my hand and affixed
+                                                                  the corporate seal of the Borough this
+
+‘We day of               _March           , 2026.
+
+{SEAL}
+WRN-L-000041-25    03/12/2026 12:40:55 PM       Pg4of63        Trans ID: LCV2026644662
+
+
+
+
+                      Borough of Washington
+                  Affordable Housing Trust Fund
+                   Fourth Round Spending Plan
+
+
+                                      May 2025
+
+                   Adopted by the Borough Council on June 17, 2025
+
+        Amended on March 6, 2026 and adopted by the Borough Council on Wdete-3 Uhh] 2¢-
+
+
+
+                               Borough of Washington
+
+                             Warren County, New Jersey
+
+
+
+
+                                    Prepared By:
+
+
+
+
+                                 HIGIA
+                             Heyer, Gruel & Associates
+                          Community Planning Consultants
+                        236 Broad Street, Red Bank, NJ 07701
+                                   (732) 741-2900
+
+
+
+                      The original of this report was signed and
+                     sealed in accordance with N.IS.A 45:14A-12
+
+
+
+
+                          Hanah Davenport, PP #6561, AICP
+   WRN-L-000041-25           03/12/2026 12:40:55 PM                       Pg5of63               Trans ID: LCV2026644662
+
+
+
+ Washin
+     Borough Spending
+             gtoPtan  n
+
+
+
+ Contents
+
+
+
+
+      {c) Projected interest...                 ee                              sontpeenectentasinsansonsebhanenieises re                     on
+
+
+
+
+   Collection and Distribution of Barrier Free Funds oo.
+                                                       occ. cco
+                                                              ..ssssssssessosserteeeeveeesee                                ueesoesseeeeeeeeec, 6
+
+
+
+   Methodology...                  .vsseorensnnsensensenssnonessnsvvmnmnneipaaaeserenpenpneene sidewoteneetiteretretiessntoncesteaantisaisatsstiatens 6
+
+     (9) Affordability Assistance (NJAC. ei rreeercerseosseesssessenrsenipenvenvieetensmeesnreic
+                                                                                                                             eeilenaiatadienads. Tin
+
+     (b) Administrative Expenses (N.J.A.C. SIOZ
+                                              A) nn vrevsorervereererrerversscsssesansenserseneenies                          teteemmmssiitssieeses 7
+
+
+
+
+Prepared by HGA
+                                                                                                                                                    2
+       WRN-L-000041-25      03/12/2026 12:40:55 PM        Pg6of63        Trans ID: LCV2026644662
+
+
+
+ Washin
+     Borough Spending
+             gtoPlan  n
+
+
+
+
+ INTRODUCTION
+
+ On December 5, 2006, Washington Borough adopted its first development fee
+                                                                                ordinance (Ordinance No
+ 19-2006), which established the Borough's Affordable Housing Trust Fund.
+                                                                          All development fees, payments
+in lieu of constructing affordable units on site, and any other funds collected by the
+                                                                                           municipality in
+Connection with its affordable housing program are deposited into this separate Affordable
+                                                                                            Housing Trust
+ Fund for the purposes of affordable housing. Since adopting its development fee
+                                                                                   ordinance, the Borough
+has actively been collecting and utilizing monies from |ts Affordable Housing
+                                                                                Trust Fund in accordance
+with app rules
+        lic    andabl
+                  regulatio
+                          e ns
+
+
+The ordinance was subsequently repealed and replaced on October 1, 2019
+                                                                       vis Ordinance No. 2019-25 (see
+Appendix A), Most recently, the Borough prepared an updated development fee ordinance
+                                                                                       (housed within
+the Affordable Housing Ordinance, Ordinance No. 2026-05), which is
+                                                                      anticipated to be adopted in March
+2026. This amended ordinance establishes standards for the collection, maintena
+                                                                                   nce, and expenditure of
+development fees consistent with the Fair Housing Act (P.L.2024, ©.2),
+                                                                         NuLAC. 5:99, and N.S.A 52-27D-
+329 as most recently amended.
+
+
+As of January 1, 2026, the Borough had collected a total of $736,943.43 in developme
+                                                                                       nt fees, interest, and
+other income over the lifetime of its Affordable Housing Trust Fund. The Borough
+                                                                                       has spent 6 total of
+$331,128.54   during that time. As of January 1, 2026 the Borough's Affordable Housing Trust Fund
+                                                                                                    balance
+was $405,814.89, These funds shall be spent in accordance with NJAC, 5:99 and other applicable
+regulations, as described in the sections that follow.
+
+
+
+
+Prepared by HGA
+                                                                                                          3
+  WRN-L-000041-25            03/12/2026 12:40:55 PM          Pg/7of63      Trans ID: LCV2026644662
+
+
+
+
+Washi        Borough Spending Plan                                                                   May 2025
+eran Cony                                                                                 Amended March 2026
+1_REVENUES
+   FOR CERTIFICATION PERIOD
+
+METHODOLOGY
+
+To calculate a projection of revenue anticipated during the period of the Fourth Round, the Borough of
+Washington considered the following:
+
+(a) Projected Development Fees
+
+        1.    Residential end nonresidential projects which have had development fees imposed upon thern
+              st the time of preliminary or final development approvals;
+
+        2. All projects currently before the Land Use Board for development approvals that may apply for
+              building permits and certificates of occupancy, and
+
+        3.    Future development that is likely to occur based on historical rates of development.
+
+(b) Repa ymen
+       from          t
+            General Fund
+
+        1.    As described in further detail in section 3b of this Plan, entitled "Administrative Expenses,” the
+
+              Borough has exceeded the 20% cap on administrative expenses and, as such, will reimburse a
+
+              total of $26,452.05 back into the Affordable Housing Trust Fund over the next ten (10) years to
+
+              account for this over-expenditure.
+
+(c) Projected interest
+
+        1.    Interest on the projected revenue in the municipal Affordable Housing Trust Fund at the current
+
+              average interest rate. All interest earned on the account shail accrue to the account to be used
+
+              only for the purposes of affordable housing.
+
+
+
+
+Prepared by HGA                                                                                                4
+    WRN-L-000041-25         03/12/2026 12:40:55 PM           Pg 8of63              Trans ID: LCV2026644662
+
+
+
+ Washington Borough Spending Plan
+                                                                                                             May 2025
+ Warren County
+                                                                                                    Amended March 2026
+
+ PROJECTED REVENUES CHART
+
+ To calculate the projection of revenue anticipated from the general developm
+                                                                              ent fees, previous
+transactions within the Affordable Housing Trust Fund dating back to 2015
+                                                                          were reviewed. All interest
+ earned on the account shail accrue to the account to be used only for the purposes of affordable
+                                                                                                                 housing.
+Projected revenues through 2035 are outlined in Table 1 below.
+
+                                     TABLE 1:        CTED   |         IUES    |         ——             =
+                                                     Source of Funds
+     Year      Historical Balance    (a) Projected          (b) Repayment              (c) Projected           Total
+                  (as of 1/1/2026) | Development
+                                             Fees | from General Fund                    interest
+ ' Fcooconal       $405,814.89            -                       -                         -               $405,814.89
+     2026               -            $70,000.00               $2,645.21                  $326.90            $72,972.11
+     2027               -            $70,000.00               $2,645.21                  $326.90            $72.972.11
+     2028               -             $76,000.00              $2,645.21                  $326.90            $72972.11
+     2029               -            $70,000.00               $2,645.21                  $326.90            $72,972.11
+     2030               -            $70,000.00               $2,645.21                  $326.90            $72.97211
+     2031               -            $70,000.00               $2,645.21                  $326.90            $72,972.11
+     2032               -            $70,000.00               $2,645.21                  $326.90            $72,972.11
+    2033                -            $70,000.00               $2,645.21                  $326.90            $72,972.11
+    2034                -             $70,000.00             $2,645.21                   $326.90            $72972.11
+     2035               ~             $70,000.00              $2,645.21                  $326.90            $72972.11
+    TOTAL          $405,814.89       $700,000.00             $26,452.05                 $3,269.03          $1,135,535.97
+
+The Borough projects that 8 total of $700,000.00 in development fees,
+                                                                                  $26,452.05 in repayment to account
+for the prior over-expenditure on administrative fees, and $3,269.03 in interest
+                                                                                                    will be incurred. In
+Conjunction with the existing Affordable Housing Trust Fund
+                                                            balance of $405,814.89, the                Borough projects
+total Affordable Housing Trust Fund revenues and interest of $1,135,535.97 through
+                                                                                                 June 30, 2035.
+
+
+
+
+The following procedural sequence for the collection and distribution of developm
+                                                                                                ent fee revenues shall
+be followed by the Borough of Washington:
+
+
+COLL
+   OF DEVELO
+        EC  PMENT
+               TI REE REVENU
+                       ON    ES
+
+Collection of development fee revenues shall be consistent with the
+                                                                             Borough's Development Fee Ordinance
+for bath residential and non-residential developments and in accordance with
+                                                                                        the Statewide Nonresidential
+Development Fee Act, N.S A. 40:55D8.1 through 8.7 ("SNDFA"
+                                                           ),
+
+DISTOF
+     RIDEVELO
+           BUPMENT FEE
+                  TI   REVENU
+                         ON  ES
+
+The Municipal Housing Liaison will manage the projects outlined
+                                                                in this Spending Plan and the Housing
+Element and Fair Share Pian and will coordinate with the Borough'
+                                                                 s CFO/Deputy CFO for the distribution of
+the funds,
+
+
+
+Prepared by HGA
+                                                                                                                          §
+   WRN-L-000041-25          03/12/2026 12:40:55 PM          Pg9of63         Trans ID: LCV2026644662
+
+
+
+ Washington Borough Spending Plan
+                                                                                                   May 2025
+ Warren County
+                                                                                          Amended March 2026
+
+COLLECTION AND DISTRIBUTION OF BARRIER FREE FUNDS
+
+NolA.C, 5:99-2.6 establishes that an Affordable Housing Trust Fund may include fees collected
+                                                                                                       to adapt
+affordable unit entrances to be accessible in accordance with the Fair Housing Act (P.L.2024,
+                                                                                                  c.2) and the
+Barrier Free Subcode (NJAC. 5:23-7), Municipalities choosing to collect funds for this purpose
+                                                                                                          must
+ensure that the funds remain identifiable from other funds. Collection and distributi
+                                                                                      on of barrier free funds,
+8 applicable, shail be consistent in accordance with the appropriate regulations.
+
+
+
+
+The following represent the enticipated affordable housing projects within the
+                                                                                   Borough of Washington that
+will utilize Affordable Housing Trust Fund monies.
+
+(a) Affordability Assistance (N.J.A.C. 5:99-2.5)
+
+
+As per the requirements regarding the use of funds for affordability assistance laid
+                                                                                       out in NJAC. 599-25,
+municipalities ere required to dedicate a portion of all development fees collected
+                                                                                        and interest eamed to
+provide affordability assistance to very-low-, low-, and moderate-income
+                                                                               households in affordable units
+included in the municipality's Fair Share Plan pursuant to NJ.S.A. 52'270-329.1
+
+
+NuLS.A, 52270-3292 specifies that affordability assistance programs may
+                                                                            include down payment
+assistance, security deposit assistance, low-interest loans, common maintenance
+                                                                                expenses for units
+located in condominiums, rental assistance, and any other program authorize
+                                                                                 d by the department. Further,
+NJAC,      5:99:25 stipulates that affordability assistance offered specifica
+                                                                             lly to very-low-income
+hou may
+   seh  include the
+              old   following
+                         s
+
+    iF   Offering a subsidy to developers of inclusionary or 100% affordable housing
+                                                                                         developments: or
+    2.   Buying down the cost of tow- or moderate-income units in a municipal
+                                                                              fair share plan to make them
+         affordable to veryow-income households, including specis! needs
+                                                                         and supportive housing
+         opportunities.
+
+
+To project the funding smount that is dedicated to affordability
+                                                                   assistance, all actual expenditures spent
+On new construction activities as well as any rehabilita
+                                                          tion activities from the inception of the fund are
+
+subtracted from the sum of the actual and projected development fees and
+                                                                         interest      throughout the lifetime
+of the Affordable Housing Trust Fund That total is multiplied by a percenta
+                                                                               ge determined by the Borough
+to calculate the projected affordability assistance amount that will be set
+                                                                                aside. The actual affordability
+assistance expenditures from the inception of the fund are then subtracte
+                                                                             d from the overall percentage of
+funds being set aside for affordability assistance. This final outcome is
+                                                                            the total remaining funds that will
+be dedicated to affordability assistance for the period moving forward
+                                                                            . In the case of this Plan, 30% is
+
+
+Prepared by HGA
+                                                                                                             6
+  WRN-L-000041-25           03/12/2026 12:40:55 PM         Pg 10o0f63      Trans ID: LCV2026644662
+
+
+
+
+Washington Borough Spending Pian
+                                                                                                   May 2025
+Warren County                                                                            Amended March 2026
+
+
+utilized 4 baseline for the affordability assistance caiculation although. as described below, the entirety of
+
+the funds available within the Affordable Housing Trust Fund for the Fourth Round will be allocated toward
+
+affordability assistance.
+
+
+Washington Borough has collected $736,943.43 in development fees, other income, and interest through
+
+January 1, 2026. The Borough projects an additional $700,000.00 in Gevelopment fees, $26,452.05 in
+
+repayment to reimburse a prior over-expenditure in administrative expenses, and $3,269.03
+                                                                                                      in interest
+through 2035.
+
+
+                                 _ TABLE
+                                       2: AFFORDABILITY ASSISTANCE
+ Actual Development Fees, Other Income, and Interest Eamed tough                                  $736,943.43
+ Projected Development Fees 2026-2035
+                                                                                        .           $24,000.00
+ Repayment from General Fund
+                                                                                        +           $26,452.05
+ Projected Affordable Housing Trust Fund Interest 2026-2035
+                                                                                        ‘            $3,269.03
+ Less Housing Activity through Januery 1, 2026                                           ‘          $16,634.00
+ (including new construction and rehabilitation)
+         Total                                                                          =|      $1,450,030,.51
+         30% Affordability Assistance Contribution                                 x03            $435,009.15
+ Less Affordability Assistance Expenditures through January 1, 2026
+                                                                                         -               $0.00
+
+
+ Actual Projected Affordability Assistance through 6/30/2035
+                                                                                        =|      $1,135,535.97
+
+
+
+The Township will reserve the entirety of the projected funds available within
+                                                                                 its Affordable Housing Trust
+Fund for the Fourth Round ($1,135,535.
+                                    to render
+                                        97) units more affordable for veryow,                low-, and moderate-
+income households. These funds will be utilized for the affordability assistance purposes
+                                                                                                 as enumerated
+in the Borough's Affordability Assistance Operating Manual (Appendix B).
+                                                                                                               =
+
+(b) Administrative Expenses (N..J.A.C, 5:99-2.4)
+
+
+Nol. A.C. $:99-2.4 sets forth that no more than 20% of revenues collected from development fees, exclusive
+of those collected prior to July 17, 2008 to fund a RCA, shall be expended on administra
+                                                                                              tion. These funds
+may apply to costs including, but not limited to:
+
+
+    1F   Those reasonably related to the determination of the fait share obligation or developme
+                                                                                                nt of 5
+         municipal Housing Element/Fa
+                                  Share Pign;
+                                         ir
+
+    2.   Fees necessary to develop or implement affordable housing progrems or
+                                                                                    an affirmative marketing
+         program,
+    4    Expenses reasonably necessary for compliance with the processes of the
+                                                                                     Program;
+
+
+
+Prepared by HGA
+                                                                                                               7
+  WRN-L-000041-25          03/12/2026 12:40:55 PM          Pg 11 of 63    Trans ID: LCV2026644662
+
+
+
+
+Washington Borough Spending Plan                                                                 May 2025
+Warren County                                                                           Amended March 2026
+
+    4    Costs associated with functions carried out in compliance with UHAC, including those relisted to
+
+         the marketing program and waitlist management, administering the placement of occupants in
+
+         housing units, income qualification of households, monitoring the turnover of sale and rental units,
+
+         preserving existing affordable housing, and compliance with the Division’s monitoring
+
+         requirements,
+                    and
+
+    5.   The proportion of a municipal employee's salary related to the Municipal Housing Liaison or
+
+         Regional Contribution Agreement administrator functions and fees for required educational
+
+         programs.
+
+
+The calculation of allowable administrative expenses is performed by considering the lifetime of the
+
+Affordable Housing Trust Fund. To project the funding amount that will be available for administrative
+
+costs, the sum of all development fees actually collected and all interest earned since the inception of the
+
+account is added to the sum of all projected development fees and interest projected to be collected
+
+throug
+    the Fourth
+          hout Round, From this amount, any Regional Contribution Agreement (RCA) expenditures
+
+made or contractually obligated from the inception of the account are subtracted. This final arnount is
+
+multiplied by 20% and then any actual administrative expenditures made since the inception of the
+Affordable Housing Trust Fund are subtracted out. The final outcome of this calculation, as depicted
+                                                                                                 in the
+following table, equates to the total remaining funds that will be available for administrative expenses
+
+through the end of the Fourth Round.
+
+
+The Borough collected $736,943.43 In development fees, other income, and interest through January
+                                                                                                            1,
+2026, The Borough projects an additional $700,000.00 in development fees and $3,269.03
+                                                                                       in interest
+through 2035. The Borough has never taken part in an RCA.
+
+
+                                 TAB 3:
+                                    LE          ADMINISTRATIVE EXPENSES.
+ Actual Development Fees Collected and Interest Earned through 1/1/2026                          $736,943.43
+ Projected Development Fees 2026-2035                                                   +|       $700,000.00
+ Projected Affordable Housing Trust Fund Interest 2026-2035                             +          $3,269.03
+ Less RCA Contributions
+                                                                                         -                $0
+                                                                         Total          = | $1,440,212.46
+ 20% Max. Permitted on Administrative Expenses through June 30, 2035             x0.20=]         $288,042.49
+ Less Administrative Expenditures through 1/1/2026                                       -|      $314,494.54
+ Projected Allowed Administrative Expenditures                                          =|       (26,452.05)
+
+As of January 1, 2026, the Borough has spent $314,494.54 on administrative expenses.
+                                                                                              Therefore, based
+on the above calculations the Borough: (a) has over-expended Affordable Housing Trust Fund
+                                                                                                    monies on
+administrative expenses by $26,452.05; and (b) projects that no funding is available from the
+                                                                                                    Affordable
+Housing Trust Fund for administrative expenses for the Fourth Round. As described In the
+                                                                                                     projected
+
+
+Prepared by HGA                                                                                                8
+  WRN-L-000041-25         03/12/2026 12:40:55 PM         Pg 12o0f63       Trans ID: LCV2026644662
+
+
+
+Washington Borough Spending Pian                                                               May 2025
+Warren County                                                                         Amended March 2026
+
+reven
+   chart of
+       ues  this plan (section 1), the Borough will reimburse e total of $26,452.05 beck into the
+
+Affordable Housing Trust Fund over the next ten (10) years to account
+                                                                  for this over-expenditure.
+
+
+In the case that excess funds beyond the projections within this Plan become available, tt is possible that
+funds may be allocated for administrative expenses in the future so long as the 20% cap is not exceeded.
+In such a case, because the actual administrative expense maximum js calculated on an ongoing basis
+based on actual revenues, the Borough would be permitted to spend 20% of the actual balance
+                                                                                                     of the
+Affordable Housing Trust Fund at any given time on administrative fees,
+
+
+
+
+      ‘ped           (a) Affordability Assistance | (b) Administration                     Total
+      2026                    $63,085.33                       $0.00                    $63,085.33
+      2027                   $126,170.66                       $0.00                   $126,170.66
+      2028                   $126,170.66                       $0.00                   $126,170.66
+      2029                  $126,170.66                        $0.00                   $126,170.66
+      2030                  $126,170.66                        $0.00                   $126,170.66
+      2031                  $126,170.66                        $0.00                   $126,170.66
+      2032                  $126,170.66                        $0.00                   $126,170.66
+      2033                  $126,170.66                        $0.00                   $126,170.66
+      2034                  $126,170.66                        $0.00                   $126,170.66
+      2035                   $63,085.33                        $0.00                    $63,085.33
+     TOTAL                 $1,135,535.97                       $0.00                  $1,135,535.97
+
+
+4,
+SUMMARY
+
+As of January 1, 2026, the Borough's Affordable Housing Trust Fund had » balance of $405,814 89.
+
+Washington Borough anti cipa
+                         an additional
+                               tes $729,721.08 in revenues and interest by June 30, 2035,
+including the anticipated $26,452
+                               05 reimbursement of the Affordable Housing Trust        Fund, resulting in 3
+projected bal
+            of anc
+               $1,135,535.
+                         e 97 for the Fourth Round. The Boroug
+                                                             will
+                                                               h commit the entirety of the
+$1,135,535.97 of the available funds to affordability assistance efforts. These revenues and expenditure
+are summarized in Table 5 below.                                                                      all
+
+
+
+
+Prepared by HGA
+                                                                                                         9
+  WRN-L-000041-25          03/12/2026 12:40:55 PM        Pg 13o0f63       Trans ID: LCV2026644662
+
+
+
+Washington Borough Spending Pian
+                                                                                                  May 2025
+Warren County
+                                                                                        Amended March 2026
+
+
+
+
+                Balance as of 1/1/2026                                     $405,814.89
+
+
+                PROJECTED REVENUE THROUGH JUNE 30, 2025
+
+                Development fees                                      +    $700,000.00
+                Other funds                                                $3,269.03
+                Interest                                                   $26,452.05
+
+
+                TOTAL REVENUE + CURRENT BALANCE                       =    $1,135,535.97
+                EXPENDITURES
+                Affordability Assistance                              -    $1,135,535.97
+                Administrative Expenses                               -    $0.00
+                Excess Funds for Additional Housing Activity          =    $0.00
+                TOTAL PROJECTED EXPENDITURES                          =    $1,135,535.97
+                REMAINING BALANCE                                     =    $0.00
+
+
+
+
+Prepar
+     by ed
+        HGA
+                                                                                                       w
+   WRN-L-000041-25        03/12/2026 12:40:55 PM   Pg 140f63   Trans ID: LCV2026644662
+
+
+
+Washington Borough Spending Plan
+                                                                                   May 2025
+Warren County
+                                                                         Amended March 2026
+
+
+
+
+                                      Appendix A
+
+                  Development Fee Ordinance No. 2019-25
+
+
+
+
+Prepared by HGA                                                                         11
+  WRN-L-000041-25        03/12/2026 12:40:55 PM                        Pg 15o0f63    Trans ID: LCV2026644662
+
+
+
+
+                                                   Borough of Washington
+                                                   ORDINANCE 2019-25
+
+  AN ORDINANCE OF THE BOROUGH OF WASHINGTON, COUNTY
+                                                         OF WARREN,
+     STATE OF NEW JERSEY, REPEALING CHAPTER 94 ARTICLE IX “HOUSING
+     OFFICER” AND CHAPTER 94 ARTICLE X “DEVELOPMENT FEES” AND
+   REPLACING CHAPTER 94, ARTICLE IX OF THE CODE OF THE BOROUGH OF
+                                                       WASHINGTON
+
+        WHE           the Borough
+                        REA        of Washington
+                                       S,filed a DeclJudgment        arat     Action in
+                                                                                 ory    the
+ Superior Court of New Jersey, Warren County, captioned IMO Borough of Washingto
+                                                                                    n, Docket
+ No, WRN-L-230-15 (the “Declaratory Judgment Action”), in furtherance of the Supreme
+                                                                                        Court's
+ March 10, 2015, decision In re Adoption of N.J.A.C. 5:96 & 5:97 by N.J. Council on Affordable
+ Housing, 221 N.J. 1 (2015) (the “Supreme Court Decision”); and
+
+
+       WHEREAS, a Fairness Hearing was held on December 20, 2018, at which settlement
+agreements between the Borough and Fair Share Housing Center (“FSHC") and Washingto
+                                                                                         n
+Station Venture, LP and Washington Venture Investment, Lid. (collectively, the “Washingt
+                                                                                         on
+Venture Entities") were approved, and said approval was later memorialized by an Order entered
+by the Count on January 23, 2019; and
+
+           WHEREAS, the Settlement Agreement, Court's approval, and adoption of the Housing
+Plan Element and Fair Share Plan require certain changes to the Township's ordinances to
+address compliance issues.
+
+
+       NOW, THEREFORE, BE IT ORDAINED by the Borough Council ofthe
+                                                                                   Borough of
+Washington, Warren County, New Jersey, that Chapter 94, Article IX, entitled “Housing
+                                                                                      Officer”
+and Article X, entitled “Development Fees,” of the Code of the Borough of Washingto
+                                                                                    n shall be
+repealed in its entirety and replaced with the following:
+
+Section 1.       Chapter 94 Article [IX Developmen
+                                                Fees
+                                                   t
+
+94-91. Purpose
+
+           A.    In Hoilmdet f                             ciati
+                                  é
+
+
+
+
+                                                                        olr
+                                           ‘
+                                 aesiels       S    S455                            wnship, 121 N.J. 550 (1990), the
+New Jersey Supreme Court determined that mandatory development fees are authorize
+                                               a
+
+
+
+                                                                                         d by the
+Fair Housing Act of 1985, N.J.S.A_ 52:27d-301 e¢ seq., and the State Constitut
+                                                                               ion, subject to the
+adoption of Rules by the Council on Affordable Housing (COAH),
+
+        B.     Pursuant to P.L. 2008, ¢. 46, Section 8 (C, $2:27D-329.2) and the Statewide Non-
+Residential Development Fee Act (C. 40:55D-8.1 through 8.7), COAH was
+                                                                             authorized to adopt
+and promulgate regulations necessary for the establishment, implemen
+                                                                     tation, review, monitoring
+and enforcement of municipal affordable housing trust funds and corresponding
+                                                                                 spending plans.
+Municipalities that were under the jurisdiction of COAH and that are
+                                                                         now before a court of
+competent jurisdiction and have a Court-approved Spending Pian may
+                                                                                          retain fees collected from
+non-residential development.
+
+
+
+
+00311922                                                           !                                   June 2019
+  WRN-L-000041-25          03/12/2026 12:40:55 PM      Pg 16o0f63   Trans ID: LCV2026644662
+
+
+
+
+        C.    This Chapter establishes standards for the collection, maintenance, and expenditure
+ of development fees that are consistent with COAH’s regulations developed in response to PL.
+2008, c. 46, Sections 8 and 32-38 (C. 52:27D-329.2) and the Statewide Non-Residential
+Development Fee Act (C. 40:55D-8.1 through 8.7), Fees collected pursuant to this Chapter shall
+be used for the sole purpose of providing low- and moderate-income housing in accordance with
+ a Court-approved Spending Plan.
+
+
+94-92, Basic
+       Requirements
+
+            A.   This Ordinance shall not be effective until approved by the Court,
+
+       B.     The Borough of Washington shall not spend development fees until the Court has
+approved a plan for spending such fees (Spending Pian).
+
+
+94-93. Definitions
+
+The following terms, as used in this Chapter, shall have the following meanings:
+
+“Affordable housing development” means a development included in the Housing Element and
+Fair Share Plan, and includes, but is not limited to, an inclusionary development, a municipal
+construction project or a 100 percent affordable housing development.
+
+“COAH" or the “Council” means the New Jersey Council on Affordable Housing established
+under the Fair HousiAct.
+                    ng
+
+“Construction Official” means the construction office or his/her designee.
+
+“Development fee” means moncy paid by a developer for the improvement of property
+                                                                                                  as
+permitted at N.J.A.C, 5;97-8.3,
+
+“Developer” means the legal or beneficial owner or owners of a lot or of any land proposed to be
+included in a proposed development, including the holder of an option or contract to purchase,
+                                                                                               or
+other person having an enforceable proprietary interest in such land.
+
+
+
+
+“Green building strategies” means those strategies that minimize the impact of
+                                                                                  development on
+the environment, and enhance the health, safety and well-being of residents by producing
+                                                                                          durable,
+low-maintenance, resource-efficient housing while making optimum use of existing
+                                                                                    infrastructure
+and community services.
+
+“Borough” means the Borough of Washington
+
+
+
+
+O031 1922                                         te                                  June 2019
+ WRN-L-000041-25        03/12/2026 12:40:55 PM         Pg17of63      Trans ID: LCV2026644662
+
+
+
+
+94-94. Residential Development Fees
+
+           A.   Imposition of Fees
+
+                (i)    Within
+                         the Borough of Washington, all residential developers, except for
+developers of the types of developments specifically exempted below and developers of
+developments that include affordable housing, shall pay a fee of one and a half percent (1.5%) of
+the equalized assessed value for all new residential development provided no increased density 15
+permitted, Development fees shall also be imposed and collected when an additional dwelling unit
+is added to an existing residential structure; in such cases, the fee shall be calculated based on the
+increase in the equalized assessed value of the property due to the additional dwelling unit.
+
+               (2)    When an increase in residential density is permitted pursuant to a “d”
+variance granted under N.J.S.A. 40:55D-70d(5), developers shall be required to pay a “bonus”
+development fee of six percent (6%) percent of the equalized assessed value for each additional
+unit that may be realized, except that this provision shall not be applicable to a development that
+will include affordable housing. If the zoning on a site has changed during the two-year period
+preceding the filing of such a variance application, the base density for the purposes of calculating
+the bonus development fee shall be the highest density permitted by right during the two-year
+period preceding the filing of the variance application.
+
+             (3)   Development fees shall be imposed and collected when an existing structure
+undergoes a change to 2 more intense use, is demolished and replaced, or is expanded, if the
+expansion is not otherwise exempt from the development fee requirement. The development
+                                                                                     fee
+shall be calculated on the increase in the equalized assessed value of the improved structure.
+
+
+      B.   Eligible Exactions, Ineligible Exactions and Exemptions for Residential
+Developments
+
+               (1)     Affordable housing developments, developments where the developer is
+providing for the construction of affordable units elsewhere in the municipality, and developments
+where the developer has made a payment in licu of on-site construction of affordable units shall
+be exempt from development    fees.
+
+                (2)   Developments that have received preliminary or final site plan approval
+prior to the adoption of 4 municipal development fee ordinance shall be exempt from development
+fees, unless the developer seeks a substantial change in the approval. Where a site plan approval
+does not apply, a zoning and/or building permit shall be synonymous with preliminary or final site
+plan approval  for this purpose. The fee percentage shall be vested on the date that the building
+permit is issued.
+
+                (3)     Developers
+                             of educational facilities shall be exempt from paying a
+development
+        fee,
+
+             (4)  Developers of houses of worship and other uses that are entitled to
+exemption from New Jersey real property tax shall be exempt from the payment of a development
+
+
+
+
+00311922                                           3                                     June 2019
+  WRN-L-000041-25        03/12/2026 12:40:55 PM         Pg 18o0f63      Trans ID: LCV2026644662
+
+
+
+
+ fee, provided that such development does not result in the construction of any additiona
+                                                                                                l housing
+
+
+                (5)   | Adevelopment
+                                 shall be exempt from an increase in the percentage of the
+ development fee, provided the building permit was issued prior to the effective date
+                                                                                         of this article,
+ of prior to any subsequent ordinance increasing the fee percentage. The developer shall
+                                                                                             have the
+ right to pay the fee based on the percentage in effect on the date the building permit was issued.
+
+                (6)     Any development or improvement to structures of owner-occupied property
+ in which there is located an affordable accessory residence. This exemption shall only
+                                                                                                 epply to
+development or improvements to the property during the period of affordability controls.
+
+                (7)    The construction of a new accessory building or other structure on the same
+ lot as the principal building shall be exempt from the imposition of development fees if
+                                                                                                         the
+assessed value of the structure is determined to be less than $100,000,
+
+
+
+ 94-95. Non-Resic
+
+           A.   Impos of
+                     ition
+                         Fees
+
+                (1)     Within   all   zoning   districts,   non-residential   developers,    except     for
+developers of the types of developments specifically exempted below, shall pay a
+                                                                                 fee equal to two
+and one-half (2.5) percent of the equalized assessed value of the land and improvem
+                                                                                    ents, for all
+new non-residential construction on an unimproved lot or lots.
+
+
+                (2)    Within all zoning districts, non-residential developers, except for
+developers of the types of developments specifically exempted below, shall also
+                                                                                  pay a fee equal
+to two and one-half (2.5) percent of the increase in equalized assessed value resulting
+                                                                                        from any
+additions to existing structures to be used for non-residential purposes
+                                                                         .
+
+                (3)    Development fees shall be imposed and collected when an existing structure
+is demolished and replaced. The development fee of two and a half
+                                                                      percent (2.5%) shall be
+calculated on the difference between the equalized assessed value of the
+                                                                         pre-existing land and
+
+
+
+
+                (4)    The nonresidential portion of a mixed-use inclusionary or market rate
+development shall be subject to the development fee of 2.5% unless otherwis
+                                                                            e exempted           below.
+
+           B.   Eligible Exactions, Ineligible Exactions and Exemptions
+                                                                        for Non-residential
+
+
+
+
+00311922                                           4                                         June 2019
+  WRN-L-000041-25 03/12/2026 12:40:55 PM              Pg 19of63 Trans ID: LCV2026644662
+
+
+
+
+                (1) _ The two and a half percent (2.5%) development fee shall not apply to an
+ increase in equalized assessed value resulting from alterations, change in use within the existing
+ footprint, reconstruction, renovations and repairs.
+
+                (2)     Non-residential developments shall be exempt from the payment of non-
+ residential development fees in accordance with the exemptions required pursuant to the
+                                                                                           Statewide
+ Non-Residential Development Fee Act (N.J.S.A. 40:55D-8.1 through 8.7), as specified in
+                                                                                        Form
+ N-RDF "State of New Jersey Non-Residential Development Certification/Exem
+                                                                               ption”. Any
+ exemption claimed by a developer shall be substantiated by that developer.
+
+                (3)     A developer of a non-residential development exempted from the non-
+ residential development fee pursuant to the Statewide Non-Residential Development Fee Act shall
+ be subject to the fee at such time as the basis for the exemption no longer applies, and shall make
+ the payment of the non-residential development fee, in that event, within three years afler
+                                                                                                 that
+ cvent or after the issuance of the final Certificate of Occupancy for
+                                                                       the non-residential
+
+
+
+                (4)     if a property which was exempted from the collection of a non-residential
+development fee thereafter ceases to be exempt from property taxation, the owner of the property
+shall remit the fees required pursuant to this Section within 45 days of the termination of the
+property tax exemption. Unpaid non-residential development fees under these circumsta
+                                                                                        nces may
+be enforceable by the Borough of Washington as a lien against the real property of the
+                                                                                       owner.
+
+              (5S)   Pursuant to P.L. 2009, c. 90 and P2011, c. 122, the non-residential
+statewide development fee of two and one-half (2.5%) percent for non-resid
+                                                                           ential development is
+suspended for all non-residential projects that received preliminary or final site plan
+                                                                                           approval
+subse to
+     quent
+         July 17, 2008 until
+                          July 1, 2013, provided that a permit for the construction of the
+building has been issued prior to January 1, 2015,
+
+94-96. Collection Procedures
+
+           A.   Upon the granting of a preliminary, final or other applicable approval for a
+development, the approving authority or entity shall notify or direct its
+                                                                                staff to notify the
+Construction Official responsible for the issuance of a Construction Permit.
+
+      B.    For non-residential developments only, the developer shall also be provide
+                                                                                       d with
+                                                                                            a
+copy of Form N-RDF “State of New Jersey Non-Residential
+                                                                 Development Certification/
+Exemption” to be completed as per the instructions provided. The developer of a non-resi
+                                                                                        dential
+development shall complete Form N-RDF as per the instructions provided
+                                                                            . The Construction
+Official shall verify the information submitted by the non-residential
+                                                                           developer as per the
+instructions provided in the Form N-RDF. The Tax Assessor shall verify
+                                                                          exemptions and prepare
+estimated and final assessments as per the instructions provided in Form N-RDF.
+
+           C,   The Construction Official responsible for the issuance
+                                                                    of a       Construction Permit
+shall notify the Borough Tax Assessor of the issuance of the first Constru
+                                                                          ction Permit for
+                                                                                         a
+development which is subject to a development fee.
+
+
+
+
+00311922                                         5                                     June 2019
+  WRN-L-000041-25       03/12/2026 12:40:55 PM       Pg 20 0f63    Trans ID: LCV2026644662
+
+
+
+
+           D.   Within 90 days of receipt of such notification, the Borough Tax Assessor shall
+prepare an estimate of the equalized assessed value of the development based on the plans filed.
+
+        BE.    The Construction Official responsible for the issuance of a final Certificate of
+Occupancy shall notify the Borough Tax Assessor of any and all requests for the scheduling of a
+final inspection on a property which is subject to a development fee.
+
+       F,    Within 10 business days of a request for the scheduling of a final inspection, the
+Borough Tax Assessor shall confirm or modify the previously estimated equalized assessed value
+of the improvements associated with the development; calculate the development fee; and
+thereafter notify the developer of the amount of the fee.
+
+       G.     Should the Borough of Washington fail to determine or notify the developer of the
+amount of the development fee within 10 business days of the request for final inspection, the
+developer may estimate the amount due and pay that estimated amount consistent with the dispute
+process set forth in Subsection b. of Section 37 of P-L. 2008, c.46 (C.40:SSD-8.6).
+
+
+           H.   Except as provided in hereinabove, fifty percent (50%) of the initially calculated
+development fee shall be collected at the time of issuance of the Construction
+                                                                                       Permit.      The
+remaining portion shall be collected at the time of issuance of the Certificate of Occupancy. The
+developer shall be responsible for paying the difference between the fee calculated at the time
+                                                                                                of
+issuance of the Construction Permit and that determined at the time of issuance of the Certificate
+of Occupancy.
+
+           1.   Appeal of Development Fees
+
+                (1)    A developer may challenge residential development fees imposed by filing
+a challenge with the County Board of Taxation. Pending a review and determination
+                                                                                      by the Board,
+collected fees shall be placed in an interest bearing escrow account by the Borough of Washingto
+                                                                                                 n.
+Appeals from a determination of the Board may be made to the tax court
+                                                                       in accordan       ce with the
+provisions of the State Tax Uniform Procedure Law, R.S. 54:48ef
+                                                              -1,
+                                                                seg., within 90        days after the
+date of such determination. Interest carned on amounts escrowed shall be credited to
+                                                                                       the prevailing
+party.
+
+              (2)    A developer may challenge non-residential development fees imposed by
+filing a challenge with the Director of the Division of Taxation. Pending a
+                                                                               review and
+determination by the Director, which shall be made within 45 days of receipt
+                                                                                  of the challenge,
+collected fees shall be placed in an interest bearing escrow account by the Borough
+                                                                                    of Washington.
+Appeals from a determination of the Director may be made to the tax court
+                                                                         in accordance with the
+provisions ofthe State Tax Uniform Procedure Law, R.S.54:48-1, et seq,, within
+                                                                               90 days after the
+date of such determination. Interest cared on amounts escrowed shall be credited to the
+                                                                                          prevailing
+party.
+
+94-97. AffoHousing
+           rdab    Trustle
+                         Fund
+
+
+
+
+00311922                                         6                                      June 2019
+  WRN-L-000041-25         03/12/2026 12:40:55 PM      Pg 21 of 63   Trans ID: LCV2026644662
+
+
+
+
+        A.   There is hereby created a separate, interest-bearing Affordable Housing Trust Fund
+to be maintained by the Chief Financial Officer of the Borough of Washington for the purpose of
+
+proceeds from the sale of units with extinguished controls.
+
+       C;     The following additional funds shall be deposited in the Affordable Housing Trast
+Fund and shall at all times be identifiable by source and amount:
+
+
+              (1)   Payments in lieu of on-site construction of a fraction of an affordable unit,
+where permitted by Ordinance or by Agreement with the Borough of Washington;
+
+               (2)    Fundscontributed   by developers to make ten percent (10%) of the adaptable
+entrances in a townhouse or other multistory attached dwelling unit development accessible;
+
+
+                  (3)    Rental income from municipally operated units;
+
+
+                  (4)   Repayments from affordable housing program loans;
+
+                  (5)    Recapture funds;
+
+                  (6)   Proceeds from the sale of affordable units; and
+
+               (7)   Any other funds collected in connection with Washington Borough's
+affordable housing program.
+
+            Cc,   In the event of a failure by the Borough of Washington to comply with trust fund
+monitoring and reporting requirements or to submit accurate monitoring reports; or a failure to
+comply with the conditions of the judgment of compliance or a revocation of the judgment of
+compliance; or & failure to implement the approved Spending Plan and to expend funds within the
+applicable required time period as sct forth in In re Tp. of Monroe, 442 N.J. Super. $65 (Law Div.
+2015) (affd
+        442 N.J, Super. 563); or the expenditure of funds on activities not approved by the
+Court; or for other good cause demonstrating the unapproved use(s) of funds, the Court may
+authorize the State of New Jersey, Department of Community Affairs, Divisi              of Local
+                                                                                             on
+Government Services (LGS), to direct the manner in which the funds in the Affordable Housing
+Trust Fund shall be expended, provided that all such funds shall, to the extent practicable, be
+utilized for affordable housing programs within the Borough of Washington, or, if not practicable,
+then within the County or the Housing Region.
+
+                  Any party may bring a motion before the Superior Court presenting evidence of
+such condition(s), and the Court may, after considering the evidence and providing the
+municipality a reasonable opportunity to respond and/or to remedy the non-compliant condition(s),
+and upon a finding of continuing and deliberate non-compliance, determine to authorize LGS to
+direct the expenditure of funds in the Trust Fund. The Court may also impose such other remedies
+as may be reasonable and appropriate to the circumstances.
+
+
+
+
+0031 1922                                         7                                  June 2019
+  WRN-L-000041-25         03/12/2026 12:40:55 PM        Pg 22 0f 63   Trans ID: LCV2026644662
+
+
+
+
+         D. _ Interest accrued in the Affordable Housing Trust Fund shall only be used to fund
+ cligible affordable housing activities approved
+                                              by the Court.
+
+ 94-98. Use of
+        Funds
+
+           A.    The expenditure of all funds shall conform to a Spending Plan approved by the
+Court. Funds deposited in the Affordable Housing Trust Fund may be used for any activity
+approved by the Court to address the Borough of Washington's fair share obligation and may be
+Set up a8 & grant or revolving loan program.          Such activities include, but are not limited to:
+preservation or purchase of housing for the purpose of maintaining or implementing affordabili
+                                                                                               ty
+controls; housing rehabilitation; new construction of affordable housing units and related costs;
+accessory apartments; a market to affordable program; Regional Housing Partnership programs;
+conversion of existing non-residential buildings to create new affordable units; green building
+strategies designed to be cost saving and in accordance with accepted national or State standards:
+purchase of land for affordable housing; improvement of land to be used for affordable housing:
+extensions or improvements of roads and infrastructure to affordable housing sites; financial
+assistance designed to increase affordability; administration necessary for implementation of
+                                                                                                     the
+Housing Element and Fair Share Plan; and/or any other activity permitted by the Court end
+specified in the approved Spending Plan.
+
+
+           B.     Funds shall not be expended to reimburse the Borough of Washington for past
+
+
+
+           Cc.    At least 30 percent of all development fees collected and interest carned on such
+fees shall be used to provide affordability assistance to low- and moderate-income households in
+affor      units
+             dable
+                 included in the muniFair   cipaShare Plan.
+                                                        l One-third of the affordability assistance
+portion of development fees collected shall be used to provide affordability assistance
+                                                                                             to.those
+households earning 30 percent or less of the median income for Housing Region 2, in which
+Washin
+    Borough is
+          gto  located.
+                    n
+
+
+                  (1)    Affordability assistance programs may include down payment assistance,
+
+asso or  ciat condomini
+                   ion  um fees and special assessme     and assistance
+                                                              nts, with emergency repairs,
+The specific programs to be used for affordability assistance shall be identified
+                                                                                  and described
+
+
+
+                  (2)   Affordability assistance to houschalds earning 30 percent or less of median
+income may include buying down the cost of low or moderate income units in the municipal Fair
+Share Plan to make them affordable to households eaming 30 percent or less of median income.
+The specific programs to be used for very low income affordability assistance shall be identified
+and described within the Spending Plan.
+
+
+                  (3)   Payments in licu of constructing affordable housing units on site, if
+permitted by Ordinance or by Agreement with the Borough of Washington, and funds
+                                                                                 from the
+sale of units with extinguished controls shall be exempt from the affordability assistanc
+                                                                                          e
+requirement.
+
+
+
+
+00311922                                          g                                      June 2019
+  WRN-L-000041-25           03/12/2026 12:40:55 PM   Pg 23 0f 63    Trans ID: LCV2026644662
+
+
+
+
+       D.     The Borough of Washington may contract with a private or public entity to
+administer any part of ite Housing Element and Fair Share Plan, including its programs for
+affordability assistance,                                                                       =
+
+           E.   No more than 20 percent of all revenues collected from development fees may be
+expended on administration, including, but not limited to, salaries and benefits for municipal
+employc   or consultants’
+                   es fees necessary to develop or implement a new construction program,
+prepare a Housing Element and Fair Share Plan, and/or administer an affirmative marketing
+program or a rehabilitati
+                      program,
+                           on
+
+
+                (1)   In the case of a rehabilitation program, the administrative costs of the
+rehabilitation program shall be included as part of the 20 percent of collected development fees
+that may be expended on administration.
+
+                (2)   Administrative funds may be used for income qualification of households,
+monitoring the turnover of sale and rental units, and compliance with COAH’s monitoring
+requirements. Legal or other fees related to litigation opposing affordable housing sites or related
+to securing or appealing a judgment from the Court are not eligible uses of the Affordable Housing
+Trust Fund.
+
+
+94-99. Monitoring
+
+       The Borough of Washington shall provide annual reporting of Affordable Housing Trust
+Fund activity to the State of New Jersey, Department of Community Affairs, Council on
+Affordable Housing or Local Government Services or other entity designated by the State of New
+Jersey, with a copy provided to Fair Share Housing Center and posted on the municipal website,
+using forms developed for this purpose by the New Jersey Department of Community Affairs,
+Counc    on Affordable
+                il Housing or Local Governm           Services,
+                                                         ent The repor         shall include
+                                                                                    ting     an
+accounting of all Affordable Housing Trust Fund activity, including the sources and amounts of
+funds collected and the amounts and purposes for which any funds have been expended. Such
+reporting shall include an accounting of development fees collected from residential and non-
+residential developers, payments in lieu of constructing affordable units on site (if permitted by
+Ordinance or by Agreement with the Borough), funds from the sale of units with extinguished
+controls, barrier free escrow funds, rental income from Borough owned affordable housing units,
+repayments from affordable housing program loans, and any other funds collected in connection
+with Washington Borough's affordable housing programs, as well as an accounting of the
+expenditures of revenues and implementation of the Spending Plan approved by the Court.
+
+
+
+
+       A.      The ability for the Borough of Washington to impose, collect and expend
+development fees shall expire with the expiration of the repose period covered by its Judgment of
+Compliance unless the Borough of Washington has first filed an adopted Housing Element and
+Fair Share Plan with the Court or with a designated State administrative agency, has petitioned for
+& Judgment of Compl
+                  from the
+                    iance  Court or for Substantive Certior its
+                                                          ficat equivalent
+                                                                        ionfroms
+
+
+
+
+00311922                                         9                                     June 2019
+  WRN-L-000041-25       03/12/2026 12:40:55 PM       Pg 240f63     Trans ID: LCV2026644662
+
+
+
+
+ State administrative agency authorized to approve and administer municipal affordabl
+                                                                                      e housing
+ compliance and has received approval of its Development Fee Ordinance from the
+                                                                                entity that will
+ be reviewing and approving the Housing Element and Fair Share Plan.
+
+
+       B.     If the Borough of Washington fails to renew its ability to impose and collédl
+ development fees prior to the expiration ofits Judgment of Compliance, it may be
+                                                                                  subjectto
+ forfeiture of any or all funds remaining within its Affordable Housing Trust Fund. Any
+                                                                                          funds so
+ forfeited shall be deposited into the "New Jersey Affordable Housing Trust
+                                                                                Fund” established
+ purto
+    suaSection 20
+              nt  of PL. 1985,
+                             c, 222 (C. 52:27D-320).
+
+           c.   The Borough of Washington shall not impose a residential development fee
+                                                                                                 on a
+ development that receives preliminary or final site plan approval after the expiratio
+                                                                                           n of its
+ Judgment of Compliance, nor shall the Borough of Washington retroactively
+                                                                                         impose a
+ development fee on such a development. The Borough of Washington also shall not
+                                                                                        expend any
+ of its collected development fees after the expiration of its Judgment of Complian
+                                                                                    ce,
+
+
+SECTION     2, At least three copies of said full Ordinance are on file in the Office
+                                                                                       of the
+Municipal Clerk for public examination and acquisition, Copies are availa
+                                                                             ble
+                                                                               for inspection
+of acquisition during regular weekday working hours and arrangements have
+                                                                              been made for
+the publication of said proposed Ordinance in pamphlet or other similar form
+                                                                                   which will be
+ available for purchase from the Borough Clerk.
+
+
+
+
+ SECTION
+       4, The Borough Clerk is hereby directed to give notice at Jeast ten
+                                                                           days           prior to
+the hearing on the adoption of this Ordinance to the County Planning Board,
+                                                                                 and to al! others
+entitled thereto pursuant to the provisions of N.J.S.A. 40:550-15.
+                                                                          Upon adoption   of this
+Ordinance, after public hearing thereon, the Borough Clerk is further
+                                                                        directed to publish notice
+of passage thereof and file a copy of this Ordinance as finally adopted
+                                                                         with the County Planning
+Board as requireby  d N.J.S.A. 40:550-16 and with the Borough        Tax Assessor.
+
+SECTION
+      5S. Ali ord or
+                 ina parts of
+                           nceordinanc
+                                     ses inconsistent herewith              are hereby repealed.
+
+SECTION 6. If any section, subsection, sentence, clause, phrase or
+                                                                   portion of this      ordinance
+is for any reason held invalid or unconstitu by a   tionacourt
+                                                            l of competent jurisdiction, such
+portion shall be deemed a separate, distinct and independent provisio
+                                                                      n, and such holding shall
+not aff   theect
+              validity of the remaining portions.
+
+
+
+ATTEST                                                      BOROUGH OF WASHINGTON
+
+
+Laurie Barton, RMC                                      David Higgins
+
+00311922                                        10                                   June 2019
+  WRN-L-000041-25         03/12/2026 12:40:55 PM   Pg 250f63   Trans ID: LCV2026644662
+
+
+
+Washington Borough Spending Pian                                                  May 2025
+Warren County                                                           Amended March 2026
+
+
+
+
+                                       Appendix B
+
+                                   Washington Borough
+                Affordability Assistance Operating Manual
+
+
+
+
+Prepared by HGA                                                                        12
+WRN-L-000041-25   03/12/2026 12:40:55 PM     Pg 26 0f63       Trans ID: LCV2026644662
+
+
+
+
+                   OPERATING MANUAL
+
+              FOR THE ADMINISTRATION OF THE
+
+           AFFORDABILITY ASSISTANCE PROGRAM
+
+
+
+                       In Accordance with the
+
+            Uniform Housing Affordability Controls
+
+
+
+                               Washington Borough
+
+
+                            Warren County, New Jersey
+
+
+
+
+                                    July 2020
+
+                                Updated May 2025
+
+
+
+
+                                   Prepared By:
+
+
+
+                                HIGIA
+                            Heyer, Gruel & Associates
+
+                         Community Planning Consultants
+
+                       236 Broad Street, Red Bank, NJ 07701
+
+                                 (732) 741-2900
+WRN-L-000041-25            03/12/2026 12:40:55 PM                                            Pg 27 of 63   Trans ID: LCV2026644662
+
+
+
+
+Washington Borough                                                                                                        May 2025
+Affordability Assistance Operating Manus!
+
+
+TABLE
+  OF CONTENTS
+INTRODUCTION                      ‘                                                                                             1
+
+
+
+
+ADMINISTRATION.                                                                                                                 4
+ELIGIBILITY                                                                                                                     5
+ANNUAL BUDGET                                                                                                                   5
+MAXIMUM AMOUNT                                 ,. .,. .. 0c cer rsevrn rerer enerererer es                                      5
+
+
+
+ APPENDICES
+ A. AHPNJ Affordable Housing Regional income Limits Chart
+
+ B.   Washington For-Sale Affordability Assistance Application
+
+ C.   Washington Rental Affordability Assistance Application
+
+ D.   Summary of Washington Borough's Affordability Assistance Program Terms
+WRN-L-000041-25            03/12/2026 12:40:55 PM          Pg 28 0f 63   Trans ID: LCV2026644662
+
+
+
+ Washington Borough
+ Affordability Aasistance Operating Manual                                                   ee
+
+ INTRODUCTION
+
+ The purpose of this Operating Manual is to describe the policies end procedures of the Borough
+ of Washington's Affordability Assistance Program. It will serve as a guide to the program staff
+ and the public alike This manual describes the basic content and operation of the various
+
+ affordability assistance program components. This manual may be periodically revised to reflect
+ changes in local, state, end federal policies and regulations relative to implementa
+                                                                                     tion of the
+ affordable housing programs described herein.
+
+ implementation of any procedure, even if it is not included in this Operating Menual, shall be in
+
+ accordance with the Federal Fair Housing Act and Equal Opportunities laws', the Uniform
+
+ Housing Affordability Controls (UHAC) NLA CS, 5:80-26.1 ef seq.*, the New Jersey Fair Housing
+ Act as most recently amended (P.1.2024, c.2), and the affordable housing regulations of
+                                                                                                  the
+ Borough of Washington (hereafter referred to as the “Regulstions’). in
+                                                                        accordance with          the
+ Federal Fair Housing Act and Equa! Opportunities jaws, it is unlawful to discriminate against any
+ person making application to buy or rent s home with regard to age, race, religion,
+                                                                                     national origin,
+ Bex, handi or
+           cappe
+               familial status.
+                         d,
+
+THE AFFORDABILITY ASSISTANCE PROGRAM
+
+ In acco with
+        rdan  NuJAC
+               ce                     5:93-8.16, the Borough will dedicate at least 30 percent of all
+
+development fees coliacted and interest earned to provide affordability assistanc
+                                                                             e to very low.
+low- and moderate-income househokls. See Appendix A for the current Regional Income
+                                                                                     Limits
+for Housing Region 2 The types of affordability assistance discussed in this manual
+                                                                                     are as
+ follows:
+
+
+Ownership Assistance Programs
+     ¢   Down PayLoan
+                  men Assistance
+                             t
+     *      Paym
+               of Closing
+                    en    Costs
+                            t
+
+     ¢      Paym
+               of Lender
+                   ent   Fees
+
+
+Rental Assistance Programs
+     *   Moving Expense Assistance
+
+     ¢   First Mont
+                  Renth's
+                       Subsidy
+     e   Utility Deposit Assistance
+
+     .    Security Deposit Assistance (available to very-low income households only)
+WRN-L-000041-25            03/12/2026 12:40:55 PM      Pg 29 0f63     Trans ID: LCV2026644662
+
+
+
+
+ Washington Borough
+Affordability Assistance Operating Manual                                                   one
+OWNERSHIP ASSISTANCE PROGRAMS
+
+The Affordability Assistance Program will be available to income-qualified purchasers whose
+
+households earn 80 percent or less than the area median income for the housing region. The aim
+
+ of this Program is to encourage higher retes of homeownership within Washington Borough. The
+
+Borough will offer affordability assistance to applicants for ownership units in the form of down
+
+payment, closing cost, and lender fee assistance.
+
+ To be eligible for Down Payment Assistance, the buyer must be able to supply three percent of
+
+the down payment with the buyer's own funds, plus additional closing costs that exceed the
+
+amount of the joan. No gifts or other loans may be used to fund the three percent down payment
+
+amount but may be used to fund additional closing costs. The loan amount may be made up to
+
+ 10 percent of the purchase price. The Borough must approve the buyer's qualifications and need
+
+for the oan, The loan has no prepayment penalty, It is due and payable when the buyer resells,
+borrows against the property or refinances the First Purchase Money Mortgage. The loan may be
+subordinated only to the First Purchase Money Mortgage. When calculating the borrowing
+capacity of the homeowner and the equity in the property, this loan must be included The buyer
+
+Must Sign 8 Mortgage and mortgage note to the Borough.
+
+
+Payment of Closing Costs may include title work and policy, reasonable sttomey's fees for
+closing of title, preparation of survey,     homeowner's insurance, recording fees, and other
+necessary closing expenses to third parties. Utility deposits, i.e. gas and electric, paid to utility
+
+companies are to be returned to the Borough Affordable Housing Trust Fund upon resale
+                                                                                      of the
+unit. The buyer will execute documents required to secure payment to Washington Borough.
+
+Payment of Lender Fees includes mortgage points. application fees, appraisal fees, bank attorney
+review fees, and necessary mortgage closing expenses. The buyer will execute documents
+
+required to secure payment to Washington Borough.
+WRN-L-000041-25          03/12/2026 12:40:55 PM           Pg 30 0f63   Trans ID: LCV2026644662
+
+
+
+Washington Boroug)                                                                         May 2025
+Alfor
+    Assistance
+       dahil   Operating
+                      ityManual
+
+
+
+Ownership Afford
+               Assistance
+                  abilit  Procedures
+                                 y
+The procedure for Ownership Affordability Assistance is as follows:
+
+    1.    Applicant submits application
+                                  (Appendix B) and proof of Determinatio
+                                                                   of Eligibility.
+                                                                               n
+
+          Admini
+              Agent reviews and
+                      strati    processes application.
+                                              ve
+
+    wow   Administrative Agent notifies Borough and prepares resolution authorizing award.
+
+    -     Borou
+            adopts Resolution,
+                      gh
+
+    o
+
+
+
+
+                                                            ; Title Company will record the Mongage
+
+
+
+    8.    Administrative Agent records essistance on master reporting spreadsheet.
+
+
+RENTAL ASSISTANCE PROGRAMS
+
+The Affordability Assistance Program can be utilized to help improve the affordability of rental
+units within Washington Borough. Rental assistance does not need to be repaid by the
+                                                                                     tenant.
+The amount of the renta! subsidy will be calculated initially based on the tenant’s actual income
+
+and the rent level of the affardabie units to help bring the total shelter costs down to 30 percent
+of the tota! household income or lower, if warranted by the particular household circumstan
+                                                                                              ces
+The Borough offers affordability assistance to applicants for very low-, low- and moderate-income
+rental units. The following assistance will be available to low- and moderate-income households:
+
+
+    1,    Payment of "moving expenses” based upon verified receipts, in an ammount not to exceed
+
+          five hundred dollars ($500.00) per household.
+
+
+    2.    Rent subsidy for the first month's rent.
+
+
+    3.    Utility deposit assistance
+WRN-L-000041-25            03/12/2026 12:40:55 PM       Pg 31 of 63    Trans ID: LCV2026644662
+
+
+
+Washington Borough
+Affordability Assistance Operating Manual                                                   eae
+The following assistance ts available to very low-income households:
+
+
+     1.   Payment of “moving expenses” based upon verified receipts, in an amount not to exceed
+
+          one thousand five hundred dollars ($1,500.00) per household
+     2.   Rental security deposit paid to a landlord on behalf of a tenant- Security deposits paid to
+
+          a landlord are to be returned to the Borough's Affordable Housing Trust Fund upon
+
+          termination of tenancy. The tenant is not responsible for returning the security deposit
+
+          back to the Borough. This transaction is completely between the landlord and the
+
+          Borough.
+
+    3. Rent subsidy for the first month's rent
+    4.    Utility deposit assistance.
+
+
+Rental Affordab
+            Assistance
+                    ilit
+                       Procedure
+                              y  s
+The procedure for Rental Affordability Assistance is as follows:
+
+     1,   Applicant submits application (Appendix C) and proof of Determination of Eligibility
+
+    2.    Admini
+              Agent reviews
+                      str   and processes
+                                  ati     application.
+                                             ve
+
+    3,    Administrative Agent notifies the Borough and prepares resolution authorizing grant.
+
+    4,    Boro
+            adopts ugh
+                   Resolution.
+
+    5
+
+
+
+
+    6. For Utility Deposit Assistance: the check is given directly to utility company.
+
+    7.    Fot Moving Expense Assistance: the check is given directly to the moving or truck rental
+          company.
+
+    B. Administrative Agent records assistance on master reporting spreadsheet.
+
+ADMINISTRATION
+
+Washington's Affordability Assistance Programs will be managed by the Borough Affordable
+Housing Administrative Agent. The availability of the Program shall be advertise
+                                                                          d continually on
+the Borough's website. After an applicant is income qualified by the Administra
+                                                                                tive Agent
+pursuant to the Uniform Housing Affordability Controls, the applicant will complete and
+                                                                                            provide
+an affordability assistance application to the Administrative Agent
+
+For qualified and approved payment of moving expenses, the Administrative
+                                                                       Agent will follow the
+Borough purchasing and requisition process for generating a check that
+                                                                       is made out to the
+WRN-L-000041-25            03/12/2026 12:40:55 PM         Pg 32 o0f63       Trans ID: LCV2026644662
+
+
+
+ Washington Borough
+ Affordability Aseistance Operating Manual                                                             2025
+                                                                                                  om
+ moving of truck Company. Once the check is produced, the
+                                                                 Administrative Agent provides it to the
+ Mov
+   of truck
+        ing compeny.
+
+
+ For qualified and approved payment of utility deposit, the Administ
+                                                                               rative Agent follows the
+ Borough purchasing and requisition process for generating a check
+                                                                            thet is made out to the utility
+ company, Once the check is produced, the Administrative Agent provides
+                                                                                  it directly to the utility
+ company,
+
+
+ The affordability assistance recipient will sign a contract with the Borough
+                                                                                      of Washington that
+ States, at a minimum: the amount of funds granted, interest
+                                                             information,            procedures, duration
+ and conditions of affordability assistance, and repayment information if required.
+
+ The availability of any Affordability Assistance Programs must
+                                                                    be noticed to all tenants of
+ affordable units within the Borough and provided to ail Administrative
+                                                                        Agents of affordable units
+ within Washington and advertised on the Borough's website
+
+
+ An income eligible occupant or applicant for an affordable unit
+                                                                          within the Borough may not be
+denied participation in the Affordability Assistance Program(s)
+                                                                           unless funding is no longer
+available pursuant to the Spending Pian.
+
+
+ ELIGIBILITY
+
+The Affordability Assistance Program will be open to all income-q
+                                                                            ualified households and is
+provided on a first-come, first-serve basis according to the
+                                                               following criteria:
+
+     1.   The appl
+                 is income
+                    ican   certifie
+                                 t  d. Applicants for          assistance with first month's rent will
+          have already been income certified. Applicants applying for all other
+                                                                                     types of assistance
+          will require income certification at the time of application.
+
+    2: The applicant is seeking affordability assistance for s deed-res
+                                                                       tricted affordable unit in
+       Washington Borough to maintain es theit primary residence.
+
+    3.    The applicant has not received an affordability assistance
+                                                                            grant in the past. Only one
+          award per household is permitted. This requirement can
+                                                                     be waived with justification
+
+    4,    There are Affordability Assistance Funds remaining in
+                                                                     the budget for the year. This will
+          include whether sufficient funds have been allocated
+                                                                  to very low-income households.
+
+ANNUAL BUDGET
+
+The annual budget is provided in Appendix D of this manual
+                                                                 as well as in the Borough's Spending
+Pian. Please note that these are rough funding number
+                                                          s which are subject to change
+
+MAXIMUM AMOUNT
+
+The maximum amount of assistance that may be provided
+                                                               is detailed in Appendix D.
+WRN-L-000041-25             03/12/2026 12:40:55 PM   Pg 33 0f 63   Trans ID: LCV2026644662
+
+
+
+ Washington Borough
+ Affortiability Assistance Operating Marual                                       Se
+
+
+
+
+                                              Appendix A
+
+                        AHPNJ Affordable Housing Regional
+
+                             Income Limits Chart (May 2025)
+WRN-L-000041-25               03/12/2026 12:40:55 PM                          Pg 340f63              Trans ID: LCV2026644662
+
+
+
+
+                       2581 eee ateS Mow 8 PETS Sy Mew Ar oey Poumny 2s Phengage Fiennes Ager) (WEIS! [Pertew
+                                                                                                         May 2 OES
+
+           UHAC 2025 Affordable Housing Regionat income Limits by Household Size
+
+                                    18 Prrsers                                Pevsece     Persecs
+
+      teaser at9 (20               ee                                       taser _)_ sine | _sreneee [ tpenece [graces
+      ee                           |) so2a |                                — terse} sano | pen.tso | seroe | grass
+                                   as                                                 gs.109_ | soaso T sai.soe T sanzer
+
+     earners pes ee ee ee eet ee eet eee
+      asa es           =      eat 3                                                                   Sisuree | transoe
+                                                                                                                   | tuntcoo | sinjaee                  j
+
+                         Ss 3S
+                             Eeeee    ee                                                                                                    ee)
+     Worykow (rom) |_goe aa Tem
+                              coe)                                          tases
+                                                                              | tenses | sez |sence                      [pete | pane
+                                                                                                                                    |
+
+     Medien                     $238,109     _trsaese_ | _sisaieo | suenene | pstasee [Suet roe       cs
+     Meter                      oo        oe                                           ee
+        cue             ee                                       ee                          ee ee
+     ery Ler (3088)             EMS | Soeees | smi | pcse | samo | tee T seine | sense | eee |
+      Noten            |B 300 |          Ts                       L_tiscece | 1340.008 |        ete |    [_sur77e
+     Monerow cme | sree | pecsce | san.j00 |                                            Theta (mae [anne [ta
+      towynom) =|          e7sso | ghnece | sana                                        282     | snes |
+                                                                                                    200  srz.oe |gress
+      vevtewinome      |_son
+                         | geese]
+                               seostt.si0                                               | sense | scce | severe | seanee
+      ad                           =m                                                               [_s2a.208 |         $20 woo                   230
+      a
+                                                                                                       -                ee
+                                                                                                                         _sisaes
+                                                                                                                             e}  | pases
+
+
+
+
+      ua
+      —  eee—me
+              ae | supe | seraee | ens.zoo | tee T Samaae [stress | srinses | tree
+                  tet eet et et eet ee ee
+      ery am Ch                    es co                                                            ss
+     Haustod Sus Masreten
+                       bine                      Warrmem,   Saks Prive te                           MNaewwner Mert te             east Leee****
+
+
+
+
+     =).                                         fogest             eeu
+
+
+     as a)                                       tegen’         ys
+                                                 fogure             oti
+
+
+
+                                                                                                                                              -
+                                                                                                                                                 =F
+                                                                                                                                              ————
+WRN-L-000041-25             03/12/2026 12:40:55 PM   Pg 350f63   Trans ID: LCV2026644662
+
+
+
+
+ Washington Borough                                                             May 2025
+ Affordanility Assestance Operating Manual
+
+
+
+
+                                             Appendix B
+
+                              Washington Borough For-Sale
+
+                        Affordability Assistance Application
+  WRN-L-000041-25        03/12/2026 12:40:55 PM           Pg 36 0f 63    Trans ID: LCV2026644662
+
+
+
+
+                                          Washington Sorough For-Sole Affordability Assistance Application
+
+
+
+
+                       WASHINGTON BOROUGH, WARREN COUNTY
+
+                       For-Sale Affordability Assistance Application
+
+Washington     Borough    wail    offer    forsale   affordability   assistance    to   income-qualified
+purchasers whose households eam 80 percent or less than the area
+                                                                 median income for the
+housing region. The aim of this Program ts to encourage higher
+                                                               rates of homeownership
+within Washington Borough. The Borough wil offer affordability
+                                                               assktonce to applicants for
+ownership units
+              in the form of down payment, closing cost, and lender fee assistanc
+                                                                                  e.
+
+To be ebgidie for Down Payment Assistance, the buyer mus! be able
+                                                                             to supply three percent of
+ine down payment with the buyer's own funds, plus additional closing
+                                                                     costs that exceed the
+amount of the loan. No gifts or other loans may be used to fund the three percent
+                                                                                          down payment
+amount but may be used to fund additional closing costs, The loan amount
+                                                                                     may be made up to
+10 percent of the purchase price. The Borough must approve the
+                                                               buyer's quatifications ond
+need tor the loan, The loan has no prepayment penalty, It is due and payable
+                                                                                         when the buyer
+reseils, borrows against the property or refinances the Fist Purchase
+                                                                            Money Mortgage. The loan
+may be subordinated only to the First Purchose Money Mortgage.  When colculating the
+borrowing capacity of the homeowner and the equily in the
+                                                          property, this joan must be
+included. The buyer must sign a mortgage and mortgage note to the Borough.
+
+Payment of Closing Costs may include title work and policy. reasonable attomey'
+                                                                                        s fees for cldsing
+of tite. preparation of survey, homeowner's insurance, tecordin
+                                                                g fees.           and other necessary
+Closing expenses to third parties. Uility deposits, i.e. gas and electric,
+                                                                           paid to utility companies
+are to be retumed to the Borough Affordable Housing Trust Fund
+                                                                upon resale of the unit. The
+buyer will execule documents required fo secure payment to Washing
+                                                                   ton Borough,
+
+Payment of Lender Fees inciudes mortgage points, appiication fees,
+                                                                           appraisal tees, bank attorney
+review fees, and necessary mortgage closing expenses. The buyer
+                                                                will execute documents
+required to secure payment to Washington Borough.
+
+if you are interested in the Washington Borough For-Sai
+                                                              e Atfordability Assistonce Grant, please
+compiete the following application, ati
+                                      theoch
+                                         required doc                   ume
+                                                                         and retum
+                                                                               nts it to:
+
+
+                                          AGministrative Agent
+                                      He      Gruel
+                                               ye   & Associat
+                                                        r,     es
+                                 236 Broad Street Red Bank, NJ 07701
+
+This application does not guarentee you receip! of grant monies.
+                                                                   There will not be any
+adaitional deed restrictionsfien on the property should these
+                                                              funds be awarded. At no
+time will any individua/household be allowed to receive
+                                                        funding approval under any of the
+Hecal Affordability Assistance Programs more thon once in
+                                                                a five-year fime frome. Applications
+  WRN-L-000041-25         03/12/2026 12:40:55 PM       Pg 37 of 63   Trans ID: LCV2026644662
+
+
+
+
+                                       Washington Gorough For-Sale Affordability Asstance Application
+
+
+
+submitted for affordability assistance wil be accepted
+                                                     on afirst-come, first-served basis
+
+according to the following criteria:
+
+
+
+
+    1.   There are Affordability Assistance Funds remaining in the budge! for the year.
+                                                                                    This will
+
+         include whether sufficient! tunds hove been provided fo very low-income households.
+
+
+   2.    The home being purchased is on affordable unit in Washington Borough to be maintained
+
+         as the applicant's
+                    primary residence. Applicants cannot own any other real estate
+                                                                                 at the
+
+         time of application.
+
+   3.    The applicant & income-certitied and mus! provide a copy of the certification. Applicants
+
+         rust also be credit worthy and not mortgage more than three (3) times the gross annual
+
+         income.
+
+   4,    After attorney review and ofter your professional home inspection, contact HGA to apply
+
+         and to make an appointment fo produce the required documentation (see checkist).
+                                                                                       No
+
+         home inspection necessary if purchasing a brand new affordable unit requiting o
+
+         Certificate of Occupancy inspection from Washington Borough,
+
+   5. The applicant has not received an affordability assistance grant in the past [only one
+
+         award per househoid Is permitted, This required can be waived with justification).
+
+
+SPECIFIC INCOME ELIGIBILITY REQUIREMENTS
+
+The income of the borrower(s) only wil be used to quolify for the grant.
+
+
+    l.   Recipients of the Washington Borough For-Sale Affordability Assistance Gron! must be
+
+         vety low-, low- and moderate-income famil
+                                               os determined
+                                                         ies by the Atfordable Housing
+
+         Professiona
+               of New Jersey
+                        ls (AHPNJ} Regional income Limits, Region 2 guidelines.
+
+    2.   Households wil no! be approved for o grant unless they can show/document the ability to
+
+         afford the unit and related housing costs. Proof of gross annual household income i
+
+         required.
+
+
+    3,   The unit purcha
+                      using Washingion
+                             sed Borough For-Sale Affordability Assistance Grant
+
+         must be occupied by the named purchasers) on the atfordabie housing documents and
+
+         must be used as the applicant's primary residence ot ail times.
+
+
+    4,   Each purchaser shail certify in writing that he/she Is purchasing said unit for the expressed
+
+         purpose of primary living quarters and for no other reason beyond whot is allowabie.
+  WRN-L-000041-25         03/12/2026 12:40:55 PM       Pg 38 0f63     Trans ID: LCV2026644662
+
+
+
+
+                                       Washington Borough For-Sole Affordability Assistance Appication
+
+
+
+
+   5.    Applicants
+              wno can put 10 percent! down. cover all closing costs and still be left with
+
+         $10,000
+              in liquid ossets otter closing will no! quality. in addition, appicants with combined
+
+         liquid assets greater than 30 percent of the purchase price will not be considered, unless
+
+         there are documented extenuating circumstances.
+
+
+To be eligible for the For-Scie Affordobility Assistonce Grant, qualified app&cants must have
+
+incomes not to exceed the most recent Affordable Housing Regional income Limits for Housing
+Region 2. The income of the entire household will be used to qualify for the grant.
+
+
+NOTICE OF DISCLOSURE STATEMENT
+
+This application must be fully completed for it to be accepted and processed. This appiication is
+
+not tronsferable, and the original must be submitted. Once you have completed this oppicofier
+
+and otfoched
+           ail required documents, please moll to Affordable Housing Administrative
+
+Agent at Heyer, Grual & Associates (HGA), 236 Broad Street Red Bank, NJ 07701.
+
+
+        IT IS YOUR RESPONSIBILITY
+                          TO MAKE CERTAIN YOUR APPLICATION
+                                                   |S COMPELTE AND THE
+
+                         INFORMATION PROVIDED IS TRUE AND ACCURATE.
+
+
+The information in this application and any other information will be kept confidential. NO PART
+
+OF THIS APPLICATION OR YOUR APPLICATION FILE WILL BE GIVEN TO ANY PERSON. ENTITY
+
+OR BUSINESS NOT RELATED TO THE BOROUGH OF WASHINGION, OR THEIR AGENTS WITHOUT
+
+YOUR WRATEN REQUEST OR CONSENT. The filing of this application constitutes your approval
+
+for the Administrative Agent to certify       the information contained herein through credit
+
+verification or olher necessary meons.
+
+
+“Family” includes a8 persons living in a single housing unit whether or not they are related by blood.
+
+marriage or otherwise. The information requested includes information about all persons intending
+
+to reside in the affordabl
+                        unit.
+                           e
+
+if you wouid like more information, please contact:
+
+
+
+
+                                234 Broad Street Red Bank, NJ 07701
+                                   Email; fronidesk@hgapa.com
+                                       Phone: (732) 741-2900
+                                         Fox: (732) 741-2929
+  WRN-L-000041-25        03/12/2026 12:40:55 PM       Pg 39 0f63     Trans ID: LCV2026644662
+
+
+
+
+                                      Washington
+                                         Borough For-Sala Affordability Assistance Application
+
+
+
+
+CERTIFICATION
+
+| hereby certify that the above information conceming my famiy size, actual gross income as well
+
+as all other information contained herein is twe and accurate to the bes! of my knowledge. !
+understand that HGA and the Borough of Washington in fhe County of Waren are relying on this
+
+information to determine whether | qualify for the Washington Borough For-Sale Affordability
+
+Assistance Grant.
+
+
+| further certify that the copies of the documents atteched to ths application are tre anc
+
+accurate copies of the originals of such documents.
+
+
+| further certify that | intend fo personally occupy the unit as my primary residence except for
+
+recsonabie periods of vacations and ilinesses. | Wi not rent or jease the unit.
+
+
+| authorize HGA, the Borough of Washington. and their agents fo check for accuracy on any
+
+and oll statements and representations made in this opplication, This may include calls to
+
+empioyers to verity income. contact with banks, etc.
+
+
+
+
+Signature of APPLICANT                                        Signature of CO-APPLICANT
+
+
+
+
+Date signed                                                   Date signed
+WRN-L-000041-25       03/12/2026 12:40:55 PM      Pg 40 0f 63    Trans ID: LCV2026644662
+
+
+
+
+                                   Washington Soraugh For-Sale Affordability Assatance Application
+
+
+
+
+                                FOR STATISTICAL PURPOSES
+  Please indicate your marital status:
+
+  Single __                                     Divorced
+  Mar/ Domesti
+      ied      c Partnership ___                Widowed
+
+  Separated
+         __
+
+
+
+
+  Piease indicate your racial/ethnic group:
+
+  Hispanic Yes        No
+
+  Asion                                         Asian American indian/ Alaskan Native
+
+  Asian & White __                              American indian/Aloskan Native & White
+
+  Black/African American                        American indian/Alaskan Native & Block
+
+  Black/African American & White                Native Hawolian/Other Pacific blander
+
+  White                                         Cho
+                                                  Not to Respond
+                                                        ose
+
+  Other MultiRaciot
+
+
+
+
+  Piease indicate your employment
+                              status:
+  Sel-empioyed                                  Permaunable to
+                                                      nentl    work y
+
+  Work full-time for employer___                Unemand
+                                                     ploy
+                                                        seeking work
+                                                                 ed  ___
+
+  Work part-time for employer ___               Unem
+                                                   and not
+                                                     ploy  seeking work
+                                                                    ed  ___
+
+  Homemoker ___                                 Retred____
+
+  Full-fime student
+
+
+
+
+  Please indicate your educational attainment:
+
+  Less than HS diploma                          Associate's Degree
+
+  HS dipl
+       or equivalen
+            oma     t                           Bochelor's Degree
+
+  Some post-secondary education —__             Master's or other graduate degree
+
+  Certification from a vocational or technical training program ___
+  WRN-L-000041-25          03/12/2026 12:40:55 PM      Pg 41 of 63    Trans ID: LCV2026644662
+
+
+
+
+                                       Washington Botough For-Sale Affordonility Assistance Application
+
+
+
+GENERAL INFORMATION
+
+Date:
+
+
+Name of Household Member filling out this form:
+
+
+Sex: M/F ___ Date of Birth:                        Social Security Number,          -        -
+
+Home Phone:|       }                               Work Phone:(       )
+
+
+
+Email                                               CelliPhone:{      }
+
+Current Address: Street:
+
+
+City:                         State:__ Zip Code:                   County:
+
+Mailing
+  Address [if different):
+
+
+Please incficate the type of atfordanhility assistance you ore applying for:
+
+
+                              Down Payment Loan Program
+                              Payment of Closing Costs
+                              Payment
+                                    of Lender Fees
+
+
+
+Please explain the reason why you need assistance {attach additional paper if needed}:
+
+
+
+
+it your totat monthly expenses exceed your monthly Income, how will you pay your housenold
+
+expenses
+   in the future?
+  WRN-L-000041-25          03/12/2026 12:40:55 PM        Pg 42 0f 63        Trans ID: LCV2026644662
+
+
+
+
+                                         Washington Borough For-Saie Affordability Assistance Application
+
+
+
+HOUSEHOLD COMPOSITION
+
+Please list a8 household members over the oge of 18, excluding the person filling out the form.
+
+who wouid ive in the horne being purchased:
+
+
+                         Name                                Relationship      § Gender
+                                                                                    Dote of Birth
+
+
+
+
+How many are less than 18 years of age?
+
+
+Please provide the contact information of any persons over age 18, excluding
+                                                                       the person filling
+
+out the form, who wouid live in the home being purchased:
+
+
+Adull #2 Narne:
+
+
+Sex: M/F Date of Birth:                              Social Security Number:          -        -
+
+Home Phone:(        =}                               Work Phone:(       }
+
+Email:                                                 CelPhone:{       }
+
+Current Address: Street:
+
+City:                             Stote: _ Zip Code:                 County:
+
+Mailing Address (if different):
+
+
+Adult #3 Name:
+
+
+Sex: M/F ___ Date of Birth:                          Social Security Number:          -        :
+
+Home Phone:{        }                                Work Phone:(       )}
+
+Email:                                                 CelPhone:({      )
+
+Current Address: Street:
+
+
+City:                             State:__ Zip Code:                 County:
+
+Malling Address (if different):
+  WRN-L-000041-25          03/12/2026 12:40:55 PM           Pg 43 0f 63   Trans ID: LCV2026644662
+
+
+
+
+                                          Washington Borough For-Sale Affordability Assistance Application
+
+
+
+
+Adult
+  #4 Name;
+
+
+Sex: M/F __ Date of Birth:                            Social Security Number:             -     -
+
+Home Phone:{         }                                WorkPhone:|         )
+
+
+Email:                                                 CeiPhone:[{        }
+
+Current Address: Street:
+
+City:                             Siote:__ Jip Code:                   County:
+
+Mailing Address (if different):
+
+
+YOUR PRESENT HOUSING
+
+Deo you own your own home or any real estate? Yes                 No
+
+if you answered yes, please explain:
+
+
+if you do not own a home. do you currently
+                                       rent?
+
+What do you ciztently pay a month for housing costs?
+
+
+Are utilities inchided? Yes          No        Some (expicin):
+
+How many peopie will live with you in the unit, including yourself?
+
+
+How long have you lived af current aciciress?
+
+
+How much do you have saved for down payment and closing costs?
+
+What is the purchose price of the unit you are buying?
+
+Who are you getting your morigage with?
+
+
+What ore the terms of the mortgoge?
+
+
+Loon Amount:                                       Years:                     interest Rate:
+
+
+EMPLOYMENT INFORMATION
+
+Please provide information for each household member who receives income from present
+employ and
+      ment is 18 yeors of age or over (also Include any part-time employment).
+
+
+    |.   Household Member Name:
+
+
+         Job Tite:
+WRN-L-000041-25      03/12/2026 12:40:55 PM      Pg 440f63      Trans ID: LCV2026644662
+
+
+
+
+                                 Washington Borough For-Sale Affordability Assistance Application
+
+
+
+
+      County:                                             How long at job?
+      Immediate Supervisor.
+
+
+      Supervisor Phone Number:                                        Ext
+                                                                        #:
+
+ 2.   Household Member Name:
+
+
+
+
+      County:                                             How long at job
+
+
+
+
+      County:                                              How long
+                                                                 at job?
+
+
+
+
+      County:                                             _How
+                                                           long at job?
+ WRN-L-000041-25         03/12/2026 12:40:55 PM       Pg 450f63       Trans ID: LCV2026644662
+
+
+
+
+                                       Washington Borough For-Sale Affordability Assistance Application
+
+
+
+
+INCOME CALCULATION
+
+Piease state the amount of your Curen! annuol projected gross income from each applicable
+
+source. Please complete o separate colculation for every household member who Is 18 years of
+
+Oge OF Over and receives income of any kind. Use additional pages if more than four adults have
+
+income.
+
+
+
+                                        Aduit#1      | adult #2                Adult #3       Adult
+                                                                                                  #4
+ Gross Solory of Wages            $                  ‘$                $                  $
+ Pension                          $                   $                $                  $
+
+ Social Security                  $                   $                $                  $
+
+ Unemployment Compensation | $                        $                $                  $
+
+
+ eee am taead $                                      ,                 :                  ‘
+ © income)
+
+
+ a                                5                   $                    ;              §
+           ome}
+
+
+ Disability Payment               $                   $                $                  $
+
+ Welfare                          $                   5                $                  $
+
+ Tips/Commissions                 $                   4                $                  $
+
+ Alimony                          $                   5                $                  $
+ Othe:                            $                   $                $                  $
+
+                      Sub-Totals | $                  $               $                   $
+
+      TOTAL OF ADULT INCOMES | $
+WRN-L-000041-25      03/12/2026 12:40:55 PM       Pg 46 0f 63     Trans ID: LCV2026644662
+
+
+
+
+                                    Washington Sorough Rental Affordahility Assistance Application
+
+
+
+
+                                FOR STATISTICAL PURPOSES
+  Please indicate your marital status;
+
+  Single __                                     Divorced __
+  Moaried / Domestic Partnership _—_            Widowed ____
+  Seporated
+
+
+
+
+  Please indicate your racial/ethnic group:
+
+  Hispanic Yes      No
+
+  Asian ___                                     Asian American indian/ Alaskan Native ___
+
+  Asian & White                                 American indian/A
+                                                               Notive &
+                                                                   laskon
+                                                                        White ___
+
+  Black/African American ___                    American Indian/Alaskan Native & Black __
+
+  Black/African American & White ___            Notive Howailan/Other Pocific siander__
+
+  White                                         Choo
+                                                  Not to Respond
+                                                            se
+
+  Other Multi Racial
+
+
+
+
+  Please indicate your employme
+                              status:
+                                 nt
+  Self-employed                                 Perm unable
+                                                    anen    to work
+                                                               tly
+
+  Work full-time for employer__                 Unemand
+                                                     ploy
+                                                        seeking work
+                                                                  ed
+
+  Work part-time for employer                    Unem
+                                                    and no!
+                                                      ploy  seeking work
+                                                                     ed
+
+  Homemoker___                                  Retred._
+
+  Full-time student _—_
+
+
+
+
+  Please indicate your educati
+                             attainment:
+                               onal
+  Less than. HS diploma __                       Associoie’s Degree
+
+  HS diplo
+        or equivalent
+               ma                               Bachelor's Degree
+
+  Some post-secondary educotion___              Master's or other graduate degree
+
+  Certification from a vocational or technical training program ___
+  WRN-L-000041-25        03/12/2026 12:40:55 PM     Pg 47 of 63    Trans ID: LCV2026644662
+
+
+
+
+                                      Washington Borough Rental Affordanility Assistonce Application
+
+
+
+
+CERTIFICATION
+
+| hereby certify that the above information conceming my family size, actual gross income as wel
+
+as all ofher information contained herein & true and occurate to the best of my knowledge. |
+
+understand tha! HGA and the Borough of Washington in the County of Waren are relying on this
+
+inforrnation to determine whether | quality for the Washington Borough Rental Affordability
+
+Assistance Grant.
+
+
+| further certify that the copies of the documents atioched to this application are true and
+
+accurate copies of the originals of such documents.
+
+
+| turther certity thal | intend to personally occupy the unit as my primary residence except! for
+
+reasonable periods of vacations and ilinesses. | understand that | cannot suble! or re-rent the
+unit.
+
+
+| authorize HGA, the Borough of Washington. and their agents fo check tor accuracy on any
+
+ond aii statements and representations made in this application. This may include cals to
+
+employers to verify income, contoct with banks, etc.
+
+
+Signature of APPLICANT                                      Signature of CO-APPLICANT
+
+
+
+
+Date signed                                                 Date signed
+  WRN-L-000041-25        03/12/2026 12:40:55 PM        Pg 48 0f 63      Trans ID: LCV2026644662
+
+
+
+
+                                         Washington Borough Rental Affordability Assistance Application
+
+
+
+
+NOTICE OF DISCLOSURE STATEMENT
+
+This application must be fully completed for it to be accepted and processed. This application is
+
+no! transferable, ond the orginal must be submitted, Once you have completed this cppiication
+
+ond attached all required documents,          please mail     to   Affordable Housing Administrative
+
+Agen! of Heyer, Gruel & Associates (HGA
+                                     236 Broad),
+                                              Stree! Red Bark, NJ.0770!.
+
+
+      IT 1S YOUR RESPONSIBILITY TO MAKE CERTAIN YOUR APPLICATION IS COMPELTE AND THE
+
+                         INFORMATION PROVIDED IS TRUE AND ACCURATE.
+
+
+The information in this appication and any other information will be kept confidential, NO PART
+
+OF THIS APPLICATION OR YOUR APPUCATION ALE WILL BE GIVEN TO ANY PERSON, ENTITY
+
+OR BUSINESS NOT RELATED TO THE BOROUGH OF WASHINGTON, HEYER. GRUEL & ASSOCIATES,
+
+OR   THEIR   AGENTS,   WITHOUT     YOUR WRITTEN      REQUEST       OR   CONSENT.   The   filing   of _ this
+application constitutes your approval for the Administrative Agent to certi
+                                                                        the information
+                                                                                 ty
+contained herein through credit verification or other necessary meons.
+
+
+“Family” inctudes all persons living in a single housing unit whether or not they are related by blood,
+
+mariage or otherwise. The information requested inciudes information about all persons intending
+
+to reside
+        in the otfordabl
+                      unit,
+                         e
+
+
+it you would ike more information, please contact:
+
+
+                  Washington Borough Affordable Housing Administrative Agent
+
+
+
+                                     Heyer, Gruel & Associates
+                                236 Brood Street Red Bank, NJ 07701
+                                   Email:
+                                       Phone: (732) 741-2900
+                                        Fax: (732) 741-2929
+  WRN-L-000041-25         03/12/2026 12:40:55 PM      Pg 49 0f63     Trans ID: LCV2026644662
+
+
+
+
+                                        Woshington Borough Rentot Aflordability Assistance Application
+
+
+
+
+This oppiication does not guarantee you receip! of grant monies. There will not be any additional
+
+forms of assistance should these funds be awarded. At no time will any individuai/household
+                                                                                         be
+
+allowed to receive funding approval under any of the Local Affordability Assistance Programs
+
+more than once in a five-year time trome. Applications submitted for attordabaity assistance wil
+
+be accepted
+      on a first-come. first-served
+                            basis according to the folowing criteria:
+
+
+    |,   There ore Affordability Assistance Funds remaining in the budget for the year. This will
+
+         include whether sufficient funds have been provided to very low-income households.
+
+    2.   The appScont rents or is seeking to rent a deed restiicted affordable unit in Washington
+
+         Borough as the primory residence.
+
+    3.   The applicant
+                is income-certified. Applicants
+                                        applying for fist month's rent
+                                                                    will have
+
+         already been income certified. Applicants applying tor ali other types of assistance will
+
+         require income ceriification at the time of application. A copy of the certification must be
+
+         provided.
+
+    4.   The applicant has not received an affordability assistance grant in the past [only one
+
+         award per household is permitted. This required can be waived with justification).
+
+
+SPECIFIC INCOME ELIGIBILITY REQUIREMENTS
+The income of the borrower(s) only will be used to quality for the grant.
+
+    |.   Recipients of the Washington Borough Rental Affordability Assistance Grant must be very
+
+         low-, low- ond moderate-income families as determined by the Affordable Housing
+
+         Professionats of New Jersey (AHPNJ) Regional income Limits. Region 2 guidelines.
+
+    2.   Househoids wil not be approved for o grant uniess they can show/document! the ability fo
+
+         afford the ren! and related housing costs. Proot of gross annual househokd income is
+
+         required.
+
+    3.   The unit rented using Washington Borough Rental Affordability Assistonce Grant must be
+
+         occupied by the named lessee(s) on the affordable housing documents and must be used
+
+         as the applicant's primary residence at all times.
+
+    4. Each lessee shall certify in writing that he/she is renting said unit for the expressed purpose
+
+         o! primary living quarters and for no other reason beyond what is allowable.
+
+
+To be eligible for the Rental Affordability Assistance Grant, qualified appicants mus! have
+
+incomes not to exceed the mos! recent Affordable Housing Regional income Limits for Housing
+
+Region 2. The income of the entire household will be used to quoilty for the grant.
+  WRN-L-000041-25         03/12/2026 12:40:55 PM        Pg 50 of 63    Trans ID: LCV2026644662
+
+
+
+
+                                         Wathington Borough Rental Affordability Assistance Appicotion
+
+
+                     BOROUGH OF WASHINGTON, WARREN COUNTY
+
+                         Rental Affordability Assistance Application
+
+Washington Borough wil offer rental atfordabilily assistance fo income-qualified applicants
+Rental assistance does not need fo be repaid by the fenont. The amoun! of the rental
+subsidy will be calculated initially based on the tenant's actual income and the rent level of the
+affordable units to help bring the foto! shelter costs down to 30 percent of the total househoid
+income or lower, f warranted by the particular household cikcurstances, The Borough wil
+offer affordability assistance to applicants for very low. low. and moderate-income rental
+units. The following assistance wii be avoilabie to low- and moderate-income housenoics:
+     1. Payment of "moving expenses" bosed Upon verified receipts, in an amount not lo exceed
+         tive hundred dollars ($500.00) per nousehoid
+
+    2.   Rent subsidy for the fist month's rent
+
+    3.   Utility deposit assstance
+
+
+The tollawing assistonce will be available to very low-income households:
+    1. Payment of "moving expenses” based upon veritied receipts, in an amount not fo exceed
+         one thousand five hundred dofars [$1 .500.00) per household
+
+    2. Rental security deposit paid to a landiord on behalf of o tenant- Security deposits paid to
+         a landiord are to be returned to the Borough's Affordable Housing Trust Fund upon
+         termination of fenancy. The tenant Is nol responsible forreturning the security deposi! back
+
+         to the Borough. This transaction & completely between the landiord and the Borough.
+
+    3,   Rent subsidy for the first month's rent
+    4.   Utility deposit assistance
+
+
+ it you are interested
+                     in the Washington Borough Rentol Affordability Assistance Grant. please
+ complete this form with the required documents and return it to:
+                                         Administrative Agent
+                                       Heyer,
+                                         Gruetl & Associates
+                                 236 Brood Stree! Red Bank, NJ 0770)
+  WRN-L-000041-25         03/12/2026 12:40:55 PM      Pg 51 of 63    Trans ID: LCV2026644662
+
+
+
+
+                                      Washington Borough For-Sale Affordability Assistance Application
+
+
+
+OTHER INCOME / ASSET INFORMATION
+
+Please list all checking and savings accounts, CDs, Money Market Funds, Mutual Funds and.ony
+other assets held by financial institutions below. whether or not you gain any interes! from them.
+flor all household members.
+
+
+ Name and Address of                                       Current              Projected Annual
+  Financial institution       Account Number           Balance/Vaive             interest income
+
+
+
+
+Total Projected Interest Income
+                            in a year:
+
+Please list all slocks, bonds arid all other sources of investment income.
+
+
+    Name of Assets            Number of shores          Current Valve           Projected Annwol
+
+
+
+
+Total Projected
+         Income in a year:
+
+
+Do you own a business of income producing reci estate?                            Yes        NO
+
+Do you receive income/monies/rent receipis from this asset?                       Yes        No
+
+
+if you Own @ business provide the monthly gross Income and expenses (ako provide
+                                                                            2 quarters of
+
+O Profit
+     & Loss siotement dated and signed
+                                   by a 3rd party):
+                                                  $
+
+
+Do you have any other sources of income?                                          Yes        No
+
+it so, please describe:                                 Gross yearly income:
+                                                                           $
+
+
+
+                  TOTAL HOUSEHOLD GROSS ANNUAL INCOME FROM ALL SOURCES
+
+
+                                $
+
+
+
+
+                                                  2
+WRN-L-000041-25            03/12/2026 12:40:55 PM   Pg 52 o0f63   Trans ID: LCV2026644662
+
+
+
+Washington Borough                                                               May 2075
+Affordability Assistance Operating Manual
+
+
+
+
+                                            Appendix C
+
+                               Washington Borough Rental
+
+                        Affordability Assistance Application
+  WRN-L-000041-25         03/12/2026 12:40:55 PM        Pg 53 o0f63    Trans ID: LCV2026644662
+
+
+
+
+                                       Washington Borough For-Sale Affordability Assistance Application
+
+
+
+INCOME DOCUMENTATION
+
+Please attach the following documents for every household member who & 18   of
+                                                                          yearsage or
+over and receives income of any kind (also see oftached checkilst},
+
+    1.   Copy of the executed Controct of Sale by all parties.
+
+   2. Copy of the home inspection report, if purchasing a brand new affordabie unil, you do
+         not need o home inspection.
+   3.    Completed Attomey and/or title Company information form (specify your attomey name,
+         address, phone, fax and email), The Administrative Agen! may be present at closing and
+         must receive o copy of the closing disclosure documents to review and approve.
+    4.   Copies of State and Federal tax retums for the previous 3 consecutive years.
+
+    5.   Copies of pay stubs (4 cument ond consecutive) and proof of income from all other
+
+         SOUTCRS.,
+
+    6.   Attach recent documentation to confirm all income [i.e. recent bank statement,
+
+         statements from other assets. etc.).
+
+    7.   Loan Estimate trom Lender whorn you are getting your mortgage loan from.
+
+
+
+
+                                                   12
+  WRN-L-000041-25          03/12/2026 12:40:55 PM         Pg 540f63       Trans ID: LCV2026644662
+
+
+
+
+                                        Washington Borough Rental Affordability Assistance Application
+
+
+
+
+PART!
+
+All appicants must complete this section,                       Dote:
+
+Name of Household Member filling out this form:
+
+
+Sex: M/F __ Date of Birth:                         Social Security Number:          -       -
+
+Home Phone:|      )                                Work Phone:{       }
+
+Email:                                             CellPhone:({       )
+
+Current Address: Street:
+
+
+City:                         Stote;__ Zip Code!                   County:
+
+Mailing
+  Adaress [if different):
+
+
+Please indicate the type of affordability assistance you are applying for:
+
+
+                             Moving Expense Assistance
+
+                             FirstMonth's
+                                       Rent
+
+                             Utility Deposit Assistance
+
+                              Security
+                                 Deposit Assistance
+
+
+
+Please explain the reason why you need assistance [attach additional paper if needed);
+
+
+
+
+It your total monthly expenses exceed your monthly income, how will you pay your household
+
+
+expenses
+   in the tuture?
+  WRN-L-000041-25         03/12/2026 12:40:55 PM      Pg 55o0f63     Trans ID: LCV2026644662
+
+
+
+
+                                       Washingtan Borough Rental Affordability Assistance Application
+
+
+
+PART Il
+
+Only compiete this section if you are applying for assistance other than first month's rent. Please
+ist your estimated
+            monthly expenses:
+
+                          Expense Category                             Monthly Expense
+                                               Auto
+          Loan
+
+
+
+          Maintenonce/Repairs
+
+
+
+          Rent/Morigage
+
+
+          Property Tax
+
+
+
+
+          Health insurance
+          Co-pays
+          Other (medications,
+                       gicsses, etc.)
+
+
+           Intemrnet/phone/cable
+           Electricity/hecting
+           Water Sewer
+           Trash
+
+           Cell Phone
+
+
+           Chadcore/daycore
+
+           Chad Support/Alimony
+           Credit card deb!
+
+
+
+
+           Gas/tolls/parking
+           Public Transportation
+           Student joan
+           Tultion
+
+           Other [please specify);
+
+
+
+                                              TOTAL EXPENSES
+  WRN-L-000041-25           03/12/2026 12:40:55 PM       Pg 56 o0f63    Trans ID: LCV2026644662
+
+
+
+
+                                          Washington Borough Rental Affordability Assistance Application
+
+
+
+HOUSEHOLD COMPOSITION
+
+Please list all household members (of any age), excluding the person filling out the form, who
+
+would five in the home being rented:
+
+
+
+                         Name                                Relotionship    | Gender     Date
+                                                                                            of Birth
+
+
+
+
+How many are less than 18 years of oge?
+
+
+Please provide the contact information of any persons over age 18, excluding
+                                                                      the person filling
+out the form, who would live in the home being rented:
+
+
+Adult
+  #2 Name:
+
+
+Sex: M/F___ Date of Birth:                           Social Security Number;          -       -
+
+Home Phone:(}                                        Work Phone:[      )
+
+Email:                                                 CeiPhone:|      })
+
+Current Acidress: Street:
+
+
+City:                             State:__ Zip Code:                 County:
+
+Malling Address (if different):
+
+
+Adult #3 Nome:
+
+Sex: M/F___ Date of Birth:                           Social Security Number.          -       -
+
+Home Phone:{        )                                Work Phone:(       }
+  WRN-L-000041-25          03/12/2026 12:40:55 PM         Pg 57 of63    Trans ID: LCV2026644662
+
+
+
+                                           Washington Borough Rental Affordability Assistance Appiication
+
+
+
+
+Eric:                                                   CelPhone:{
+
+Current Address: Street:
+
+
+City:                             Stote:__— Zip Code:                County:
+
+Mailing Address {if different);
+
+
+Adull #4 Name:
+
+
+Sex: M/F___ Date of Birth:                           Social Security Number:          ~        :
+
+Home Phone:( — )                                      Work Phone:(      }
+
+Email:                                                  CellPhone:{ — )
+Current Address: Street:
+
+
+Cily:                             Stote:__ Zip Codie:                County:
+
+Masing Address (if different):
+
+
+EMPLOYMENT INFORMATION
+
+Please provide information for each household member who receives income trom present
+employment and is 18 years of age or over (also include any part-time employment).
+
+
+    |,   Household Member Nome:
+
+         Job Title:
+
+         Employer Nome:
+
+         Employer Address:
+
+
+         County;                                                  How long at job?
+         Immediate Supervisor:
+
+         Supervisor Phone Number:                                            Ext #:
+
+    2,   Household Member Name:
+
+         Job Title:
+
+         Employer Name:
+
+         Employer Address:
+WRN-L-000041-25   03/12/2026 12:40:55 PM     Pg 58 of 63   Trans ID: LCV2026644662
+
+
+
+
+                              Washington Borough Rental Affordability Assistance Application
+
+
+
+   County:                                            How long
+                                                            at job?
+
+   Immediate Supervisor:
+
+   Supervisor Phone Number:                                      Ext#
+
+
+
+
+    County:                                           How tong at job?
+
+
+
+
+    County:                                           How long ot job?
+
+
+
+
+    Supervsor Phone Number:                                      Ext #:
+
+
+
+
+                                        19
+  WRN-L-000041-25        03/12/2026 12:40:55 PM       Pg 59o0f63     Trans ID: LCV2026644662
+
+
+
+
+                                       Washington Scrough Rental Affordability Assistance Appication
+
+
+
+
+INCOME CALCULATION
+
+Please stote the omount of your current annual projected gross income from each applicable
+
+source. Please complete a separate calculation for every household member who 6 18 yeas of
+
+oge or over ond receives income of any kind. Use odditional poges if more than four odults have
+
+income.
+
+
+
+                                       Adult #1           Adult #2       Adult #3        Adult #4
+
+ Gross Salary or Wages            $                   $              $               $
+
+ Pension                          $                   $              $               $
+
+ Social Security                  3                   $              $               $
+
+ Unemployment Compensation | $                        $              $               $
+
+
+
+ Ae    at A
+ ta income)
+                             |                        $              $               $
+
+ Child Support paid (deducted     4                   5              -$              5
+ trom income)
+
+
+ Disability Payment               $                   $              $               $
+
+ Welfare                          $                   $              $               3
+
+ Tips/Commissoris                 $                   $              $               $
+
+ Alimony                          $                   $              $               $
+
+ Other                            $                   $              $               $
+
+                      Sub-Totais | $                  $              $               $
+
+
+       TOTAL OF ADULT INCOMES | $
+
+
+
+
+                                                  W
+  WRN-L-000041-25         03/12/2026 12:40:55 PM     Pg 60 o0f63      Trans ID: LCV2026644662
+
+
+
+
+                                       Washington Borough Rental Affordability Assistonce Application
+
+
+
+
+OTHER INCOME / ASSET INFORMATION
+
+Please Sst all checking and savings accounts, CDs. Money Markel Funds, Mutual Funds ond any
+
+other assets held by financial institutions below, whether or no! you gain any interest trom them,
+
+for all household members,
+
+
+ Name and Address of                                      Current              Projecied Annual
+  Financial institution | Account Number              Balance/Vaive             interest Income
+
+
+
+
+Total Projected interest income in a year:
+
+
+Please fst all stocks. bonds and all other income producing assets.
+
+
+
+    Name of Assets           Number of shores          Current Vaive           ee ns
+
+
+
+
+Total Proje
+         income in a
+              cted   year:
+
+
+Do you own a business or income producing real estate?                          Yes        No
+
+Do you receive income/monies/rent receipts fromm this asset?                    Yes        No
+
+if you Own a business provide tne monthly gross Income and expenses [also provide 2 quarters of
+
+G Protit
+     & Loss statement dated and signed by c 3rd party): $
+
+
+Do you have any other sources of income?                                        Yes        No
+
+if so, please describe:                               Gross yearly income:
+                                                                         $
+
+Do you own a home or other real estate?                                        Yes         No
+
+
+
+
+                 TOTAL HOUSEHOLD GROSS ANNUAL INCOME FROM ALL SOURCES
+
+
+                              s
+  WRN-L-000041-25         03/12/2026 12:40:55 PM       Pg 61 of 63    Trans ID: LCV2026644662
+
+
+
+
+                                        Washington Borough Rental Affordability Assistance Application
+
+
+
+INCOME DOCUMENTATION
+
+Please atioch the foBowing documents for every househoki member who & 18 years of age or
+over and receives income of any kind (also see atiachec checkiis!).
+
+         Copies of tederal and state tax returns for the previous three (3) consecutive yeors.
+   PRS   Copies
+            of four (4) consecutive/current bank statements for al accounts.
+         Copies
+              of six (6) months current bank stotements for ail accounts.
+   Sf    Copies of child support court documents and custody verification, if appscoble, are
+         required,
+
+
+
+
+                                                  13
+WRN-L-000041-25            03/12/2026 12:40:55 PM   Pg 62 0f63   Trans ID: LCV2026644662
+
+
+
+
+ Washington Borough
+ Affordability Assistance Operating Manual                                       eves
+
+
+
+
+                                             Appendix D
+
+                         Summary of Washington Borough’s
+
+                    Affordability Assistance Program Terms
+                                                                                                                                                                                                                                                                                                                                                                                                                                        wsnuisSeo!id                                                                                                      MO1-ARBAaWOIUl
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             WRN-L-000041-25
+                                             SJOPUs}6984 UyDjpSIPqGAQcuOiiPguUDiU)pMjqOOoPS©jLUUDeOWyIUlAODBfdUSISsY$0jSSYOODADuSNUDdO pyOYyBsNOY
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             03/12/2026 12:40:55 PM
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Pg 63 0f63
+
+                                                                                                                                                                                        bai
+             :ysisysoyUsUiUJMmOo@;)GQuOPjIyJsO}ojO{UaNeAq]Oo}6qpiodeeiioAdQanpuoIpUCy0}AUDpaNByAss“oOH
+            U>=IsiIdsMjhewSOeEsUGuanIDwpjUiouAesOyDaiIWgtSuAa\jyDOuYa”MoBBauApSeAIiNnScaGdiOcwgSUaoUuByMo,Du;AssJjaxoOuOaAYjpsnInudPaO{gyueSS!$sdOGy/oxDuSydeeOBpOaDadDpNiPoUDeSwDjn{-IuoHSSaIpSjwWDAWODSn0OdfOedJaO}ddyePonNsUcosOOOau1FInoaUiYtcEnOi;AdLOioOejis}poh-ejiusSAaeduBds}ApP4OPeuSUujAnDDYqo)jsasSEeeepSooOiOppPolpdjQj[iaooQOsuUsUduOUppPeo9e5oad}a@unS©uiU‘Je0"O@U;hqjCoeeuI8sqGqe6aq)||SsSaPfpApohIajjIOonnoGaypUsyAesAhehsn@SsenziWiNnNssjOOooyoYydaYuUWnsw4bFiAiaMdk8oOe39esTqQ                                                                          pazyoud
+AjUOa=,SEIONAywRa=BeOujusNuozaujwNDAaOenIsgD1gsj20O0U5NO7puN{jBoSosIYGAKBPuSosusuyJDpileyYoiuOusryrPHowAspIAIRoypouSenYODwe}dPUYUdasSAo0NDsOasyoypp)b‘ljuoGgOU!ojJU-uOUOOoODs)fUNyjsIB@hoSwaAn|Gs)-jyyoSQeOpQsByO=xPpOwnuPsDSPIPaoJjUlOWIYIsAOuyYiOvOOuPUsWosYojYlDMpODjUeNGyBBLSHSLS]yu1NUeHUU8OrAOAOyY6MNN0YDCBsNGAAonWGcQm}o2i|0AggmWd;AioPdcnpdIunWiaOPnIy0qYPX0y1SYo;oBNyWpoOnOswiUsYiDs'oNjI$O1yuoH$naMYoYSdUePI"eoYIuy>eD|FjOsX!pissUusytOo)’OySsrAaeWeyu0soSnAopJjppQGjsi5iUooo6pODutudsdUeloaDeDpa:gysoOe}4uasegA0uu?dj0Aau$)pm)eu=9p6qouso|uddsaSAph1IryBeosn9.Apyp28Pae=j'raQzUspoSyInsauPeO6yoIOsHSs;yoItUunSnoPWd-oMSMayD0e]q
+10JOPUE—OOeBugojo)'1$151BS“16JOGFOUsSUN)iRtESPITM0RPRIORO}AMSBUQOUNME“TORMUIOY                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Trans ID: LCV2026644662
 
