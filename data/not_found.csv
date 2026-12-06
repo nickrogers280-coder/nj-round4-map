@@ -441,3 +441,10 @@ Bergen,Fairview,fairview-aho-block-603,verify,Block 603 Lot 25 excluded from AHO
 Bergen,Fairview,,verify,AHO overlay parking standard,Ord. 26-04 full text,Ordinance gives no parking standard (presumably RSIS/underlying code),open,Check Borough code,2026-12-06
 Hudson,Harrison,harrison-town-prior-senior-housing,no block/lot,Block/lot for 774 Harrison Avenue,Court plan text,,open,Look up 774 Harrison Ave on parcel layer,2026-12-06
 Hudson,Harrison,,document unreadable,Compliance order L27925InreHarrison.pdf (2026-11-23),court-texts index (method error),,open,Re-fetch court text; check conditions,2026-12-06
+Hudson,Kearny,kearny-prior-kearny-senior-housing,no block/lot,Block/lot for 681-697 Schuyler Avenue,Court plan text,,open,Look up address on parcel layer,2026-12-06
+Hudson,Kearny,kearny-prior-494-belgrove,no block/lot,Block/lot for 494 Belgrove Drive,Court plan text,,open,Look up address on parcel layer,2026-12-06
+Hudson,Kearny,kearny-prior-59-clinton,no block/lot,Block/lot for 59 Clinton Avenue,Court plan text,,open,Look up address on parcel layer,2026-12-06
+Hudson,Kearny,kearny-prior-47-clinton,no block/lot,Block/lot for 47 Clinton Avenue,Court plan text,,open,Look up address on parcel layer,2026-12-06
+Hudson,Kearny,kearny-prior-132-pleasant,no block/lot,Block/lot for 132 Pleasant Place,Court plan text,,open,Look up address on parcel layer,2026-12-06
+Hudson,Kearny,,document unreadable,Compliance order L27825InreKearny.pdf (2026-11-23),court-texts index (method error),,open,Re-fetch court text; check conditions,2026-12-06
+Hudson,Kearny,,standards not found,Bulk standards of Schuyler Ave Redevelopment Plan TOD sub-districts,Court plan and ordinance texts,Only density and set-aside given,open,Find Ord. 2019-O-19 / 2020-35 on town site or ecode360,2026-12-06
