@@ -439,3 +439,5 @@ Bergen,Fairview,,document not available,"Amended HEFSP required by compliance or
 Bergen,Fairview,,document not available,"HEFSP appendices / Part 2 (Vacant Land Analysis, RDP assumptions, Draft Spending Plan, Key Terms, numbers resolution)",data/court_filings.csv; Part 1 table of contents,"Only ""FinalHEFSPPart1.pdf"" (25 pp.) posted; appendix listed on p. 24 of TOC is not on NJ Courts",open,Ask town / check town website,2026-12-06
 Bergen,Fairview,fairview-aho-block-603,verify,Block 603 Lot 25 excluded from AHO (Lots 1-24 and 26-42 listed),Ord. 26-04 Sec. 2 OCR,Recorded as written,open,Confirm against tax map,2026-12-06
 Bergen,Fairview,,verify,AHO overlay parking standard,Ord. 26-04 full text,Ordinance gives no parking standard (presumably RSIS/underlying code),open,Check Borough code,2026-12-06
+Hudson,Harrison,harrison-town-prior-senior-housing,no block/lot,Block/lot for 774 Harrison Avenue,Court plan text,,open,Look up 774 Harrison Ave on parcel layer,2026-12-06
+Hudson,Harrison,,document unreadable,Compliance order L27925InreHarrison.pdf (2026-11-23),court-texts index (method error),,open,Re-fetch court text; check conditions,2026-12-06
