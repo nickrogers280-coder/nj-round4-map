@@ -1,8 +1,4 @@
 priority,county,municipality,mun_code,extracted_on,status,court_status,plan_parts,ordinances,reasons
-7,Bergen,Hasbrouck Heights,0225,2026-11-29,needs OCR,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; was a scan; check court-texts for OCR text; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-7,Bergen,Ho-Ho-Kus,0228,2026-11-29,needs OCR,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; was a scan; check court-texts for OCR text; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-7,Bergen,Lodi,0231,2026-11-29,needs OCR,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; was a scan; check court-texts for OCR text; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-7,Bergen,Midland Park,0235,2026-11-23,needs OCR,"2025 plan, compliant",1,3,"3 implementing ordinance file(s) on NJ Courts not read; was a scan; check court-texts for OCR text; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 7,Bergen,Northvale,0240,2026-11-24,partial,"2025 plan, compliant",2,6,6 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts; logged partial
 7,Bergen,Upper Saddle River,0263,2026-11-23,partial,"2025 plan, compliant",2,4,4 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts; logged partial
 7,Bergen,Westwood,0267,2026-11-24,needs OCR,"2025 plan, no compliance order yet",1,6,"6 implementing ordinance file(s) on NJ Courts not read; was a scan; check court-texts for OCR text; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
