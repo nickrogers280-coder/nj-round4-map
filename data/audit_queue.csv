@@ -1,9 +1,4 @@
 priority,county,municipality,mun_code,extracted_on,status,court_status,plan_parts,ordinances,reasons
-9,Burlington,Springfield Twp,0334,2026-11-29,done,2026 / amended plan,1,3,"3 implementing ordinance file(s) on NJ Courts not read; log notes a gap (e.g. appendices, newer ordinances or amendment not read); court now has a 2026 / amended plan"
-9,Camden,Barrington,0403,2026-11-29,partial,2026 / amended plan,2,5,"5 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-9,Cape May,Ocean City,0508,2026-11-29,partial,2026 / amended plan,3,3,"3 implementing ordinance file(s) on NJ Courts not read; plan filed in 3 parts; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-9,Cape May,Woodbine,0516,2026-11-29,needs OCR,2026 / amended plan,1,3,3 implementing ordinance file(s) on NJ Courts not read; was a scan; check court-texts for OCR text; court now has a 2026 / amended plan
-9,Hunterdon,Alexandria,1001,2026-11-24,partial,2026 / amended plan,2,3,"3 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 9,Middlesex,Milltown,1211,2026-11-24,partial,"2025 plan, compliant",2,1,"1 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 9,Morris,Mine Hill,1420,2026-11-23,partial,2026 / amended plan,2,2,"2 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 8,Bergen,Hillsdale,0227,2026-11-22,done,2026 / amended plan,2,6,"6 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
