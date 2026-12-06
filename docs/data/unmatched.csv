@@ -141,9 +141,6 @@ harringtonpark-allegro,Bergen,Harrington Park,Allegro Senior Living (assisted li
 usr-prior-crescent-village,Bergen,Upper Saddle River,Crescent Village,,,No block/lot listed
 usr-prior-pinnacle,Bergen,Upper Saddle River,Pinnacle Properties (East & West),,,No block/lot listed
 usr-prior-lancaster,Bergen,Upper Saddle River,Lancaster,,,No block/lot listed
-usr-prior-porcelanosa,Bergen,Upper Saddle River,Porcelanosa,,,No block/lot listed
-usr-prior-160-168-e-crescent,Bergen,Upper Saddle River,160-168 E. Crescent Ave,,,No lot found at '168 EAST CRESCENT'
-usr-r3-172-176-e-crescent,Bergen,Upper Saddle River,172-176 E. Crescent Ave,,,No lot found at '176 EAST CRESCENT'
 maywood-r3-devereux,Bergen,Maywood,Devereux Foundation,,,No block/lot listed
 maywood-r3-nipd,Bergen,Maywood,NIPD of New Jersey,,,No block/lot listed
 maywood-r3-spectrum,Bergen,Maywood,Spectrum for Living,,,No block/lot listed
@@ -386,9 +383,14 @@ elmwood-park-prior-arc-bergen-passaic,Bergen,Elmwood Park,Arc of Bergen/Passaic 
 elmwood-park-prior-uja,Bergen,Elmwood Park,UJA group home,,,No block/lot listed
 elmwood-park-prior-devereux,Bergen,Elmwood Park,Devereaux group home,,,No block/lot listed
 elmwood-park-r3-riverfront-apartments,Bergen,Elmwood Park,Riverfront Apartments,,,No block/lot listed
+northvale-rmi-overlay,Bergen,Northvale,Residential Multifamily Inclusionary Overlay District,1102,6,Lot not found on block
 northvale-155-veterans-drive,Bergen,Northvale,155 Veterans Drive (former VFW post),1011,5,Lot not found on block
 northvale-li-overlay,Bergen,Northvale,Light Industrial (LI) Zone Inclusionary Overlay,,,No block/lot listed
-northvale-prior-senior-residence,Bergen,Northvale,Northvale Senior Residence,,,No block/lot listed
+northvale-prior-senior-residence,Bergen,Northvale,Northvale Senior Residence LP,,,No block/lot listed
+northvale-prior-nat-inst-people-disabilities,Bergen,Northvale,National Institute for People with Disabilities,,,No block/lot listed
+northvale-prior-franklin-heights,Bergen,Northvale,Franklin Heights,,,No block/lot listed
+northvale-prior-spectrum-for-living,Bergen,Northvale,Spectrum for Living,,,No block/lot listed
+northvale-prior-new-concepts-for-living,Bergen,Northvale,New Concepts for Living,,,No block/lot listed
 ridgewood-chestnut-street-c-r-1,Bergen,Ridgewood,Chestnut Street C-R-1 Inclusionary District,,,No block/lot listed
 ridgewood-downtown-b1-b2,Bergen,Ridgewood,Downtown B-1 & B-2 Districts,,,No block/lot listed
 ridgewood-r3-b-3,Bergen,Ridgewood,North Maple Avenue & Goffle Road B-3 Districts,,,No block/lot listed
@@ -1488,3 +1490,76 @@ midland-park-prior-west-bergen-mh-1,Bergen,Midland Park,West Bergen Mental Healt
 midland-park-prior-west-bergen-mh-2,Bergen,Midland Park,West Bergen Mental Health II,,,No block/lot listed
 midland-park-prior-west-bergen-mh-3,Bergen,Midland Park,West Bergen Mental Health III,,,No block/lot listed
 midland-park-prior-greenwood-central,Bergen,Midland Park,Greenwood & Central Ave,,,No block/lot listed
+east-windsor-arc-group-homes,Mercer,East Windsor,ARC alternative living group homes (proposed),,,No block/lot listed
+east-windsor-prior-windsor-meadows,Mercer,East Windsor,Windsor Meadows (Calton / Oakwood Homes),,,No block/lot listed
+hamilton-mer-train-station,Mercer,Hamilton Twp,Redevelopment of the Train Station and Surrounding Properties,1505,10,Lot not found on block
+hamilton-mer-train-station,Mercer,Hamilton Twp,Redevelopment of the Train Station and Surrounding Properties,1505,12,Lot not found on block
+hamilton-mer-prior-society-hill,Mercer,Hamilton Twp,Society Hill I & II,,,No block/lot listed
+hamilton-mer-prior-arc-cedar-lane,Mercer,Hamilton Twp,Mercer ARC - Cedar Lane,,,No block/lot listed
+hamilton-mer-prior-arc-route-156,Mercer,Hamilton Twp,Mercer ARC - Route 156,,,No block/lot listed
+hamilton-mer-prior-community-options,Mercer,Hamilton Twp,Community Options Group Home,,,No block/lot listed
+hamilton-mer-prior-enable-gallavan,Mercer,Hamilton Twp,Enable Group Home - Gallavan Way,,,No block/lot listed
+hamilton-mer-prior-enable-flock,Mercer,Hamilton Twp,Enable Group Home - Flock Road,,,No block/lot listed
+hamilton-mer-prior-options,Mercer,Hamilton Twp,Options Group Home,,,No block/lot listed
+hamilton-mer-prior-arc-murray,Mercer,Hamilton Twp,Mercer ARC - Murray Avenue,,,No block/lot listed
+hamilton-mer-prior-arc-compton,Mercer,Hamilton Twp,Mercer ARC - Compton Way,,,No block/lot listed
+hamilton-mer-prior-arc-phaeton,Mercer,Hamilton Twp,Mercer ARC - Phaeton Drive,,,No block/lot listed
+hamilton-mer-prior-veterans-center,Mercer,Hamilton Twp,Mercer County Veterans Center,,,No block/lot listed
+hamilton-mer-prior-project-freedom-kuser,Mercer,Hamilton Twp,Project Freedom - Kuser Road,,,No block/lot listed
+hamilton-mer-prior-voca,Mercer,Hamilton Twp,VOCA,,,No block/lot listed
+hamilton-mer-prior-visitation-homes,Mercer,Hamilton Twp,Visitation Homes (three homes),,,No block/lot listed
+hamilton-mer-prior-allies-redfern,Mercer,Hamilton Twp,Allies - Redfern Avenue,,,No block/lot listed
+hamilton-mer-prior-allies-wilfred,Mercer,Hamilton Twp,Allies - Wilfred Avenue,,,No block/lot listed
+hamilton-mer-prior-serv-lohli,Mercer,Hamilton Twp,SERV - Lohli Drive,,,No block/lot listed
+hamilton-mer-prior-serv-bainbridge,Mercer,Hamilton Twp,SERV - Bainbridge Court,,,No block/lot listed
+hamilton-mer-prior-serv-colonial,Mercer,Hamilton Twp,SERV - Colonial Avenue,,,No block/lot listed
+hamilton-mer-prior-eden-blue-devil,Mercer,Hamilton Twp,Eden - Blue Devil Lane,,,No block/lot listed
+hamilton-mer-prior-eden-princeton,Mercer,Hamilton Twp,Eden - Princeton Avenue,,,No block/lot listed
+hamilton-mer-prior-homefront-ii,Mercer,Hamilton Twp,Homefront II,,,No block/lot listed
+hamilton-mer-prior-homefront-iv-moffat,Mercer,Hamilton Twp,Homefront IV - Moffat Avenue,,,No block/lot listed
+hamilton-mer-prior-homefront-iv-francis,Mercer,Hamilton Twp,Homefront IV - Francis Avenue,,,No block/lot listed
+hamilton-mer-prior-homefront-transitional,Mercer,Hamilton Twp,Homefront Transitional,,,No block/lot listed
+hamilton-mer-r3-arc-r3,Mercer,Hamilton Twp,Mercer ARC (Round 3),,,No block/lot listed
+hamilton-mer-r3-project-freedom-alito,Mercer,Hamilton Twp,Project Freedom - Sam Alito Drive,,,No block/lot listed
+hamilton-mer-r3-homefront-iv-newkirk,Mercer,Hamilton Twp,Homefront IV - Newkirk Avenue,,,No block/lot listed
+hamilton-mer-r3-homefront-ix,Mercer,Hamilton Twp,Homefront IX,,,No block/lot listed
+hamilton-mer-r3-homefront-x-greenwood,Mercer,Hamilton Twp,Homefront X - Greenwood,,,No block/lot listed
+hamilton-mer-r3-homefront-xi-moffat,Mercer,Hamilton Twp,Homefront XI and Homefront - Moffat Avenue,,,No block/lot listed
+hamilton-mer-r3-homefront-xvi,Mercer,Hamilton Twp,Homefront XVI - Connecticut Avenue,,,No block/lot listed
+hamilton-mer-r3-capstone-infill,Mercer,Hamilton Twp,Capstone Infill,,,No block/lot listed
+hamilton-mer-r3-twin-ponds,Mercer,Hamilton Twp,Twin Ponds,,,No block/lot listed
+hamilton-mer-r3-brandywine-woods,Mercer,Hamilton Twp,Brandywine Woods,,,No block/lot listed
+hamilton-mer-r3-enchantment-villas,Mercer,Hamilton Twp,Enchantment Villas,,,No block/lot listed
+hamilton-mer-r3-homestead,Mercer,Hamilton Twp,The Homestead,,,No block/lot listed
+hamilton-mer-r3-vintage-court,Mercer,Hamilton Twp,Vintage Court,,,No block/lot listed
+hamilton-mer-r3-hamilton-senior-living,Mercer,Hamilton Twp,Hamilton Senior Living,,,No block/lot listed
+hightstown-r3-habitat-scattered,Mercer,Hightstown,Habitat for Humanity (scattered sites),,,No block/lot listed
+hopewell-twp-brandon-farms-extension,Mercer,Hopewell Twp,Brandon Farms Extension of Controls,,,No block/lot listed
+hopewell-twp-pcdi,Mercer,Hopewell Twp,Princeton Child Development Institute Buildings 1 and 2,,,No block/lot listed
+hopewell-twp-arc-mercer,Mercer,Hopewell Twp,ARC Mercer Group Homes,,,No block/lot listed
+hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,3.01,Lot not found on block
+hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,5.01,Lot not found on block
+hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,6.01,Lot not found on block
+hopewell-twp-r3-hopewell-gardens,Mercer,Hopewell Twp,Hopewell Gardens,,,No block/lot listed
+hopewell-twp-prior-cifa,Mercer,Hopewell Twp,CIFA Group Home,,,No block/lot listed
+hopewell-twp-prior-community-options,Mercer,Hopewell Twp,Community Options Group Home,,,No block/lot listed
+hopewell-twp-prior-homefront,Mercer,Hopewell Twp,HomeFront Group Home,,,No block/lot listed
+hopewell-twp-prior-wrick-avenue,Mercer,Hopewell Twp,Wrick Avenue Group Home,,,'WRICK' matches 16 lots; add block/lot
+hopewell-twp-prior-minnietown-lane,Mercer,Hopewell Twp,Minnietown Lane Group Home,,,'MINNIETOWN' matches 16 lots; add block/lot
+hopewell-twp-prior-project-freedom,Mercer,Hopewell Twp,Project Freedom,,,No block/lot listed
+hopewell-twp-prior-brandon-farms,Mercer,Hopewell Twp,Brandon Farms,,,No block/lot listed
+hopewell-twp-prior-pennington-pointe,Mercer,Hopewell Twp,Pennington Pointe,,,No block/lot listed
+pennington-blackwell,Mercer,Pennington,Blackwell - Brookside Avenue,,,No block/lot listed
+pennington-pennington-point,Mercer,Pennington,Pennington Point,,,No block/lot listed
+pennington-prior-capital-health-heritage,Mercer,Pennington,Capital Health - Heritage (American Properties),,,No block/lot listed
+pennington-r3-hmu-shopping-centers,Mercer,Pennington,HMU Highway Mixed-Use District (Pennington Square Shopping Center and Shoppes at Pennington),,,No block/lot listed
+robbinsville-prior-foxmoor,Mercer,Robbinsville,Foxmoor,,,No block/lot listed
+robbinsville-prior-project-freedom,Mercer,Robbinsville,Project Freedom,,,No block/lot listed
+robbinsville-r3-sharbell-town-center,Mercer,Robbinsville,Sharbell Town Center rentals,,,No block/lot listed
+robbinsville-r3-sharbell-union-lofts,Mercer,Robbinsville,Sharbell Union Lofts,,,No block/lot listed
+robbinsville-r3-sharbell-springside,Mercer,Robbinsville,Sharbell Springside,,,No block/lot listed
+robbinsville-r3-rose-hill,Mercer,Robbinsville,Rose Hill assisted living,,,No block/lot listed
+robbinsville-r3-town-center-south,Mercer,Robbinsville,Town Center South (Capodagli / Project Freedom),,,No block/lot listed
+robbinsville-r3-robbinsville-commons-ii,Mercer,Robbinsville,Robbinsville Commons II (King),,,No block/lot listed
+avon-by-the-sea-801-main-street,Monmouth,Avon-by-the-Sea,801 Main Street,3,5.01,Lot not found on block
+avon-by-the-sea-801-main-street,Monmouth,Avon-by-the-Sea,801 Main Street,3,5.02,Lot not found on block
