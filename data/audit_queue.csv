@@ -1,16 +1,4 @@
 priority,county,municipality,mun_code,extracted_on,status,court_status,plan_parts,ordinances,reasons
-6,Bergen,Elmwood Park,0211,2026-11-24,partial,2026 / amended plan,1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Englewood,0215,2026-11-22,partial,"2025 plan, compliant",1,4,"4 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Englewood Cliffs,0216,2026-11-22,partial,"2025 plan, compliant",1,9,"9 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Franklin Lakes,0220,2026-11-24,partial,"2025 plan, no compliance order yet",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Harrington Park,0224,2026-11-23,partial,2026 / amended plan,1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Haworth,0226,2026-11-23,partial,"2025 plan, compliant",1,4,"4 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Norwood,0241,2026-11-22,partial,"2025 plan, no compliance order yet",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Park Ridge,0247,2026-11-22,partial,2026 / amended plan,1,2,"2 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,River Edge,0252,2026-11-23,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Tenafly,0261,2026-11-22,partial,2026 / amended plan,1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Waldwick,0264,2026-11-19,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Wallington,0265,2026-11-22,partial,"2025 plan, no compliance order yet",2,0,"plan filed in 2 parts; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 6,Bergen,Washington Twp,0266,2026-11-29,partial,"2025 plan, compliant",1,4,"4 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 6,Bergen,Wood-Ridge,0269,2026-11-24,done,"2025 plan, compliant",2,1,1 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts
 6,Bergen,Woodcliff Lake,0268,2026-11-24,partial,2026 / amended plan,1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
