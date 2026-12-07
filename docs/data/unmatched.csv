@@ -1,6 +1,6 @@
 site_id,county,municipality,site_name,block,lot,reason
-alpine-r3-sylco,Bergen,Alpine,Sylco site townhouses,,,'CLOSTER DOCK' matches 50 lots; add block/lot
-alpine-bcuw,Bergen,Alpine,Bergen County United Way affordable housing site,,,No block/lot listed
+alpine-prior-municipal-site,Bergen,Alpine,Municipal Site 100% affordable development,39,2.01,Lot not found on block
+alpine-r3-bcuw,Bergen,Alpine,Bergen County United Way expansion of the municipal affordable site,39,2.01,Lot not found on block
 eastrutherford-mud,Bergen,East Rutherford,Mixed-Use Development (MUD) Zone,,,No block/lot listed
 englewood-care-one,Bergen,Englewood,Care One site (7 N Woodland St & 405-431 E Palisade Ave),1902,501,Lot not found on block
 englewood-downtown-aho2,Bergen,Englewood,Downtown subzones added to AHO-2 overlay,,,No block/lot listed
@@ -349,9 +349,10 @@ boonton-town-r3-park-woods,Morris,Boonton (Town),Park Woods at Boulevard,,,No bl
 boonton-town-r3-elite-joyce,Morris,Boonton (Town),Elite/Joyce Holding Co.,,,No block/lot listed
 boonton-town-r3-110-south-terrace,Morris,Boonton (Town),NewBridge Services Inc.: 110 South Terrace,,,No lot found at '110 SOUTH TERRACE'
 bogota-aho1-leonia-ave,Bergen,Bogota,"Leonia Avenue AHO-1 Overlay (Blocks 45 and 60, all lots)",,,No block/lot listed
-bogota-the-gabriel,Bergen,Bogota,The Gabriel,,,No block/lot listed
-bogota-silver-maple-gardens,Bergen,Bogota,Silver Maple Gardens I and II (extension of controls),,,No block/lot listed
-bogota-prior-atwater,Bergen,Bogota,Atwater Apartments (West Fort Lee Road Redevelopment),,,No block/lot listed
+bogota-r3-atwater,Bergen,Bogota,Atwater (West Fort Lee Road Redevelopment Plan),3,4,Lot not found on block
+bogota-r3-atwater,Bergen,Bogota,Atwater (West Fort Lee Road Redevelopment Plan),3,7,Lot not found on block
+bogota-r3-atwater,Bergen,Bogota,Atwater (West Fort Lee Road Redevelopment Plan),3,8,Lot not found on block
+bogota-r3-atwater,Bergen,Bogota,Atwater (West Fort Lee Road Redevelopment Plan),3,9,Lot not found on block
 dumont-prior-roche-apartments,Bergen,Dumont,David F. Roche Apartments,,,No block/lot listed
 dumont-r3-schraalenburgh-senior,Bergen,Dumont,Schraalenburgh Senior Housing,,,No block/lot listed
 dumont-r3-landmark-dumont,Bergen,Dumont,"Landmark Dumont, LLC",,,No block/lot listed
@@ -749,12 +750,13 @@ linwood-surfside-recovery,Atlantic,Linwood,Surfside Recovery (transitional livin
 northfield-r3-mason-wabash,Atlantic,Northfield,Mason Properties (Mill Road / Wabash Avenue),52,4.01,Lot not found on block
 northfield-r3-mgs-cresson-ave,Atlantic,Northfield,MGS Development (Cresson Avenue),,,'CRESSON' matches 16 lots; add block/lot
 northfield-prior-butterfly-116-oakcrest,Atlantic,Northfield,Butterfly Properties (116 Oakcrest),,,No lot found at '116 OAKCREST'
-somers-point-plantation-bay,Atlantic,Somers Point,Plantation Bay aka Greate Bay West,1945,2.02,Lot not found on block
+somers-point-prior-plantation-bay,Atlantic,Somers Point,Plantation Bay aka Greate Bay West,1945,2.02,Lot not found on block
 somers-point-90-broadway,Atlantic,Somers Point,90 Broadway,2018,1.08,Lot not found on block
 somers-point-90-broadway,Atlantic,Somers Point,90 Broadway,2018,2.02,Lot not found on block
+somers-point-r3-somers-point-apartments,Atlantic,Somers Point,Somers Point Apartments,,,No block/lot listed
 ventnor-dakota-oaks-hampshire,Atlantic,Ventnor,Dakota Properties - Oaks Integrated Care (336-338 Hampshire Drive),,,'HAMPSHIRE' matches 39 lots; add block/lot
 ventnor-dakota-oaks-wissahickon,Atlantic,Ventnor,Dakota Properties - Oaks Integrated Care (312-314 N Wissahickon Avenue),,,'WISSAHICKON' matches 50 lots; add block/lot
-ventnor-hansen-house,Atlantic,Ventnor,Hansen House CSLR,,,No block/lot listed
+ventnor-hansen-house,Atlantic,Ventnor,Hansen House CSLR (transitional housing),,,No block/lot listed
 ventnor-prior-shalom-towers,Atlantic,Ventnor,Shalom Towers,,,No block/lot listed
 closter-closter-commons,Bergen,Closter,Closter Commons (addition to District #3A),1607,3.17,Lot not found on block
 closter-closter-commons,Bergen,Closter,Closter Commons (addition to District #3A),1607,3.18,Lot not found on block
