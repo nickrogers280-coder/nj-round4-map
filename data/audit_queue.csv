@@ -1,13 +1,4 @@
 priority,county,municipality,mun_code,extracted_on,status,court_status,plan_parts,ordinances,reasons
-6,Burlington,Cinnaminson,0308,2026-11-29,partial,"2025 plan, compliant",1,2,"2 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Burlington,Maple Shade,0319,2026-11-29,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Camden,Cherry Hill,0409,2026-11-29,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Camden,Gibbsboro,0413,2026-11-29,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Camden,Gloucester Twp,0415,2026-11-29,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Camden,Haddon,0416,2026-11-29,partial,2026 / amended plan,1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Camden,Haddonfield,0417,2026-11-29,partial,"2025 plan, compliant",1,4,"4 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Cumberland,Bridgeton,0601,2026-11-29,partial,"2025 plan, compliant",1,4,"4 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Cumberland,Hopewell Twp,0607,2026-11-29,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 6,Essex,Livingston,0710,2026-11-24,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 6,Essex,Maplewood,0711,2026-11-24,partial,"2025 plan, no compliance order yet",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 6,Essex,Montclair,0713,2026-11-24,partial,2026 / amended plan,1,3,"3 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
