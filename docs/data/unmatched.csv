@@ -1,4 +1,9 @@
 site_id,county,municipality,site_name,block,lot,reason
+waldwick-bcuw-madeline,Bergen,Waldwick,BCUW/Madeline Housing Partners group home,163.16,18.01,Lot not found on block
+waldwick-r3-106-112-franklin-tpke,Bergen,Waldwick,106 and 112 Franklin Turnpike,105,42,Lot not found on block
+waldwick-prior-rca-white-pond,Bergen,Waldwick,White Pond Landing (RCA sending site),154,15,Lot not found on block
+waldwick-prior-rca-white-pond,Bergen,Waldwick,White Pond Landing (RCA sending site),154,16,Lot not found on block
+waldwick-prior-rca-white-pond,Bergen,Waldwick,White Pond Landing (RCA sending site),154,33,Lot not found on block
 alpine-prior-municipal-site,Bergen,Alpine,Municipal Site 100% affordable development,39,2.01,Lot not found on block
 alpine-r3-bcuw,Bergen,Alpine,Bergen County United Way expansion of the municipal affordable site,39,2.01,Lot not found on block
 eastrutherford-mud,Bergen,East Rutherford,Mixed-Use Development (MUD) Zone,,,No block/lot listed
