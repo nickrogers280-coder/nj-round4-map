@@ -1,7 +1,4 @@
 priority,county,municipality,mun_code,extracted_on,status,court_status,plan_parts,ordinances,reasons
-6,Bergen,Washington Twp,0266,2026-11-29,partial,"2025 plan, compliant",1,4,"4 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
-6,Bergen,Wood-Ridge,0269,2026-11-24,done,"2025 plan, compliant",2,1,1 implementing ordinance file(s) on NJ Courts not read; plan filed in 2 parts
-6,Bergen,Woodcliff Lake,0268,2026-11-24,partial,2026 / amended plan,1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 6,Burlington,Cinnaminson,0308,2026-11-29,partial,"2025 plan, compliant",1,2,"2 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 6,Burlington,Maple Shade,0319,2026-11-29,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 6,Camden,Cherry Hill,0409,2026-11-29,partial,"2025 plan, compliant",1,1,"1 implementing ordinance file(s) on NJ Courts not read; logged partial; log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
