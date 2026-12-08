@@ -71,7 +71,7 @@ def anchors(site: dict) -> list[re.Pattern]:
         if street:
             out.append(re.compile(rf"\b{re.escape(m.group(1))}\s+{re.escape(street[0])}", re.I))
     for b, l in re.findall(r"(\d+(?:\.\d+)?)\s*:\s*(\d+(?:\.\d+)?)", site.get("blocks_lots") or ""):
-        out.append(re.compile(rf"block\s+{re.escape(b)}\b[^.]{{0,40}}?lots?\s+(?:[\d.,\s&and]*?\b)?{re.escape(l)}\b", re.I))
+        out.append(re.compile(rf"block\s+{re.escape(b)}\b[^.]{{0,40}}?lots?\s+(?:[\d.,\s&and]*?\b)?{re.escape(l)}\b(?!\.\d)", re.I))
     words = [w for w in re.findall(r"[A-Za-z][A-Za-z'&]{3,}", site.get("site_name") or "") if w.lower() not in STOP]
     if words:
         # The two most distinctive words of the name, together.

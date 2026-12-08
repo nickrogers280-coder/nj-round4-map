@@ -57,7 +57,10 @@ a { color: var(--pin); }
 
 .body { position: relative; display: grid; grid-template-columns: 360px 1fr; min-height: 0; }
 .side { display: flex; flex-direction: column; min-height: 0; background: var(--panel); border-right: 1px solid var(--line); }
-.filters { display: grid; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.filters > * { min-width: 0; }
+.filters select { max-width: 100%; text-overflow: ellipsis; }
+.side { min-width: 0; overflow-x: hidden; }
 .search { width: 100%; box-sizing: border-box; background: var(--ground); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
 .search::placeholder { color: var(--ink-3); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -158,6 +161,11 @@ a { color: var(--pin); }
 .lots button:hover, .lots button[aria-current="true"] { border-color: var(--parcel); }
 .lots button span:last-child { color: var(--ink-2); text-align: right; }
 .links { display: flex; flex-wrap: wrap; gap: 8px; }
+.docs { list-style: none; margin: 0 0 6px; padding: 0; display: grid; gap: 6px; font-size: 12.5px; }
+.docs li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 8px; align-items: baseline; }
+.docs li a { color: var(--ink); overflow-wrap: anywhere; }
+.docs li small { grid-column: 2; color: var(--ink-3); font-size: 11.5px; }
+.docs-more summary { cursor: pointer; font-size: 12.5px; color: var(--ink-2); margin: 4px 0 6px; }
 .links a, .copy { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel-2); color: var(--ink); text-decoration: none; font-size: 12.5px; cursor: pointer; }
 .links a:hover, .copy:hover { border-color: var(--pin); }
 .copy { padding: 2px 7px; font-size: 11px; margin-left: 6px; vertical-align: 1px; }
@@ -207,7 +215,6 @@ a { color: var(--pin); }
           <input id="min-acres" type="number" min="0" step="0.1" placeholder="Min. acres" aria-label="Minimum acres">
           <input id="min-dens" type="number" min="0" step="1" placeholder="Min. du/ac" aria-label="Minimum zoned density, units per acre">
           <select id="bonus-f" aria-label="Bonus credits"><option value="">Any bonus credits</option><option value="claimed">Bonus credits claimed in plan</option><option value="screen">May qualify for a bonus</option><option value="transit">May qualify: transit (½ mi)</option></select>
-          <select id="status" aria-label="Site status"><option value="">Any status</option></select>
         </div>
         <div class="row" id="ctx-filters" hidden>
           <select id="transit-f" aria-label="Near transit"><option value="">Any distance to transit</option><option value="train05">Train / light rail / PATH within ½ mi</option><option value="train1">Train / light rail / PATH within 1 mi</option><option value="ferry1">Ferry within 1 mi</option><option value="bus025">Bus stop within ¼ mi</option></select>
@@ -514,7 +521,6 @@ a { color: var(--pin); }
     const counties = [...new Set([...TOWNS.map((t) => t.county), ...SITES.map((s) => s.p.county)])].filter(Boolean).sort();
     fillSelect($("#county"), counties);
     refreshTowns();
-    fillSelect($("#status"), [...new Set(SITES.map((s) => s.p.site_status).filter(Boolean))].sort());
   }
   function refreshTowns() {
     const c = $("#county").value;
@@ -651,6 +657,7 @@ a { color: var(--pin); }
           return `<button type="button" data-pin="${esc(r.pams_pin)}" aria-current="${q && r.pams_pin === q.pams_pin}"><span class="mono">${esc(r.block)} · ${esc(r.lot)}</span><span>${esc(titleCase(r.prop_loc || ""))}${r.parcel_acres ? " · " + r.parcel_acres + " ac" : ""}</span></button>`;
         }).join("")}</div></div>` : ""}
         <div class="sec" id="d-ctx">${ctxHTML(s)}</div>
+        <div class="sec" id="d-docs"></div>
         <div class="links">
           ${ll ? `<a href="https://www.google.com/maps/search/?api=1&query=${ll}" target="_blank" rel="noopener">Google Maps</a>
           <a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${ll}" target="_blank" rel="noopener">Street View</a>` : ""}
@@ -658,6 +665,7 @@ a { color: var(--pin); }
         </div>
       </div>`;
     $("#d-close").onclick = closeDetail;
+    fillDocs(s);
     $("#detail").querySelectorAll(".copy").forEach((b) => {
       const label = b.textContent;
       b.onclick = async () => {
@@ -698,6 +706,32 @@ a { color: var(--pin); }
       onEachFeature: (f, layer) => layer.bindTooltip(`${f.properties.block} · ${f.properties.lot}`, { permanent: true, direction: "center", className: "lot-label" }),
     }).addTo(map);
   }
+  // Court-filed documents for the site: the ones that mention it first, opened at that page.
+  async function fillDocs(s) {
+    const d = await getJSON("data/site_docs.json"), box = $("#d-docs");
+    if (!box || selected !== s.id) return;
+    const p = s.p, all = (d && d.towns[p.county + "|" + p.municipality]) || [];
+    const hits = ((d && d.sites[p.site_id]) || []).filter(([i]) => all[i]);
+    const hitSet = new Set(hits.map(([i]) => i));
+    const row = (f, page) => `<li><span class="tag" style="--t:${DOC_HEX[f.kind] || "#a3b1bf"}">${esc(f.kind)}</span>
+      <a href="${esc(f.url)}${page ? "#page=" + page : ""}" target="_blank" rel="noopener">${esc(docTitle(f))}${page ? ", p. " + page : ""}</a>
+      <small>${esc(f.posted ? "Filed " + f.posted : "")}${f.name ? " · " + esc(f.name) : ""}</small></li>`;
+    const order = (a, b) => (DOC_ORDER[all[a[0]].kind] ?? 9) - (DOC_ORDER[all[b[0]].kind] ?? 9);
+    const rest = all.map((f, i) => [f, i]).filter(([, i]) => !hitSet.has(i));
+    const plan = p.plan_url && !all.some((f) => f.url.split("?")[0] === p.plan_url.split("?")[0])
+      ? `<li><span class="tag" style="--t:${DOC_HEX.Plan}">Plan</span><a href="${esc(p.plan_url)}" target="_blank" rel="noopener">${esc(p.plan_doc || "Plan used for this site")}</a><small>${p.plan_page ? "site on p. " + esc(p.plan_page) : ""}</small></li>` : "";
+    if (!hits.length && !all.length && !plan) { box.innerHTML = ""; return; }
+    box.innerHTML = `<h3>Documents</h3>
+      ${hits.length ? `<p class="ctx-note" style="margin:0 0 6px">Court filings that mention this site (by its block/lot, address, zone or name):</p>
+        <ul class="docs">${hits.sort(order).map(([i, pg]) => row(all[i], pg)).join("")}</ul>` : ""}
+      ${plan ? `<ul class="docs">${plan}</ul>` : ""}
+      ${rest.length ? `<details class="docs-more"><summary>${hits.length ? "Other" : "All"} ${rest.length} NJ Courts filing${rest.length === 1 ? "" : "s"} for ${esc(p.municipality)}</summary>
+        <ul class="docs">${rest.map(([f]) => row(f)).join("")}</ul></details>` : ""}`;
+  }
+  const docTitle = (f) => (f.type || f.kind).replace(/\bAnd\b/g, "and").replace(/\bOf\b/g, "of").replace("Order/Certificate", "Order / certificate");
+  const DOC_HEX = { "Ordinance": "#f2a541", "Compliance order": "#5fd38d", "Plan": "#7cc4ff", "Resolution": "#c49cff", "Filing": "#a3b1bf" };
+  const DOC_ORDER = { "Ordinance": 0, "Plan": 1, "Compliance order": 2, "Resolution": 3, "Filing": 4 };
+
   function closeDetail() {
     const prev = selected;
     selected = null;
@@ -722,7 +756,7 @@ a { color: var(--pin); }
   function resetFilters() {
     Object.assign(state, { transit: "", oz: "", q: "", county: "", town: "", status: "", minUnits: NaN, minAcres: NaN, minDens: NaN, bonus: "", builds: new Set(BUILDS.map((b) => b.key)), mechs: new Set(MECHS.map((m) => m.key)), rounds: new Set(ROUNDS.map((r) => r.key)) });
     $("#build-chips").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "true"));
-    ["#q", "#county", "#town", "#status", "#min-units", "#min-acres", "#min-dens", "#bonus-f", "#transit-f", "#oz-f"].forEach((sel) => ($(sel).value = ""));
+    ["#q", "#county", "#town", "#min-units", "#min-acres", "#min-dens", "#bonus-f", "#transit-f", "#oz-f"].forEach((sel) => ($(sel).value = ""));
     $("#mech-chips").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "true"));
     $("#round-chips").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "true"));
     refreshTowns(); refresh();
@@ -758,7 +792,6 @@ a { color: var(--pin); }
     $("#q").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); refresh(); });
     $("#county").addEventListener("change", (e) => { state.county = e.target.value; state.town = ""; $("#town").value = ""; refreshTowns(); refresh(true); });
     $("#town").addEventListener("change", (e) => { state.town = e.target.value; refresh(true); });
-    $("#status").addEventListener("change", (e) => { state.status = e.target.value; refresh(); });
     $("#transit-f").addEventListener("change", (e) => { state.transit = e.target.value; refresh(); });
     $("#oz-f").addEventListener("change", (e) => { state.oz = e.target.value; refresh(); });
     $("#min-units").addEventListener("input", (e) => { state.minUnits = parseFloat(e.target.value); refresh(); });
