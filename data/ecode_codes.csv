@@ -1,0 +1,518 @@
+county,municipality,mun_code,ecode,ecode_name
+Atlantic,Absecon,0101,AB0281,City of Absecon
+Atlantic,Atlantic City,0102,AT0848,Atlantic City
+Atlantic,Brigantine,0103,BR1062,City of Brigantine
+Atlantic,Buena,0104,BU0877,Borough of Buena
+Atlantic,Buena Vista,0105,BU0613,Township of Buena Vista
+Atlantic,Corbin City,0106,CO0876,City of Corbin
+Atlantic,Egg Harbor City,0107,EG0268,Egg Harbor City
+Atlantic,Egg Harbor Twp,0108,EG0915,Township of Egg Harbor
+Atlantic,Estell Manor,0109,ES0890,City of Estell Manor
+Atlantic,Folsom,0110,FO2033,Borough of Folsom
+Atlantic,Galloway,0111,GA0362,Township of Galloway
+Atlantic,Hamilton Twp,0112,HA0315,Township of Hamilton
+Atlantic,Linwood,0114,LI0186,City of Linwood
+Atlantic,Longport,0115,LO0700,Borough of Longport
+Atlantic,Margate City,0116,MA0562,Margate City
+Atlantic,Mullica,0117,MU0269,Township of Mullica
+Atlantic,Northfield,0118,NO0505,City of Northfield
+Atlantic,Pleasantville,0119,PL0754,City of Pleasantville
+Atlantic,Port Republic,0120,PO0875,City of Port Republic
+Atlantic,Somers Point,0121,SO0221,City of Somers Point
+Atlantic,Ventnor,0122,VE0654,Ventnor City
+Atlantic,Weymouth,0123,WE1472,Township of Weymouth
+Bergen,Allendale,0201,AL0255,Borough of Allendale
+Bergen,Alpine,0202,AL1893,Borough of Alpine
+Bergen,Bergenfield,0203,BE1383,Borough of Bergenfield
+Bergen,Bogota,0204,BO4055,Borough of Bogota
+Bergen,Carlstadt,0205,CA2026,Borough of Carlstadt
+Bergen,Cliffside Park,0206,CL4038,Borough of Cliffside Park
+Bergen,Closter,0207,CL0218,Borough of Closter
+Bergen,Cresskill,0208,CR0806,Borough of Cresskill
+Bergen,Demarest,0209,DE0832,Borough of Demarest
+Bergen,Dumont,0210,DU0888,Borough of Dumont
+Bergen,East Rutherford,0212,EA1769,Borough of East Rutherford
+Bergen,Edgewater,0213,ED0532,Borough of Edgewater
+Bergen,Elmwood Park,0211,EL0259,Borough of Elmwood Park
+Bergen,Emerson,0214,EM0160,Borough of Emerson
+Bergen,Englewood,0215,EN2705,City of Englewood
+Bergen,Englewood Cliffs,0216,EN4071,Borough of Englewood Cliffs
+Bergen,Fair Lawn,0217,FA1754,Borough of Fair Lawn
+Bergen,Fairview,0218,FA4029,Borough of Fairview
+Bergen,Fort Lee,0219,FO1867,Borough of Fort Lee
+Bergen,Franklin Lakes,0220,FR0465,Borough of Franklin Lakes
+Bergen,Garfield,0221,GA0711,City of Garfield
+Bergen,Glen Rock,0222,GL0868,Borough of Glen Rock
+Bergen,Hackensack,0223,HA0454,City of Hackensack
+Bergen,Harrington Park,0224,HA0263,Borough of Harrington Park
+Bergen,Hasbrouck Heights,0225,HA1233,Borough of Hasbrouck Heights
+Bergen,Haworth,0226,HA4079,Borough of Haworth
+Bergen,Hillsdale,0227,HI1394,Borough of Hillsdale
+Bergen,Ho-Ho-Kus,0228,HO0180,Borough of Ho-Ho-Kus
+Bergen,Leonia,0229,LE0835,Borough of Leonia
+Bergen,Little Ferry,0230,LI0718,Borough of Little Ferry
+Bergen,Lodi,0231,LO0288,Borough of Lodi
+Bergen,Lyndhurst,0232,LY4106,Township of Lyndhurst
+Bergen,Mahwah,0233,MA0529,Township of Mahwah
+Bergen,Maywood,0234,MA0956,Borough of Maywood
+Bergen,Midland Park,0235,MI0485,Borough of Midland Park
+Bergen,Montvale,0236,MO0150,Borough of Montvale
+Bergen,Moonachie,0237,MO4066,Borough of Moonachie
+Bergen,New Milford,0238,NE0287,Borough of New Milford
+Bergen,North Arlington,0239,NO0519,Borough of North Arlington
+Bergen,Northvale,0240,NO0335,Borough of Northvale
+Bergen,Norwood,0241,NO1735,Borough of Norwood
+Bergen,Oakland,0242,OA0088,Borough of Oakland
+Bergen,Old Tappan,0243,OL1906,Borough of Old Tappan
+Bergen,Oradell,0244,OR1088,Borough of Oradell
+Bergen,Palisades Park,0245,PA1089,Borough of Palisades Park
+Bergen,Paramus,0246,PA1376,Borough of Paramus
+Bergen,Park Ridge,0247,PA0433,Borough of Park Ridge
+Bergen,Ramsey,0248,RA2820,Borough of Ramsey
+Bergen,Ridgefield,0249,RI0243,Borough of Ridgefield
+Bergen,Ridgefield Park,0250,RI0926,Village of Ridgefield Park
+Bergen,Ridgewood,0251,RI1200,Village of Ridgewood
+Bergen,River Edge,0252,RI1557,Borough of River Edge
+Bergen,River Vale,0253,RI0164,Township of River Vale
+Bergen,Rochelle Park,0254,RO0961,Township of Rochelle Park
+Bergen,Rockleigh,0255,RO0434,Borough of Rockleigh
+Bergen,Rutherford,0256,RU0183,Borough of Rutherford
+Bergen,Saddle Brook,0257,SA0582,Township of Saddle Brook
+Bergen,Saddle River,0258,SA0707,Borough of Saddle River
+Bergen,South Hackensack,0259,SO0510,Township of South Hackensack
+Bergen,Teaneck,0260,TE0774,Township of Teaneck
+Bergen,Tenafly,0261,TE0169,Borough of Tenafly
+Bergen,Teterboro,0262,TE1761,Borough of Teterboro
+Bergen,Upper Saddle River,0263,UP0941,Borough of Upper Saddle River
+Bergen,Waldwick,0264,WA0296,Borough of Waldwick
+Bergen,Wallington,0265,WA1327,Borough of Wallington
+Bergen,Washington Twp,0266,WA0189,Township of Washington
+Bergen,Westwood,0267,WE0157,Borough of Westwood
+Bergen,Wood-Ridge,0269,WO1036,Borough of Wood-Ridge
+Bergen,Woodcliff Lake,0268,WO0158,Borough of Woodcliff Lake
+Bergen,Wyckoff,0270,WY0919,Township of Wyckoff
+Burlington,Beverly,0302,BE3153,City of Beverly
+Burlington,Bordentown City,0303,BO1079,City of Bordentown
+Burlington,Bordentown Twp,0304,BO3500,Township of Bordentown
+Burlington,Burlington City,0305,BU2898,City of Burlington
+Burlington,Burlington Twp,0306,BU2696,Township of Burlington
+Burlington,Chesterfield,0307,CH1100,Township of Chesterfield
+Burlington,Cinnaminson,0308,CI0302,Township of Cinnaminson
+Burlington,Delanco,0309,DE0379,Township of Delanco
+Burlington,Delran,0310,DE1570,Township of Delran
+Burlington,Eastampton,0311,EA0462,Township of Eastampton
+Burlington,Edgewater Park,0312,ED3219,Township of Edgewater Park
+Burlington,Evesham,0313,EV0481,Township of Evesham
+Burlington,Florence,0315,FL0864,Township of Florence
+Burlington,Hainesport,0316,HA0621,Township of Hainesport
+Burlington,Lumberton,0317,LU1362,Township of Lumberton
+Burlington,Mansfield Twp,0318,MA0249,Township of Mansfield
+Burlington,Maple Shade,0319,MA0445,Township of Maple Shade
+Burlington,Medford,0320,ME0295,Township of Medford
+Burlington,Medford Lakes,0321,ME1961,Borough of Medford Lakes
+Burlington,Moorestown,0322,MO1116,Township of Moorestown
+Burlington,Mount Holly,0323,MO1235,Township of Mount Holly
+Burlington,Mount Laurel,0324,MO0794,Township of Mount Laurel
+Burlington,New Hanover,0325,NE1374,Township of New Hanover
+Burlington,Palmyra,0327,PA0254,Borough of Palmyra
+Burlington,Pemberton Borough,0328,PE0435,Borough of Pemberton
+Burlington,Pemberton Twp,0329,PE0869,Township of Pemberton
+Burlington,Riverside,0330,RI1446,Township of Riverside
+Burlington,Riverton,0331,RI0487,Borough of Riverton
+Burlington,Shamong,0332,SH2016,Township of Shamong
+Burlington,Southampton,0333,SO3594,Township of Southampton
+Burlington,Springfield Twp,0334,SP0427,Township of Springfield
+Burlington,Tabernacle,0335,TA4117,Township of Tabernacle
+Burlington,Washington Twp,0336,WA2779,Township of Washington
+Burlington,Westampton,0337,WE0355,Township of Westampton
+Burlington,Willingboro,0338,WI3070,Township of Willingboro
+Burlington,Wrightstown,0340,WR1798,Borough of Wrightstown
+Camden,Barrington,0403,BA0713,Borough of Barrington
+Camden,Bellmawr,0404,BE0365,Borough of Bellmawr
+Camden,Berlin Borough,0405,BE0276,Borough of Berlin
+Camden,Berlin Twp,0406,BE0574,Township of Berlin
+Camden,Brooklawn,0407,BR0898,Borough of Brooklawn
+Camden,Camden,0408,CA1078,City of Camden
+Camden,Cherry Hill,0409,CH2673,Township of Cherry Hill
+Camden,Chesilhurst,0410,CH2676,Borough of Chesilhurst
+Camden,Clementon,0411,CL0179,Borough of Clementon
+Camden,Collingswood,0412,CO0317,Borough of Collingswood
+Camden,Gibbsboro,0413,GI0721,Borough of Gibbsboro
+Camden,Gloucester City,0414,GL0338,Gloucester City
+Camden,Gloucester Twp,0415,GL0340,Township of Gloucester
+Camden,Haddon,0416,HA0576,Township of Haddon
+Camden,Haddon Heights,0418,HA0470,Borough of Haddon Heights
+Camden,Haddonfield,0417,HA2005,Borough of Haddonfield
+Camden,Laurel Springs,0420,LA0432,Borough of Laurel Springs
+Camden,Lawnside,0421,LA0603,Borough of Lawnside
+Camden,Lindenwold,0422,LI0801,Borough of Lindenwold
+Camden,Merchantville,0424,ME0068,Borough of Merchantville
+Camden,Mount Ephraim,0425,MO0405,Borough of Mount Ephraim
+Camden,Oaklyn,0426,OA0494,Borough of Oaklyn
+Camden,Pennsauken,0427,PE0635,Township of Pennsauken
+Camden,Pine Hill,0428,PI4111,Borough of Pine Hill
+Camden,Runnemede,0430,RU0329,Borough of Runnemede
+Camden,Somerdale,0431,SO0443,Borough of Somerdale
+Camden,Waterford,0435,WA0490,Township of Waterford
+Camden,Winslow,0436,WI0339,Township of Winslow
+Camden,Woodlynne,0437,WO0631,Borough of Woodlynne
+Cape May,Avalon,0501,AV0783,Borough of Avalon
+Cape May,Cape May,0502,CA1942,City of Cape May
+Cape May,Cape May Point,0503,CA0524,Borough of Cape May Point
+Cape May,Dennis,0504,DE1245,Township of Dennis
+Cape May,Lower Twp,0505,LO2036,Township of Lower
+Cape May,Middle Twp,0506,MI1250,Township of Middle
+Cape May,North Wildwood,0507,NO0238,City of North Wildwood
+Cape May,Ocean City,0508,OC4044,Ocean City
+Cape May,Sea Isle City,0509,SE4116,City of Sea Isle
+Cape May,Stone Harbor,0510,ST2163,Borough of Stone Harbor
+Cape May,Upper Twp,0511,UP4118,Township of Upper
+Cape May,West Cape May,0512,WE4103,Borough of West Cape May
+Cape May,West Wildwood,0513,WE4275,Borough of West Wildwood
+Cape May,Wildwood,0514,WI2993,City of Wildwood
+Cape May,Wildwood Crest,0515,WI0226,Borough of Wildwood Crest
+Cape May,Woodbine,0516,WO4121,Borough of Woodbine
+Cumberland,Bridgeton,0601,BR1941,City of Bridgeton
+Cumberland,Commercial,0602,CO2750,Township of Commercial
+Cumberland,Deerfield,0603,DE0850,Township of Deerfield
+Cumberland,Fairfield Twp,0605,FA3553,Township of Fairfield
+Cumberland,Greenwich Twp,0606,GR4098,Township of Greenwich
+Cumberland,Hopewell Twp,0607,HO3960,Township of Hopewell
+Cumberland,Maurice River,0609,MA4032,Township of Maurice River
+Cumberland,Millville,0610,MI1908,City of Millville
+Cumberland,Upper Deerfield,0613,UP0623,Township of Upper Deerfield
+Cumberland,Vineland,0614,VI0225,City of Vineland
+Essex,Belleville,0701,BE4059,Township of Belleville
+Essex,Bloomfield,0702,BL0918,Township of Bloomfield
+Essex,Caldwell,0703,CA1417,Borough of Caldwell
+Essex,Cedar Grove,0704,CE0630,Township of Cedar Grove
+Essex,East Orange,0705,EA0647,City of East Orange
+Essex,Essex Fells,0706,ES2826,Borough of Essex Fells
+Essex,Fairfield Twp,0707,FA0184,Township of Fairfield
+Essex,Irvington,0709,IR0792,Township of Irvington
+Essex,Livingston,0710,LI1238,Township of Livingston
+Essex,Maplewood,0711,MA1203,Township of Maplewood
+Essex,Millburn,0712,MI4080,Township of Millburn
+Essex,Montclair,0713,MO0769,Township of Montclair
+Essex,Newark,0714,NE4043,City of Newark
+Essex,North Caldwell,0715,NO0390,Borough of North Caldwell
+Essex,Nutley,0716,NU0665,Township of Nutley
+Essex,Orange,0717,OR0804,Orange Township
+Essex,Roseland,0718,RO4067,Borough of Roseland
+Essex,Verona,0720,VE0815,Township of Verona
+Essex,West Caldwell,0721,WE0897,Township of West Caldwell
+Essex,West Orange,0722,WE2734,Township of West Orange
+Gloucester,Clayton,0801,CL0489,Borough of Clayton
+Gloucester,Deptford,0802,DE0193,Township of Deptford
+Gloucester,Elk,0804,EL0633,Township of Elk
+Gloucester,Franklin Twp,0805,FR0192,Township of Franklin
+Gloucester,Glassboro,0806,GL0316,Borough of Glassboro
+Gloucester,Greenwich Twp,0807,GR0428,Township of Greenwich
+Gloucester,Harrison Twp,0808,HA1928,Township of Harrison
+Gloucester,Logan,0809,LO0702,Township of Logan
+Gloucester,Mantua,0810,MA0594,Township of Mantua
+Gloucester,Monroe Twp,0811,MO0197,Township of Monroe
+Gloucester,Newfield,0813,NE0351,Borough of Newfield
+Gloucester,Paulsboro,0814,PA0266,Borough of Paulsboro
+Gloucester,Pitman,0815,PI1553,Borough of Pitman
+Gloucester,South Harrison,0816,SO1812,Township of South Harrison
+Gloucester,Swedesboro,0817,SW0669,Borough of Swedesboro
+Gloucester,Washington Twp,0818,WA0294,Township of Washington
+Gloucester,Wenonah,0819,WE0212,Borough of Wenonah
+Gloucester,West Deptford,0820,WE0745,Township of West Deptford
+Gloucester,Westville,0821,WE0471,Borough of Westville
+Gloucester,Woodbury Heights,0823,WO0450,Borough of Woodbury Heights
+Gloucester,Woolwich,0824,WO1602,Township of Woolwich
+Hudson,Bayonne,0901,BA2788,City of Bayonne
+Hudson,East Newark,0902,EA4039,Borough of East Newark
+Hudson,Guttenberg,0903,GU4099,Town of Guttenberg
+Hudson,Hoboken,0905,HO0741,City of Hoboken
+Hudson,Kearny,0907,KE0411,Town of Kearny
+Hudson,Secaucus,0909,SE0474,Town of Secaucus
+Hudson,Union City,0910,UN2203,Union City
+Hudson,Weehawken,0911,WE4065,Township of Weehawken
+Hudson,West New York,0912,WE0486,Town of West New York
+Hunterdon,Alexandria,1001,AL1642,Township of Alexandria
+Hunterdon,Bethlehem,1002,BE1218,Township of Bethlehem
+Hunterdon,Bloomsbury,1003,BL2976,Borough of Bloomsbury
+Hunterdon,Clinton Town,1005,CL0749,Town of Clinton
+Hunterdon,Clinton Twp,1006,CL1920,Township of Clinton
+Hunterdon,Delaware,1007,DE2728,Township of Delaware
+Hunterdon,East Amwell,1008,EA1837,Township of East Amwell
+Hunterdon,Flemington,1009,FL4073,Borough of Flemington
+Hunterdon,Franklin Twp,1010,FR1024,Township of Franklin
+Hunterdon,Frenchtown,1011,FR0843,Borough of Frenchtown
+Hunterdon,Glen Gardner,1012,GL1524,Borough of Glen Gardner
+Hunterdon,Hampton,1013,HA1350,Borough of Hampton
+Hunterdon,High Bridge,1014,HI1180,Borough of High Bridge
+Hunterdon,Holland,1015,HO1127,Township of Holland
+Hunterdon,Kingwood,1016,KI0708,Township of Kingwood
+Hunterdon,Lambertville,1017,LA4026,City of Lambertville
+Hunterdon,Lebanon Borough,1018,LE2166,Borough of Lebanon
+Hunterdon,Lebanon Twp,1019,LE2241,Township of Lebanon
+Hunterdon,Milford,1020,MI0903,Borough of Milford
+Hunterdon,Raritan Twp,1021,RA0805,Township of Raritan
+Hunterdon,Readington,1022,RE0849,Township of Readington
+Hunterdon,Union Twp,1025,UN4088,Township of Union
+Hunterdon,West Amwell,1026,WE0827,Township of West Amwell
+Mercer,East Windsor,1101,EA4077,Township of East Windsor
+Mercer,Ewing,1102,EW1628,Township of Ewing
+Mercer,Hamilton Twp,1103,HA0682,Township of Hamilton
+Mercer,Hightstown,1104,HI1169,Borough of Hightstown
+Mercer,Hopewell Borough,1105,HO4030,Borough of Hopewell
+Mercer,Hopewell Twp,1106,HO4061,Township of Hopewell
+Mercer,Lawrence Twp,1107,LA1498,Township of Lawrence
+Mercer,Pennington,1108,PE1744,Borough of Pennington
+Mercer,Robbinsville,1112,WA0755,Township of Robbinsville
+Mercer,Trenton,1111,TR0722,City of Trenton
+Mercer,West Windsor,1113,WE1666,Township of West Windsor
+Middlesex,Carteret,1201,CA1020,Borough of Carteret
+Middlesex,Cranbury,1202,CR0758,Township of Cranbury
+Middlesex,Dunellen,1203,DU0547,Borough of Dunellen
+Middlesex,East Brunswick,1204,EA0493,Township of East Brunswick
+Middlesex,Edison,1205,ED0440,Township of Edison
+Middlesex,Highland Park,1207,HI2786,Borough of Highland Park
+Middlesex,Jamesburg,1208,JA4104,Borough of Jamesburg
+Middlesex,Metuchen,1209,ME1460,Borough of Metuchen
+Middlesex,Middlesex,1210,MI0188,Borough of Middlesex
+Middlesex,Milltown,1211,MI0642,Borough of Milltown
+Middlesex,Monroe Twp,1212,MO0544,Township of Monroe
+Middlesex,North Brunswick,1214,NO0467,Township of North Brunswick
+Middlesex,Old Bridge,1215,OL0845,Township of Old Bridge
+Middlesex,Perth Amboy,1216,PE0514,City of Perth Amboy
+Middlesex,Piscataway,1217,PI0646,Township of Piscataway
+Middlesex,Plainsboro,1218,PL1612,Township of Plainsboro
+Middlesex,South Amboy,1220,SO0670,City of South Amboy
+Middlesex,South Plainfield,1222,SO0812,Borough of South Plainfield
+Middlesex,South River,1223,SO0444,Borough of South River
+Middlesex,Spotswood,1224,SP1936,Borough of Spotswood
+Middlesex,Woodbridge,1225,WO0861,Township of Woodbridge
+Monmouth,Aberdeen,1301,AB4052,Township of Aberdeen
+Monmouth,Allenhurst,1302,AL4036,Borough of Allenhurst
+Monmouth,Allentown,1303,AL0466,Borough of Allentown
+Monmouth,Asbury Park,1304,AS4053,City of Asbury Park
+Monmouth,Atlantic Highlands,1305,AT0153,Borough of Atlantic Highlands
+Monmouth,Avon-by-the-Sea,1306,AV0655,Borough of Avon-by-the-Sea
+Monmouth,Belmar,1307,BE4028,Borough of Belmar
+Monmouth,Bradley Beach,1308,BR2100,Borough of Bradley Beach
+Monmouth,Brielle,1309,BR0342,Borough of Brielle
+Monmouth,Colts Neck,1310,CO0256,Township of Colts Neck
+Monmouth,Deal,1311,DE4069,Borough of Deal
+Monmouth,Eatontown,1312,EA0040,Borough of Eatontown
+Monmouth,Englishtown,1313,EN0842,Borough of Englishtown
+Monmouth,Fair Haven,1314,FA4060,Borough of Fair Haven
+Monmouth,Farmingdale,1315,FA4091,Borough of Farmingdale
+Monmouth,Freehold Borough,1316,FR2121,Township of Freehold
+Monmouth,Freehold Twp,1317,FR2121,Township of Freehold
+Monmouth,Hazlet,1318,HA0969,Township of Hazlet
+Monmouth,Highlands,1319,HI4100,Borough of Highlands
+Monmouth,Holmdel,1320,HO0333,Township of Holmdel
+Monmouth,Howell,1321,HO2064,Township of Howell
+Monmouth,Interlaken,1322,IN4101,Borough of Interlaken
+Monmouth,Keansburg,1323,KE4105,Borough of Keansburg
+Monmouth,Keyport,1324,KE3913,Borough of Keyport
+Monmouth,Lake Como,1346,LA4102,Borough of Lake Como
+Monmouth,Little Silver,1325,LI4031,Borough of Little Silver
+Monmouth,Long Branch,1327,LO1625,City of Long Branch
+Monmouth,Manalapan,1328,MA0726,Township of Manalapan
+Monmouth,Manasquan,1329,MA0368,Borough of Manasquan
+Monmouth,Marlboro,1330,MA0373,Township of Marlboro
+Monmouth,Matawan,1331,MA1543,Borough of Matawan
+Monmouth,Millstone,1333,MI0357,Township of Millstone
+Monmouth,Monmouth Beach,1334,MO3812,Borough of Monmouth Beach
+Monmouth,Neptune City,1336,NE0517,Township of Neptune
+Monmouth,Neptune Twp,1335,NE0517,Township of Neptune
+Monmouth,Ocean Twp,1337,OC4082,Township of Ocean
+Monmouth,Oceanport,1338,OC0304,Borough of Oceanport
+Monmouth,Red Bank,1339,RE2655,Borough of Red Bank
+Monmouth,Roosevelt,1340,RO4034,Borough of Roosevelt
+Monmouth,Rumson,1341,RU4115,Borough of Rumson
+Monmouth,Sea Bright,1342,SE1643,Borough of Sea Bright
+Monmouth,Sea Girt,1343,SE0257,Borough of Sea Girt
+Monmouth,Shrewsbury Borough,1344,SH0387,Borough of Shrewsbury
+Monmouth,Shrewsbury Twp,1345,SH0387,Borough of Shrewsbury
+Monmouth,Spring Lake,1347,SP0178,Borough of Spring Lake
+Monmouth,Spring Lake Heights,1348,SP0147,Borough of Spring Lake Heights
+Monmouth,Tinton Falls,1349,TI0772,Borough of Tinton Falls
+Monmouth,Union Beach,1350,UN4050,Borough of Union Beach
+Monmouth,Upper Freehold,1351,UP0585,Township of Upper Freehold
+Monmouth,Wall,1352,WA1959,Township of Wall
+Monmouth,West Long Branch,1353,WE4027,Borough of West Long Branch
+Morris,Boonton (Town),1401,BO1912,Town of Boonton
+Morris,Boonton Twp,1402,BO1072,Township of Boonton
+Morris,Chatham Borough,1404,CH0482,Borough of Chatham
+Morris,Chatham Twp,1405,CH4056,Township of Chatham
+Morris,Chester Borough,1406,CH1917,Borough of Chester
+Morris,Chester Twp,1407,CH1594,Township of Chester
+Morris,Denville,1408,DE3650,Township of Denville
+Morris,Dover,1409,DO1378,Town of Dover
+Morris,East Hanover,1410,EA0822,Township of East Hanover
+Morris,Florham Park,1411,FL0846,Borough of Florham Park
+Morris,Hanover,1412,HA1010,Township of Hanover
+Morris,Harding,1413,HA0992,Township of Harding
+Morris,Jefferson,1414,JE0145,Township of Jefferson
+Morris,Kinnelon,1415,KI0423,Borough of Kinnelon
+Morris,Lincoln Park,1416,LI0914,Borough of Lincoln Park
+Morris,Long Hill,1430,PA0262,Township of Long Hill
+Morris,Madison,1417,MA0608,Borough of Madison
+Morris,Mendham Borough,1418,ME0530,Borough of Mendham
+Morris,Mendham Twp,1419,ME2252,Township of Mendham
+Morris,Mine Hill,1420,MI3185,Township of Mine Hill
+Morris,Montville,1421,MO0752,Township of Montville
+Morris,Morris Plains,1423,MO0731,Borough of Morris Plains
+Morris,Morris Twp,1422,MO0306,Township of Morris
+Morris,Morristown,1424,MO0747,Town of Morristown
+Morris,Mount Arlington,1426,MO1481,Borough of Mount Arlington
+Morris,Mount Olive,1427,MO0360,Township of Mount Olive
+Morris,Mountain Lakes,1425,MO1514,Borough of Mountain Lakes
+Morris,Netcong,1428,NE0413,Borough of Netcong
+Morris,Parsippany-Troy Hills,1429,PA0882,Township of Parsippany-Troy Hills
+Morris,Pequannock,1431,PE0939,Township of Pequannock
+Morris,Riverdale,1433,RI0995,Borough of Riverdale
+Morris,Rockaway Borough,1434,RO1087,Borough of Rockaway
+Morris,Rockaway Twp,1435,RO0312,Township of Rockaway
+Morris,Roxbury,1436,RO4096,Township of Roxbury
+Morris,Victory Gardens,1437,VI4119,Borough of Victory Gardens
+Morris,Wharton,1439,WH2739,Borough of Wharton
+Ocean,Barnegat,1501,BA0366,Township of Barnegat
+Ocean,Barnegat Light,1502,BA1585,Borough of Barnegat Light
+Ocean,Bay Head,1503,BA1546,Borough of Bay Head
+Ocean,Beach Haven,1504,BE0382,Borough of Beach Haven
+Ocean,Beachwood,1505,BE0372,Borough of Beachwood
+Ocean,Berkeley,1506,BE0455,Township of Berkeley
+Ocean,Brick,1507,BR0201,Township of Brick
+Ocean,Eagleswood,1509,EA0480,Township of Eagleswood
+Ocean,Harvey Cedars,1510,HA6631,Borough of Harvey Cedars
+Ocean,Island Heights,1511,IS0521,Borough of Island Heights
+Ocean,Jackson,1512,JA0364,Township of Jackson
+Ocean,Lacey,1513,LA0472,Township of Lacey
+Ocean,Lakehurst,1514,LA4045,Borough of Lakehurst
+Ocean,Lakewood,1515,LA4064,Township of Lakewood
+Ocean,Lavallette,1516,LA0248,Borough of Lavallette
+Ocean,Little Egg Harbor,1517,LI2070,Township of Little Egg Harbor
+Ocean,Long Beach,1518,LO1479,Township of Long Beach
+Ocean,Manchester,1519,MA0531,Township of Manchester
+Ocean,Mantoloking,1520,MA4063,Borough of Mantoloking
+Ocean,Ocean Gate,1522,OC1114,Borough of Ocean Gate
+Ocean,Ocean Twp,1521,OC2941,Township of Ocean
+Ocean,Pine Beach,1523,PI1165,Borough of Pine Beach
+Ocean,Plumsted,1524,PL4047,Township of Plumsted
+Ocean,Point Pleasant,1525,PO0252,Borough of Point Pleasant
+Ocean,Point Pleasant Beach,1526,PO4112,Borough of Point Pleasant Beach
+Ocean,Seaside Heights,1527,SE1678,Borough of Seaside Heights
+Ocean,Seaside Park,1528,SE0265,Borough of Seaside Park
+Ocean,Ship Bottom,1529,SH4188,Borough of Ship Bottom
+Ocean,South Toms River,1530,SO4049,Borough of South Toms River
+Ocean,Stafford,1531,ST0825,Township of Stafford
+Ocean,Surf City,1532,SU4035,Borough of Surf City
+Ocean,Toms River,1508,DO0275,Township of Toms River
+Ocean,Tuckerton,1533,TU0477,Borough of Tuckerton
+Passaic,Bloomingdale,1601,BL0149,Borough of Bloomingdale
+Passaic,Clifton,1602,CL0966,City of Clifton
+Passaic,Haledon,1603,HA0911,Borough of Haledon
+Passaic,Hawthorne,1604,HA0182,Borough of Hawthorne
+Passaic,Little Falls,1605,LI2066,Township of Little Falls
+Passaic,North Haledon,1606,NO1017,Borough of North Haledon
+Passaic,Passaic,1607,PA1001,City of Passaic
+Passaic,Paterson,1608,PA1437,City of Paterson
+Passaic,Pompton Lakes,1609,PO0300,Borough of Pompton Lakes
+Passaic,Prospect Park,1610,PR0441,Borough of Prospect Park
+Passaic,Ringwood,1611,RI4114,Borough of Ringwood
+Passaic,Totowa,1612,TO0453,Borough of Totowa
+Passaic,Wanaque,1613,WA0388,Borough of Wanaque
+Passaic,Wayne,1614,WA0473,Township of Wayne
+Passaic,West Milford,1615,WE2651,Township of West Milford
+Passaic,Woodland Park,1616,WO4046,Borough of Woodland Park
+Salem,Alloway,1701,AL0617,Township of Alloway
+Salem,Carneys Point,1702,CA0753,Township of Carneys Point
+Salem,Elmer,1703,EL4070,Borough of Elmer
+Salem,Elsinboro,1704,EL6582,Township of Elsinboro
+Salem,Mannington,1706,MA1835,Township of Mannington
+Salem,Oldmans,1707,OL1609,Township of Oldmans
+Salem,Penns Grove,1708,PE0949,Borough of Penns Grove
+Salem,Pilesgrove,1710,PI0253,Township of Pilesgrove
+Salem,Pittsgrove,1711,PI0863,Township of Pittsgrove
+Salem,Quinton,1712,QU1271,Township of Quinton
+Salem,Salem,1713,SA1410,City of Salem
+Salem,Woodstown,1715,WO0363,Borough of Woodstown
+Somerset,Bedminster,1801,BE4090,Township of Bedminster
+Somerset,Bernards,1802,BE1659,Township of Bernards
+Somerset,Bernardsville,1803,BE0284,Borough of Bernardsville
+Somerset,Bound Brook,1804,BO3867,Borough of Bound Brook
+Somerset,Branchburg,1805,BR4037,Township of Branchburg
+Somerset,Bridgewater,1806,BR0606,Township of Bridgewater
+Somerset,Franklin Twp,1808,FR0703,Township of Franklin
+Somerset,Green Brook,1809,GR1909,Township of Green Brook
+Somerset,Hillsborough,1810,HI0602,Township of Hillsborough
+Somerset,Manville,1811,MA4094,Borough of Manville
+Somerset,Millstone,1812,MI4042,Borough of Millstone
+Somerset,Montgomery,1813,MO4095,Township of Montgomery
+Somerset,North Plainfield,1814,NO4107,Borough of North Plainfield
+Somerset,Raritan,1816,RA0205,Borough of Raritan
+Somerset,Rocky Hill,1817,RO1951,Borough of Rocky Hill
+Somerset,Somerville,1818,SO0564,Borough of Somerville
+Somerset,South Bound Brook,1819,SO4087,Borough of South Bound Brook
+Somerset,Warren,1820,WA4051,Township of Warren
+Somerset,Watchung,1821,WA0392,Borough of Watchung
+Sussex,Andover Borough,1901,AN0940,Borough of Andover
+Sussex,Andover Twp,1902,AN2011,Township of Andover
+Sussex,Branchville,1903,BR0917,Borough of Branchville
+Sussex,Byram,1904,BY0627,Township of Byram
+Sussex,Frankford,1905,FR4040,Township of Frankford
+Sussex,Franklin,1906,FR1843,Borough of Franklin
+Sussex,Fredon,1907,FR1914,Township of Fredon
+Sussex,Green,1908,GR0626,Township of Green
+Sussex,Hamburg,1909,HA1889,Borough of Hamburg
+Sussex,Hampton Twp,1910,HA0425,Township of Hampton
+Sussex,Hardyston,1911,HA1815,Township of Hardyston
+Sussex,Hopatcong,1912,HO0258,Borough of Hopatcong
+Sussex,Lafayette,1913,LA4083,Township of Lafayette
+Sussex,Montague,1914,MO0624,Township of Montague
+Sussex,Newton,1915,NE2921,Town of Newton
+Sussex,Ogdensburg,1916,OG4109,Borough of Ogdensburg
+Sussex,Sandyston,1917,SA1004,Township of Sandyston
+Sussex,Sparta,1918,SP2716,Township of Sparta
+Sussex,Stanhope,1919,ST0538,Borough of Stanhope
+Sussex,Stillwater,1920,ST0862,Township of Stillwater
+Sussex,Sussex,1921,SU4068,Borough of Sussex
+Sussex,Vernon,1922,VE0479,Township of Vernon
+Sussex,Wantage,1924,WA4089,Township of Wantage
+Union,Clark,2002,CL2905,Township of Clark
+Union,Cranford,2003,CR1142,Township of Cranford
+Union,Fanwood,2005,FA0422,Borough of Fanwood
+Union,Garwood,2006,GA1932,Borough of Garwood
+Union,Hillside,2007,HI1422,Township of Hillside
+Union,Kenilworth,2008,KE0695,Borough of Kenilworth
+Union,Linden,2009,LI4062,City of Linden
+Union,New Providence,2011,NE1158,Borough of New Providence
+Union,Plainfield,2012,PL4085,City of Plainfield
+Union,Rahway,2013,RA0816,City of Rahway
+Union,Roselle,2014,RO0497,Borough of Roselle
+Union,Roselle Park,2015,RO0437,Borough of Roselle Park
+Union,Scotch Plains,2016,SC0174,Township of Scotch Plains
+Union,Springfield Twp,2017,SP1128,Township of Springfield
+Union,Summit,2018,SU4097,City of Summit
+Union,Union Twp,2019,UN1023,Township of Union
+Union,Westfield,2020,WE3973,Town of Westfield
+Warren,Allamuchy,2101,AL0810,Township of Allamuchy
+Warren,Alpha,2102,AL0476,Borough of Alpha
+Warren,Belvidere,2103,BE0829,Town of Belvidere
+Warren,Blairstown,2104,BL1895,Township of Blairstown
+Warren,Franklin Twp,2105,FR1054,Township of Franklin
+Warren,Frelinghuysen,2106,FR4078,Township of Frelinghuysen
+Warren,Greenwich Twp,2107,GR1667,Township of Greenwich
+Warren,Hackettstown,2108,HA7163,Town of Hackettstown
+Warren,Hardwick,2109,HA4041,Township of Hardwick
+Warren,Harmony,2110,HA1060,Township of Harmony
+Warren,Hope,2111,HO4092,Township of Hope
+Warren,Independence,2112,IN0858,Township of Independence
+Warren,Knowlton,2113,KN1730,Township of Knowlton
+Warren,Liberty,2114,LI0991,Township of Liberty
+Warren,Lopatcong,2115,LO0488,Township of Lopatcong
+Warren,Mansfield Twp,2116,MA2843,Township of Mansfield
+Warren,Oxford,2117,OX0459,Township of Oxford
+Warren,Phillipsburg,2119,PH0098,Town of Phillipsburg
+Warren,Pohatcong,2120,PO0416,Township of Pohatcong
+Warren,Washington Borough,2121,WA0483,Borough of Washington
+Warren,Washington Twp,2122,WA0680,Township of Washington
+Warren,White,2123,WH0556,Township of White
