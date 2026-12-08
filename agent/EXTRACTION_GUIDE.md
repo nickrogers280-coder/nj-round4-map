@@ -61,6 +61,14 @@ Never dismiss a lot the plan zones, rezones, or counts as a compliance mechanism
 `data/qa_towns.csv` (built hourly from the court texts) shows each town's coverage; the status
 dashboard (docs/status.html) publishes it.
 
+### Total units come first (Nick 2026-12-08)
+
+The headline number on the map is the **total units a developer can build**, not just the affordable
+units. For every Round 4 and unbuilt site fill `total_units`: the plan's or ordinance's unit count or
+cap if given; otherwise the ordinance's max density × the site acreage the plan gives (say "total_units
+is an estimate: X du/ac × Y ac" in `notes`); otherwise leave it blank. Always fill `acres` and
+`max_density_du_ac` when the plan or ordinance gives them, so the map can estimate.
+
 ### Bonus credits (Nick 2026-11-29)
 
 When the plan claims Fourth Round (or Third Round rental) bonus credits for a site, add a row to

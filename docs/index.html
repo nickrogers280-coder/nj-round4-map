@@ -100,7 +100,7 @@ a { color: var(--pin); }
 .lot-label { background: rgba(18,26,35,.85); border: 1px solid var(--parcel); color: var(--parcel); font-family: var(--font-head); font-size: 11px; font-weight: 600; padding: 1px 5px; box-shadow: none; }
 .lot-label::before { display: none; }
 
-/* pins: one per site, sized by affordable units; overlay and inclusionary zones are diamonds */
+/* pins: one per site, sized by total units; overlay and inclusionary zones are diamonds */
 .pin { position: relative; display: block; width: 16px; height: 16px; }
 .pin i { position: absolute; inset: 0; border-radius: 50%; background: var(--c); border: 2px solid #0b1016; box-shadow: 0 0 0 1.5px var(--c), 0 2px 6px rgba(0,0,0,.6); }
 .pin.zone i { border-radius: 3px; transform: rotate(45deg) scale(.9); }
@@ -203,7 +203,7 @@ a { color: var(--pin); }
           <select id="town" aria-label="Town"><option value="">All towns</option></select>
         </div>
         <div class="row">
-          <input id="min-units" type="number" min="0" step="1" placeholder="Min. units" aria-label="Minimum affordable units">
+          <input id="min-units" type="number" min="0" step="1" placeholder="Min. total units" aria-label="Minimum total units">
           <input id="min-acres" type="number" min="0" step="0.1" placeholder="Min. acres" aria-label="Minimum acres">
           <input id="min-dens" type="number" min="0" step="1" placeholder="Min. du/ac" aria-label="Minimum zoned density, units per acre">
           <select id="bonus-f" aria-label="Bonus credits"><option value="">Any bonus credits</option><option value="claimed">Bonus credits claimed in plan</option><option value="screen">May qualify for a bonus</option><option value="transit">May qualify: transit (½ mi)</option></select>
@@ -258,6 +258,25 @@ a { color: var(--pin); }
   const UNBUILT = ["Not developed yet", "Approved, not built"];
   const buildOf = (s) => s.p.build_status || "Unknown";
   const buildHex = (k) => (BUILDS.find((b) => b.key === k) || BUILDS[BUILDS.length - 1]).hex;
+  // Total units a developer can build: the headline number. From the plan when it states one;
+  // otherwise from the zone's unit cap, density x acres, or the set-aside (marked as estimates).
+  function unitsOf(s) {
+    if (s._units) return s._units;
+    const p = s.p, z = p.zone || {}, aff = p.affordable_units;
+    const est = /estimat/i.test(p.notes || "");
+    let r;
+    if (p.total_units) r = { n: Math.round(p.total_units), how: est ? "estimate in the plan data (density × acres)" : "from the plan", est };
+    else if (z.max_units) r = { n: Math.round(z.max_units), how: "zone's maximum units", est: false };
+    // Only with the plan's own site acreage: summed parcel areas wildly overstate district-wide overlays.
+    else if (densOf(s) && p.site_acres && densOf(s) * p.site_acres <= 3000) r = { n: Math.floor(densOf(s) * p.site_acres), how: `estimate: ${densOf(s)} du/ac × ${(+p.site_acres).toFixed(2)} ac (plan acreage)`, est: true };
+    else if (aff && /100% affordable|Supportive housing|Municipally sponsored|Existing \/ credit/.test(p.mechanism || "")) r = { n: Math.round(aff), how: "all units affordable", est: false };
+    else {
+      const m = String(p.set_aside || z.set_aside || "").match(/(\d{1,2}(?:\.\d)?)\s*%/);
+      r = aff && m && +m[1] > 0 ? { n: Math.round(aff / (+m[1] / 100)), how: `estimate: ${aff} affordable at a ${m[1]}% set-aside`, est: true } : { n: null, how: "total not given in the plan", est: false };
+    }
+    return (s._units = r);
+  }
+  const unitsTxt = (s) => { const u = unitsOf(s); return u.n == null ? "—" : (u.est ? "~" : "") + n0(u.n); };
   const densOf = (s) => { const z = s.p.zone || {}; return Math.max(+s.p.max_density_du_ac || 0, +z.max_density_du_ac || 0) || null; };
   // N.J.S.A. 52:27D-311(k), as amended by P.L.2024, c.2. Screening only: the plan decides.
   function bonusScreen(s) {
@@ -358,7 +377,7 @@ a { color: var(--pin); }
     if (state.county && p.county !== state.county) return false;
     if (state.town && p.municipality !== state.town) return false;
     if (state.status && p.site_status !== state.status) return false;
-    if (!isNaN(state.minUnits) && !((p.affordable_units || 0) >= state.minUnits)) return false;
+    if (!isNaN(state.minUnits) && !((unitsOf(s).n || 0) >= state.minUnits)) return false;
     if (!isNaN(state.minAcres) && !((s.acres || 0) >= state.minAcres)) return false;
     if (state.q && !state.q.split(/\s+/).every((w) => s.hay.includes(w))) return false;
     if (state.transit || state.oz) {
@@ -416,8 +435,8 @@ a { color: var(--pin); }
     if (!show && map.hasLayer(lotLayer)) map.removeLayer(lotLayer);
   }
   function pinIcon(s) {
-    const u = s.p.affordable_units || 0;
-    const size = u >= 100 ? "huge" : u >= 25 ? "big" : "";
+    const u = unitsOf(s).n || s.p.affordable_units || 0;
+    const size = u >= 300 ? "huge" : u >= 75 ? "big" : "";
     const px = size === "huge" ? 30 : size === "big" ? 22 : 16;
     const cls = ["pin", size, s.mech.zone ? "zone" : "", isPrior(s) ? "prior" : "", selected === s.id ? "selected" : ""].join(" ");
     return L.divIcon({ className: "", iconSize: [px, px], iconAnchor: [px / 2, px / 2],
@@ -431,7 +450,7 @@ a { color: var(--pin); }
       if (!s.center) continue;
       const m = L.marker(s.center, { icon: pinIcon(s), keyboard: true, title: s.p.site_name, riseOnHover: true }).addTo(map);
       m.on("click", () => select(s.id, false));
-      m.bindTooltip(`<b>${esc(s.p.site_name)}</b><br>${esc(s.p.municipality)} · ${isPrior(s) ? esc(roundOf(s)) + " · " : ""}${s.p.affordable_units ?? "—"} affordable`, { direction: "top", offset: [0, -10], className: "site-tip" });
+      m.bindTooltip(`<b>${esc(s.p.site_name)}</b><br>${esc(s.p.municipality)} · ${isPrior(s) ? esc(roundOf(s)) + " · " : ""}${unitsTxt(s)} total units${s.p.affordable_units != null ? ` · ${n0(s.p.affordable_units)} affordable` : ""}`, { direction: "top", offset: [0, -10], className: "site-tip" });
       m._s = s;
       markers.set(s.id, m);
     }
@@ -445,10 +464,11 @@ a { color: var(--pin); }
   function renderStats() {
     const vis = SITES.filter(visible);
     const units = vis.reduce((a, s) => a + (s.p.affordable_units || 0), 0);
+    const totals = vis.reduce((a, s) => a + (unitsOf(s).n || 0), 0);
     const lots = vis.reduce((a, s) => a + s.lots.length, 0);
     const ready = TOWNS.filter((t) => /^Ready/.test(t.tracker_status || "")).length;
     $("#stats").innerHTML = [
-      [n0(vis.length), "sites"], [n0(units), "affordable units"], [n0(lots), "lots"],
+      [n0(vis.length), "sites"], [n0(totals), "total units"], [n0(units), "affordable"], [n0(lots), "lots"],
       [TOWNS.length ? `${ready}/${TOWNS.length}` : "—", "towns with plan in hand"],
     ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
   }
@@ -556,7 +576,7 @@ a { color: var(--pin); }
       const p = s.p;
       const where = s.unmapped ? esc(s.reason || "Not located yet") : `${s.lots.length} lot${s.lots.length === 1 ? "" : "s"}${s.acres ? " · " + (+s.acres).toFixed(2) + " ac" : ""}`;
       return `<button class="item ${s.unmapped ? "off" : ""}" type="button" data-id="${esc(s.id)}" aria-current="${selected === s.id}">
-        <span class="top"><span class="dot" style="--c:${s.mech.hex}"></span><span class="nm">${esc(p.site_name)}</span><span class="num">${p.affordable_units ?? "—"}<small>aff.</small></span></span>
+        <span class="top"><span class="dot" style="--c:${s.mech.hex}"></span><span class="nm">${esc(p.site_name)}</span><span class="num">${unitsTxt(s)}<small>units${p.affordable_units != null ? ` · ${n0(p.affordable_units)} aff.` : ""}</small></span></span>
         <span class="meta">${isPrior(s) ? `<span class="tag" style="--t:#a3b1bf">${esc(roundOf(s))}</span> ` : ""}${esc(p.municipality)}, ${esc(p.county)} · ${where}</span>
         <span class="meta"><span class="tag" style="--t:${buildHex(buildOf(s))}">${esc(buildOf(s))}</span> ${esc(p.mechanism || "Other")}${densOf(s) ? " · " + densOf(s) + " du/ac" : ""}${(p.bonus || []).length ? ` · <span class="tag" style="--t:#ffd166">Bonus</span>` : ""}</span>
         ${s.ctx && (s.ctx.oz1 || s.ctx.oz2 || (s.ctx.train && s.ctx.train.d <= 1)) ? `<span class="meta">${[s.ctx.train && s.ctx.train.d <= 1 ? `${KIND[s.ctx.train.kind].label} ${fmtMi(s.ctx.train.d)}` : "", s.ctx.oz1 ? `<span class="tag" style="--t:${OV.oz1.hex}">OZ 1.0</span>` : "", s.ctx.oz2 ? `<span class="tag" style="--t:${OV.oz2.hex}">OZ 2.0</span>` : ""].filter(Boolean).join(" ")}</span>` : ""}
@@ -593,13 +613,14 @@ a { color: var(--pin); }
       </div>
       <div class="d-body">
         <div class="figs">
+          <div class="fig" title="${esc(unitsOf(s).how)}"><span>Total units${unitsOf(s).est ? " (est.)" : ""}</span><b>${unitsTxt(s)}</b></div>
           <div class="fig"><span>Affordable</span><b>${n0(p.affordable_units)}</b></div>
-          <div class="fig"><span>Total units</span><b>${n0(p.total_units)}</b></div>
           <div class="fig"><span>Max density</span><b>${p.max_density_du_ac != null ? p.max_density_du_ac + "/ac" : "—"}</b></div>
           <div class="fig"><span>Site acres</span><b>${s.acres ? (+s.acres).toFixed(2) : "—"}</b></div>
           <div class="fig"><span>Lots</span><b>${s.lots.length}</b></div>
           <div class="fig"><span>Assessed</span><b>${s.value ? short$(s.value) : "—"}</b></div>
         </div>
+        ${unitsOf(s).n != null && unitsOf(s).how !== "from the plan" ? `<p class="ctx-note" style="margin:-4px 0 8px">Total units: ${esc(unitsOf(s).how)}.</p>` : ""}
         ${p.existing_conditions ? `<div class="now" style="--c:${s.mech.hex}"><b>${isPrior(s) ? "What's there now" : "Current use"}</b>${esc(p.existing_conditions)}</div>` : ""}
         ${s.unmapped ? `<p class="warn">Not on the map yet: ${esc(s.reason || "no lots located")}.${p.blocks_lots ? " Listed as " + esc(p.blocks_lots) + "." : ""}</p>` : ""}
         ${z ? `<div class="sec"><h3>${zoneTitle}</h3>${z.zone_name ? `<p class="desc" style="margin:0 0 8px">${esc(z.zone_name)}</p>` : ""}<dl class="kv">${zoneRows.map((r) => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl></div>` : ""}
@@ -707,18 +728,20 @@ a { color: var(--pin); }
   function exportCSV() {
     const cols = ["county", "municipality", "round", "site_name", "mechanism", "zone_code", "existing_conditions", "affordable_units", "total_units", "max_density_du_ac", "set_aside", "zoning",
       "site_status", "block", "lot", "prop_loc", "owner", "owner_address", "parcel_acres", "net_value", "plan_doc", "plan_page",
-      "nearest_train", "train_mi", "nearest_ferry", "ferry_mi", "bus_stops_quarter_mi", "oz1_tract", "oz2_tract", "build_status", "bonus_claimed", "bonus_may_qualify"];
+      "total_units_shown", "total_units_basis", "nearest_train", "train_mi", "nearest_ferry", "ferry_mi", "bus_stops_quarter_mi", "oz1_tract", "oz2_tract", "build_status", "bonus_claimed", "bonus_may_qualify"];
     const byId = new Map(SITES.map((x) => [x.id, x]));
     const ctxVal = (f, c) => { const x = (byId.get(f.properties.site_id) || {}).ctx || {};
       return { nearest_train: x.train ? `${x.train.name} (${KIND[x.train.kind].label})` : "", train_mi: x.train ? x.train.d.toFixed(2) : "",
                nearest_ferry: x.ferry ? x.ferry.name : "", ferry_mi: x.ferry ? x.ferry.d.toFixed(2) : "", bus_stops_quarter_mi: x.bus ? x.bus.n : "",
                oz1_tract: x.oz1 || "", oz2_tract: x.oz2 || "",
                build_status: f.properties.build_status || "",
+               total_units_shown: byId.get(f.properties.site_id) ? (unitsOf(byId.get(f.properties.site_id)).n ?? "") : "",
+               total_units_basis: byId.get(f.properties.site_id) ? unitsOf(byId.get(f.properties.site_id)).how : "",
                bonus_claimed: (f.properties.bonus || []).map((b) => `${b.category}${b.credits != null ? " (" + b.credits + ")" : ""}`).join("; "),
                bonus_may_qualify: byId.get(f.properties.site_id) ? bonusScreen(byId.get(f.properties.site_id)).map((b) => b[0]).join("; ") : "" }[c]; };
     const ids = new Set(SITES.filter(visible).map((s) => s.id));
     const rows = PARCELS.filter((f) => ids.has(f.properties.site_id)).map((f) => cols.map((c) => {
-      const v = c === "zone_code" ? ((f.properties.zone || {}).zone_code || "") : cols.indexOf(c) >= cols.indexOf("nearest_train") ? (ctxVal(f, c) ?? "") : (f.properties[c] ?? ""); return /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v;
+      const v = c === "zone_code" ? ((f.properties.zone || {}).zone_code || "") : cols.indexOf(c) >= cols.indexOf("total_units_shown") ? (ctxVal(f, c) ?? "") : (f.properties[c] ?? ""); return /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v;
     }).join(","));
     const text = [cols.join(","), ...rows].join("\n");
     const btn = $("#csv");
