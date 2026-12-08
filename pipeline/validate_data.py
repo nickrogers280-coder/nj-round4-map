@@ -14,7 +14,13 @@ from geocode_sites import (MUNIS_CSV, SITE_FIELDS, SITES_CSV, ZONE_FIELDS, ZONES
                            parse_blocks_lots, to_number)
 
 MECHANISMS = {"Overlay zone", "Inclusionary zoning", "Redevelopment", "100% affordable", "Municipally sponsored",
-              "Supportive housing", "Existing / credit", "Other"}
+              "Supportive housing", "Existing / credit", "RDP site", "Other"}
+# N.J.S.A. 52:27D-311(k) as amended by P.L.2024, c.2: Fourth Round bonus credit categories
+BONUS_CATEGORIES = {
+    "Supportive / special needs", "Nonprofit partnership (ownership)", "Transit (1/2 mile)", "Age-restricted",
+    "Three-bedroom units", "Former retail / office / commercial", "Extended controls (municipal funding)",
+    "100% affordable with municipal contribution", "Very low income above 13%", "Market-to-affordable",
+    "Prior-round rental bonus", "Other"}
 ROUNDS = {"", "4", "3", "prior", "Round 4", "Round 3", "Prior (Rounds 1-2)"}
 NUMERIC = ["acres", "total_units", "affordable_units", "max_density_du_ac"]
 
@@ -76,12 +82,36 @@ def main() -> int:
         for k in NUMERIC:
             if s.get(k) and to_number(s[k]) is None:
                 errs.append(f"sites.csv line {i}: {k} {s[k]!r} must be a number")
+    errs += check_side_files({s["site_id"] for s in sites})
 
     if errs:
         print("\n".join(errs))
         return 1
     print(f"OK: {len(sites)} sites, {len(zones)} zones")
     return 0
+
+
+def check_side_files(ids: set) -> list[str]:
+    errs = []
+    root = SITES_CSV.parent
+    b = root / "bonus_credits.csv"
+    if b.exists():
+        with b.open(newline="", encoding="utf-8") as fh:
+            rd = csv.DictReader(fh)
+            need = ["site_id", "category", "units", "bonus_credits", "plan_page", "notes"]
+            if rd.fieldnames != need:
+                errs.append(f"bonus_credits.csv columns must be exactly: {','.join(need)}")
+            for i, r in enumerate(rd, 2):
+                if r.get("site_id") not in ids:
+                    errs.append(f"bonus_credits.csv line {i}: unknown site_id {r.get('site_id')!r}")
+                if r.get("category") not in BONUS_CATEGORIES:
+                    errs.append(f"bonus_credits.csv line {i}: category {r.get('category')!r} not one of {sorted(BONUS_CATEGORIES)}")
+    lr = root / "lot_review.csv"
+    if lr.exists():
+        with lr.open(encoding="utf-8") as fh:
+            if fh.readline().strip() != "county,municipality,block,lot,decision,reason,source":
+                errs.append("lot_review.csv columns must be exactly: county,municipality,block,lot,decision,reason,source")
+    return errs
 
 
 if __name__ == "__main__":

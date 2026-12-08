@@ -320,8 +320,63 @@ def zone_record(z: dict) -> dict:
     return out
 
 
+BUILD_STATUSES = ["Not built", "Approved, not built", "Under construction", "RDP only (not rezoned)",
+                  "Built / existing", "Unknown"]
+_NOT_BUILT = re.compile(r"not built|not (yet )?(been )?(developed|constructed)|undeveloped|vacant|awaiting|unbuilt|"
+                        r"no (development|construction)|never (built|developed)", re.I)
+_BUILT = re.compile(r"\b(built|completed?|constructed|occupied|in operation|operating|leased up|opened|developed with|renovated|rented)\b", re.I)
+_APPROVED = re.compile(r"approv|site plan|granted|application|permits? issued", re.I)
+_PLANNED = re.compile(r"overlay|rezon|zoned|zoning|redevelopment|proposed|unmet need|\brdp\b|to be|planned|future|deferred|durational|no redeveloper|pending", re.I)
+_EXISTING = re.compile(r"\bexisting\b|credit", re.I)
+
+
+def build_status(site: dict, mechanism: str, rnd: str) -> str:
+    """What is on the ground: lets developers filter for land that has not been built on yet."""
+    if mechanism == "RDP site":
+        return "RDP only (not rezoned)"
+    st = (site.get("site_status") or "")
+    text = st + " " + (site.get("existing_conditions") or "")[:160]
+    if re.search(r"under construction", st, re.I):
+        return "Under construction"
+    if _NOT_BUILT.search(st):
+        return "Not built"
+    if _BUILT.search(st):
+        return "Built / existing"
+    if _APPROVED.search(st):
+        return "Approved, not built"
+    if _PLANNED.search(st):
+        return "Not built"
+    if _EXISTING.search(st) or (mechanism == "Existing / credit"):
+        return "Built / existing"
+    if _NOT_BUILT.search(text):
+        return "Not built"
+    return "Not built" if rnd == "Round 4" else "Unknown"
+
+
+BONUS_CSV = ROOT / "data" / "bonus_credits.csv"
+_BONUS: dict | None = None
+
+
+def bonus_for(site_id: str) -> list[dict]:
+    """Bonus credits the plan claims for a site (data/bonus_credits.csv)."""
+    global _BONUS
+    if _BONUS is None:
+        _BONUS = {}
+        if BONUS_CSV.exists():
+            with open(BONUS_CSV, newline="", encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    _BONUS.setdefault(r["site_id"].strip(), []).append(
+                        {"category": r["category"], "credits": to_number(r.get("bonus_credits")),
+                         "units": to_number(r.get("units")), "page": r.get("plan_page", ""), "notes": r.get("notes", "")})
+    return _BONUS.get(site_id, [])
+
+
 def site_record(site: dict, zone: dict | None) -> dict:
+    mech = site.get("mechanism", "") or (zone or {}).get("mechanism", "") or "Other"
+    rnd = norm_round(site.get("round"))
     return {
+        "build_status": build_status(site, mech, rnd),
+        "bonus": bonus_for(site["site_id"].strip()),
         "site_id": site["site_id"].strip(),
         "county": site["county"].strip(),
         "municipality": site["municipality"].strip(),

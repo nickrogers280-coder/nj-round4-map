@@ -46,6 +46,43 @@ the court posting), use the newer one and say so in the log. Record the court UR
 
 Where to find them, in order:
 
+### Account for every block/lot, including RDP sites (the Montville rule, Nick 2026-12-08)
+
+Montville's plan analyzed 201 Changebridge Road (Block 131.2 Lot 13) and four other parcels for its
+Fourth Round RDP ("not included as a proposed compliance mechanism", but assigned RDP units at a
+presumptive density). They were left off the map. Developers want exactly these parcels, so:
+
+- **RDP sites are sites.** Any parcel the plan analyzes for RDP / vacant land / "changed circumstances"
+  and assigns RDP units or a presumptive density gets a row with `mechanism` = `RDP site`, `round` = `4`
+  (or `3` for a Third Round VLA site), `max_density_du_ac` = the presumptive density, `acres` = parcel
+  acres, `existing_conditions` = what is there and who owns it, `notes` = developable acres and the RDP
+  units, `site_status` = "RDP site: Fourth Round RDP assigned; not rezoned".
+- **Every block/lot the documents mention must be accounted for.** Before each commit run
+  `python pipeline/lot_check.py --town "<Town>" --county <County> <every text file you read>`.
+  It must print OK. For each lot it lists, either add it to a site, or add a row to
+  `data/lot_review.csv` (`county,municipality,block,lot,decision,reason,source`) saying why it is not
+  mapped (e.g. "VLA table: preserved open space", "outside the municipality", "constrained, no RDP").
+  Never dismiss a lot the plan assigns units, density or RDP to.
+- `data/qa_towns.csv` (built hourly from the court texts) shows each town's coverage; the status
+  dashboard (docs/status.html) publishes it.
+
+### Bonus credits (Nick 2026-11-29)
+
+When the plan claims Fourth Round (or Third Round rental) bonus credits for a site, add a row to
+`data/bonus_credits.csv`: `site_id,category,units,bonus_credits,plan_page,notes`. `category` is one of
+the statute's categories (N.J.S.A. 52:27D-311(k), P.L.2024 c.2): `Supportive / special needs`,
+`Nonprofit partnership (ownership)`, `Transit (1/2 mile)`, `Age-restricted`, `Three-bedroom units`,
+`Former retail / office / commercial`, `Extended controls (municipal funding)`,
+`100% affordable with municipal contribution`, `Very low income above 13%`, `Market-to-affordable`,
+`Prior-round rental bonus`, or `Other`. `units` = units the bonus applies to; `bonus_credits` = the
+bonus credits claimed. The map adds its own "may qualify" screening; record only what the plan claims.
+
+### Built or not (Nick 2026-12-08)
+
+The map classifies each site as Not built / Approved, not built / Under construction / RDP only /
+Built from `site_status`. Make `site_status` say it plainly: "Built 2019", "Approved, not built",
+"Under construction", "Zoned, not built", "Overlay adopted; not built", "Vacant". Developers filter on it.
+
 ### Read every part, and the ordinances (the Glen Rock rule, Nick 2026-11-29)
 
 Glen Rock was mapped from Part 1 of its plan only, and missed the overlay zones (AHO-2A, AHO-3,

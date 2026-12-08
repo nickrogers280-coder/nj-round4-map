@@ -1,0 +1,3 @@
+county,municipality,block,lot,decision,reason,source
+Morris,Montville,35,12,not mapped,VLA table: part of this lot is assessed in Lincoln Park and is preserved land (ROSI); does not qualify for RDP,"Montville 2026 Amended HEFSP, Appendix D"
+Morris,Montville,72,31,not mapped,VLA table: part of this lot is assessed in the Town of Boonton and is preserved land (ROSI); does not qualify for RDP,"Montville 2026 Amended HEFSP, Appendix D"

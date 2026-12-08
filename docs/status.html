@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Round 4 Town Status</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  --ground: #0f161e; --panel: #18222d; --panel-2: #1f2b38; --line: #2b3a4a;
+  --ink: #e7edf3; --ink-2: #a3b1bf; --ink-3: #74859a; --pin: #47c7ec;
+  --hi: #5fd39a; --mid: #f0d24a; --lo: #ff7a6b;
+  --font-head: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 14px/1.45 var(--font-body); }
+a { color: var(--pin); }
+:focus-visible { outline: 2px solid var(--pin); outline-offset: 2px; }
+header { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between;
+  padding: 12px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)); background: var(--panel); border-bottom: 1px solid var(--line); }
+header h1 { margin: 0; font: 700 19px var(--font-head); }
+header .sub { color: var(--ink-3); font-size: 12px; }
+header nav a { font-size: 13px; }
+main { padding: 18px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); max-width: 1400px; margin: 0 auto; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.kpi b { display: block; font: 500 24px var(--font-data); font-variant-numeric: tabular-nums; }
+.kpi span { color: var(--ink-3); font-size: 12px; }
+h2 { font: 600 15px var(--font-head); letter-spacing: .02em; margin: 26px 0 10px; color: var(--ink-2); }
+.bar { display: flex; height: 26px; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); }
+.bar i { display: block; height: 100%; min-width: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; font-size: 12.5px; color: var(--ink-2); }
+.legend span { display: inline-flex; gap: 6px; align-items: center; }
+.legend i, .dot { width: 10px; height: 10px; border-radius: 2px; background: var(--c); display: inline-block; flex: none; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 12px; }
+.controls input, .controls select { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; font: inherit; font-size: 13px; }
+.controls input { flex: 1 1 220px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 980px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--panel); color: var(--ink-3); font-weight: 600; font-size: 11.5px; letter-spacing: .03em; position: sticky; top: 0; cursor: pointer; white-space: nowrap; }
+th[aria-sort="ascending"]::after { content: " ▲"; } th[aria-sort="descending"]::after { content: " ▼"; }
+tbody tr { cursor: pointer; } tbody tr:hover { background: var(--panel-2); }
+td.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stage, .conf { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.conf b { font-weight: 600; color: var(--c); }
+.meter { width: 64px; height: 6px; background: var(--panel-2); border-radius: 3px; overflow: hidden; display: inline-block; vertical-align: middle; margin-right: 6px; }
+.meter i { display: block; height: 100%; background: var(--c); }
+tr.more td { background: var(--panel); color: var(--ink-2); font-size: 12.5px; cursor: default; }
+tr.more dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0; }
+tr.more dt { color: var(--ink-3); }
+tr.more dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.note { color: var(--ink-3); font-size: 12px; margin-top: 10px; max-width: 80ch; }
+.empty { padding: 24px; color: var(--ink-3); }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Round 4 Town Status</h1><div class="sub" id="gen">Loading…</div></div>
+  <nav><a href="./">Open the map</a></nav>
+</header>
+<main>
+  <div class="kpis" id="kpis"></div>
+  <h2>Where every town stands</h2>
+  <div class="bar" id="bar" role="img" aria-label="Towns by stage"></div>
+  <div class="legend" id="legend"></div>
+  <h2>Towns</h2>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search town or county" aria-label="Search town or county">
+    <select id="county" aria-label="County"><option value="">All counties</option></select>
+    <select id="stage" aria-label="Stage"><option value="">All stages</option></select>
+    <select id="conf" aria-label="Confidence"><option value="">Any confidence</option><option>High</option><option>Medium</option><option>Low</option></select>
+  </div>
+  <div class="table-wrap"><table>
+    <thead><tr>
+      <th data-k="municipality">Town</th><th data-k="county">County</th><th data-k="stage">Stage</th>
+      <th data-k="confidence">Confidence</th><th data-k="plan_coverage">Plan coverage</th><th data-k="parcel_match">Parcel match</th>
+      <th data-k="sites">Sites</th><th data-k="unbuilt_sites">Unbuilt</th><th data-k="court_status">NJ Courts</th><th data-k="extracted_on">Updated</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <p class="note"><b>Plan coverage</b>: share of the block/lots mentioned in the town's NJ Courts filings that are on the map or were reviewed and ruled out. <b>Parcel match</b>: share of listed block/lots found on the state parcel map. <b>Confidence</b>: High when both are 95%+ and the town's documents were fully read; Medium at 80%+; Low below. "Re-check queued" towns are being re-read with every plan part, ordinance and RDP site; the reasons are in each row.</p>
+</main>
+<script>
+(() => {
+  const STAGES = [
+    { k: "Mapped, complete", c: "#5fd39a" }, { k: "Mapped, re-check queued", c: "#47c7ec" }, { k: "Mapped, partial", c: "#f0d24a" },
+    { k: "Needs OCR", c: "#ff9f1c" }, { k: "Plan found, queued", c: "#9b8cff" }, { k: "Searching for plan", c: "#74859a" }, { k: "No plan found", c: "#ff7a6b" },
+  ];
+  const CONF = { High: "var(--hi)", Medium: "var(--mid)", Low: "var(--lo)" };
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const sc = (k) => (STAGES.find((s) => s.k === k) || STAGES[5]).c;
+  const pct = (v) => (v == null ? `<span style="color:var(--ink-3)">—</span>` : `<span class="meter" style="--c:${v >= 95 ? "var(--hi)" : v >= 80 ? "var(--mid)" : "var(--lo)"}"><i style="width:${v}%"></i></span>${v}%`);
+  let T = [], sortK = "municipality", sortDir = 1, open = null;
+  fetch("data/town_status.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
+    T = d.towns;
+    $("#gen").textContent = `Updated ${d.generated} · refreshed hourly`;
+    const n = (f) => T.filter(f).length;
+    const mapped = T.filter((t) => t.stage.startsWith("Mapped"));
+    const cov = mapped.map((t) => t.plan_coverage).filter((v) => v != null).sort((a, b) => a - b);
+    $("#kpis").innerHTML = [
+      [T.length, "towns statewide"], [mapped.length, "towns mapped"], [n((t) => t.stage === "Plan found, queued"), "plans found, queued"],
+      [n((t) => t.stage === "Searching for plan"), "still searching"], [T.reduce((a, t) => a + t.sites, 0).toLocaleString(), "sites"],
+      [T.reduce((a, t) => a + t.unbuilt_sites, 0).toLocaleString(), "unbuilt sites"], [cov.length ? cov[Math.floor(cov.length / 2)] + "%" : "—", "median plan coverage"],
+      [n((t) => t.confidence === "High"), "high-confidence towns"],
+    ].map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+    $("#bar").innerHTML = STAGES.map((s) => { const c = n((t) => t.stage === s.k); return c ? `<i style="flex:${c};background:${s.c}" title="${s.k}: ${c}"></i>` : ""; }).join("");
+    $("#legend").innerHTML = STAGES.map((s) => `<span><i style="--c:${s.c}"></i>${s.k} <b>${n((t) => t.stage === s.k)}</b></span>`).join("");
+    for (const c of [...new Set(T.map((t) => t.county))].sort()) $("#county").insertAdjacentHTML("beforeend", `<option>${esc(c)}</option>`);
+    for (const s of STAGES) $("#stage").insertAdjacentHTML("beforeend", `<option>${esc(s.k)}</option>`);
+    ["#q", "#county", "#stage", "#conf"].forEach((s) => $(s).addEventListener("input", render));
+    document.querySelectorAll("th[data-k]").forEach((th) => (th.onclick = () => {
+      sortDir = sortK === th.dataset.k ? -sortDir : 1; sortK = th.dataset.k; render();
+    }));
+    render();
+  }).catch(() => { $("#rows").innerHTML = `<tr><td colspan="10" class="empty">The status data is not available yet. It is rebuilt every hour.</td></tr>`; });
+  function render() {
+    const q = $("#q").value.trim().toLowerCase(), co = $("#county").value, st = $("#stage").value, cf = $("#conf").value;
+    const rows = T.filter((t) => (!q || (t.municipality + " " + t.county).toLowerCase().includes(q)) && (!co || t.county === co) && (!st || t.stage === st) && (!cf || t.confidence === cf))
+      .sort((a, b) => { const x = a[sortK], y = b[sortK]; return (x == null || x === "") - (y == null || y === "") || (x > y ? 1 : x < y ? -1 : 0) * sortDir; });
+    document.querySelectorAll("th[data-k]").forEach((th) => th.setAttribute("aria-sort", th.dataset.k === sortK ? (sortDir > 0 ? "ascending" : "descending") : "none"));
+    $("#rows").innerHTML = rows.length ? rows.map((t, i) => `<tr data-i="${i}">
+      <td><b>${esc(t.municipality)}</b></td><td>${esc(t.county)}</td>
+      <td><span class="stage"><span class="dot" style="--c:${sc(t.stage)}"></span>${esc(t.stage)}</span></td>
+      <td>${t.confidence ? `<span class="conf" style="--c:${CONF[t.confidence]}"><b>${t.confidence}</b></span>` : `<span style="color:var(--ink-3)">—</span>`}</td>
+      <td class="num">${pct(t.plan_coverage)}</td><td class="num">${pct(t.parcel_match)}</td>
+      <td class="num">${t.sites || "—"}</td><td class="num">${t.unbuilt_sites || "—"}</td>
+      <td>${esc(t.court_status) || "—"}</td><td class="num">${esc(t.extracted_on) || "—"}</td></tr>
+      ${open === t.county + "|" + t.municipality ? `<tr class="more"><td colspan="10"><dl>
+        ${t.lots_mentioned != null ? `<dt>Block/lots in plan</dt><dd>${t.lots_mentioned} mentioned in the court filings</dd>` : ""}
+        <dt>Lots mapped</dt><dd>${t.lots_mapped}${t.lots_not_found ? `, ${t.lots_not_found} not found on the parcel map` : ""}</dd>
+        ${t.compliance_order ? `<dt>Compliance order</dt><dd>${esc(t.compliance_order)}</dd>` : ""}
+        ${t.plan_url ? `<dt>Plan on NJ Courts</dt><dd><a href="${esc(t.plan_url)}" target="_blank" rel="noopener">${esc(t.plan_posted || "Open")}</a></dd>` : ""}
+        ${t.recheck_reasons ? `<dt>Being re-checked</dt><dd>${esc(t.recheck_reasons)}</dd>` : ""}
+        ${t.notes ? `<dt>Extraction notes</dt><dd>${esc(t.notes)}</dd>` : ""}
+      </dl></td></tr>` : ""}`).join("") : `<tr><td colspan="10" class="empty">No towns match these filters.</td></tr>`;
+    $("#rows").querySelectorAll("tr[data-i]").forEach((tr) => (tr.onclick = () => {
+      const t = rows[+tr.dataset.i], key = t.county + "|" + t.municipality; open = open === key ? null : key; render();
+    }));
+  }
+})();
+</script>
+</body>
+</html>

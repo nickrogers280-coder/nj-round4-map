@@ -184,6 +184,7 @@ a { color: var(--pin); }
   <header class="topbar">
     <div class="brand"><h1>NJ Round 4 Sites</h1><span class="sub">Sites in adopted Housing Element &amp; Fair Share Plans, mapped by block and lot</span></div>
     <div class="stats" id="stats"></div>
+    <a href="status.html" style="font-size:12.5px;white-space:nowrap;margin-left:14px">Town status</a>
     <div class="layer-toggle" role="group" aria-label="Map style" id="layer-toggle">
       <button id="lyr-sat" aria-pressed="true">Satellite</button>
       <button id="lyr-street" aria-pressed="false">Streets</button>
@@ -196,6 +197,7 @@ a { color: var(--pin); }
         <input class="search" id="q" type="search" placeholder="Search site, address, owner, block, town" aria-label="Search">
         <div class="chips" id="round-chips" aria-label="Round"></div>
         <div class="chips" id="mech-chips" aria-label="Compliance mechanism"></div>
+        <div class="chips" id="build-chips" aria-label="Built or not"></div>
         <div class="row">
           <select id="county" aria-label="County"><option value="">All counties</option></select>
           <select id="town" aria-label="Town"><option value="">All towns</option></select>
@@ -203,6 +205,8 @@ a { color: var(--pin); }
         <div class="row">
           <input id="min-units" type="number" min="0" step="1" placeholder="Min. units" aria-label="Minimum affordable units">
           <input id="min-acres" type="number" min="0" step="0.1" placeholder="Min. acres" aria-label="Minimum acres">
+          <input id="min-dens" type="number" min="0" step="1" placeholder="Min. du/ac" aria-label="Minimum zoned density, units per acre">
+          <select id="bonus-f" aria-label="Bonus credits"><option value="">Any bonus credits</option><option value="claimed">Bonus credits claimed in plan</option><option value="screen">May qualify for a bonus</option><option value="transit">May qualify: transit (½ mi)</option></select>
           <select id="status" aria-label="Site status"><option value="">Any status</option></select>
         </div>
         <div class="row" id="ctx-filters" hidden>
@@ -242,8 +246,34 @@ a { color: var(--pin); }
     { key: "Municipally sponsored", hex: "#47c7ec" },
     { key: "Supportive housing", hex: "#ff7ac6" },
     { key: "Existing / credit", hex: "#8794a3" },
+    { key: "RDP site", hex: "#c8e05a" },
     { key: "Other", hex: "#b6c2cf" },
   ];
+  // What is on the ground (pipeline/geocode_sites.py build_status)
+  const BUILDS = [
+    { key: "Not built", hex: "#5fd39a" }, { key: "Approved, not built", hex: "#f0d24a" },
+    { key: "Under construction", hex: "#47c7ec" }, { key: "RDP only (not rezoned)", hex: "#c8e05a" },
+    { key: "Built / existing", hex: "#74859a" }, { key: "Unknown", hex: "#a3b1bf" },
+  ];
+  const UNBUILT = ["Not built", "Approved, not built", "RDP only (not rezoned)"];
+  const buildOf = (s) => s.p.build_status || "Unknown";
+  const buildHex = (k) => (BUILDS.find((b) => b.key === k) || BUILDS[5]).hex;
+  const densOf = (s) => { const z = s.p.zone || {}; return Math.max(+s.p.max_density_du_ac || 0, +z.max_density_du_ac || 0) || null; };
+  // N.J.S.A. 52:27D-311(k), as amended by P.L.2024, c.2. Screening only: the plan decides.
+  function bonusScreen(s) {
+    const p = s.p, out = [], text = [p.site_name, p.site_status, p.existing_conditions, p.notes, p.set_aside, (p.zone || {}).permitted_uses].join(" ");
+    const c = s.ctx;
+    if (c) {
+      const near = [c.train, c.ferry, c.bus && isFinite(c.bus.d) ? { ...c.bus, kind: "bus" } : null].filter((x) => x && x.d <= 0.5).sort((a, b) => a.d - b.d)[0];
+      if (near) out.push(["Transit (1/2 mile)", `${KIND[near.kind].label} ${near.kind === "bus" ? "stop" : "station"} ${fmtMi(near.d)} away (${esc(near.name)})`]);
+    }
+    if (p.mechanism === "Supportive housing" || /supportive|special needs|group home/i.test(text)) out.push(["Supportive / special needs", "Supportive or special needs housing"]);
+    if (p.mechanism === "100% affordable") out.push(["100% affordable with municipal contribution", "100% affordable: qualifies if the town donates land or at least 3% of cost from its trust fund"]);
+    if (/senior|age[- ]restricted|55\+|62\+/i.test(text)) out.push(["Age-restricted", "Age-restricted: bonus limited to 10% of the age-restricted units credited"]);
+    if (/\b(retail|office|commercial|shopping|store|mall|restaurant|bank)\b/i.test(p.existing_conditions || "")) out.push(["Former retail / office / commercial", "Current or former retail, office or commercial use"]);
+    if (/market[- ]to[- ]affordable/i.test(text)) out.push(["Market-to-affordable", "Market-to-affordable conversion"]);
+    return out;
+  }
   const ROUNDS = [
     { key: "Round 4", label: "Round 4", hex: "#e7edf3" },
     { key: "Round 3", label: "Round 3", hex: "#a3b1bf" },
@@ -265,7 +295,7 @@ a { color: var(--pin); }
   const saleDate = (s) => { s = String(s || ""); if (!/^\d{6}$/.test(s)) return s; const y = +s.slice(0, 2); return `${s.slice(2, 4)}/${s.slice(4, 6)}/${y > 50 ? 19 : 20}${s.slice(0, 2)}`; };
 
   let PARCELS = [], SITES = [], TOWNS = [], map, layers = {}, markers = new Map(), lotLayer = null, outline = null, selected = null, tab = "sites";
-  const state = { transit: "", oz: "", q: "", county: "", town: "", status: "", minUnits: NaN, minAcres: NaN, mechs: new Set(MECHS.map((m) => m.key)), rounds: new Set(ROUNDS.map((r) => r.key)) };
+  const state = { transit: "", oz: "", q: "", county: "", town: "", status: "", minUnits: NaN, minAcres: NaN, minDens: NaN, bonus: "", builds: new Set(BUILDS.map((b) => b.key)), mechs: new Set(MECHS.map((m) => m.key)), rounds: new Set(ROUNDS.map((r) => r.key)) };
   let UNMAPPED = [];
   // ---- reference layers: Opportunity Zones and transit
   const OV = {
@@ -320,6 +350,11 @@ a { color: var(--pin); }
     const p = s.p;
     if (!state.mechs.has(s.mech.key)) return false;
     if (!state.rounds.has(roundOf(s))) return false;
+    if (!state.builds.has(buildOf(s))) return false;
+    if (!isNaN(state.minDens) && !((densOf(s) || 0) >= state.minDens)) return false;
+    if (state.bonus === "claimed" && !(s.p.bonus || []).length) return false;
+    if (state.bonus === "screen" && !((s.p.bonus || []).length || bonusScreen(s).length)) return false;
+    if (state.bonus === "transit" && !bonusScreen(s).some((b) => b[0] === "Transit (1/2 mile)")) return false;
     if (state.county && p.county !== state.county) return false;
     if (state.town && p.municipality !== state.town) return false;
     if (state.status && p.site_status !== state.status) return false;
@@ -438,6 +473,22 @@ a { color: var(--pin); }
       b.setAttribute("aria-pressed", String(!on));
       refresh();
     }));
+    $("#build-chips").innerHTML = `<button class="chip" type="button" id="unbuilt-only" aria-pressed="false" style="--c:#5fd39a" title="Show only land that has not been built on yet"><i></i>Unbuilt land only</button>` +
+      BUILDS.map((b) => `<button class="chip" type="button" aria-pressed="true" data-b="${esc(b.key)}" style="--c:${b.hex}"><i></i>${esc(b.key)}</button>`).join("");
+    $("#build-chips").querySelectorAll(".chip[data-b]").forEach((b) => (b.onclick = () => {
+      const k = b.dataset.b, on = state.builds.has(k);
+      on ? state.builds.delete(k) : state.builds.add(k);
+      b.setAttribute("aria-pressed", String(!on));
+      $("#unbuilt-only").setAttribute("aria-pressed", "false");
+      refresh();
+    }));
+    $("#unbuilt-only").onclick = () => {
+      const on = $("#unbuilt-only").getAttribute("aria-pressed") !== "true";
+      state.builds = new Set(on ? UNBUILT : BUILDS.map((b) => b.key));
+      $("#unbuilt-only").setAttribute("aria-pressed", String(on));
+      $("#build-chips").querySelectorAll(".chip[data-b]").forEach((c) => c.setAttribute("aria-pressed", String(state.builds.has(c.dataset.b))));
+      refresh();
+    };
     const counties = [...new Set([...TOWNS.map((t) => t.county), ...SITES.map((s) => s.p.county)])].filter(Boolean).sort();
     fillSelect($("#county"), counties);
     refreshTowns();
@@ -507,7 +558,7 @@ a { color: var(--pin); }
       return `<button class="item ${s.unmapped ? "off" : ""}" type="button" data-id="${esc(s.id)}" aria-current="${selected === s.id}">
         <span class="top"><span class="dot" style="--c:${s.mech.hex}"></span><span class="nm">${esc(p.site_name)}</span><span class="num">${p.affordable_units ?? "—"}<small>aff.</small></span></span>
         <span class="meta">${isPrior(s) ? `<span class="tag" style="--t:#a3b1bf">${esc(roundOf(s))}</span> ` : ""}${esc(p.municipality)}, ${esc(p.county)} · ${where}</span>
-        <span class="meta">${esc(p.mechanism || "Other")}${p.max_density_du_ac ? " · " + p.max_density_du_ac + " du/ac" : ""}${p.site_status ? " · " + esc(p.site_status) : ""}</span>
+        <span class="meta"><span class="tag" style="--t:${buildHex(buildOf(s))}">${esc(buildOf(s))}</span> ${esc(p.mechanism || "Other")}${densOf(s) ? " · " + densOf(s) + " du/ac" : ""}${(p.bonus || []).length ? ` · <span class="tag" style="--t:#ffd166">Bonus</span>` : ""}</span>
         ${s.ctx && (s.ctx.oz1 || s.ctx.oz2 || (s.ctx.train && s.ctx.train.d <= 1)) ? `<span class="meta">${[s.ctx.train && s.ctx.train.d <= 1 ? `${KIND[s.ctx.train.kind].label} ${fmtMi(s.ctx.train.d)}` : "", s.ctx.oz1 ? `<span class="tag" style="--t:${OV.oz1.hex}">OZ 1.0</span>` : "", s.ctx.oz2 ? `<span class="tag" style="--t:${OV.oz2.hex}">OZ 2.0</span>` : ""].filter(Boolean).join(" ")}</span>` : ""}
       </button>`;
     };
@@ -538,7 +589,7 @@ a { color: var(--pin); }
         <button class="x" id="d-close" type="button" aria-label="Close">×</button>
         <h2>${esc(p.site_name)}</h2>
         <div class="where">${esc(p.municipality)}, ${esc(p.county)} County${p.address ? " · " + esc(p.address) : ""}</div>
-        <div class="tags"><span class="tag" style="--t:${isPrior(s) ? "#a3b1bf" : "#e7edf3"}">${esc(roundOf(s))}</span><span class="tag" style="--t:${s.mech.hex}">${esc(p.mechanism || "Other")}</span>${p.site_status ? `<span class="tag" style="--t:#a3b1bf">${esc(p.site_status)}</span>` : ""}</div>
+        <div class="tags"><span class="tag" style="--t:${isPrior(s) ? "#a3b1bf" : "#e7edf3"}">${esc(roundOf(s))}</span><span class="tag" style="--t:${s.mech.hex}">${esc(p.mechanism || "Other")}</span><span class="tag" style="--t:${buildHex(buildOf(s))}">${esc(buildOf(s))}</span>${p.site_status ? `<span class="tag" style="--t:#a3b1bf">${esc(p.site_status)}</span>` : ""}</div>
       </div>
       <div class="d-body">
         <div class="figs">
@@ -552,6 +603,7 @@ a { color: var(--pin); }
         ${p.existing_conditions ? `<div class="now" style="--c:${s.mech.hex}"><b>${isPrior(s) ? "What's there now" : "Current use"}</b>${esc(p.existing_conditions)}</div>` : ""}
         ${s.unmapped ? `<p class="warn">Not on the map yet: ${esc(s.reason || "no lots located")}.${p.blocks_lots ? " Listed as " + esc(p.blocks_lots) + "." : ""}</p>` : ""}
         ${z ? `<div class="sec"><h3>${zoneTitle}</h3>${z.zone_name ? `<p class="desc" style="margin:0 0 8px">${esc(z.zone_name)}</p>` : ""}<dl class="kv">${zoneRows.map((r) => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl></div>` : ""}
+        <div class="sec" id="d-bonus">${bonusHTML(s)}</div>
         <div class="sec"><h3>From the plan</h3><dl class="kv">
           ${p.set_aside && !(z && z.set_aside === p.set_aside) ? `<dt>Set-aside</dt><dd>${esc(p.set_aside)}</dd>` : ""}
           ${p.zoning ? `<dt>Zoning</dt><dd>${esc(p.zoning)}</dd>` : ""}
@@ -645,8 +697,9 @@ a { color: var(--pin); }
     }
   }
   function resetFilters() {
-    Object.assign(state, { transit: "", oz: "", q: "", county: "", town: "", status: "", minUnits: NaN, minAcres: NaN, mechs: new Set(MECHS.map((m) => m.key)), rounds: new Set(ROUNDS.map((r) => r.key)) });
-    ["#q", "#county", "#town", "#status", "#min-units", "#min-acres", "#transit-f", "#oz-f"].forEach((sel) => ($(sel).value = ""));
+    Object.assign(state, { transit: "", oz: "", q: "", county: "", town: "", status: "", minUnits: NaN, minAcres: NaN, minDens: NaN, bonus: "", builds: new Set(BUILDS.map((b) => b.key)), mechs: new Set(MECHS.map((m) => m.key)), rounds: new Set(ROUNDS.map((r) => r.key)) });
+    $("#build-chips").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "true"));
+    ["#q", "#county", "#town", "#status", "#min-units", "#min-acres", "#min-dens", "#bonus-f", "#transit-f", "#oz-f"].forEach((sel) => ($(sel).value = ""));
     $("#mech-chips").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "true"));
     $("#round-chips").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "true"));
     refreshTowns(); refresh();
@@ -654,12 +707,15 @@ a { color: var(--pin); }
   function exportCSV() {
     const cols = ["county", "municipality", "round", "site_name", "mechanism", "zone_code", "existing_conditions", "affordable_units", "total_units", "max_density_du_ac", "set_aside", "zoning",
       "site_status", "block", "lot", "prop_loc", "owner", "owner_address", "parcel_acres", "net_value", "plan_doc", "plan_page",
-      "nearest_train", "train_mi", "nearest_ferry", "ferry_mi", "bus_stops_quarter_mi", "oz1_tract", "oz2_tract"];
+      "nearest_train", "train_mi", "nearest_ferry", "ferry_mi", "bus_stops_quarter_mi", "oz1_tract", "oz2_tract", "build_status", "bonus_claimed", "bonus_may_qualify"];
     const byId = new Map(SITES.map((x) => [x.id, x]));
     const ctxVal = (f, c) => { const x = (byId.get(f.properties.site_id) || {}).ctx || {};
       return { nearest_train: x.train ? `${x.train.name} (${KIND[x.train.kind].label})` : "", train_mi: x.train ? x.train.d.toFixed(2) : "",
                nearest_ferry: x.ferry ? x.ferry.name : "", ferry_mi: x.ferry ? x.ferry.d.toFixed(2) : "", bus_stops_quarter_mi: x.bus ? x.bus.n : "",
-               oz1_tract: x.oz1 || "", oz2_tract: x.oz2 || "" }[c]; };
+               oz1_tract: x.oz1 || "", oz2_tract: x.oz2 || "",
+               build_status: f.properties.build_status || "",
+               bonus_claimed: (f.properties.bonus || []).map((b) => `${b.category}${b.credits != null ? " (" + b.credits + ")" : ""}`).join("; "),
+               bonus_may_qualify: byId.get(f.properties.site_id) ? bonusScreen(byId.get(f.properties.site_id)).map((b) => b[0]).join("; ") : "" }[c]; };
     const ids = new Set(SITES.filter(visible).map((s) => s.id));
     const rows = PARCELS.filter((f) => ids.has(f.properties.site_id)).map((f) => cols.map((c) => {
       const v = c === "zone_code" ? ((f.properties.zone || {}).zone_code || "") : cols.indexOf(c) >= cols.indexOf("nearest_train") ? (ctxVal(f, c) ?? "") : (f.properties[c] ?? ""); return /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v;
@@ -681,6 +737,8 @@ a { color: var(--pin); }
     $("#transit-f").addEventListener("change", (e) => { state.transit = e.target.value; refresh(); });
     $("#oz-f").addEventListener("change", (e) => { state.oz = e.target.value; refresh(); });
     $("#min-units").addEventListener("input", (e) => { state.minUnits = parseFloat(e.target.value); refresh(); });
+    $("#min-dens").addEventListener("input", (e) => { state.minDens = parseFloat(e.target.value); refresh(); });
+    $("#bonus-f").addEventListener("change", (e) => { state.bonus = e.target.value; refresh(); });
     $("#min-acres").addEventListener("input", (e) => { state.minAcres = parseFloat(e.target.value); refresh(); });
     $("#tab-sites").onclick = () => { tab = "sites"; renderList(); };
     $("#tab-towns").onclick = () => { tab = "towns"; renderList(); };
@@ -767,6 +825,13 @@ a { color: var(--pin); }
     }
     ctxReady = true;
   }
+  function bonusHTML(s) {
+    const claimed = s.p.bonus || [], scr = bonusScreen(s).filter((b) => !claimed.some((c) => c.category === b[0]));
+    if (!claimed.length && !scr.length) return "";
+    return `<h3>Bonus credits</h3>${claimed.length ? `<dl class="kv">${claimed.map((b) => `<dt>${esc(b.category)}</dt><dd>${b.credits != null ? n0(b.credits) + " bonus credit" + (b.credits === 1 ? "" : "s") : "Claimed"}${b.units != null ? ` on ${n0(b.units)} unit${b.units === 1 ? "" : "s"}` : ""}${b.page ? `, p. ${esc(b.page)}` : ""}${b.notes ? `<br><span style="color:var(--ink-3)">${esc(b.notes)}</span>` : ""}</dd>`).join("")}</dl>` : `<p class="ctx-note" style="margin-top:0">The plan claims no bonus credits for this site.</p>`}
+      ${scr.length ? `<p class="ctx-note" style="color:var(--ink-2)"><b>May also qualify</b> (screening, not in the plan):</p><ul class="ctx-note" style="margin:2px 0 0 16px;padding:0">${scr.map((b) => `<li><b>${esc(b[0])}</b>: ${b[1]}</li>`).join("")}</ul>` : ""}
+      <p class="ctx-note">Fourth Round bonus credits, N.J.S.A. 52:27D-311(k): one bonus type per unit; bonus credits are capped at 25% of the town's Fourth Round obligation.</p>`;
+  }
   function ctxHTML(s) {
     if (STANDALONE) return "";
     if (!s.center) return `<h3>Transit &amp; Opportunity Zones</h3><p class="ctx-note">Shown once the site is located on a lot.</p>`;
@@ -847,6 +912,7 @@ a { color: var(--pin); }
     refresh();
     const sel = selected && SITES.find((x) => x.id === selected);
     if (sel && $("#d-ctx")) $("#d-ctx").innerHTML = ctxHTML(sel);
+    if (sel && $("#d-bonus")) $("#d-bonus").innerHTML = bonusHTML(sel);
   }
   start();
 })();

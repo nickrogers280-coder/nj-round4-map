@@ -10,14 +10,23 @@ usage: python pipeline/audit_extractions.py
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lot_check  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 AUDIT_FROM = "2026-11-30"  # extractions before this date predate reading plan parts and ordinances
 GAP = re.compile(r"part ?1|pt\.? ?1|not available|not on nj courts|re-extract|missing|cut off|stops (at|inside|partway)|"
                  r"not in the readable|garbled|not included|needs ocr|scanned|implying|newer|appendi", re.I)
+QA_FIELDS = ["county", "municipality", "mun_code", "texts_read", "lots_mentioned", "lots_accounted", "coverage_pct",
+             "unaccounted", "rdp_site_analysis", "bonus_credits_mentioned"]
+RDP_TEXT = re.compile(r"not included as a proposed compliance mechanism|realistic development potential|vacant land (adjustment|analysis)", re.I)
+BONUS_TEXT = re.compile(r"bonus credit", re.I)
 FIELDS = ["priority", "county", "municipality", "mun_code", "extracted_on", "status", "court_status",
           "plan_parts", "ordinances", "reasons"]
 
@@ -26,10 +35,57 @@ def read(p: Path) -> list[dict]:
     return list(csv.DictReader(open(p, newline="", encoding="utf-8"))) if p.exists() else []
 
 
+def qa(texts_dir: Path | None, log: list[dict], munis: dict) -> dict:
+    """Per extracted town: how many block/lots its court texts mention vs. how many are on the map or reviewed."""
+    out = {}
+    if not texts_dir or not (texts_dir / "index.csv").exists():
+        return out
+    idx: dict[str, list[dict]] = {}
+    for r in read(texts_dir / "index.csv"):
+        if r.get("method") in ("text", "ocr") and r.get("role") != "compliance":
+            idx.setdefault(r["mun_code"], []).append(r)
+    for l in log:
+        code = munis.get((l["county"], l["municipality"]), "")
+        docs = idx.get(code, [])
+        if not docs:
+            continue
+        texts = []
+        for d in docs:
+            p = texts_dir / d["text_path"]
+            if p.exists():
+                texts.append(p.read_text(errors="replace"))
+        found = {}
+        for t in texts:
+            for k, v in lot_check.mentions(t).items():
+                found.setdefault(k, v)
+        done = lot_check.accounted(l["county"], l["municipality"])
+        miss = sorted(k for k in found if k not in done)
+        joined = "\n".join(texts)
+        out[(l["county"], l["municipality"])] = {
+            "county": l["county"], "municipality": l["municipality"], "mun_code": code, "texts_read": len(texts),
+            "lots_mentioned": len(found), "lots_accounted": len(found) - len(miss),
+            "coverage_pct": round(100 * (len(found) - len(miss)) / len(found)) if found else "",
+            "unaccounted": "; ".join(f"{b}:{lt}" for b, lt in miss[:40]),
+            "rdp_site_analysis": "yes" if RDP_TEXT.search(joined) else "",
+            "bonus_credits_mentioned": "yes" if BONUS_TEXT.search(joined) else ""}
+    return out
+
+
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--texts", help="checkout of the court-texts branch")
+    a = ap.parse_args()
     log = read(ROOT / "data" / "extraction_log.csv")
     munis = {(r["county"], r["municipality"]): r["mun_code"] for r in read(ROOT / "data" / "municipalities.csv")}
     court = {r["mun_code"]: r for r in read(ROOT / "data" / "court_status.csv")}
+    q = qa(Path(a.texts) if a.texts else None, log, munis)
+    if q:
+        with open(ROOT / "data" / "qa_towns.csv", "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=QA_FIELDS)
+            w.writeheader()
+            w.writerows(sorted(q.values(), key=lambda r: (r["county"], r["municipality"])))
+    elif (ROOT / "data" / "qa_towns.csv").exists():
+        q = {(r["county"], r["municipality"]): r for r in read(ROOT / "data" / "qa_towns.csv")}
     rows = []
     for l in log:
         code = munis.get((l["county"], l["municipality"]), "")
@@ -53,6 +109,15 @@ def main():
                 reasons.append("log notes a gap (e.g. appendices, newer ordinances or amendment not read)"); score += 2
             if c.get("court_status") == "2026 / amended plan" and (l.get("plan_adopted") or "") < "2025-12-01":
                 reasons.append("court now has a 2026 / amended plan"); score += 4
+        t = q.get((l["county"], l["municipality"]))
+        if t and t.get("unaccounted"):
+            n = int(t["lots_mentioned"]) - int(t["lots_accounted"])
+            reasons.append(f"plan mentions {n} block/lot(s) not on the map or in lot_review.csv (e.g. {t['unaccounted'].split('; ')[0]})")
+            score += 2 + min(n, 5)
+        if t and t.get("rdp_site_analysis") and (l.get("extracted_on") or "") < "2026-12-08":
+            reasons.append("plan analyzes RDP / vacant land sites; add them as RDP sites"); score += 2
+        if t and t.get("bonus_credits_mentioned") and (l.get("extracted_on") or "") < "2026-12-08":
+            reasons.append("plan discusses bonus credits; record them in bonus_credits.csv"); score += 1
         if reasons:
             rows.append({"priority": score, "county": l["county"], "municipality": l["municipality"], "mun_code": code,
                          "extracted_on": l.get("extracted_on", ""), "status": l.get("status", ""),
