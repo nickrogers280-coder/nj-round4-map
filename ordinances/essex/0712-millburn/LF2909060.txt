@@ -1,0 +1,261 @@
+                             TOWNSHIP OF MILLBURN
+                              ORDINANCE NO. 2783-26
+     AN ORDINANCE AMENDING AND SUPPLEMENTING THE TOWNSHIP OF MILLBURN
+DEVELOPMENT REGULATIONS AND ZONING ORDINANCE TO DEFINE DATA CENTERS, PROVIDE
+EXCLUSIONS FOR LIMITED-SCALE AND RESIDENTIAL COMPUTING, PROHIBIT DATA CENTERS IN
+              ALL ZONING DISTRICTS, AND PROVIDE FOR FUTURE REVIEW
+        WHEREAS, the Township Committee of the Township of Millburn is authorized under the New
+Jersey Municipal Land Use Law, N.J.S.A. 40:55D-1 et seq., to adopt and amend zoning ordinances
+regulating the nature and extent of the uses of land and of buildings and structures thereon; and
+         WHEREAS, the purposes of the Municipal Land Use Law include encouraging municipal action to
+guide the appropriate use or development of all lands in a manner that promotes the public health,
+safety, morals, and general welfare; securing safety from natural and man-made disasters; providing
+adequate light, air, and open space; promoting a desirable visual environment; conserving historic sites,
+open space, energy resources, and natural resources; and promoting renewable energy resources, all as
+set forth in N.J.S.A. 40:55D-2; and
+        WHEREAS, N.J.S.A. 40:55D-62 authorizes the governing body to adopt or amend a zoning
+ordinance relating to the nature and extent of uses of land and of buildings and structures thereon,
+provided that such ordinance or amendment is substantially consistent with, or designed to effectuate,
+the land use plan element and housing plan element of the municipal master plan, except as otherwise
+provided by law; and
+        WHEREAS, the Township’s Development Regulations and Zoning Ordinance states that its
+purposes are to establish a pattern for the use of land and structures based on the Master Plan, to
+implement the Master Plan, and to encourage private and municipal action that will foster development
+of the Township in a manner that promotes the public health, safety, morals, and general welfare; and
+       WHEREAS, the 2018 Master Plan Reexamination and Update states that the primary purpose of
+the Master Plan is to guide the use of land based on past trends, existing conditions, and reasonable
+expectations for the future, and to maintain and reinforce land use policies that encourage appropriate
+growth while maintaining the high quality of life enjoyed by Millburn residents; and
+          WHEREAS, the 2018 Master Plan Reexamination and Update describes Millburn as a
+predominantly single-family residential community organized into neighborhoods with established
+business districts, a compact walkable downtown area, significant cultural and recreational assets, access
+to rail transit, and substantial open-space resources; and
+         WHEREAS, based upon the 2024 United States Data Center Energy Usage Report prepared by
+Lawrence Berkeley National Laboratory with support from the United States Department of Energy,
+together with United States Department of Energy findings concerning artificial intelligence and data
+center infrastructure and United States Energy Information Administration projections regarding
+commercial computing electricity demand, the Township Committee recognizes that data centers are a
+distinct and rapidly expanding land use category with electrical-demand and infrastructure
+characteristics materially different from ordinary commercial, office, retail, institutional, civic, medical-
+office, or neighborhood-serving uses; and
+        WHEREAS, the Township Committee finds that data centers may require intensive and
+continuous electrical service, specialized utility infrastructure, transformers, switchgear, substations,
+backup generators, batteries, fuel storage, cooling systems, utility upgrades, emergency-service access,
+security infrastructure, and related accessory facilities, and therefore may create land use, infrastructure,
+resiliency, water-resource, air-quality, noise, vibration, heat, emergency-service, visual, and community-
+character impacts materially different from other uses contemplated by the Township’s Zoning
+Ordinance and Master Plan; and
+          WHEREAS, on May 27, 2026, Governor Mikie Sherrill announced a comprehensive statewide
+plan concerning data centers, and on August 27, 2026, announced implementation of the plan’s four
+pillars, including fair-share energy rules, water and energy transparency, municipal guidance concerning
+community benefits agreements, and labor-related standards; and
+        WHEREAS, P.L. 2026, c.32, approved on July 7, 2026, requires electric public utilities, subject to
+standards established by the Board of Public Utilities, to develop and apply special rules for certain large
+data center customers to protect non-data-center customers from increased costs, including standards
+addressing cost allocation, electric demand, clean energy, storage, demand reduction, interconnection,
+curtailment, aggregation of related facilities, and attempts to avoid regulation by splitting or
+restructuring projects; and
+          WHEREAS, P.L. 2026, c.75, approved on August 27, 2026 as S3379/A4096, requires data center
+owners and operators to submit semi-annual water and energy usage reports to the Board of Public
+Utilities, further recognizing the Statewide importance of data-center energy demand, water demand,
+resource impacts, and public transparency; and
+        WHEREAS, on August 25, 2026, the Division of Local Government Services issued Local Finance
+Notice 2026-13, providing guidance to municipalities concerning data centers, including community
+benefits agreements, local infrastructure impacts, emergency response, fire protection, water and
+wastewater capacity, utility consultation, sustainability measures, regional coordination, monitoring,
+labor-related compliance requirements, property tax incentive agreements, and data-center land use
+approvals; and
+        WHEREAS, the Township Master Plan establishes goals and objectives to encourage appropriate
+land uses that promote Millburn’s character as a small suburb of the highest quality; protect established
+residential neighborhoods; encourage land use and development at an appropriate scale and density;
+promote the appropriate mix of development in Downtown and other commercial areas; maintain and
+enhance economic vitality of Downtown and other business districts; promote high-quality retail and
+commercial activity; maintain pedestrian scale in appropriate business districts; strengthen existing
+business centers; address sustainability and resiliency; evaluate and improve infrastructure; protect
+water resources, air quality, open spaces, and natural resources; reduce the risk of future power
+outages; increase energy efficiency; and reduce fossil-fuel energy consumption; and
+         WHEREAS, the Township Committee finds that data centers are materially distinguishable from
+the office, commercial, medical-office, retail, civic, cultural, recreational, residential, open-space, and
+other land uses contemplated by the Township’s zoning districts and Master Plan, and do not advance
+the specific land use, commercial vitality, neighborhood protection, appropriate scale and density,
+pedestrian scale, infrastructure, sustainability, energy-efficiency, open-space, and resiliency goals and
+objectives set forth in the Master Plan; and
+        WHEREAS, the Township seeks to implement the Master Plan’s economic-vitality and
+appropriate-development objectives by excluding from the data-center prohibition limited-scale
+computing facilities operated as part of lawful principal uses, provided that such facilities satisfy the
+physical, floor-area, electrical-capacity, colocation, and utility-infrastructure limits set forth in this
+ordinance, without distinguishing among types of computing activities or between internal functions and
+services provided to outside customers using servers owned or leased by the facility operator; and
+         WHEREAS, the Township Committee recognizes that data-center technology, State law, State
+guidance, Board of Public Utilities regulation, utility infrastructure, energy demand, and local land-use
+impacts are evolving, and finds that the Planning Board should evaluate this ordinance within two years
+after adoption and thereafter in connection with any future Master Plan reexamination, material change
+in State law or regulation, or other significant change in data-center technology, utility infrastructure, or
+local land-use impacts affecting the Township; and
+        WHEREAS, while the Township recognizes current and evolving State policy measures
+concerning data centers, the Township Committee finds that, under the Township’s existing Master Plan,
+zoning districts, land use pattern, infrastructure context, and adopted planning objectives, data centers
+are not an appropriate land use within the Township, and prohibiting data centers in all zoning districts is
+designed to effectuate the Township Master Plan and promote the public health, safety, and general
+welfare; and
+       WHEREAS, prior to the public hearing on adoption of a zoning ordinance or amendment, N.J.S.A.
+40:55D-64 requires referral of the proposed ordinance or amendment to the Planning Board.
+       NOW, THEREFORE, BE IT ORDAINED by the Township Committee of the Township of Millburn,
+County of Essex, State of New Jersey, as follows:
+SECTION 1. Definition Added.
+Article 3, Definitions, Section DRZ-301, Words and Phrases Defined, is hereby amended and
+supplemented to add the following definition in proper alphabetical order, with numbering to be
+assigned or adjusted by the codifier as necessary:
+        301.__ DATA CENTER - A building, structure, facility, premises, or portion thereof primarily used
+        for the storage, management, processing, routing, transmission, or hosting of digital data,
+        applications, or computing services through servers, network equipment, data-storage systems,
+        or similar electronic infrastructure. The term includes, unless otherwise excluded by this
+        definition, commercial colocation facilities, cloud-computing facilities, server farms,
+        cryptocurrency mining operations, artificial-intelligence computing facilities, high-performance
+        computing facilities, distributed computing facilities, and wholesale digital infrastructure
+        services.
+        The term data center shall not include:
+        a. Public utility infrastructure, telecommunications central offices, switching facilities, or similar
+           regulated utility or telecommunications facilities, provided that such facilities are not used
+           primarily for commercial colocation, cloud-computing, cryptocurrency mining, artificial-
+           intelligence computing, high-performance computing, or wholesale digital infrastructure
+           services; or
+        b. A limited-scale computing facility operated as part of a lawful principal use on the same lot,
+           provided that:
+                1. the total floor area devoted to servers, computing equipment, data-processing
+                   equipment, data-storage equipment, related network equipment, and dedicated
+                   cooling, electrical, battery, backup-power, and network-support equipment serving
+                   such equipment does not exceed 20 percent of the floor area of the building in
+                   which such equipment is located, calculated pursuant to DRZ-301.22.1, or 10,000
+                   square feet, whichever is less;
+                   2. the total electrical capacity dedicated to servers, computing equipment, data-
+                      processing equipment, data-storage equipment, and related network equipment
+                      does not exceed 1 megawatt, excluding ordinary building lighting, elevators, office
+                      equipment, life-safety systems, and HVAC serving occupied non-data-center floor
+                      area;
+                   3. the facility is not served by a dedicated electric utility substation, switching station,
+                      or similar major electrical infrastructure installed primarily for the facility; and
+                   4. the facility does not provide colocation services.
+        c. De minimis residential computer, server, network, data-storage, or similar equipment
+           located on a lot containing a dwelling and operated by a resident of that dwelling, provided
+           that:
+                   1. the activity is otherwise permitted as a home occupation or accessory residential
+                      use;
+                   2. the total electrical capacity dedicated to all servers, computing equipment, data-
+                      processing equipment, data-storage equipment, and related network equipment
+                      located on the premises does not exceed 25 kilowatts; and
+                   3. the facility does not provide colocation services.
+        The limits in paragraph b shall apply collectively to facilities and equipment installations treated
+        as one use under DRZ-604.J.5. Paragraph b shall not be construed to permit any principal use,
+        accessory use, conditional use, or other use that is not otherwise lawful on the lot.
+        Eligibility for the exclusions in paragraphs b and c shall not depend on the type, content,
+        purpose, social value, business value, or end users of the computing activity. This shall not
+        prevent review of equipment ownership or arrangements for physical server space to determine
+        whether the facility provides colocation services.
+        For the purposes of this definition:
+         1. Colocation services shall mean the leasing, licensing, or other provision of physical server
+            space, rack space, cabinet space, cage space, or similar space to third parties for the
+            installation or operation of servers, computing equipment, data-storage equipment,
+            network equipment, or related equipment owned, leased, or controlled by such third
+            parties. Colocation services shall not include the provision of computing, data-processing,
+            data-storage, hosting, software, web, cloud, or similar services to outside customers using
+            servers or equipment owned or leased by the facility operator.
+         2. Electrical capacity shall mean the designed or rated connected electrical load serving the
+            servers, computing equipment, data-processing equipment, data-storage equipment, and
+            related network equipment, based on electrical plans, load calculations, utility service
+            information, equipment nameplate data, or manufacturer specifications, and shall not be
+            based solely on average, expected, curtailed, or throttled operating demand.
+SECTION 2. DRZ-604 Amended.
+DRZ-604, Prohibited Uses, of the Township of Millburn Development Regulations and Zoning Ordinance
+is hereby amended and supplemented by adding paragraph J below and redesignating the existing
+paragraph J as paragraph K:
+J. Data Centers.
+    1. Data centers, as defined in DRZ-301, are prohibited in all zoning districts in the Township of
+       Millburn.
+    2. A data center shall not be permitted as a principal use, accessory use, conditional use, office use,
+       research use, telecommunications use, utility use, warehouse use, institutional use, public utility
+       use, home occupation, or any other use category.
+    3. No building, structure, facility, dwelling, dwelling unit, accessory building, lot, tract, premises,
+       equipment installation, or portion thereof shall be used, occupied, converted, constructed,
+       installed, expanded, reconstructed, or approved for use as a data center.
+    4. A person shall not avoid this section by splitting a data center into smaller facilities, tenants,
+       meters, service requests, lots, buildings, rooms, equipment installations, phases, ownership
+       entities, or operating agreements.
+    5. Separate facilities or equipment installations shall be treated as one use if they are under
+       common ownership or control, are on the same lot or on contiguous lots, operate as part of one
+       system, or share substantial electric, cooling, network, backup power, security, utility, or
+       operating infrastructure.
+    6. This section shall not prohibit facilities that are excluded from the definition of data center under
+       DRZ-301, including limited-scale computing facilities, de minimis residential computer or server
+       equipment, public utility infrastructure, telecommunications central offices, and switching
+       facilities.
+    7. Upon request of the Zoning Officer, an applicant, owner, tenant, or operator shall provide
+       information reasonably needed to determine whether a use is a data center or qualifies for an
+       exclusion from the definition of data center. Such information may include floor area; building
+       plans; equipment lists; electrical plans; load calculations; utility service information; equipment
+       nameplate data; manufacturer specifications; utility infrastructure; equipment ownership;
+       facility operator; leases, licenses, or other agreements for server space, rack space, cabinet
+       space, cage space, or similar space; and information regarding whether related facilities share
+       ownership, control, utility infrastructure, cooling, network, backup power, security, or operating
+       infrastructure. The Zoning Officer may rely on the information provided under this paragraph
+       and the objective standards set forth in DRZ-301 to determine whether a facility is a data center
+       or qualifies for an exclusion from the definition of data center.
+K. All uses not expressly permitted in this ordinance are prohibited.
+SECTION 3. Future Planning Board Review.
+The Township Committee requests that the Planning Board evaluate the data-center regulations adopted
+by this ordinance within two years after the effective date of this ordinance, and thereafter in connection
+with any future Master Plan reexamination, material change in State law or regulation, or significant
+change in data-center technology, utility infrastructure, or local land-use impacts affecting the Township.
+The Planning Board may provide any recommendations it deems appropriate to retain, amend, or repeal
+the regulations. Any zoning change shall require an ordinance adopted in accordance with law. Failure to
+conduct or complete such review shall not suspend, repeal, invalidate, or otherwise affect the data-
+center regulations adopted by this ordinance.
+SECTION 4. Referral to Planning Board.
+This proposed ordinance, as revised, shall be referred to the Township of Millburn Planning Board for
+review and report pursuant to N.J.S.A. 40:55D-26(a) and N.J.S.A. 40:55D-64.
+SECTION 5. Repealer.
+All ordinances or parts of ordinances inconsistent with this ordinance are hereby repealed to the extent
+of such inconsistency only.
+SECTION 6. Severability.
+If any section, subsection, paragraph, sentence, clause, phrase, or provision of this ordinance is declared
+invalid, unconstitutional, or unenforceable by a court of competent jurisdiction, such determination shall
+not affect the validity of the remaining portions of this ordinance, which shall remain in full force and
+effect.
+SECTION 7. Effective Date.
+This ordinance shall take effect upon final passage, adoption, and publication according to law.
+
+
+Ordinance 2783-26
+
+
+
+ATTEST:                                                    MILLBURN TOWNSHIP
+
+
+____________________________                       By: _____________________________
+Christine A. Gatti, RMC                                       Frank Saccomandi, Mayor
+Municipal Clerk
+
+
+1st Reading and Introduction: 10/20/2026
+1st Publication: 10/21/2026
+Referral to Planning Board: 10/21/2026
+Notice to County Planning Board Prior to Adoption: 10/21/2026
+Notice to Clerks of Adjoining Municipalities: 10/21/2026
+Notice to Affected Property Owners: N/A
+2nd Reading and Adoption: 11/10/2026
+2nd Publication: 11/12/2026
+Filing with County Planning Board: 11/13/2026
+
+
+
+
+                                               CERTIFICATION
+        I, Christine A. Gatti, Clerk of the Township of Millburn, in the County of Essex, State of New Jersey,
+do hereby certify that the foregoing is a true and correct copy of an Ordinance duly adopted by the Township
+Committee at a regular meeting held on the 10th day of November, 2026.
+
+
+                                                           ____________________________________
+                                                           Christine A. Gatti, RMC Township Clerk
+

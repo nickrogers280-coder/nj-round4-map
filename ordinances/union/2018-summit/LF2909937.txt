@@ -1,0 +1,1083 @@
+1                                                              ORDINANCE #           26-3393
+
+                                                                Introduction Date:   7/ 7/ 2026
+
+                                                                Hearing Date:        7/ 28/ 2026
+
+                                                                Passage Date:        7/ 28/ 2026
+
+                                                                Effective Date:      7/ 29/ 2026
+
+
+
+
+    ORDINANCE OF THE CITY OF SUMMIT, COUNTY OF UNION, NEW JERSEY,
+    AMENDING AND SUPPLEMENTING CHAPTER 35 OF THE CITY CODE, ENTITLED
+     DEVELOPMENT REGULATIONS," SUBSECTION 35- 9. 2 " PROHIBITED USES"
+
+    Ordinance Summary: The purpose ofthis ordinance is to amend and replace the definition ofAI
+    Data Center facilities and Computer Centers.
+
+
+    WHEREAS, the City of Summit ( the " City") has determined that it would be appropriate to
+    undertake amendments to align its Development Regulations with the recommendations of the
+
+    City' s 2000 Master Plan and the City' s 2016 Master Plan Re -Examination Report; and
+
+    WHEREAS, the City' s 2000 Master Plan and the City' s 2016 Master Plan Re -Examination Report
+    establish that the City is a small residential community with a policy of protecting neighborhoods
+1   from the intrusion of high-intensity, incompatible, or inappropriate land uses; and
+
+    WHEREAS, the City finds that data centers, by nature, present an intense and unique form of land
+    use and development, posing significant challenges related to electricity consumption, noise, air
+    quality, water use, community character, and long-term planning objectives; and
+
+    WHEREAS, Chapter 35 of the City Code currently regulates and prohibits Al. Data Center
+    facilities to protect the City' s critical infrastructure, utility capacities, and established
+    neighborhood character; and
+
+
+
+
+    WHEREAS, the City has determined that the existing definition of "Al Data Center" within
+    Subsection 35- 7. 2 requires revision to ensure greater clarity, accurately capture evolving
+    technological frameworks, and ensure effective enforcement of the City' s development policies;
+    and
+
+
+
+
+    WHEREAS, the proposed revisions will reduce ambiguity, promote the uniform application of
+    the Development Regulations, and provide certainty in the regulation of property development
+    within the City; and
+    WHEREAS, the Common Council believes that replacing the definition of "AI Data Center" and
+1   revising the definition of " Computer Center" within Development Regulations is in the best
+    interest of the City.
+
+                                                                                                   Page 1
+    NOW, THEREFORE, BE IT ORDAINED BY THE COMMON COUNCIL OF THE CITY
+    OF SUMMIT, IN THE COUNTY OF UNION AND STATE OF NEW JERSEY, AS
+    FOLLOWS:
+
+1   SECTION 1. The aforementioned recitals are incorporated in their entirety, as if restated herein.
+
+
+    SECTION 2. Chapter 35- 7.2 of the City Code entitled " Definitions", is hereby amended and
+    supplemented as follows: (Last additions in text indicated by underline; deletions by strikeouts.)
+           35- 7.2 Definitions.
+
+           AI DATA CENTER
+
+
+
+                                                          e. .
+
+
+
+
+           building. structure, facility er connected facilities. where the principal use is the training,
+
+           for    off site   users,   such   as - but   net   limited   to: "   Large Language Models". " Neural
+
+           Networks". " 18, 4achinc Learning". and er any other forms, models. categories. or types of
+
+           cervices, video str amine. bioekchain and crypto Wig, artificial -intelligence, virtual
+
+
+1          that meets the criteria stated herein and generates a total peak power load in excess of
+              1
+
+
+
+
+           other aggregate land uses shall be considered an Al Data Ccntcr. Necessary ancillary uses
+                      D..
+
+
+
+
+           security facilities. Typical operations of an AI Data Ccntcr may include the need for
+
+
+
+
+    A.     35- 7. 2 Definitions —DATA CENTER
+
+
+            Data Center" — Shall mean a building, structure. or premises used for the storage,
+           management, processing. routing. transmission, or hosting of digital data. applications. or
+           computing services through the use of servers, networking equipment. or similar electronic
+           infrastructure, including commercial colocation facilities. cloud computine facilities.
+           server farms, cryptocurrency mining operations, and wholesale digital infrastructure uses,
+           and which shall be deemed a principal use which. as set forth in 35- 9. 2. is prohibited in all
+
+           zone districts of the City of Summit.
+
+1
+                                                                                                          Page 2
+         The term " Data Center" shall not include:
+
+
+          1)          Server rooms, network facilities, or computer processing facilities that are clearly
+
+1                     incidental and subordinate to the permitted use on the property and that are operated
+                      solely for the internal business, administrative, communications, cybersecurity.
+                      operational, or utility functions of the use/ occupant.
+
+         2)           Accessory data processinu facilities operated by financial institutions. public
+                      utilities.   hospitals.   educational   institutions, governmental   agencies.   research
+                      facilities, or similar entities. provided that:
+
+
+                               The floor area devoted to such use does not exceed twenty ( 20) percent of
+                               the gross floor area of the principal building or 1, 000 square feet. whichever
+                               is less. For purposes of this sub -section, the 1, 000 square foot cap shall
+                               apply in the aggregate across all buildings on contiguous parcels that
+                               comprise a development.
+
+
+                      f        The data center does not constitute the principal use of the property.
+
+
+                               No portion of the facility is used for cryptocurrency mining. high density
+                               computational processing. or wholesale digital infrastructure services.
+
+                               The facility is not served by a dedicated utility transmission substation.
+                               exclusive ofthose uses identified #2 above and which are installed primarily
+                               for the facility.
+
+                               No dedicated electric utility substation. switching station. or comparable
+                               major electrical infrastructure shall be constructed primarily to serve the
+                               use.
+
+
+
+
+    B.   35- 7. 2 Definitions — COMPUTER CENTER. The Definition of Computer Centers is
+         hereby amended as follows: ( Last additions in text indicated by underline; deletions by
+         strikeeuts.)
+
+
+
+
+               COMPUTER CENTERS
+
+
+
+
+               administrative, educational, institutional, or business support computing activities,
+
+               soft
+
+
+1
+                                                                                                        Page 3
+1
+                situ
+
+
+
+
+                The term `Computer Center' as utilized in the zoning regulations of the City of Summit
+                are designed to identify those server rooms, network facilities. or computer processing
+                facilities that are clearly incidental and subordinate to the principal permitted use on
+                the property and that are operated solely for the internal business, administrative,
+                communications. cybersecuritv. operational, or utility functions of the principal
+                use/ occupant, and not as a ' Data Center' as defined herein.
+
+
+    SECTION 3. Chapter 35- 9. 2 Prohibited Uses: This section is hereby amended as follows: ( Last
+    additions in text indicated   by underline; deletions by
+                                                               str•
+                                                                      t3 )
+
+            35- 9. 2 Prohibited uses.
+
+            E. Al Data Center facilities, as defined herein, arc expressly prohibited in all zones. Data
+           Centers as defined herein are expressly prohibited as a permitted use in all zone districts in
+           the City of Summit.
+
+
+1   SECTION 4. The City Clerk is directed to give notice at least ten ( 10) days prior to a hearing on
+    the adoption of this Ordinance to the City of Summit Planning Board and to all other persons or
+    entities entitled thereto pursuant to N.J. S. A. 40:55D- 26 and N.J. S. A. 40: 55D- 64. The Planning
+    Board is directed to make and transmit to the City Council, within thirty- five ( 35) days after
+    referral, a report including identification of any provisions in the proposed Ordinance that are
+    inconsistent with the City Master Plan and recommendations concerning any inconsistencies and
+    any other matter as deemed appropriate.
+
+
+    SECTION 5. If any section, paragraph, subdivision, clause or provision of this Ordinance shall
+    be judged invalid, such adjudication shall apply only to that section, paragraph, subdivision, clause
+    or provision, and the remainder of this Ordinance shall be deemed valid and effective.
+
+
+    SECTION 6. All ordinances or parts of ordinances inconsistent with or in conflict with this
+    Ordinance are hereby repealed to the extent of such inconsistency.
+
+    SECTION 7. This Ordinance shall take effect according to law.
+                   Last additions in text indicated by underline; deletions by str•
+                                                                               pts.)
+
+
+1
+                                                                                                  Page 4
+    Dated: July 28, 2026
+
+    I, Rosalia M. Licatese, City Clerk of the City Approved:
+1   of Summit, do hereby certify that the
+    foregoing ordinance was duly passed by the
+    Common Council of said City at regular
+    meeting held on Tuesday evening, July 28,                  Dr. Elizabeth Fagan, Mayor
+    2026.
+
+
+
+
+1
+
+
+
+
+1
+                                                                                            Page 5
+F: with Ord. #26- 3393                                                                                   c:    M&      C
+
+
+
+                                                   THE PLANNING BOARD OF THE                                  RECEIVED
+                                                             CITY OF SUMMIT •                                 By Nicatese al 10: 47 am, 7/ 28/26
+
+
+         RESOLUTION #2026- 10 FINDING THAT ORDINANCE NO. 26- 3393, AMENDING AND
+         SUPPLEMENTING CHAPTER 35 OF THE CITY CODE, ENTITLED " DEVELOPMENT
+         REGULATIONS," SUBSECTION 35- 9. 2 " PROHIBITED USES" TO AMEND AND
+         REPLACE THE DEFINITION OF AI DATA CENTER FACILITIES AND COMPUTER
+         CENTERS, IS NOT INCONSISTENT WITH THE CITY' S MASTER PLAN
+
+                 WHEREAS, on July 7, 2026, at a duly noticed and constituted public meeting, the Summit
+         Common Council of the City of Summit ( the " Common Council") introduced, on first reading,
+         proposed Ordinance No. 26- 3393 ( the " Proposed Ordinance"), which would amend Chapter 35,
+         Development Regulations, Subsection 35- 9. 2 " Prohibited Uses" to amend and replace the
+         definition of AI Data Center facilities and Computer Centers; and
+
+                 WHEREAS, after introduction, the Common Council referred the Proposed Ordinance to the
+         Planning Board of the City of' Summit ( the " Board") for Master Plan consistency review, pursuant to
+         N.J.S. A. 40: 55D -26( a) and N.J. S. A. 40: 55D- 64; and
+
+                 WHEREAS, on July 27, 2026, at a duly noticed and constituted public meeting, the Board
+         considered the testimony of the Board Planner and determined that the Proposed Ordinance is not
+         inconsistent with the City' s Master Plan.
+
+                 NOW, THEREFORE, BE IT RESOLVED by the Board as follows:
+                 Section 1.           The foregoing recitals are incorporated herein as if set forth in full;
+
+                 Section 2.           The Board hereby finds and determines that Ordinance No. 26- 3393,
+         which is attached hereto as Exhibit A, is not inconsistent with the City' s Master Plan;
+                 Section 3.           Recommendations — The Board makes the following recommendation:
+
+                                      For clarity it is recommended that " for off-site customers/ users" be added
+                                      back in to the ordinance in section A. 2. c. as follows:
+
+                                      No portion of thefacility is used,for cryplocurrency mining, high density
+                                      computational processingfir o%
+                                                                   jiie Cit.1Ion t' r.K MVO', or wholesale digital
+                                      infrasl,7.icr,,re. services.
+
+                Section 4.
+                               The Recording Secretary of the Board shall -forward a copy of this Resolution
+        with the attached Ordinance to the Common Council. This Resolution shall serve as the report to the
+        governing body in accordance with N. J. S. A. 40: 55D -26( a) and N.J. S. A. 40: 55D- 64; and
+
+                Section 5.            This Resolution shall take effect immediately.
+        ROLL CALL VOTE:
+
+        Those in Favor: Vice.          CIA 06r"
+                                           -      44Ate• Lt+,        Ms.   f5vwer', Cwnc" t',          y... be r    Cr`st         tl: , Mr. lam' ' MA
+                          Nin     Fs.l Mf 4-,     Mr.                                                                Clam--           o. lSvi { /'
+                                                         takorrisw,        Mr • .S=hc r.   144.   t-       nt i>n                                    t
+
+
+        Those Opposed:        nen.c
+      The foregoing is a true copy of a Resolution adopted by the Planning Board of the City of
+Summit at its meeting on July 27, 2026.
+
+                                                 n.
+
+
+
+                                           J.cvssica Sands, Board. Sccrctary
+Dated.   July . 21 . 2026
+ Licatese. Rosemary
+
+ From:
+                                  Licatese, Rosemary
+Sent:                             Tuesday, July 28, 2026 10: 52 AM
+To:
+                                  Licatese, Rosemary
+Cc:                               Tammie Baldwin; Augusto DaI' Maso
+Subject:
+                                  Planning Board Resolution re Ord. 26- 3393 FW: Planning Board Master Pian Consistency
+                                  Review 7/ 28/ 2026
+Attachments: .                    MPCR - Data Center Ordinance 7. 27.2026.pdf
+
+
+Mayor Fagan, Council President Toth and Members of Council:
+
+Forwarding the below email and copy of the resolution adopted by the Summit Planning Board at its
+meeting held last evening, July 27, 2026 regarding its consistency review of pending Ordinance #26- 3393
+which is scheduled for hearing and final consideration at tonight' s Council meeting.
+
+Rosie
+
+
+
+
+Rosemary Licatese, RMC
+City Clerk
+City of Summit
+512 Springfield Avenue
+Summit, NJ 07901
+Direct: 908- 277- 9415
+Fax:       908- 273- 2977
+Business Hours from Memorial Day to Labor Day:
+Mon-Thurs. 8 am - 4: 30 pm
+Friday 8 am - 1 pm
+
+
+From: Augusto DaI' Maso <adalmaso@cityofsummit. org>
+Sent: Tuesday, July 28, 2026 10: 20 AM
+To: Licatese, Rosemary <Rlicatese@cityofsummit.org>; Shanae Green < sgreen@cityofsummit.org>
+Cc: Jessica Sands <jsands@cityofsummit.org>
+Subject: Planning Board' Master Plan Consistency Review 7/ 28/ 2026
+
+Rosemary,
+
+Please see attached the Master Plan Consistency Review for Ordinance NO. 26-3393, regarding Data Center and
+Computer Center Facilities.
+
+
+Within it is contained a single language recommendation for future amendment:
+
+35- 7. 2 Definitions.—DATA CENTER
+2. A. No portion of the facility is used for cryptocurrency mining, high density computational processingfor_offsits
+c_u_stomers/_
+            users,-or wholesale digital infrastructure services.
+
+
+Warmest regards,
+
+
+Augusto Dal' Maso, M. P. A..
+
+Land Use Manager/ Municipal Housing Liaison
+Division of Land Use - DCS
+
+
+City of Summit    Department of Community Services (DCS)
+512 Springfield Avenue, 2nd Floor
+Summit, NJ 07901
+P: ( 908) 273- 6404
+F: ( 908) 608=1214
+E: aclainaasoPcityofsummitorg
+
+Check the status of your permit/ application online at http:// sdl.town/ sdl$ ummit
+Report concerns directly online at https:// www. city_
+                                                     ofsummitorg/ 9/ Report- a- Cojerr
+
+ City correspondence is subject to OPRA (Open Public Records Act).*
+Please consider the environment before printing this e- mail..
+Licatese, Rosemary                                                                         P a(p3393
+From:                       Licatese, Rosemary
+Sent:                       Thursday, July 9, 2026 9: 19 AM
+To:                         Kamal Saleh, Union County Planning Board
+Cc:                         Shanae Green
+Subject:                    City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                            Facilities & Subsequent Pending Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+Attachments:                County Planning cover, re Passage of 26- 3390 and Intro of 26- 3393 - Amend DRO - Al
+                            Data Center Facilities - City of Summit, NJ 7- 9- 26. pdf; adj mun cover re Passage of
+                            26- 3390 and Intro of 26- 3393 - Amend DRO - Al Data Center Facilities - City of Summit,
+                            NJ 7- 9- 26. pdf; Final Passage 26- 3390 0 Prohibit Al Data Center Facilities 6- 3- 26 intro -
+                            adj mun. pdf; Pending Ord. # 26- 3393 Al Data Centers Ord 7- 7- 26RF Public Hearing
+                            7- 28- 26. pdf
+
+
+
+
+Dear Mr. Saleh,
+
+
+Attached, please find the above referenced ordinances for your records.
+
+
+Thank you.
+
+
+Sincerely,
+Rosemary Licatese
+
+
+
+Rosemary Licatese, RMC
+City Clerk
+City of Summit
+512 Springfield Avenue
+Summit, NJ 07901
+Direct: 908- 277- 9415
+Fax:       908- 273- 2977
+
+Business Hours from Memorial Day to Labor Day:
+Mon- Thurs. 8 am - 4: 30 pm
+Friday 8 am - 1 pm
+                                        THE CITY OF SUMMIT
+                                              NEW                             JERSEY
+                                         CITY HALL        512 SPRINGFIELD AVENUE               SUMMIT, NJ 07901
+                                                                   www.cityofsummit. org
+Rosemary Licatese                                                                                                                  Main Phone: 908- 273- 6400
+                                                                                                                                        Direct: 908- 2779415
+Secy.CltoerkMayor & Council
+City
+rl icatesencitvofsummit. ore
+                                                                                                                                          Fax: 908- 273- 2977
+
+
+
+                                                                      July 7; 2026
+
+           VIA EMAIL COMMUNICATION
+           MEMO TO MUNICIPAL CLERKS OF:
+                                Berkeley Heights Township
+                                Chatham Borough
+                                Chatham Township
+                                Millburn Township
+                                Mountainside Borough
+                                New Providence Borough
+                                Springfield Township
+
+
+           Re:        Pending Ordinance No. 26-3393 - ORDINANCE OF THE CITY OF SUMMIT,
+                      COUNTY OF UNION, NEW JERSEY, AMENDING AND SUPPLEMENTING
+                      CHAPTER 35   OF  THE   CITY CODE, ENTITLED " DEVELOPMENT
+                      REGULATIONS," SUBSECTION 35- 9.2 " PROHIBITED USES" ( AI Data Center
+                      Facilities)
+
+
+           FROM:                Rosemary Licatese, City Clerk,
+
+           COPY:                Union County Bureau of Planning and Transportation
+
+           Dear Municipal Clerks:
+
+
+           Attached are copies of the above referenced ordinances - # 26- 3390 was introduced on June 3 and
+           passed on June 16, 2026 and was subsequently amended by the above referenced pending
+           ordinance # 26- 3393.
+
+
+           Pending Ordinance 26- 3393 was introduced at the regular meeting of Summit Common Council,
+           held Tuesday, July 7, 2026 and is scheduled for hearing and final consideration on Tuesday, July
+           28, 2026 at 7: 30 pm in the Council Chamber at Summit City Hall, 512 Springfield Avenue,
+           Summit, _
+                   NJ.
+
+
+           These ordinances are being transmitted to you in electronic format in lieu of a paper copy.
+
+
+
+
+           haps:// cityofsummit.sharcpoint. com/ sites/clerkshare/ Shared Documents/ORDINANCES/ DRO/ 2019 DRO with Appendix/ Cover Letters/ County
+           Planning, Adjoin Mun cover, re Introduction of 26- 3393 - Amend DRO - Al Data Center Facility - City of Summit, NJ. doc
+Licatese, Rosemary                                                                            z"-
+                                                                                                a3i3
+From:
+                            Licatese, Rosemary
+Sent:                       Thursday, July 9, 2026 9: 23 AM
+To:
+                            Angela Lazzari - Berkeley Heights Twp. Clerk; Christine Gatti - Millburn Twp. Clerk;
+                            Denise Brinkofski - New Providence Borough Clerk; Gregory J. LaConte - Chatham
+                            Township Clerk; Linda Donnelly - Springfield Twp. Clerk; Martha Lopez - Mountainside
+                            Borough Clerk; Vanessa Nienhouse - Chatham Borough Clerk
+Cc:                         Shanae Green •
+Subject:                    City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                            Facilities & Subsequent Pending Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+Attachments:                adj mun cover re Passage of 26- 3390 and intro of 26- 3393 - Amend DRO - Al Data
+                            Center Facilities - City of Summit, NJ 7- 9- 26.pdf; Final Passage 26- 3390 0 ProhibitAl
+                            Data Center Facilities 6- 3- 26 intro - adj mun.pdf; Pending Ord. # 26- 3393 Al Data
+                            Centers Ord 7- 7- 26RF Public Hearing 7- 28- 26.pdf
+
+
+Dear Municipal Clerks,
+
+
+Attached, please find the above referenced ordinances along with my cover letter.
+
+Please confirm receipt.
+
+
+Thank you.
+
+
+Sincerely,
+Rosemary Licatese
+
+
+
+Rosemary Licatese, RMC
+City Clerk
+City of Summit
+512 Springfield Avenue
+Summit, NJ 07901
+Direct: 908- 277- 9415
+Fax:       908- 273- 2977
+Business Hours from Memorial Day to Labor Day:
+Mon- Thurs. 8 am —4: 30 pm
+Friday 8 am —1 pm
+
+
+
+
+                                                      1
+                                          THE CITY OF SUMMIT
+                                               NEW                               JERSEY
+                                          CITY HALL         512 SPRINGFIELD AVENUE                SUMMIT, NJ 07901
+                                                                     www. cityofsummit.org
+                                                                                                                                        Main Phonc: 908- 273- 6400
+Rosemary Licatese
+                                                                                                                                             Direct: 908- 277- 9415
+
+City
+Secy.CltoerkMayor & Council
+rlicatesc)cityofsummit.ore
+                                                                                                                                               Fax: 908- 273- 2977
+
+
+
+                                                                         July 7, 2026
+
+           VIA EMAIL COMMUNICATION
+           MEMO TO MUNICIPAL CLERKS OF:
+                    Berkeley Heights Township
+                                 Chatham Borough
+                                 Chatham Township
+                                 Millburn Township
+                                 Mountainside Borough
+                                 New Providence Borough
+                                 Springfield Township
+
+
+            Re:       Pending Ordinance No. 26-3393 - ORDINANCE OF THE CITY OF SUMMIT,
+                      COUNTY OF UNION, NEW JERSEY, AMENDING AND SUPPLEMENTING
+                      CHAPTER 35 OF THE CITY CODE, ENTITLED " DEVELOPMENT
+                      REGULATIONS," SUBSECTION 35- 9. 2 " PROHIBITED USES" ( AI Data Center
+                      Facilities)
+
+
+            FROM:                Rosemary Licatese, City Clerk
+
+            COPY:                Union County Bureau of Planning and Transportation
+
+            Dear Municipal Clerks:
+
+
+            Attached are copies of the above referenced ordinances - # 26- 3390 was introduced on June 3 and
+            passed on June 16, 2026 and was subsequently amended by the above referenced pending
+            ordinance # 26- 3393.
+
+
+            Pending Ordinance 26- 3393 was introduced at the regular meeting of Summit Common Council,
+            held Tuesday, July 7, 2026 and is scheduled for hearing and final consideration on Tuesday, July
+            28, 2026 at 7: 30 pm in the Council Chamber at Summit City Hall, 512 Springfield Avenue,
+            Summit, NJ.
+
+
+            These ordinances are being transmitted to you in electronic format in lieu of a paper copy.
+
+
+
+
+            haps:// cityofsummit.sharcpoint.com/sites/ clerksharelShared Documents/ ORDINANCES/ DRO/2019 DRO with Appendix/ Cover Letters/ County
+                                                                                                                                  doc
+            Planning, Adjoin Mun cover, rc Introduction of 26- 3393 - Amend DRO - Al Data Center Facility - City of Summit, NJ.
+Licatese, Rosemary
+From:
+                             Linda Donnelly < linda.donnelly@springfield- nj. us>
+Sent:
+                             Friday, July 10, 2026 9: 17 AM . '
+To:
+                             Licatese, Rosemary
+Subject:                     Re: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                             Facilities & Subsequent 'Pending Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+
+
+CAUTION: This email has originated from outside of the organization. Do not click links or open attachments ui
+
+
+Received.
+
+Linda
+Linda M. Donnelly, RMC
+Municipal Clerk
+Township of Springfield
+973- 912- 2201
+
+
+
+
+On Thu, Jul 9, 2026 at 9: 23 AM Licatese; Rosemary <RLicatese@ci yofsummit ig>wrote:
+Dear Municipal Clerks,
+
+
+
+
+Attached, please find the above referenced ordinances along with my cover letter.
+
+
+Please confirm receipt.
+
+
+
+
+Thank you.
+
+
+
+
+Sincerely,
+
+Rosemary Licatese
+
+
+
+
+                                                      1
+Licatese, Rosemary.
+
+From:                             Denise Brinkofski < dbrinkofski@newprov.us>
+Sent:                             Thurscjay, July 9, 2026 12: 38 PM
+To:                               Licatese, Rosemary
+Subject:                          RE: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                                  Facilities & Subsequent Pending Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+
+
+CAUTION: This email has originated from outside of the organization. Do not click links or open attachments u
+
+
+
+Received in NP
+
+
+Thanks,
+Denise
+
+
+Denise Brinkofski
+Tax Collector
+Borough Clerk
+Registrar of Vital Statistics
+
+
+Borough of New Providence
+360 Elkwood Avenue
+New Providence, NJ 07974
+908- 665- 8031 phone
+908- 665- 9272 fax
+
+
+
+From: Licatese, Rosemary < RLicatese@cityofsummit. org>
+Sent: Thursday, July 9, 2026 9: 24 AM
+To: Angela Lazzari - Berkeley Heights Twp. Clerk <alazzari@bhtwp.com>; Christine Gatti - Millburn Twp. Clerk
+ cgatti@millburntwp. org>; Denise Brinkofski <dbrinkofski@newprov. us>; Gregory J. LaConte - Chatham Township Clerk
+ glaconte@chathamtownship.org; Linda Donnelly - Springfield Twp. Clerk < Linda. Donnelly@springfield- nj. us>; Martha
+Lopez - Mountainside Borough Clerk < mlopez@mountainside- nj.com>; Vanessa Nienhouse - Chatham Borough Clerk
+ clerk@chathamborough. org>
+Cc: Shanae Green <sgreen@cityofsummit. org>
+Subject: City of Summit - Final' Passage 26- 3390 - Amend DRO to Prohibit Al Data Center Facilities & Subsequent Pending
+Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+
+
+
+WARNING! THIS MESSAGE: CAME FROM AN EXTERNAL USER. PLEASE DO NOT OPEN ATTACHMENTS OR1
+CLICK ON LINKS UNLESS YOU TRUST THE SOURCE AND ARE EXPECTING THE CONTENT!!!
+
+
+Dear Municipal Clerks,
+
+
+
+Attached, please find the above referenced ordinances along with my cover letter.
+
+Please confirm receipt.
+
+
+Thank you.
+
+                                                             1
+Licatese, Rosemary
+
+From:                             Angela Lazzari < alazzari@bhtwp.com>
+Sent:                             Thursday, July 9, 2026 11: 48 AM
+To:                               Licatese, Rosemary
+Subject:                          RE: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                                  Facilities & Subsequent Pending Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+
+
+
+CAUTION: This email has originated from outside of the organization. Do not click links or open attachments ui
+
+
+
+Received. Thank you, Rosemary. I hope you are having a great summer.
+
+Regards,
+
+
+
+flmel&'Qauanu
+Angela Lazzari, RMC
+
+Township Clerk
+29 Park Avenue
+
+Berkeley Heights, NJ 07922
+908- 464- 2700 x2220
+
+
+
+From: Licatese, Rosemary <RLicatese@cityofsummit. org>
+Sent: Thursday, July 9, 2026 9: 24 AM
+To: Angela Lazzari < alazzari@bhtwp. com>; Christine Gatti - Millburn Twp. Clerk <cgatti@millburntwp.org>; Denise
+Briinkofski - New Providence Borough Clerk <dbrinkofski@newprov. us>; Gregory J. LaConte - Chatham Township Clerk
+ glaconte@chathamtownship. org>; Linda Donnelly - Springfield Twp. Clerk <Linda. Donnelly@springfield- nj. us>; Martha
+Lopez - Mountainside Borough Clerk <mlopez@mountainside- nj. com>; Vanessa Nienhouse - Chatham Borough Clerk
+ clerk@chathamborough. org>
+Cc: Shanae Green <sgreen@cityofsummit. org>
+Subject: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center Facilities & Subsequent Pending
+Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+
+
+
+CAUTION: This email has originated from outside of the organization. Do not click links or open attachments ui
+
+
+
+Dear Municipal Clerks,
+
+
+Attached, please find the above referenced ordinances along with my cover letter.
+
+Please confirm receipt.
+
+
+Thank you.
+
+
+Sincerely,
+                                                          i
+Licatese, Rosemary
+
+From:                              Augusto Dal' Maso
+To:                                Licatese, Rosemary
+Sent:                              Wednesday, July 8, 2026 6: 17 PM
+Subject:                           Read: City of Summit - Referral of Ordinance # 26- 3393 to Planning Board
+
+
+Your message
+
+
+ To: Augusto Dal' Maso
+ Subject: City of Summit - Referral of Ordinance # 26- 3393 to Planning Board
+ Sent: Wednesday, July 8, 2026 3: 46: 16 PM ( UTC -05: 00) Eastern Time ( US & Canada)
+
+was read on   Wednesday, July 8, 2026. 6: 08: 45 PM ( UTC -05: 00) Eastern Time ( US & Canada).
+Licatese, Rosemary
+
+From:                         Alvarez, Jennifer B.
+Sent:                         Wednesday, July 8, 2026 5: 55 PM
+To:                           Licatese, Rosemary
+Cc:                           Augusto Dal' Maso; Jessica Sands; Roger Dornbierer; Christopher Nicola; Tammie
+
+                              Baldwin
+Subject:                      Re: City of Summit - Referral of Ordinance # 26- 3393 to Planning Board
+
+
+Thank you Madame Clerk.
+
+
+Have a great evening!
+Jennifer
+
+
+
+Sent from my iPhone
+
+
+
+        On Jul 8, 2026, at 3: 46 PM, Licatese, Rosemary <RLicatese@cityofsummit. org> wrote:
+
+
+        Dear Ms. Batson -Alvarez,
+
+
+        Attached, please find a copy of the above referenced ordinance which was
+        introduced at last night' s Council meeting.
+
+        It is being referred to the Planning Board for its review.
+
+        The hearing and final consideration on this ordinance is scheduled for
+        Tuesday, July 28, 2026.
+
+        Sincerely,
+        Rosemary Licatese
+
+
+
+        Rosemary Licatese, RMC
+        City Clerk
+        City of Summit
+        512 Springfield Avenue
+        Summit, NJ 07901
+        Direct: 908- 277- 9415
+        Fax:   908- 273- 2977
+
+        Business Hours from Memorial Day to Labor Day:
+        Mon- Thurs. 8 am - 4: 30 pm
+                                                       2
+Friday 8 am - 1 pm
+
+Al Data Centers Ord intro 7- 7- 26RF. pdf>
+coverto pb re   Pending Ordinance 26- 3393 intro 07- 07- 26. pdf>
+Licatese, Rosemary
+From:                            Alvarez, Jennifer B.
+To:
+                                 Licatese, Rosemary
+Sent:                            Wednesday, July 8, 2026 5: 54 PM
+Subject:
+                                 Read: City of Summit - Referral of Ordinance # 26- 3393 to Planning Board
+
+
+Your message
+
+ To: Alvarez, Jennifer B.
+ Subject: City of Summit - Referral of Ordinance #26- 3393 to Planning Board
+ Sent: Wednesday, July 8, 2026 3: 46: 16 PM ( UTC -05: 00) Eastern Time ( US & Canada)
+
+was read on Wednesday, July 8, 2026 5: 53: 58 PM ( UTC -05: 00) Eastern Time ( US & Canada).
+
+
+
+
+                                                         4
+Licatese, Rosemary
+
+From:                             Jessica Sands
+To:                               Licatese, Rosemary
+Sent:                             Wednesday, July 8, 2026 3: 48 PM
+Subject:                          Read: City of Summit - Referral of Ordinance # 26- 3393 to Planning Board
+
+
+Your message
+
+
+ To: Jessica Sands
+
+ Subject: City of Summit - Referral of Ordinance # 26- 3393 to Planning Board
+ Sent: Wednesday, July 8, 2026 3: 46: 16 PM ( UTC -05: 00) Eastern Time ( US & Canada)
+
+was read on   Wednesday, July 8, 2026 3: 46: 07 PM ( UTC -05: 00) Eastern Time ( US & Canada).
+Licatese, Rosemary
+
+From:                     Gatti, Christine'< cgatti@millburntwp.org>
+Sent:                     Thursday, July 9, 2026 11: 07 AM
+To:                       Licatese, Rosemary
+Subject:                  Read: City of Summit - Final Passage 26- 3390 - Amend DRO t Prohibit Al Data Center
+                          Facilities & Subsequent Pending Ord. 26- 3393 Amend DRO - Al Data Center Facilities
+Attachments:              Read: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                          Facilities & Subsequent Pending Ord. 26- 3393 Amend DRO - Al Data Center Facilities
+
+
+
+CAUTION: This email has originated from outside of the organization. Do not click links or
+open attachments unless you recognize the sender and know the content is safe.
+
+
+
+
+                                                   1
+Licatese, Rosemary
+
+From:                             Martha Lopez < mlopez@mountainside- nj. com>
+Sent:                             Thursday, July 9, 2026 9:48 AM
+To:                               Licatese, Rosemary
+Subject:                          Re: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                                  Facilities & Subsequent Pending Ord. 26- 3393 - Amend DRO -. Al Data Center Facilities
+
+
+
+CAUTION: This email has originated from outside of the organization. Do not click links or open attachments u
+
+
+
+Good morning, received. '
+
+Ma         a.'Lopeic, RMC, QPA, CMR
+Borough Clerk
+Qualified Purchasing Agent
+Registrar of Vital Statistics
+Borough of Mountainside
+908)232- 2400 ext. 237
+
+
+From: Licatese, Rosemary < RLicatese@cityofsummit. org>
+Sent: Thursday, July 9, 2026 9: 23 AM
+To: Angela Lazzari - Berkeley Heights Twp. Clerk <alazzari@bhtwp. com>; Christine Gatti - Millburn Twp. Clerk
+ cgatti@millburntwp.org>; Denise Brinkofski - New Providence Borough Clerk < dbrinkofski@newprov. us>; Gregory J.
+LaConte - Chatham Township Clerk <glaconte@chathamtownship. org>; Linda Donnelly - Springfield Twp. Clerk
+ Linda. Donnelly@springfield- nj. us>; Martha Lopez < mlopez@mountainside- nj. com>; Vanessa Nienhouse - Chatham
+Borough Clerk < clerk@chathamborough. org>
+Cc: Shanae Green < sgreen@cityofsummit.org>
+Subject: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center Facilities & Subsequent Pending
+Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+
+
+
+EXTERNAL EMAIL] DO NOT CLICK links or attachments unless you recognize the sender and know the content is safe.
+
+
+Dear Municipal Clerks,
+
+
+Attached, please find the above referenced ordinances along with my cover letter.
+
+Please confirm receipt.
+
+
+Thank you.
+
+
+Sincerely,
+Rosemary Licatese
+
+
+
+                                                           2
+Rosemary Licatese, RMC
+City Clerk
+City of Summit
+512 Springfield Avenue
+Summit, NJ 07901
+Direct: 908- 277- 9415
+Fax:   908- 273- 2977
+
+Business Hours from Memorial Day to Labor Day:
+Mon- Thurs. 8 am - 4: 30 pm
+
+Friday 8 am - 1 pm
+Licatese, Rosemary
+
+From:                     Denise Brinkofski < dbrinkofski@newprov. us>
+Sent:                     Thursday, July 9, 2026 9:30 AM
+To:                       Licatese, Rosemary
+Subject:                  Read: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                          Facilities & Subsequent Pending Ord. 26- 3393 Amend DRO - Al Data Center Facilities
+Attachments:              Read: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                          Facilities & Subsequent Pending Ord. 26- 3393 Amend DRO - Al Data Center Facilities
+
+
+CAUTION: This email has originated from outside of the organization. Do not click links or
+open attachments unless you recognize the sender and know the content is safe.
+
+
+
+
+                                                   4
+Licatese. Rosemary
+
+From:                     Gregory Laconte < glaconte@chathamtownship. org>
+Sent:                     Thursday, July 9, 2026 9: 26 AM
+To:                       Licatese, Rosemary
+Subject:                  Read: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit Al Data Center
+                          Facilities & Subsequent Pending Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+Attachments:              Read: City of Summit - Final Passage 26- 3390 - Amend DRO to Prohibit' Al Data Center
+                          Facilities & Subsequent Pending Ord. 26- 3393 - Amend DRO - Al Data Center Facilities
+
+
+
+CAUTION: This email has originated from outside of the organization. Do not click links or
+open attachments unless you recognize the sender and know thecontent is safe.
+
+
+
+
+                                                   5
+t+ : with Urd. #26- 3393                                                                              C:     lvi Opt 1,
+
+
+
+
+                                                           THE PLANNING BOARD OF THE                        RECEIVED
+                                                                    CITY OF SUMMIT                          By rlicatese at 10: 47 am, 7/ 28/26
+
+
+          RESOLUTION #2026- 10 FINDING THAT ORDINANCE NO. 26-3393, AMENDING AND
+          SUPPLEMENTING CHAPT.ER 35 OF THE CITY CODE, ENTITLED " DEVELOPMENT
+          REGULATIONS," SUBSECTION 35- 9. 2 " PROHIBITED USES" TO AMEND AND
+          REPLACE THE DEFINITION OF AI DATA CENTER FACILITIES AND COMPUTER
+          CENTERS, IS NOT INCONSISTENT WITH THE CITY' S MASTER PLAN
+
+
+               WHEREAS, on July 7, 2026, at a duly noticed and constituted public meeting, the Summit
+          Common Council of the City of Summit ( the " Common Council") introduced, on first reading,
+          proposed Ordinance No. 26- 3393 ( the " Proposed Ordinance"), which would amend Chapter 35,
+          Development Regulations, Subsection 35- 9. 2 " Prohibited Uses" to amend and replace the
+          definition of AI Data Center facilities and Computer Centers; and
+
+                  WHEREAS, after introduction, the Common Council referred the Proposed Ordinance to the
+          Planning Board of the City of Summit ( the " Board") for Master Plan consistency review, pursuant to
+          N. J. S. A. 40: 55D -26( a) and N.J. S. A. 40: 55D- 64; and
+
+
+                  WHEREAS, on July 27, 2026, at a duly noticed and constituted public meeting, the Board
+          considered the testimony of the Board Planner and determined that the Proposed Ordinance is not
+          inconsistent with the City' s Master Plan.
+
+                  NOW, THEREFORE, BE IT RESOLVED by the Board as follows:
+
+                  Section I.           The foregoing recitals are incorporated herein as if set forth in full;
+
+                  Section 2.           The Board hereby finds and determines that Ordinance No. 26- 3393,
+          which is attached hereto as Exhibit A, is not inconsistent with the City' s Master Plan;
+
+                  Section 3.           Recommendations —The Board makes the following recommendation:
+
+                                       For clarity it is recommended that " for off-site customers/users" be added
+                                       back in to the ordinance in section A. 2. c. as follows:
+
+
+                                       No portion of thefacility is wisedfor cryptocurrency mining, high density
+                                       computational processing / r ofisife cust neers._rrsers or wholesale digital
+                                       urastr•ucture services.
+
+
+                  Section 4.           The Recording Secretary of the Board shall -forward a copy of this Resolution
+          with the attached Ordinance to the Common Council. This Resolution shall serve as the report to the
+          governing body in accordance with N.J. S. A. 40: 55D -26( a) and N.J. S. A. 40: 55D- 64; and
+
+                  Section 5.           This Resolution shall take effect immediately.
+
+          ROLL CALL VOTE:
+
+         Those in Favor:                 Ckj                                    Bower'. Covnc,+IM- erv-   bet'   Cr' st           l+:,   Mr. 131. 1
+                            Vice.                   r      44Arv lA+       S
+                            Mr-.      Fc,(   vs -
+                                                c   i- ,   Mc.   4- Ao rrison   Itir •      I4r.                               re- ( 5' 1."^
+                                                                                                                                        tsOA A- ivi r
+         Those Opposed:        nor,
+         The •foregoing is a true copy of a Resolution adopted by the Planning Board of the City of
+Summit at its meeting on July 27, 2026. .
+
+
+                                              Jc"ssica Sands, Board Secretary
+Dated. J<< 1y '   i' ,' 202(
+

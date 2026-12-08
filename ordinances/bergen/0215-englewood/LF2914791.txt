@@ -1,0 +1,629 @@
+                                     CITY OF ENGLEWOOD
+
+                                        ORDINANCE #26-26
+
+    AN ORDINANCE AMENDING CHAPTER 250 “LAND USE” TO ESTABLISH
+  PROCEDURES AND STANDARDS REGARDING DEPLOYMENT OF FIBER AND
+       SMALL WIRELESS FACILITIES IN THE PUBLIC RIGHTS-OF-WAY
+                    IN THE CITY OF ENGLEWOOD
+
+         WHEREAS, the wireless communications and fiber industries have expressed interest in
+submitting applications to utilize space in public rights-of-way within the City of Englewood
+(“ENGLEWOOD” or “City”) for the installation of small cell wireless telecommunications
+facilities (hereinafter "Small Wireless Facilities") as well as fiber and related facilities (“Fiber”) in
+connection with the industry's efforts to expand and/or upgrade existing Fiber and 4G Facilities
+and as part of the construction of a nation-wide 5G Facilities network; and
+
+         WHEREAS, the City supports these investments and deployment of wireless networks in
+a way that balances our community character, needs, and interests while preserving the City’s
+ability to manage public rights-of-way in the overall interests of the public health, safety and
+welfare; and
+
+        WHEREAS, the City recognizes that Small Wireless Facilities and/or Smart Poles often
+are most effectively deployed in public rights-of-way and that the rules and regulations of the
+Federal Communications Commission require municipalities to make rights of way available
+subject to local police power regulations; and
+
+       WHEREAS, multiple installations of Fiber Facilities, Small Wireless Facilities and/or
+Smart Poles within the public right-of- way can impact property values, create traffic and
+pedestrian safety hazards, impact shade trees where proximity conflicts may require trimming of
+branches or require removal of roots and create visual and aesthetic blights all of which can
+negatively impact the quality and character of life within the City; and
+
+       WHEREAS, the City wishes to preserve the aesthetics of the community by encouraging
+the location of Fiber or Small Wireless Facility equipment on existing or previously approved
+concealment infrastructure; and
+
+         WHEREAS, A September 2018 Ruling and Order of the Federal Communications
+Commission ("FCC") and subsequent federal court decision impacting that ruling imposes certain
+restrictions and preemptions on the exercise of local authority when dealing with small wireless
+facilities and/or Smart Poles.
+
+        WHEREAS, the City’s needs to amend its municipal code to address the legal and
+practical issues that arise in connection with multiple Fiber, Small Wireless Facility and/or Smart
+Pole installations deployed in the public rights-of-way; and
+
+         WHEREAS, in light of the foregoing, this governing body is of the opinion that the
+adoption of this Ordinance is in the best interest of the City and the health, safety and welfare of
+its residents and visitors.
+
+
+                                               Page 1 of 14
+SECTION I
+
+       NOW, THEREFORE, BE IT ORDAINED by the Members of Council of the City of
+Englewood, in the County of Bergen, State of New Jersey, that the following new section be
+added to the City of Englewood Land Use and Development Ordinance as Section 250-45.1
+
+250-45.1. Small Wireless Facilities; Deployment in Public Rights of Way.
+
+       A. Definitions.
+       1. All definitions of words, terms and phrases that are set forth in the Communications
+          Act of 1934, P.L. 73-416, as amended by various statutory enactments including, but
+          not limited to, the Telecommunications Act of 1996 P.L. 104-104, are incorporated
+          herein and are made apart hereof.
+       2. All definitions of words, terms and phrases that are set forth in the New Jersey
+          Municipal Land Use Law, N.J.S.A. 40:55D-1, et. seq., are incorporated herein and are
+          made apart hereof.
+       3. All of the definitions of words, terms and phrases that are set forth in the Code of
+          Federal Regulations at 47 C.F.R. §1.6002, as amended, are incorporated herein and
+          are made a part hereof.
+       4. In addition to the foregoing, the following words, terms and phrases shall have the
+          meanings indicated unless an alternate meaning clearly is discernable from the context
+          in which the word, term or phrase is used:
+              Administrative Review means ministerial review of an Application by the City to
+              determine whether the issuance of a Permit is in conformity with the applicable
+              provisions of this Chapter.
+              Antenna means communications equipment that transmits and/or receives
+              electromagnetic radio frequency signals used in the provision of Wireless
+              Services. This definition does not apply to broadcast antennas, antennas designed
+              for amateur radio use, or satellite dishes for residential or household purposes.
+              Applicable Codes means uniform building, fire, safety, electrical, plumbing, or
+              mechanical codes adopted by a recognized national code organization to the extent
+              such codes have been adopted by the Authority, including any amendments
+              adopted by the Authority, or otherwise are applicable in the jurisdiction.
+              Applicant means any Person or Entity who submits an Application under this
+              Chapter, such as a Provider described herein.
+              Application means a written request, on a form provided by the City of
+              Englewood.
+              Authority means the Mayor and Council of the City of Englewood. The term
+              “Authority” and “City” are interchangeable.
+
+
+
+
+                                           Page 2 of 14
+Collocate means to install or mount Fiber or Small Wireless Facility in the Public
+Right-Of-Way on an existing Support Structure, on an existing Pole, on a new
+pole, or smart pole.
+"Collocation" has a corresponding meaning.
+Communications Facility means, collectively, the equipment at a fixed location
+or locations within the Public ROW that enables Communications Services,
+including; (i) radio transceivers, Antennas, coaxial, fiber-optic or other cabling,
+power supply (including backup battery), and comparable equipment, regardless
+of technological configuration; and (ii) all other equipment associated with any of
+the foregoing. A Communications Facility does not include the Pole or Support
+Structure to which the equipment is attached.
+Communications Service means cable service, as defined in 47 U.S.C. § 522(6);
+information service, as defined in 47 U.S.C. § 153(24); or telecommunications
+service, as defined in 47 U.S.C. § 153(53).
+Communications Service Provider means a provider of Communications
+Services and includes a cable operator as defined in 47 U.S.C. § 522(5).3
+Consultant means any Person appointed by the City to serve as a consultant for
+the City for all matters concerning this Chapter, and who may be contracted for
+professional services.
+FCC means the Federal Communications Commission of the United States.
+Laws means, collectively, any and all Federal, State or Local law, statute, common
+law, code, rule, regulation, order, or ordinance.
+Ordinary Maintenance and Repair means inspections, testing and/or repair that
+maintain functional capacity, aesthetic and structural integrity of a
+communications Facility and/or the associated Support Structure or Pole that does
+not require blocking, damaging or disturbing any portion of the Public ROW.
+Permit, "R.O.W. Permit" or "Small Cell Permit" means a written authorization
+to install, at a specified location(s) in the Public ROW, a Communications
+Facility, Smart Pole or a Pole to support a Communications Facility.
+Permittee means an Applicant that has received a Permit under this Chapter.
+Person means an individual, corporation, limited liability company, partnership,
+association, trust or other entity or organization, including a governmental entity.
+ Personal Wireless Services
+"Personal Wireless Services," as defined in 47 U.S.C. §332(c)(7)(C), as
+supplemented and/or as amended.
+Public Right-of-Way
+The surface, the airspace above the surface and the area below or along the
+surface of any street, road, highway, lane, alley, boulevard or drive,
+including the sidewalk, shoulder and area for utilities managed by the City.
+
+
+                              Page 3 of 14
+      Small Wireless Facility
+      "Small Wireless Facility," as defined in the Code of Federal Regulations at 47
+      C.F.R§1.6002(1), as supplemented and/or as amended, means a wireless facility that
+      meets both of the following qualifications: (i) each antenna is located inside an
+      enclosure not to exceed forty-five (45) feet in height and be no more than six (6)
+      cubic feet in volume or, in the case of an antenna that has exposed elements, the
+      antenna and all of its exposed elements could fit within an imaginary enclosure of
+      no more than six (6) cubic feet; and (ii) all other wireless equipment attached directly
+      to a utility pole associated with the facility is cumulatively no more than twenty-five
+      (25) cubic feet in volume and not exceed forty-five (45) feet in height. The following
+      types of associated ancillary equipment are not included in the calculation of
+      equipment volume: electric meter, concealment elements, telecommunications
+      demarcation box, ground-based enclosures, grounding equipment, power transfer
+      switch, cut-off switch, and vertical cable runs for the connection of power and other
+      services.
+      Smart Pole
+      A decorative utility pole that has the capacity to conceal three or more Small
+      Wireless Facility installation(s) and may include other features such as street
+      lighting, 911 call service access, public access Wi-Fi and surveillance cameras. A
+      Smart Pole must allow for multiple occupants and allow space for municipal use
+      for other services and/or equipment. Smart Poles, to the extent possible without
+      impeding structural safety or usability, shall neither have external latches, external
+      hinges, external cabling, or other attachments. The pole should be made of an
+      inherently rust-resistant material (ie. aluminum alloys or stainless steel) and not
+      exceed forty-five (45) feet in height.
+      Utility Pole
+      A wooden or metal pole that is used by public utilities to support electrical wires,
+      telephone wires, coaxial cables, fiber optic cables and like and similar
+      appurtenances.
+      Wireless Communications Infrastructure
+      Infrastructure designed specifically for the purpose of supporting wireless facility
+      equipment deployments, including large-scale (macro) collocatable infrastructure
+      as well as Small Wireless Facilities Infrastructure
+      Small Wireless Facilities Infrastructure
+      A Smart Pole meeting the above definition or other collocatable infrastructure
+      designed or deployed for the purpose of supporting small wireless facility, the
+      types of which may be approved by geographical zones as defined by the City.
+
+5. In the event that a term, word or phrase is not defined in any of the aforementioned
+   statutes and is not otherwise defined herein then that term, word or phrase shall have
+   its common, ordinary meaning.
+
+
+
+
+                                     Page 4 of 14
+B. Communications Facility Siting Permit Required; Consent to Use Rights-of-
+   Way Required.
+1. No person shall place a Communications Facility and/or Smart Pole in any right-of-
+   way without first filing a Communications Facility siting permit application, in the
+   form specified herein and in accordance with the procedures specified herein, with
+   the Director of Planning & Development and obtaining a siting permit therefore,
+   except as otherwise may be provided in this ordinance. Upon approval of a siting
+   permit application, the siting permit authorizing placement of a Communications
+   Facility and/or Smart Pole in a public right-of-way shall not be issued by the Director
+   of Planning & Development to any Applicant unless:
+   a. All siting permit application fees and escrow fees, as established herein, have
+      been paid; and
+   b. All other governmental permits or other governmental approvals that are required
+      for the deployment(s) proposed by the Applicant's siting permit application under
+      the New Jersey Uniform Construction Code Act, N.J.S.A. 52:27D-1 l 9, et. seq.,
+      and the administrative regulations adopted thereunder, the Ordinances of the City
+      of Englewood, and by any other applicable federal, state or municipal law have
+      been issued by the appropriate issuing authority therefore to the Applicant and the
+      Applicant has supplied copies of such other permits or approvals to the Director
+      of Planning & Development for inclusion with the Applicant's application
+      documents; and
+   c. The Applicant has entered into a "Right-of-Way Use Agreement," the approved
+      form of which is set forth in Appendix "A" to this ordinance, with the City. The
+      approved form of "Right-of-Way Use Agreement" may from time-to-time be
+      revised, supplemented or otherwise amended or replaced. All such revisions,
+      supplements, amendments or replacements shall be approved by Resolution of the
+      Municipal Council. The Director of Planning & Development shall maintain on
+      file the currently approved Right-of-Way Use Agreement version and shall
+      provide a copy to all siting permit applicants. Minor deviations to the terms and
+      conditions that are set forth in the approved form of Right-of-Way Use Agreement
+      may be approved by the Municipal Council at the time that it grants consent to use
+      a right-of-way to a siting permit Applicant.
+2. No siting permit authorizing placement of a Communications Facility and/or Smart
+   Pole in a public right- of-way shall be issued to any Applicant unless the City Council,
+   in the manner prescribed by applicable laws of the State of New Jersey, has granted
+   to the siting permit Applicant its consent to use public rights-of-way within the City.
+   No siting of a Small Wireless Facility and/or Smart Pole shall be permitted within two
+   hundred (200) feet of another Small Wireless Facility and/or Smart pole unless it can
+   be established by clear and convincing evidence that compliance with these
+   regulations would effectively prohibit the applicant from providing service and that
+   co-location on an existing or previously approved Small Wireless Facility and/or
+   Smart Pole is not feasible. Any claims of applicants of technical incompatibility or
+   inability to collocate need to be demonstrated scientifically by the applicant how
+   technical incompatibility exists, not disproven by the City. Responsibility for judging
+   proof of said claims lies solely with the City and/or or its chosen representative(s).
+
+                                     Page 5 of 14
+C. Installation of New Structures; Installation on Existing Structures.
+1. No application for a small wireless facility siting permit shall be approved if the
+   application proposes the deployment of a small wireless facility upon an existing
+   structure in the right-of-way unless the structure can accommodate two or more small
+   wireless facilities, is of a substantially similar type as surrounding infrastructure,
+   subject to approval by the City Manager and/or Mayor, which approval shall not be
+   unreasonably withheld. For example, in areas where there are predominantly gray
+   metal poles, a gray metal pole shall be proposed. In areas where there are
+   predominantly wood poles, a wood pole shall be proposed. All other aspects of this
+   ordinance shall remain in effect including, but not limited to, concealment
+   requirements, multi-occupancy requirements, and requirements to comply with the
+   municipal siting plan for small wireless facilities. All equipment and/or cabinets
+   attached to a structure must be installed at a bottom height of no lower than 78” AGL
+   to allow adequate room for public passage. Equipment may not inhibit sight triangles.
+   Equipment must be painted to match the structure to which it is attached.
+2. No small wireless facility shall be installed upon any new structure within any right-
+   of-way unless the new structure is proposed to match the types of infrastructure then
+   deployed in the immediately surrounding areas, as described in part 1 of this section.
+   A replacement pole shall be considered a new structure. Appendix A to this chapter
+   from time-to-time may be revised, supplemented or otherwise amended or replaced.
+   All such revisions, supplements, amendments or replacements shall be approved by
+   Resolution of the Municipal Council. The Director of Planning & Development shall
+   provide a copy of Appendix A to all siting permit applicants. All equipment and/or
+   cabinets attached to a structure must be installed at a bottom height of no lower than
+   78” AGL to allow adequate room for public passage. Equipment may not inhibit
+   sight triangles. Equipment must be painted to match the structure to which it is
+   attached.
+3. Ground-level cabinet siting standards. Ground-level cabinets shall conform to the
+   following siting standards:
+(1) Nonpreferred locations. Residential zones are a nonpreferred location for Ground
+    cabinets in the public rights-of-way.
+       (a) A small wireless facility, pole, or cabinet may be permitted in a location other
+   than a preferred location identified in this section if the applicant provides evidence,
+   as required and determined by the City Engineer, showing that:
+              [1] Adequate coverage can be maintained, existing services can be
+              improved, or new services can be added only if facilities are placed in a
+              nonpreferred location; and
+              [2] The proposed facility will meet all applicable requirements for the
+              nonpreferred location and will complement the character of the
+              surrounding area; and
+4. No application for a small wireless facility siting permit shall be approved if the
+   application proposes the deployment of a small wireless facility in an area other than
+   those specific locations set forth within the City’s siting plan, which can be found on
+   file in the Office of the Municipal Clerk. All small wireless facilities must be placed
+
+
+                                     Page 6 of 14
+   within a twenty-five-foot radius of those specific locations set forth on the City’s
+   siting plan. All smart poles must be located at an intersection unless otherwise
+   described in the City’s siting plan. No more than one smart pole shall be permitted
+   per intersection or block if the siting plan calls for the deployment of a small wireless
+   facility at any location other than an intersection. No smart pole shall be located
+   within 200 feet of another.
+
+D. Siting Permit Application Process.
+1. Application Filing. An application for a siting permit to place one or more
+   Communications Facilities, Utility Pole, and/or Smart Pole within a right-of-way shall
+   be made on forms which shall be available from the City of Englewood Construction
+   Department. The application, along with the required application fee and the required
+   escrow fee, shall be filed with the Construction Department. Immediately upon
+   receipt of an application, the Construction Department shall provide copies of the
+   application and all supporting documents that were submitted by the Applicant with
+   the application, to the Municipal Engineer, Zoning Official, Construction Official and
+   the City Attorney.
+2. Application Form. The Communications Facility, Utility Pole, and/or Smart Pole
+   siting permit application shall be made by a provider of personal wireless services,
+   its duly authorized representative, as noted in a notarized statement from the provider
+   of personal wireless services, on whose behalf the representative is acting, or an entity
+   in the business of deploying wireless communications facilities or infrastructure, and
+   shall contain the following:
+        a.     The Applicant's name, address, telephone number and e-mail address;
+        b.    The names, addresses, telephone numbers, and e-mail addresses of all
+        consultants, if any, acting on behalf of the Applicant with respect to the filing of
+        the Application;
+         c.     A general description of the proposed Communications Facility, structure
+         type, and new structure work to be performed. Color photographs shall be
+         provided depicting the current state of the location where the installation is
+         proposed. Additionally, a rendering of the proposed installation shall be
+         provided for each location the Communications Facility is proposed. The scope
+         and detail of such description shall be appropriate to the nature and character of
+         the work to be performed, with particular emphasis on those matters, including,
+         but not limited to, subsurface utilities likely to be affected or impacted by the
+         work proposed along with a description of such other governmental permits or
+         approvals as may be required by applicable law with respect to the proposed
+         installation(s) and a description of such other permits or approvals for which the
+         Applicant has applied;
+        d.    Authorization for any consultant acting on behalf of the Applicant to speak
+        with the City, or a designee of the City, on the area of consultation for the
+        Applicant even if the Applicant cannot be available;
+
+
+
+
+                                     Page 7 of 14
+        e.     Verification via sworn statement from an appropriate professional that the
+        Small Wireless Facility shall comply with all applicable federal, state and local
+        laws, administrative regulations and codes;
+        f.     With respect to radio frequency emissions, Applicant must provide a
+        sworn statement from a qualified radio frequency engineer that the Application
+        will comply with all applicable Federal, State, and Local laws regarding radio
+        frequency emissions;
+        g.      The Applicant shall certify that they shall make available approved
+        facilities to all major wireless carriers in the marketplace. The Applicant shall
+        further certify that they will encourage, manage and coordinate the location and
+        placement of any interested carrier’s equipment on their structure.
+
+3. An Applicant seeking to deploy a network of Small Wireless Facilities, all of which
+   are to be located in rights-of-way, may file a batched application for up to twenty-five
+   (25) Small Wireless Facilities and receive a single siting permit for multiple Small
+   Wireless Facilities. Any denial of any individual Small Wireless Facilities within a
+   batched application, will not impact the consideration of other sites within the same
+   application.
+       a. The City shall require a submission for all permit approval requests that must
+          include a description of the scope, construction drawings if applicable, mount
+          analysis where applicable, structural analysis, joint use agreements or other
+          evidence of owner consent or authorization to attach equipment, fiber, cables,
+          or other appurtenances to poles owned by entities other than applicant, a traffic
+          control plan, and the requested escrow. The City and/or its representatives
+          may determine in the course of review that additional information is needed
+          to complete the review and approve the proposal, application, or permit
+          request and Applicant shall comply with such requests in order to complete
+          the review.
+
+E. Procedure on Permit Application; No Exclusive Rights.
+ 1. The City shall review the application for a Communications Facility and/or Smart
+    Pole siting permit in light of its conformity with the provisions of this Ordinance,
+    and shall approve or deny a siting permit on nondiscriminatory terms and conditions
+    subject to the following requirements:
+       b. Within ten (10) days of receiving an Application, the City Clerk shall
+          determine and notify the Applicant:
+         i. Whether the Application is complete;
+         ii. If the Application is incomplete, what specific information is missing; and
+
+ 2. The City shall make its final decision to approve or deny the Application within the
+    following timeframes:
+       a. Sixty (60) days from the submission of a complete application to install a
+          Communications Facility upon one or more existing structures.
+
+
+                                     Page 8 of 14
+       b. Ninety (90) days from the submission of a complete application to install a
+          Communications Facility upon one or more new structures.
+       c. Ninety (90) days from the submission of a complete batched application to
+          install Communications Facilities upon both existing and new structures.
+     The timeframes described above by which an application shall be either approved or
+     denied may be extended by mutual consent of the Applicant and the City. Such
+     consent shall be set forth on a form for such purposes which shall be available from
+     the Office of the Director of Planning & Development. Such consent on behalf of
+     the City shall be exercised by the Director of Planning & Development which shall
+     not be unreasonably withheld.
+
+3.   The Director of Planning & Development shall notify the Applicant in writing of the
+     final decision, and if the Application is denied shall specify the basis for denial;
+     and cite such specific provisions, as may be recommended by the City Attorney,
+     from federal, state, or local laws, administrative regulations or codes as to why the
+     Application was denied.
+
+4.   Notwithstanding an initial denial, the Applicant may cure any deficiencies identified
+     by the City within thirty (30) days of the denial without paying an additional
+     application fee, provided the Director of Planning & Development shall approve or
+     deny the revised application within thirty (30) days of receipt of the amended
+     application which shall be limited to the deficiencies specified in the original notice
+     of denial.
+
+5.   A siting permit from the City authorizes an Applicant to undertake only certain
+     activities in accordance with this ordinance. No approval or consent granted, or siting
+     permit issued, pursuant to this ordinance shall confer any exclusive right, privilege,
+     license or franchise to occupy or use any public right-of-way within the City for the
+     delivery of telecommunications services or for any other purpose.
+
+6.   Nothing in this section affects an applicant’s obligation to apply for other permits
+     that may be required under this code, such as street opening permits or construction
+     permits, for which the Applicant has not yet applied. No Communications Facility
+     siting permit shall be approved until the Applicant has applied for all other permits
+     and approvals required by all other laws and regulations that are applicable to the
+     Applicant's proposed Communications Facility and/or Smart Pole deployment.
+
+F. Duration.
+No siting permit issued under this ordinance shall be valid for a period longer than twelve
+(12) months unless construction has actually begun and continuously and diligently is
+pursued to completion. Upon written request from the Applicant, the Director of Planning
+& Development, upon consultation with the Construction Official, may extend the siting
+permit for a period of up to twelve (12) months so long as construction has begun at the
+time that the Applicant's request for an extension is made.
+
+
+
+
+                                     Page 9 of 14
+G. Routine Maintenance and Replacement.
+A Communications Facility siting permit shall not be required for:
+1. Routine maintenance of a Communications Facility and/or Smart Pole.
+2. The replacement of a Communications Facility and/or Smart Pole with another
+   Communications Facility and/or Smart Pole that is the same or smaller in size, weight
+   and height to the Communications Facility that is being replaced.
+3. Provided, however, that on a location where the City and/or another provider has
+   placed equipment or facilities, any routine maintenance or replacement that is done
+   shall not occur until written authorization from the City and/or the other provider, as
+   the case may be, to proceed is provided to the City, which authorization to proceed
+   shall not unreasonably be withheld by the City and/or the other provider.
+4. Provided further that if the replacement of a Communications Facility and/or Smart
+   Pole with another Communications Facility includes replacement of the structure to
+   which the Communications Facility and/or Smart Pole is attached then an application
+   for a siting permit shall be required.
+5. Notwithstanding anything to the contrary in this section, permits are required for any
+   activity that involves any road closure or other activity that will impact vehicle or
+   pedestrian traffic.
+6. Fiber shall be at a minimum height of eighteen feet (18’) above ground level (AGL)
+   at all times
+7. Downed wires must have an initial response time from the point of notification of no
+   more than two (2) hours and a “make-safe” time as soon as practicable. Low-hanging
+   wires must have a response time of no more than twenty-four (24) hours and a repair
+   time of no greater than seventy-two (72) hours.
+
+H. Fees.
+1. Application Fees. All applications for approval and issuance of a Communications
+   Facility, Utility Pole, and/or Smart Pole siting permit pursuant to this ordinance shall
+   be accompanied by a fee as follows:
+       a. For applications that do not include the installation of any new structures
+          within a right-of-way the application fee shall be $500.00 for up to five (5)
+          Communications Facilities and/or Smart Pole with an additional $100.00 for
+          each Communications Facility and/or Smart Pole beyond five (5).
+       b. For applications that include the installation of a new structure within a right-
+          of- way the application fee shall be $1000.00 for up to five (5)
+          Communications Facilities with an additional $100.00 for each
+          Communications Facility beyond five (5).
+       c. Other Fees: No pole attachment fees will be assessed by the City unless and
+          until an applicant applies for pole attachment to a City -owned pole.
+
+
+                                    Page 10 of 14
+               d. Annual Rate: Applicant/permit holder shall pay a $270 Annual ROW
+                  Maintenance Rate per Small Wireless Facility, starting on the anniversary
+                  of the permit issuance.
+
+       I. Escrow Fee for Third-Party Professionals and Consultants.
+
+       1. In addition to the application fee, all applications for approval and issuance of a Small
+          Wireless Facility and/or Smart Pole siting permit shall be accompanied by an escrow
+          fee as follows:
+               a. For applications whose proposed Communications Facility and/or Smart Pole
+                  deployment(s) will not require a street opening permit pursuant to this
+                  Ordinance, the City shall provide an estimated escrow request after a review
+                  of the proposed scope of the project and shall be in line with estimates for
+                  related and or historical projects
+For applications whose proposed Communications Facility, Utility Pole, and/or Smart Pole
+deployment(s) will require a street opening permit pursuant to the Ordinance, the City shall
+provide an estimated escrow request after a review of the proposed scope of the project and shall
+be in line with estimates for related and or historical projects
+
+       2. The escrow account deposits are required to pay for the costs of professional services,
+          including engineering, planning, legal and other third-party professional consulting
+          expenses connected with the review of submitted materials, including any traffic
+          engineering review or other special analyses related to the City’s review of the
+          materials submitted by the Applicant and the preparation of any reports or any
+          necessary legal agreement regarding rights-of-way use. An Applicant is required to
+          reimburse the City for all fees, costs and expenses of third-party professionals and
+          consultants incurred and paid by the City for the review process of a Small Wireless
+          Facility and/or Smart Pole siting permit application, such as, but not limited to:
+               a. Professional fees for reviews by third-party professionals or consultants of
+                  applications, plans and accompanying documents;
+               b. Issuance of reports or analyses by third-party professionals or consultants to
+                  the City setting forth recommendations resulting from the review of any
+                  documents submitted by the Applicant;
+               c. Charges for any telephone conference(s) or meeting(s), including travel
+                  expenses, requested or initiated by the Applicant, the Applicant's attorney or
+                  any of the Applicant's experts or representatives;
+               d. Review of additional documents submitted by the Applicant and issuance of
+                  reports or analyses relating thereto;
+               e. Review or preparation of easements, deeds, right-of- way municipal consent
+                  ordinances or resolutions and any and all other like or similar documents; and
+               f. Preparation for and attendance at all meetings by third-party professionals or
+                  consultants serving the City, such as the City Attorney, Municipal Engineer
+                  and Municipal Planner or other experts as required.
+
+                                            Page 11 of 14
+3. The escrow account deposits shall be placed in a separate account by the City's Chief
+   Financial Officer at the request of the Director of Planning and Development and an
+   accounting shall be kept of each Applicant's deposit. Thereafter:
+       a.    All third-party professional or consultant fees, costs, expenses and charges
+             shall be paid from the escrow account and charged to the applicant;
+       b.    Third-party professional or consultant fees shall not be disbursed from
+             escrow if they are for a service performed in the context of an identical paid
+             service between applicant and same third-party who may otherwise be
+             entitled to said fees.
+       c.    Upon either final denial of a CommunicationsFacility and/or Smart Pole
+             siting permit application or upon issuance of a CommunicationsFacility
+             and/or Smart Pole siting permit, any moneys not expended for third-party
+             professional or consulting services shall be returned to the Applicant within
+             90 days upon written request by the Applicant and as authorized by the
+             Municipal Council;
+       d.    If at any time during the application review process 75% of the money
+             originally posted shall have been expended, the Applicant shall be required
+             to replenish the escrow deposit to 100% of the amount originally deposited
+             by the Applicant;
+       e.    No Communications Facility and/or Smart Pole siting permit application
+             shall be considered complete until such time as the required escrow fee has
+             been posted to guarantee payment of third-party professional or consultant
+             fees, costs, expenses and charges;
+       f.    All payments charged to the escrow deposit shall be pursuant to vouchers
+             from the third-party professionals or consultants stating the hours spent, the
+             hourly rate and the fees, costs, expenses and charges incurred;
+       g.    Third-party professionals and consultants submitting charges pursuant to
+             this section shall be permitted to charge for such services at the same rates
+             as they would charge their private clients for like or similar work provided
+             that:
+               i. Professional fees are billed at rates that do not exceed such professional
+                  fees as are customarily charged by other like professionals and
+                  consultants performing similar work within City; and
+              ii. Out-of-pocket costs, expenses and charges are billed on a dollar-for-
+                  dollar basis with no mark-up being permitted;
+       h.    The City shall render a written final accounting to the Applicant on the uses
+             to which the escrow deposit was put. The written final accounting shall
+             include copies of all vouchers that were submitted by third-party
+             professionals and consultants and paid by the City.
+
+
+
+
+                                    Page 12 of 14
+       J. Municipal Access to New Structures.
+       An applicant whose siting permit includes the installation of any new pole structure shall
+       provide the City with access to any of the technological features that are a component the
+       new smart pole structure such as, for example, public access Wi-Fi, 911 call service or
+       security cameras, before the applicant offers such access to any other person or entity.
+       Should the City decide to utilize any such technological features then the City, on an
+       annual basis, shall reimburse the applicant or the subsequent owner of the structure, the
+       costs, on a dollar-for-dollar basis, of providing the City with such access. Such costs shall
+       be limited to the costs of providing electricity to the components used by the City and the
+       costs of any repairs required to be made to the components used by the City, unless the
+       repair costs are necessitated by the acts of the applicant or subsequent owner of the
+       structure, without regard to whether such acts are negligent or intentional.
+
+Section II. The various parts, sections, and clauses of this Ordinance are hereby declared to be
+severable. If any part, sentence, paragraph, section or clause is adjudged unconstitutional or
+invalid by a court of competent jurisdiction, the remainder of the Ordinance shall not be affected
+thereby.
+
+Section III. Any ordinances and parts thereof in conflict with the provisions of this Ordinance
+are hereby repealed to the extent of such conflict.
+
+Section IV. This Ordinance shall take effect upon final adoption and publication as may be
+required by law.
+
+
+
+
+                                            Page 13 of 14
+ORDINANCE #26-26
+
+    AN ORDINANCE AMENDING CHAPTER 250 “LAND USE” TO ESTABLISH
+  PROCEDURES AND STANDARDS REGARDING DEPLOYMENT OF FIBER AND
+       SMALL WIRELESS FACILITIES IN THE PUBLIC RIGHTS-OF-WAY
+                    IN THE CITY OF ENGLEWOOD
+RECORD OF VOTE
+
+FIRST READING DATE: October 6, 2026
+COUNCIL           MOTION    VOTE
+David                        AB
+Rosenzweig                   Y
+Tokayer              X       Y
+Wilson                       Y
+Wisotsky                     Y
+
+DATE PUBLISHED IN THE RECORD: October 13, 2026
+DATES PUBLIC HEARINGS HELD: November 10, 2026
+DATE SECOND READING HELD: November 10, 2026
+
+COUNCIL            MOTION     OPEN      MOTION            CLOSE     MOTION         ADOPT
+David                          N                            N                        N
+Rosenzweig                     Y                            Y                        Y
+Tokayer               X        Y             X              Y           X            Y
+Wilson                         N                            N                        N
+Wisotsky                       AB                          AB                       AB
+Mayor Wildes                   Y                            Y                        Y
+
+Y=YES               N=OPPOSED                    A=ABSTAINED                      AB=ABSENT
+
+PRESENTED TO MAYOR: November 12, 2026
+
+APPROVED _________
+
+REJECTED       _________ (VETO)               ______________________________________
+                                                           MAYOR MICHAEL WILDES
+DATE SIGNED: _________________
+
+
+
+
+                                         I do hereby certify that the foregoing is a true and exact
+                                   copy of an Ordinance adopted and approved by the Mayor and
+                                                        Council of the City of Englewood.
+
+                                                      ______________________________________
+                                                                         Yancy Wazirmas, RMC
+                                                                                    City Clerk
+
+                                      Page 14 of 14
+
