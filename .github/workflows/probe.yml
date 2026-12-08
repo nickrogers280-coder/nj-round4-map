@@ -6,7 +6,9 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
-          curl -sL -A "$UA" -o toc.html https://ecode360.com/AB4052
-          echo "--- links with law/new/pending"; grep -oi 'href="[^"]*\(law\|new\|pending\|legislation\)[^"]*"' toc.html | sort -u | head -30
-          for u in https://ecode360.com/AB4052/laws https://ecode360.com/AB4052/newlaws https://ecode360.com/AB4052/legislation https://ecode360.com/AB4052/laws/new https://ecode360.com/AB4052/pending; do
-            echo "=== $u"; curl -sL -A "$UA" -o p.html -w "%{http_code} %{size_download} %{url_effective}\n" "$u"; grep -o 'LF[0-9]*\.pdf' p.html | sort -u | head -5; done
+          curl -sL -A "$UA" -o laws.html https://ecode360.com/AB4052/laws
+          echo "--- row html"; grep -n 'LF2639906' laws.html | head -3; L=$(grep -n 'LF2639906' laws.html | head -1 | cut -d: -f1); sed -n "$((L-25)),$((L+15))p" laws.html
+          echo "--- text"; sed 's/<[^>]*>/ /g' laws.html | tr -s ' \n' | grep -v '^ *$' | head -c 2500; echo
+          echo "--- 2026 rows"; grep -o '[^>]*2026[^<]*' laws.html | head -40
+          for u in https://ecode360.com/library/NJ https://www.generalcode.com/library/nj/ https://ecode360.com/codes/NJ https://ecode360.com/states/NJ; do
+            echo "=== $u"; curl -sL -A "$UA" -o d.html -w "%{http_code} %{size_download} %{url_effective}\n" "$u"; grep -o 'ecode360.com/[A-Z]\{2\}[0-9]\{4\}[^"]*"[^<]\{0,60\}' d.html | head -5; grep -c 'Township\|Borough' d.html; done
