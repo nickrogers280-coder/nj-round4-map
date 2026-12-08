@@ -217,6 +217,15 @@ def main():
         d = tdir / "ordinances" / town["county"].lower() / f"{town['mun_code']}-{slug}"
         d.mkdir(parents=True, exist_ok=True)
         stem = re.sub(r"[^A-Za-z0-9._-]+", "_", meta["doc_id"])[:80]
+        txt = d / f"{stem}.txt"
+        if txt.exists():  # text saved by an earlier run whose index did not get committed
+            text = txt.read_text(encoding="utf-8", errors="ignore")
+            ids, where = link_sites(text, pats)
+            out[key] = {**meta, "county": town["county"], "municipality": town["municipality"], "mun_code": town["mun_code"],
+                        "source": source, "zoning": "yes", "site_ids": " | ".join(ids), "site_pages": " | ".join(where),
+                        "text_path": str(txt.relative_to(tdir)), "pages": text.count("\f") + 1, "chars": len(text),
+                        "method": "cached", "fetched": time.strftime("%Y-%m-%d")}
+            return
         data = get(meta["url"], binary=True)
         if not data or not data[:5] == b"%PDF-":
             print(f"  not a PDF: {meta['url']}", file=sys.stderr)
@@ -227,7 +236,6 @@ def main():
         if method == "ocr":
             ocr_left -= 1
         pdf.unlink()  # keep the text only; the link points to the source
-        txt = d / f"{stem}.txt"
         txt.write_text(text, encoding="utf-8")
         ids, where = link_sites(text, pats)
         out[key] = {**meta, "county": town["county"], "municipality": town["municipality"], "mun_code": town["mun_code"],
