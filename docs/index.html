@@ -469,7 +469,7 @@ a { color: var(--pin); }
     const ready = TOWNS.filter((t) => /^Ready/.test(t.tracker_status || "")).length;
     $("#stats").innerHTML = [
       [n0(vis.length), "sites"], [n0(totals), "total units"], [n0(units), "affordable"], [n0(lots), "lots"],
-      [TOWNS.length ? `${ready}/${TOWNS.length}` : "—", "towns with plan in hand"],
+      [TOWNS.length ? `${new Set(SITES.map((x) => x.p.county + "|" + x.p.municipality)).size}/${TOWNS.length}` : "—", "towns mapped"],
     ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
   }
   function fillSelect(sel, values, keep) {
