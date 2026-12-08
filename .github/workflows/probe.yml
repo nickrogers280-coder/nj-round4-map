@@ -1,0 +1,11 @@
+name: Probe ordinance sources
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+          for u in "https://ecode360.com/AB4052/laws/list" "https://ecode360.com/AB4052" "https://www.ecode360.com/index/AB4052" "https://ecode360.com/AB4052/laws/list?year=2026"; do
+            echo "=== $u"; curl -sL -A "$UA" -o p.html -w "%{http_code} %{size_download} %{url_effective}\n" "$u"; grep -o 'laws/LF[0-9]*\.pdf[^<]\{0,300\}' p.html | head -20; grep -oi '<title>[^<]*' p.html; done
+          echo; sed 's/<[^>]*>/ /g' p.html | tr -s ' \n' | head -c 3000
