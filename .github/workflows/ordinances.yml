@@ -1,0 +1,62 @@
+name: Zoning ordinances
+
+# Finds the zoning ordinances behind each site (ecode360 "New Laws" pages, plus ordinances the
+# extractor found on township websites in data/ordinances_web.csv), saves their text on the
+# ordinance-texts branch and ties them to sites (data/ordinances.csv). The site panel lists them.
+on:
+  schedule:
+    - cron: "35 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      relink:
+        description: "Re-match every saved ordinance to sites"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - data/ordinances_web.csv
+      - pipeline/fetch_ordinances.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ordinances
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PDF tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils ocrmypdf tesseract-ocr > /dev/null
+      - name: Check out ordinance-texts branch
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin ordinance-texts > /dev/null; then
+            git clone -q --depth 1 --branch ordinance-texts "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ot
+          else
+            mkdir ot && cd ot && git init -q -b ordinance-texts && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            printf "# Zoning ordinance text\n\nMade by pipeline/fetch_ordinances.py. See data/ordinances.csv on main.\n" > README.md
+          fi
+      - name: Find ordinances and link them to sites
+        run: python pipeline/fetch_ordinances.py --texts ot --minutes 40 ${{ inputs.relink && '--relink' || '' }}
+      - name: Rebuild site document links
+        run: python pipeline/site_docs.py
+      - name: Push texts
+        run: |
+          cd ot && git add -A
+          git diff --cached --quiet || { git commit -q -m "Ordinance texts $(date -u +%F' '%H:%M)" && git push -q origin ordinance-texts; }
+      - name: Commit index
+        run: |
+          git add data/ordinances.csv data/ecode_codes.csv docs/data/site_docs.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -q -m "Zoning ordinances $(date -u +%F' '%H:%M)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1

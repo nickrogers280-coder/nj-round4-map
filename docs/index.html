@@ -720,16 +720,26 @@ a { color: var(--pin); }
     const rest = all.map((f, i) => [f, i]).filter(([, i]) => !hitSet.has(i));
     const plan = p.plan_url && !all.some((f) => f.url.split("?")[0] === p.plan_url.split("?")[0])
       ? `<li><span class="tag" style="--t:${DOC_HEX.Plan}">Plan</span><a href="${esc(p.plan_url)}" target="_blank" rel="noopener">${esc(p.plan_doc || "Plan used for this site")}</a><small>${p.plan_page ? "site on p. " + esc(p.plan_page) : ""}</small></li>` : "";
-    if (!hits.length && !all.length && !plan) { box.innerHTML = ""; return; }
+    const zAll = (d && d.zt && d.zt[p.county + "|" + p.municipality]) || [];
+    const zHits = ((d && d.zs && d.zs[p.site_id]) || []).filter(([i]) => zAll[i]);
+    const zSet = new Set(zHits.map(([i]) => i)), zRest = zAll.filter((_, i) => !zSet.has(i));
+    const zRow = (o, page) => `<li><span class="tag" style="--t:${DOC_HEX["Zoning ordinance"]}">Zoning</span>
+      <a href="${esc(o.url)}${page ? "#page=" + page : ""}" target="_blank" rel="noopener">${esc(o.number || "Ordinance")}${o.title && o.title !== o.number ? ": " + esc(o.title) : ""}${page ? ", p. " + page : ""}</a>
+      <small>${o.posted ? "Adopted " + esc(o.posted) : ""}${o.subject && o.subject !== o.title ? " · " + esc(o.subject) : ""}${o.source === "ecode360" ? " · ecode360" : ""}</small></li>`;
+    if (!hits.length && !all.length && !plan && !zAll.length) { box.innerHTML = ""; return; }
     box.innerHTML = `<h3>Documents</h3>
-      ${hits.length ? `<p class="ctx-note" style="margin:0 0 6px">Court filings that mention this site (by its block/lot, address, zone or name):</p>
+      ${zHits.length ? `<p class="ctx-note" style="margin:0 0 6px">Zoning ordinance${zHits.length > 1 ? "s" : ""} for this site (the standards that govern what can be built):</p>
+        <ul class="docs">${zHits.map(([i, pg]) => zRow(zAll[i], pg)).join("")}</ul>` : ""}
+      ${hits.length ? `<p class="ctx-note" style="margin:6px 0 6px">Court filings that mention this site (by its block/lot, address, zone or name):</p>
         <ul class="docs">${hits.sort(order).map(([i, pg]) => row(all[i], pg)).join("")}</ul>` : ""}
       ${plan ? `<ul class="docs">${plan}</ul>` : ""}
+      ${zRest.length ? `<details class="docs-more"><summary>${zHits.length ? "Other" : ""} ${zRest.length} zoning / housing ordinance${zRest.length === 1 ? "" : "s"} adopted in ${esc(p.municipality)} since mid-2024</summary>
+        <ul class="docs">${zRest.map((o) => zRow(o)).join("")}</ul></details>` : ""}
       ${rest.length ? `<details class="docs-more"><summary>${hits.length ? "Other" : "All"} ${rest.length} NJ Courts filing${rest.length === 1 ? "" : "s"} for ${esc(p.municipality)}</summary>
         <ul class="docs">${rest.map(([f]) => row(f)).join("")}</ul></details>` : ""}`;
   }
   const docTitle = (f) => (f.type || f.kind).replace(/\bAnd\b/g, "and").replace(/\bOf\b/g, "of").replace("Order/Certificate", "Order / certificate");
-  const DOC_HEX = { "Ordinance": "#f2a541", "Compliance order": "#5fd38d", "Plan": "#7cc4ff", "Resolution": "#c49cff", "Filing": "#a3b1bf" };
+  const DOC_HEX = { "Zoning ordinance": "#ff8a5c", "Ordinance": "#f2a541", "Compliance order": "#5fd38d", "Plan": "#7cc4ff", "Resolution": "#c49cff", "Filing": "#a3b1bf" };
   const DOC_ORDER = { "Ordinance": 0, "Plan": 1, "Compliance order": 2, "Resolution": 3, "Filing": 4 };
 
   function closeDetail() {

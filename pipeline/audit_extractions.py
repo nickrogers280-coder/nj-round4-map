@@ -94,6 +94,26 @@ def missing_totals() -> dict:
     return out
 
 
+def missing_ordinances() -> dict:
+    """Round 4 zoning sites with no ordinance tied to them. Only once the ordinance crawler has
+    covered the town (it is on ecode360 and has rows, or the town is not on ecode360 at all)."""
+    ords = read(ROOT / "data" / "ordinances.csv")
+    if not ords:
+        return {}
+    linked = {sid for o in ords for sid in (o.get("site_ids") or "").split(" | ") if sid}
+    crawled = {(o["county"], o["municipality"]) for o in ords}
+    on_ecode = {(c["county"], c["municipality"]) for c in read(ROOT / "data" / "ecode_codes.csv")}
+    out = {}
+    for r in read(ROOT / "data" / "sites.csv"):
+        k = (r["county"], r["municipality"])
+        if r.get("round") != "4" or not re.search(r"Overlay|Inclusionary|Redevelopment", r.get("mechanism") or ""):
+            continue
+        if r["site_id"] in linked or (k in on_ecode and k not in crawled):
+            continue
+        out.setdefault(k, []).append(r["site_name"][:50])
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--texts", help="checkout of the court-texts branch")
@@ -110,6 +130,7 @@ def main():
     elif (ROOT / "data" / "qa_towns.csv").exists():
         q = {(r["county"], r["municipality"]): r for r in read(ROOT / "data" / "qa_towns.csv")}
     missing = missing_totals()
+    no_ord = missing_ordinances()
     rows = []
     for l in log:
         code = munis.get((l["county"], l["municipality"]), "")
@@ -140,6 +161,10 @@ def main():
             score += 2 + min(n, 5)
         if t and t.get("bonus_credits_mentioned") and (l.get("extracted_on") or "") < "2026-12-08":
             reasons.append("plan discusses bonus credits; record them in bonus_credits.csv"); score += 1
+        mo = no_ord.get((l["county"], l["municipality"]))
+        if mo:
+            reasons.append(f"{len(mo)} Round 4 zoning site(s) have no zoning ordinance linked (e.g. {mo[0]}); find it and add it to ordinances_web.csv")
+            score += 1 + min(len(mo), 3)
         mt = missing.get((l["county"], l["municipality"]))
         if mt:
             reasons.append(f"{len(mt)} undeveloped/Round 4 site(s) have no total unit count (e.g. {mt[0]}); record the plan's total, or its density and acreage")

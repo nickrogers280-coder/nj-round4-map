@@ -105,9 +105,29 @@ def main():
             if found:
                 sites_out[s["site_id"]] = sorted(found)
 
-    out = {"generated": time.strftime("%Y-%m-%d"), "towns": towns, "sites": sites_out}
+    else:  # no texts here (e.g. the ordinance job): keep the court links already worked out
+        prev = ROOT / "docs" / "data" / "site_docs.json"
+        if prev.exists():
+            sites_out = json.loads(prev.read_text()).get("sites", {})
+
+    # Zoning ordinances (pipeline/fetch_ordinances.py): per town, and the sites each one names.
+    zt: dict[str, list[dict]] = defaultdict(list)
+    zs: dict[str, list] = defaultdict(list)
+    ords = sorted(read(ROOT / "data" / "ordinances.csv"), key=lambda r: r.get("adopted", ""), reverse=True)
+    for o in ords:
+        key = f"{o['county']}|{o['municipality']}"
+        i = len(zt[key])
+        zt[key].append({"kind": "Zoning ordinance", "number": o.get("number", ""), "title": o.get("title", ""),
+                        "subject": o.get("subject", ""), "posted": o.get("adopted", ""), "url": o["url"],
+                        "source": o.get("source", "")})
+        pages = dict(x.split(":", 1) for x in (o.get("site_pages") or "").split(" | ") if ":" in x)
+        for sid in [x for x in (o.get("site_ids") or "").split(" | ") if x]:
+            zs[sid].append([i, int(pages[sid]) if pages.get(sid, "").isdigit() else 0])
+
+    out = {"generated": time.strftime("%Y-%m-%d"), "towns": towns, "sites": sites_out, "zt": zt, "zs": zs}
     (ROOT / "docs" / "data" / "site_docs.json").write_text(json.dumps(out, separators=(",", ":")))
-    print(f"{len(towns)} towns with filings; {len(sites_out)} sites linked to the documents that mention them")
+    print(f"{len(towns)} towns with filings; {len(sites_out)} sites linked to court documents; "
+          f"{sum(len(v) for v in zt.values())} zoning ordinances, {len(zs)} sites linked to one")
 
 
 if __name__ == "__main__":

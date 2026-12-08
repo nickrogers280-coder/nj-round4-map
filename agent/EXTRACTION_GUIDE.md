@@ -265,3 +265,28 @@ current lots from the parcel layer, for example with a web fetch of
 - If the plan gives only an address and the tax map has exactly one lot with that exact address,
   use that lot and say so in `notes`. A likely parcel that no document confirms goes in `finding`
   only, not in `blocks_lots`.
+
+### Zoning ordinances: the layer under the plan (Nick 2026-12-08)
+
+The plan says what a site is for; the **zoning ordinance** says what can be built there (uses,
+density, minimum tract, height, coverage, setbacks, parking, set-aside). Example: Aberdeen
+Ord. 4-2026 creates Inclusionary Development District B (Code 25-4.20) and rezones Block 34 Lot 8.
+Every Round 4 zoning site (overlay, inclusionary zoning, redevelopment) should link to its ordinance
+or redevelopment plan, and `zones.csv` should carry its standards.
+
+- `pipeline/fetch_ordinances.py` (GitHub Actions, every 2 hours) reads each town's ecode360
+  "New Laws" page, keeps zoning/housing ordinances adopted since 2024-06, saves their text on the
+  `ordinance-texts` branch (raw: `https://raw.githubusercontent.com/nickrogers280-coder/nj-round4-map/ordinance-texts/<text_path>`)
+  and ties them to sites in `data/ordinances.csv` by block/lot, address, zone code or zone name.
+  The site panel lists them under Documents.
+- When `audit_queue.csv` says a site has **no zoning ordinance linked** (the town is not on
+  ecode360, or ecode360 has not posted it yet): search the township website (Ordinances page,
+  Clerk, Council/Committee agendas and packets, Planning Board), the redevelopment plan for
+  redevelopment sites, and legal notices. Add one row per document to `data/ordinances_web.csv`:
+  `county,municipality,number,title,adopted,status,url,site_ids,found_on,notes` (`status`:
+  introduced / adopted / draft in plan appendix; `site_ids` separated by `|`). The workflow
+  downloads it, saves the text and links it.
+- When an ordinance is linked but the zone's standards are blank, read it and fill `zones.csv`
+  (`permitted_uses`, `max_density_du_ac`, `max_units`, `set_aside`, `min_lot_area`, `min_frontage`,
+  `max_height`, `max_building_coverage`, `max_impervious_coverage`, `setbacks`, `parking`,
+  `other_standards`, and `ordinance_status` with its number and adoption date).
