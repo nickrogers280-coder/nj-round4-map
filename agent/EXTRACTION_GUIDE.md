@@ -46,25 +46,20 @@ the court posting), use the newer one and say so in the log. Record the court UR
 
 Where to find them, in order:
 
-### Account for every block/lot, including RDP sites (the Montville rule, Nick 2026-12-08)
+### Account for every block/lot (Nick 2026-12-08)
 
-Montville's plan analyzed 201 Changebridge Road (Block 131.2 Lot 13) and four other parcels for its
-Fourth Round RDP ("not included as a proposed compliance mechanism", but assigned RDP units at a
-presumptive density). They were left off the map. Developers want exactly these parcels, so:
+Only map sites the plan uses to meet its obligation (compliance mechanisms) and prior-round sites.
+Parcels a plan analyzes only for its RDP / vacant land math (e.g. Montville's 201 Changebridge Road:
+"not included as a proposed compliance mechanism", no rezoning) are **not** sites; do not map them.
 
-- **RDP sites are sites.** Any parcel the plan analyzes for RDP / vacant land / "changed circumstances"
-  and assigns RDP units or a presumptive density gets a row with `mechanism` = `RDP site`, `round` = `4`
-  (or `3` for a Third Round VLA site), `max_density_du_ac` = the presumptive density, `acres` = parcel
-  acres, `existing_conditions` = what is there and who owns it, `notes` = developable acres and the RDP
-  units, `site_status` = "RDP site: Fourth Round RDP assigned; not rezoned".
-- **Every block/lot the documents mention must be accounted for.** Before each commit run
-  `python pipeline/lot_check.py --town "<Town>" --county <County> <every text file you read>`.
-  It must print OK. For each lot it lists, either add it to a site, or add a row to
-  `data/lot_review.csv` (`county,municipality,block,lot,decision,reason,source`) saying why it is not
-  mapped (e.g. "VLA table: preserved open space", "outside the municipality", "constrained, no RDP").
-  Never dismiss a lot the plan assigns units, density or RDP to.
-- `data/qa_towns.csv` (built hourly from the court texts) shows each town's coverage; the status
-  dashboard (docs/status.html) publishes it.
+Every block/lot the documents mention must still be accounted for, so nothing real is missed. Before
+each commit run `python pipeline/lot_check.py --town "<Town>" --county <County> <every text file you read>`.
+It must print OK. For each lot it lists, either add it to a site, or add a row to `data/lot_review.csv`
+(`county,municipality,block,lot,decision,reason,source`) saying why it is not mapped (e.g. "RDP analysis
+only, not a compliance mechanism", "VLA table: preserved open space", "outside the municipality").
+Never dismiss a lot the plan zones, rezones, or counts as a compliance mechanism or credit.
+`data/qa_towns.csv` (built hourly from the court texts) shows each town's coverage; the status
+dashboard (docs/status.html) publishes it.
 
 ### Bonus credits (Nick 2026-11-29)
 
@@ -82,7 +77,7 @@ bonus credits claimed. The map adds its own "may qualify" screening; record only
 "Built" means the site has been developed with its affordable housing project (the multifamily /
 inclusionary / 100% affordable development the plan counts), not that something is on the land. A
 Round 4 overlay on an operating shopping center is "not developed yet". The map classifies each site as
-Not developed yet / Approved, not built / Under construction / RDP only / Developed (affordable built)
+Not developed yet / Approved, not built / Under construction / Developed (affordable built)
 from `site_status`. Make `site_status` say it plainly: "Built 2019", "Approved, not built",
 "Under construction", "Zoned, not built", "Overlay adopted; not built", "Vacant". Developers filter on it.
 

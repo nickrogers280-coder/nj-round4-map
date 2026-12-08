@@ -14,7 +14,7 @@ from geocode_sites import (MUNIS_CSV, SITE_FIELDS, SITES_CSV, ZONE_FIELDS, ZONES
                            parse_blocks_lots, to_number)
 
 MECHANISMS = {"Overlay zone", "Inclusionary zoning", "Redevelopment", "100% affordable", "Municipally sponsored",
-              "Supportive housing", "Existing / credit", "RDP site", "Other"}
+              "Supportive housing", "Existing / credit", "Other"}
 # N.J.S.A. 52:27D-311(k) as amended by P.L.2024, c.2: Fourth Round bonus credit categories
 BONUS_CATEGORIES = {
     "Supportive / special needs", "Nonprofit partnership (ownership)", "Transit (1/2 mile)", "Age-restricted",

@@ -246,19 +246,18 @@ a { color: var(--pin); }
     { key: "Municipally sponsored", hex: "#47c7ec" },
     { key: "Supportive housing", hex: "#ff7ac6" },
     { key: "Existing / credit", hex: "#8794a3" },
-    { key: "RDP site", hex: "#c8e05a" },
     { key: "Other", hex: "#b6c2cf" },
   ];
   // Has the site been developed with its affordable housing project? (pipeline/geocode_sites.py build_status)
   const BUILDS = [
     { key: "Not developed yet", hex: "#5fd39a" }, { key: "Approved, not built", hex: "#f0d24a" },
-    { key: "Under construction", hex: "#47c7ec" }, { key: "RDP only (not rezoned)", hex: "#c8e05a" },
+    { key: "Under construction", hex: "#47c7ec" },
     { key: "Developed (affordable built)", hex: "#74859a" }, { key: "Unknown", hex: "#a3b1bf" },
   ];
   // "Undeveloped": the affordable / multifamily project has not been built yet
-  const UNBUILT = ["Not developed yet", "Approved, not built", "RDP only (not rezoned)"];
+  const UNBUILT = ["Not developed yet", "Approved, not built"];
   const buildOf = (s) => s.p.build_status || "Unknown";
-  const buildHex = (k) => (BUILDS.find((b) => b.key === k) || BUILDS[5]).hex;
+  const buildHex = (k) => (BUILDS.find((b) => b.key === k) || BUILDS[BUILDS.length - 1]).hex;
   const densOf = (s) => { const z = s.p.zone || {}; return Math.max(+s.p.max_density_du_ac || 0, +z.max_density_du_ac || 0) || null; };
   // N.J.S.A. 52:27D-311(k), as amended by P.L.2024, c.2. Screening only: the plan decides.
   function bonusScreen(s) {

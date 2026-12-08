@@ -114,8 +114,6 @@ def main():
             n = int(t["lots_mentioned"]) - int(t["lots_accounted"])
             reasons.append(f"plan mentions {n} block/lot(s) not on the map or in lot_review.csv (e.g. {t['unaccounted'].split('; ')[0]})")
             score += 2 + min(n, 5)
-        if t and t.get("rdp_site_analysis") and (l.get("extracted_on") or "") < "2026-12-08":
-            reasons.append("plan analyzes RDP / vacant land sites; add them as RDP sites"); score += 2
         if t and t.get("bonus_credits_mentioned") and (l.get("extracted_on") or "") < "2026-12-08":
             reasons.append("plan discusses bonus credits; record them in bonus_credits.csv"); score += 1
         if reasons:

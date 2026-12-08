@@ -321,8 +321,7 @@ def zone_record(z: dict) -> dict:
 
 
 # Has the site been developed for its affordable housing purpose (the multifamily / affordable project)?
-BUILD_STATUSES = ["Not developed yet", "Approved, not built", "Under construction", "RDP only (not rezoned)",
-                  "Developed (affordable built)", "Unknown"]
+BUILD_STATUSES = ["Not developed yet", "Approved, not built", "Under construction", "Developed (affordable built)", "Unknown"]
 _ZONING_MECHS = {"Overlay zone", "Inclusionary zoning", "Redevelopment"}
 _NOT_BUILT = re.compile(r"not built|not (yet )?(been )?(developed|constructed)|undeveloped|vacant|awaiting|unbuilt|"
                         r"no (development|construction)|never (built|developed)", re.I)
@@ -336,8 +335,6 @@ def build_status(site: dict, mechanism: str, rnd: str) -> str:
     """Has the affordable housing project been built? Lets developers hunt for land zoned for it but not yet developed.
     "Existing" on an overlay/inclusionary/redevelopment site usually describes the current (non-affordable) use,
     so it only counts as developed when the status says the project was built, completed or occupied."""
-    if mechanism == "RDP site":
-        return "RDP only (not rezoned)"
     st = (site.get("site_status") or "")
     text = st + " " + (site.get("existing_conditions") or "")[:160]
     if re.search(r"under construction", st, re.I):

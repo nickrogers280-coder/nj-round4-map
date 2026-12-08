@@ -39,7 +39,7 @@ def main():
         k = (p["county"], p["municipality"])
         matched[k].add((p["site_id"], p.get("block"), p.get("lot")))
         sites[k].add(p["site_id"])
-        if p.get("build_status") in ("Not developed yet", "Approved, not built", "RDP only (not rezoned)"):
+        if p.get("build_status") in ("Not developed yet", "Approved, not built"):
             unbuilt[k].add(p["site_id"])
     for r in read(DOCS / "unmatched.csv"):
         # Only lots the plan lists that could not be found count against parcel match; a site whose plan
