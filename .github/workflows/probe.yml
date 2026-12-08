@@ -5,10 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
+          set +e
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
-          curl -sL -A "$UA" -o laws.html https://ecode360.com/AB4052/laws
-          echo "--- row html"; grep -n 'LF2639906' laws.html | head -3; L=$(grep -n 'LF2639906' laws.html | head -1 | cut -d: -f1); sed -n "$((L-25)),$((L+15))p" laws.html
-          echo "--- text"; sed 's/<[^>]*>/ /g' laws.html | tr -s ' \n' | grep -v '^ *$' | head -c 2500; echo
-          echo "--- 2026 rows"; grep -o '[^>]*2026[^<]*' laws.html | head -40
-          for u in https://ecode360.com/library/NJ https://www.generalcode.com/library/nj/ https://ecode360.com/codes/NJ https://ecode360.com/states/NJ; do
-            echo "=== $u"; curl -sL -A "$UA" -o d.html -w "%{http_code} %{size_download} %{url_effective}\n" "$u"; grep -o 'ecode360.com/[A-Z]\{2\}[0-9]\{4\}[^"]*"[^<]\{0,60\}' d.html | head -5; grep -c 'Township\|Borough' d.html; done
+          for u in https://www.generalcode.com/library/ https://www.generalcode.com/source-library/ "https://www.generalcode.com/source-library/?state=NJ" https://www.generalcode.com/library/?state=NJ https://ecode360.com/search https://www.generalcode.com/wp-json/wp/v2/pages?search=library; do
+            echo "=== $u"; curl -sL -A "$UA" -o d.html -w "%{http_code} %{size_download} %{url_effective}\n" "$u"
+            echo "codes: $(grep -o 'ecode360.com/[A-Z][A-Z][0-9]\{4\}' d.html | sort -u | wc -l)"; grep -o 'ecode360.com/[A-Z][A-Z][0-9]\{4\}[^<]\{0,80\}' d.html | head -3
+            grep -o '[a-z0-9/._-]*\.json[^"]*\|admin-ajax[^"]*\|data-[a-z-]*-url="[^"]*"' d.html | sort -u | head -8; done
