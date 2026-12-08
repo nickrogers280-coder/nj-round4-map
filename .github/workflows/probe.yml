@@ -7,7 +7,10 @@ jobs:
       - run: |
           set +e
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
-          for u in https://www.generalcode.com/library/ https://www.generalcode.com/source-library/ "https://www.generalcode.com/source-library/?state=NJ" https://www.generalcode.com/library/?state=NJ https://ecode360.com/search https://www.generalcode.com/wp-json/wp/v2/pages?search=library; do
-            echo "=== $u"; curl -sL -A "$UA" -o d.html -w "%{http_code} %{size_download} %{url_effective}\n" "$u"
-            echo "codes: $(grep -o 'ecode360.com/[A-Z][A-Z][0-9]\{4\}' d.html | sort -u | wc -l)"; grep -o 'ecode360.com/[A-Z][A-Z][0-9]\{4\}[^<]\{0,80\}' d.html | head -3
-            grep -o '[a-z0-9/._-]*\.json[^"]*\|admin-ajax[^"]*\|data-[a-z-]*-url="[^"]*"' d.html | sort -u | head -8; done
+          curl -sL -A "$UA" -o d.html https://www.generalcode.com/source-library/
+          python3 - <<'PY'
+          import re
+          h=open('d.html',encoding='utf-8',errors='ignore').read()
+          i=h.find('AB4052'); print(h[i-1500:i+400])
+          print('NJ count', len(re.findall(r'New Jersey|, NJ\b', h)))
+          PY
