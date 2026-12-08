@@ -42,6 +42,10 @@ def main():
         if p.get("build_status") in ("Not developed yet", "Approved, not built", "RDP only (not rezoned)"):
             unbuilt[k].add(p["site_id"])
     for r in read(DOCS / "unmatched.csv"):
+        # Only lots the plan lists that could not be found count against parcel match; a site whose plan
+        # gives no block/lot (common for prior-round credits) is not a parcel-matching error.
+        if r.get("reason", "").startswith("No block/lot"):
+            continue
         unmatched[(r["county"], r["municipality"])] += 1
     for r in read(DATA / "sites.csv"):
         sites[(r["county"], r["municipality"])].add(r["site_id"])
