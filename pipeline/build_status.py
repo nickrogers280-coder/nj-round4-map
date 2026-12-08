@@ -34,9 +34,12 @@ def main():
 
     matched, unmatched, sites, unbuilt = defaultdict(set), defaultdict(int), defaultdict(set), defaultdict(set)
     geo = json.loads((DOCS / "sites.geojson").read_text()) if (DOCS / "sites.geojson").exists() else {"features": []}
+    utot = defaultdict(dict)
     for f in geo["features"]:
         p = f["properties"]
         k = (p["county"], p["municipality"])
+        if "units_total" in p:
+            utot[k][p["site_id"]] = p["units_total"]
         matched[k].add((p["site_id"], p.get("block"), p.get("lot")))
         sites[k].add(p["site_id"])
         if p.get("build_status") in ("Not developed yet", "Approved, not built"):
@@ -72,6 +75,8 @@ def main():
             "plan_coverage": cov, "lots_mentioned": int(q["lots_mentioned"]) if q.get("lots_mentioned") else None,
             "parcel_match": pm, "lots_mapped": nm, "lots_not_found": nu,
             "sites": len(sites[k]), "unbuilt_sites": len(unbuilt[k]),
+            "total_units": sum(v for v in utot[k].values() if v) or None,
+            "totals_known": round(100 * sum(1 for v in utot[k].values() if v) / len(utot[k])) if utot[k] else None,
             "court_status": c.get("court_status", ""), "compliance_order": c.get("compliance_posted", ""),
             "plan_posted": c.get("plan_posted", ""), "plan_url": c.get("plan_url", ""),
             "extracted_on": (l or {}).get("extracted_on", ""), "log_status": (l or {}).get("status", ""),

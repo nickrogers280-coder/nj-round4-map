@@ -80,7 +80,7 @@ tr.more dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
     <thead><tr>
       <th data-k="municipality">Town</th><th data-k="county">County</th><th data-k="stage">Stage</th>
       <th data-k="confidence">Confidence</th><th data-k="plan_coverage">Plan coverage</th><th data-k="parcel_match">Parcel match</th>
-      <th data-k="sites">Sites</th><th data-k="unbuilt_sites">Undeveloped</th><th data-k="court_status">NJ Courts</th><th data-k="extracted_on">Updated</th>
+      <th data-k="sites">Sites</th><th data-k="unbuilt_sites">Undeveloped</th><th data-k="total_units">Total units</th><th data-k="totals_known" title="Share of the town's mapped sites with a total unit count">Totals known</th><th data-k="court_status">NJ Courts</th><th data-k="extracted_on">Updated</th>
     </tr></thead>
     <tbody id="rows"></tbody>
   </table></div>
@@ -107,7 +107,7 @@ tr.more dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
     $("#kpis").innerHTML = [
       [T.length, "towns statewide"], [mapped.length, "towns mapped"], [n((t) => t.stage === "Plan found, queued"), "plans found, queued"],
       [n((t) => t.stage === "Searching for plan"), "still searching"], [T.reduce((a, t) => a + t.sites, 0).toLocaleString(), "sites"],
-      [T.reduce((a, t) => a + t.unbuilt_sites, 0).toLocaleString(), "sites not yet developed"], [cov.length ? cov[Math.floor(cov.length / 2)] + "%" : "—", "median plan coverage"],
+      [T.reduce((a, t) => a + t.unbuilt_sites, 0).toLocaleString(), "sites not yet developed"], [T.reduce((a, t) => a + (t.total_units || 0), 0).toLocaleString(), "total units on mapped sites"], [cov.length ? cov[Math.floor(cov.length / 2)] + "%" : "—", "median plan coverage"],
       [n((t) => t.confidence === "High"), "high-confidence towns"],
     ].map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
     $("#bar").innerHTML = STAGES.map((s) => { const c = n((t) => t.stage === s.k); return c ? `<i style="flex:${c};background:${s.c}" title="${s.k}: ${c}"></i>` : ""; }).join("");
@@ -119,7 +119,7 @@ tr.more dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
       sortDir = sortK === th.dataset.k ? -sortDir : 1; sortK = th.dataset.k; render();
     }));
     render();
-  }).catch(() => { $("#rows").innerHTML = `<tr><td colspan="10" class="empty">The status data is not available yet. It is rebuilt every hour.</td></tr>`; });
+  }).catch(() => { $("#rows").innerHTML = `<tr><td colspan="12" class="empty">The status data is not available yet. It is rebuilt every hour.</td></tr>`; });
   function render() {
     const q = $("#q").value.trim().toLowerCase(), co = $("#county").value, st = $("#stage").value, cf = $("#conf").value;
     const rows = T.filter((t) => (!q || (t.municipality + " " + t.county).toLowerCase().includes(q)) && (!co || t.county === co) && (!st || t.stage === st) && (!cf || t.confidence === cf))
@@ -131,15 +131,16 @@ tr.more dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
       <td>${t.confidence ? `<span class="conf" style="--c:${CONF[t.confidence]}"><b>${t.confidence}</b></span>` : `<span style="color:var(--ink-3)">—</span>`}</td>
       <td class="num">${pct(t.plan_coverage)}</td><td class="num">${pct(t.parcel_match)}</td>
       <td class="num">${t.sites || "—"}</td><td class="num">${t.unbuilt_sites || "—"}</td>
+      <td class="num">${t.total_units ? t.total_units.toLocaleString() : "—"}</td><td class="num">${pct(t.totals_known)}</td>
       <td>${esc(t.court_status) || "—"}</td><td class="num">${esc(t.extracted_on) || "—"}</td></tr>
-      ${open === t.county + "|" + t.municipality ? `<tr class="more"><td colspan="10"><dl>
+      ${open === t.county + "|" + t.municipality ? `<tr class="more"><td colspan="12"><dl>
         ${t.lots_mentioned != null ? `<dt>Block/lots in plan</dt><dd>${t.lots_mentioned} mentioned in the court filings</dd>` : ""}
         <dt>Lots mapped</dt><dd>${t.lots_mapped}${t.lots_not_found ? `, ${t.lots_not_found} not found on the parcel map` : ""}</dd>
         ${t.compliance_order ? `<dt>Compliance order</dt><dd>${esc(t.compliance_order)}</dd>` : ""}
         ${t.plan_url ? `<dt>Plan on NJ Courts</dt><dd><a href="${esc(t.plan_url)}" target="_blank" rel="noopener">${esc(t.plan_posted || "Open")}</a></dd>` : ""}
         ${t.recheck_reasons ? `<dt>Being re-checked</dt><dd>${esc(t.recheck_reasons)}</dd>` : ""}
         ${t.notes ? `<dt>Extraction notes</dt><dd>${esc(t.notes)}</dd>` : ""}
-      </dl></td></tr>` : ""}`).join("") : `<tr><td colspan="10" class="empty">No towns match these filters.</td></tr>`;
+      </dl></td></tr>` : ""}`).join("") : `<tr><td colspan="12" class="empty">No towns match these filters.</td></tr>`;
     $("#rows").querySelectorAll("tr[data-i]").forEach((tr) => (tr.onclick = () => {
       const t = rows[+tr.dataset.i], key = t.county + "|" + t.municipality; open = open === key ? null : key; render();
     }));

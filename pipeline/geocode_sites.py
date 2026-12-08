@@ -28,6 +28,9 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from units import total_units  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SITES_CSV = ROOT / "data" / "sites.csv"
 MUNIS_CSV = ROOT / "data" / "municipalities.csv"
@@ -527,10 +530,15 @@ def build(service: ParcelService, sites: list[dict], munis: list[dict], zones: l
                     for f in hits:
                         hits_for_site.append({**f, "properties": {**rec_site, **parcel_props(f, b, l, "block/lot")}})
         if hits_for_site:
+            pins = {f["properties"].get("pams_pin") for f in hits_for_site}
+            pac = sum(f["properties"].get("parcel_acres") or 0 for f in {f["properties"].get("pams_pin"): f for f in hits_for_site}.values())
+            u = total_units(rec_site, pac, len(pins))
+            for f in hits_for_site:
+                f["properties"].update(u)
             features.extend({"type": "Feature", "geometry": f["geometry"], "properties": f["properties"]} for f in hits_for_site)
         else:
             reasons = [u["reason"] for u in unmatched if u["site_id"] == site.get("site_id")]
-            unmapped.append({**rec_site, "blocks_lots": raw, "unmapped_reason": "; ".join(dict.fromkeys(reasons)) or "Not located"})
+            unmapped.append({**rec_site, **total_units(rec_site), "blocks_lots": raw, "unmapped_reason": "; ".join(dict.fromkeys(reasons)) or "Not located"})
 
     for zid, z in zone_by_id.items():
         if zid in used_zones:
@@ -542,6 +550,8 @@ def build(service: ParcelService, sites: list[dict], munis: list[dict], zones: l
             "set_aside": z["set_aside"], "max_density_du_ac": z["max_density_du_ac"], "zoning": z["zone_code"],
             "site_status": z["ordinance_status"], "existing_conditions": z["applies_to"], "plan_doc": z["plan_doc"],
             "plan_url": "", "plan_page": z["plan_page"], "notes": "", "zone": z, "blocks_lots": "",
+            "units_total": int(z["max_units"]) if z.get("max_units") else None,
+            "units_basis": "zone's maximum units" if z.get("max_units") else "total not stated in the plan", "units_estimate": False,
             "unmapped_reason": "Zone covers an area described in the plan, not listed lots",
         })
 

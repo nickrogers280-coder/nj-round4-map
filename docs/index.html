@@ -263,6 +263,8 @@ a { color: var(--pin); }
   function unitsOf(s) {
     if (s._units) return s._units;
     const p = s.p, z = p.zone || {}, aff = p.affordable_units;
+    // The map build works this out for every site (pipeline/units.py); the rules below are the fallback.
+    if (p.units_basis) return (s._units = { n: p.units_total ?? null, how: p.units_basis, est: !!p.units_estimate });
     const est = /estimat/i.test(p.notes || "");
     let r;
     if (p.total_units) r = { n: Math.round(p.total_units), how: est ? "estimate in the plan data (density × acres)" : "from the plan", est };

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import re
 import sys
 from pathlib import Path
@@ -71,6 +72,28 @@ def qa(texts_dir: Path | None, log: list[dict], munis: dict) -> dict:
     return out
 
 
+def missing_totals() -> dict:
+    """Sites a developer would look at (Round 4, or not built yet) with no total units."""
+    sys.path.insert(0, str(ROOT / "pipeline"))
+    from units import total_units
+    known = {}
+    for path, key in ((ROOT / "docs" / "data" / "sites.geojson", "features"), (ROOT / "docs" / "data" / "unmapped.json", "items")):
+        if path.exists():
+            for f in json.loads(path.read_text()).get(key, []):
+                p = f.get("properties", f)
+                if "units_total" in p:
+                    known[p["site_id"]] = p["units_total"]
+    zones = {z["zone_id"]: z for z in read(ROOT / "data" / "zones.csv")}
+    out = {}
+    for r in read(ROOT / "data" / "sites.csv"):
+        rec = {**r, "site_acres": r.get("acres"), "zone": zones.get(r.get("zone_id"))}
+        n = known[r["site_id"]] if r["site_id"] in known else total_units(rec)["units_total"]
+        built = re.search(r"\b(built|completed|occupied|constructed)\b", (r.get("site_status") or "") + " " + (r.get("existing_conditions") or ""), re.I)
+        if n is None and (r.get("round") in ("4", "Round 4") or not built):
+            out.setdefault((r["county"], r["municipality"]), []).append(r["site_name"][:50])
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--texts", help="checkout of the court-texts branch")
@@ -86,6 +109,7 @@ def main():
             w.writerows(sorted(q.values(), key=lambda r: (r["county"], r["municipality"])))
     elif (ROOT / "data" / "qa_towns.csv").exists():
         q = {(r["county"], r["municipality"]): r for r in read(ROOT / "data" / "qa_towns.csv")}
+    missing = missing_totals()
     rows = []
     for l in log:
         code = munis.get((l["county"], l["municipality"]), "")
@@ -116,6 +140,10 @@ def main():
             score += 2 + min(n, 5)
         if t and t.get("bonus_credits_mentioned") and (l.get("extracted_on") or "") < "2026-12-08":
             reasons.append("plan discusses bonus credits; record them in bonus_credits.csv"); score += 1
+        mt = missing.get((l["county"], l["municipality"]))
+        if mt:
+            reasons.append(f"{len(mt)} undeveloped/Round 4 site(s) have no total unit count (e.g. {mt[0]}); record the plan's total, or its density and acreage")
+            score += 1 + min(len(mt), 4)
         if reasons:
             rows.append({"priority": score, "county": l["county"], "municipality": l["municipality"], "mun_code": code,
                          "extracted_on": l.get("extracted_on", ""), "status": l.get("status", ""),

@@ -69,6 +69,18 @@ cap if given; otherwise the ordinance's max density × the site acreage the plan
 is an estimate: X du/ac × Y ac" in `notes`); otherwise leave it blank. Always fill `acres` and
 `max_density_du_ac` when the plan or ordinance gives them, so the map can estimate.
 
+This applies to **every site in the data**, not only new towns. When `audit_queue.csv` says a town has
+sites with "no total unit count", read the plan and ordinances for each one: a built prior-round
+project's size ("a 120-unit development with 24 affordable"), an approval ("approved for 91 total
+units"), a zone cap, or the density and acreage. As a head start, run
+`python pipeline/mine_totals.py --texts <court-texts checkout>`: it writes suggested totals with the
+quoted sentence to `data/units_found.csv`. The suggestions are often wrong (one total for several
+sites, census counts, another project nearby), so check each quote; set `approved=yes` only when the
+sentence is about that very site, then run again with `--apply`. The map works the headline total out
+in `pipeline/units.py`, in this order: plan total, zone cap, density × plan acreage, density × lot
+acreage for compact sites (≤ 6 lots, ≤ 25 ac), all-affordable sites, affordable ÷ set-aside; never
+type a guess into `total_units`.
+
 ### Bonus credits (Nick 2026-11-29)
 
 When the plan claims Fourth Round (or Third Round rental) bonus credits for a site, add a row to
