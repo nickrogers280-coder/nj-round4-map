@@ -221,6 +221,7 @@ priority,county,municipality,mun_code,extracted_on,status,court_status,plan_part
 4,Morris,Morris Plains,1423,2026-12-07,partial,"2025 plan, compliant",1,2,plan mentions 1 block/lot(s) not on the map or in lot_review.csv (e.g. 121:1); plan discusses bonus credits; record them in bonus_credits.csv
 4,Morris,Wharton,1439,2026-12-07,done,2026 / amended plan,1,8,"plan discusses bonus credits; record them in bonus_credits.csv; 2 undeveloped/Round 4 site(s) have no total unit count (e.g. 8-14 N. Main St.); record the plan's total, or its density and acreage"
 4,Ocean,Harvey Cedars,1510,2026-11-24,done,"2025 plan, no compliance order yet",1,1,1 implementing ordinance file(s) on NJ Courts not read; plan discusses bonus credits; record them in bonus_credits.csv
+4,Union,Mountainside,2010,2026-12-08,partial,"2025 plan, no compliance order yet",1,0,"3 undeveloped/Round 4 site(s) have no total unit count (e.g. Block 3A, Lots 17 and 18 affordable housing site); record the plan's total, or its density and acreage"
 4,Warren,Frelinghuysen,2106,2026-11-24,done,2026 / amended plan,1,3,3 implementing ordinance file(s) on NJ Courts not read; plan discusses bonus credits; record them in bonus_credits.csv
 4,Warren,Hope,2111,2026-11-24,done,"2025 plan, no compliance order yet",1,7,7 implementing ordinance file(s) on NJ Courts not read; plan discusses bonus credits; record them in bonus_credits.csv
 3,Atlantic,Egg Harbor Twp,0108,2026-12-06,partial,"2025 plan, compliant",1,1,"plan discusses bonus credits; record them in bonus_credits.csv; 1 undeveloped/Round 4 site(s) have no total unit count (e.g. Mobile Home Parks and/or Penny Point Park Expansio); record the plan's total, or its density and acreage"
@@ -242,6 +243,7 @@ priority,county,municipality,mun_code,extracted_on,status,court_status,plan_part
 3,Ocean,Stafford,1531,2026-12-07,partial,2026 / amended plan,1,0,"plan discusses bonus credits; record them in bonus_credits.csv; 1 undeveloped/Round 4 site(s) have no total unit count (e.g. Letts Vienna Bakery property); record the plan's total, or its density and acreage"
 3,Union,Clark,2002,2026-12-08,done,"2025 plan, compliant",1,2,"2 undeveloped/Round 4 site(s) have no total unit count (e.g. DTV: 27-29 Westfield Avenue); record the plan's total, or its density and acreage"
 3,Union,Cranford,2003,2026-12-08,partial,2026 / amended plan,1,0,"2 undeveloped/Round 4 site(s) have no total unit count (e.g. CAU - 104 McClellan Street); record the plan's total, or its density and acreage"
+3,Union,Springfield Twp,2017,2026-12-08,partial,"2025 plan, compliant",1,1,"2 undeveloped/Round 4 site(s) have no total unit count (e.g. Morris & Center LLC (Gomes Property)); record the plan's total, or its density and acreage"
 2,Bergen,Garfield,0221,2026-11-29,done,"2025 plan, compliant",1,0,"log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 2,Burlington,Edgewater Park,0312,2026-11-29,no plan,"2025 plan, compliant",1,0,"log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 2,Middlesex,South Amboy,1220,2026-11-24,partial,"2025 plan, compliant",1,0,logged partial; plan discusses bonus credits; record them in bonus_credits.csv
@@ -252,6 +254,9 @@ priority,county,municipality,mun_code,extracted_on,status,court_status,plan_part
 2,Morris,Mount Arlington,1426,2026-11-24,done,"2025 plan, compliant",1,0,"log notes a gap (e.g. appendices, newer ordinances or amendment not read)"
 2,Union,Berkeley Heights,2001,2026-12-08,partial,"2025 plan, compliant",1,1,"1 undeveloped/Round 4 site(s) have no total unit count (e.g. MU Overlay Zone (western side of Plainfield Avenue); record the plan's total, or its density and acreage"
 2,Union,Fanwood,2005,2026-12-08,done,2026 / amended plan,1,0,"1 undeveloped/Round 4 site(s) have no total unit count (e.g. Park Valley Fanwood (319 South Ave / 15 Old South ); record the plan's total, or its density and acreage"
+2,Union,Linden,2009,2026-12-08,partial,"2025 plan, no compliance order yet",1,3,"1 undeveloped/Round 4 site(s) have no total unit count (e.g. South Wood Avenue Redevelopment (3-19 South Wood A); record the plan's total, or its density and acreage"
+2,Union,Roselle Park,2015,2026-12-08,partial,"2025 plan, compliant",1,1,"1 undeveloped/Round 4 site(s) have no total unit count (e.g. 125 West Westfield Avenue Redevelopment Area (rema); record the plan's total, or its density and acreage"
+2,Union,Scotch Plains,2016,2026-12-08,done,2026 / amended plan,1,3,"1 undeveloped/Round 4 site(s) have no total unit count (e.g. American Legion Redevelopment Site); record the plan's total, or its density and acreage"
 1,Atlantic,Buena,0104,2026-12-06,partial,2026 / amended plan,1,1,plan discusses bonus credits; record them in bonus_credits.csv
 1,Atlantic,Corbin City,0106,2026-11-24,done,"2025 plan, compliant",1,0,plan discusses bonus credits; record them in bonus_credits.csv
 1,Atlantic,Hammonton,0113,2026-11-29,done,"2025 plan, compliant",1,0,plan discusses bonus credits; record them in bonus_credits.csv
