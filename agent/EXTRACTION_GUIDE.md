@@ -79,8 +79,11 @@ bonus credits claimed. The map adds its own "may qualify" screening; record only
 
 ### Built or not (Nick 2026-12-08)
 
-The map classifies each site as Not built / Approved, not built / Under construction / RDP only /
-Built from `site_status`. Make `site_status` say it plainly: "Built 2019", "Approved, not built",
+"Built" means the site has been developed with its affordable housing project (the multifamily /
+inclusionary / 100% affordable development the plan counts), not that something is on the land. A
+Round 4 overlay on an operating shopping center is "not developed yet". The map classifies each site as
+Not developed yet / Approved, not built / Under construction / RDP only / Developed (affordable built)
+from `site_status`. Make `site_status` say it plainly: "Built 2019", "Approved, not built",
 "Under construction", "Zoned, not built", "Overlay adopted; not built", "Vacant". Developers filter on it.
 
 ### Read every part, and the ordinances (the Glen Rock rule, Nick 2026-11-29)

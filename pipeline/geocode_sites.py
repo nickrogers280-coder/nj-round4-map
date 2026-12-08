@@ -320,8 +320,10 @@ def zone_record(z: dict) -> dict:
     return out
 
 
-BUILD_STATUSES = ["Not built", "Approved, not built", "Under construction", "RDP only (not rezoned)",
-                  "Built / existing", "Unknown"]
+# Has the site been developed for its affordable housing purpose (the multifamily / affordable project)?
+BUILD_STATUSES = ["Not developed yet", "Approved, not built", "Under construction", "RDP only (not rezoned)",
+                  "Developed (affordable built)", "Unknown"]
+_ZONING_MECHS = {"Overlay zone", "Inclusionary zoning", "Redevelopment"}
 _NOT_BUILT = re.compile(r"not built|not (yet )?(been )?(developed|constructed)|undeveloped|vacant|awaiting|unbuilt|"
                         r"no (development|construction)|never (built|developed)", re.I)
 _BUILT = re.compile(r"\b(built|completed?|constructed|occupied|in operation|operating|leased up|opened|developed with|renovated|rented)\b", re.I)
@@ -331,7 +333,9 @@ _EXISTING = re.compile(r"\bexisting\b|credit", re.I)
 
 
 def build_status(site: dict, mechanism: str, rnd: str) -> str:
-    """What is on the ground: lets developers filter for land that has not been built on yet."""
+    """Has the affordable housing project been built? Lets developers hunt for land zoned for it but not yet developed.
+    "Existing" on an overlay/inclusionary/redevelopment site usually describes the current (non-affordable) use,
+    so it only counts as developed when the status says the project was built, completed or occupied."""
     if mechanism == "RDP site":
         return "RDP only (not rezoned)"
     st = (site.get("site_status") or "")
@@ -339,18 +343,18 @@ def build_status(site: dict, mechanism: str, rnd: str) -> str:
     if re.search(r"under construction", st, re.I):
         return "Under construction"
     if _NOT_BUILT.search(st):
-        return "Not built"
+        return "Not developed yet"
     if _BUILT.search(st):
-        return "Built / existing"
+        return "Developed (affordable built)"
     if _APPROVED.search(st):
         return "Approved, not built"
     if _PLANNED.search(st):
-        return "Not built"
-    if _EXISTING.search(st) or (mechanism == "Existing / credit"):
-        return "Built / existing"
+        return "Not developed yet"
+    if mechanism == "Existing / credit" or (_EXISTING.search(st) and mechanism not in _ZONING_MECHS):
+        return "Developed (affordable built)"
     if _NOT_BUILT.search(text):
-        return "Not built"
-    return "Not built" if rnd == "Round 4" else "Unknown"
+        return "Not developed yet"
+    return "Not developed yet" if rnd == "Round 4" or mechanism in _ZONING_MECHS else "Unknown"
 
 
 BONUS_CSV = ROOT / "data" / "bonus_credits.csv"

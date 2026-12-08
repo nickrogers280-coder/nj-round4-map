@@ -249,13 +249,14 @@ a { color: var(--pin); }
     { key: "RDP site", hex: "#c8e05a" },
     { key: "Other", hex: "#b6c2cf" },
   ];
-  // What is on the ground (pipeline/geocode_sites.py build_status)
+  // Has the site been developed with its affordable housing project? (pipeline/geocode_sites.py build_status)
   const BUILDS = [
-    { key: "Not built", hex: "#5fd39a" }, { key: "Approved, not built", hex: "#f0d24a" },
+    { key: "Not developed yet", hex: "#5fd39a" }, { key: "Approved, not built", hex: "#f0d24a" },
     { key: "Under construction", hex: "#47c7ec" }, { key: "RDP only (not rezoned)", hex: "#c8e05a" },
-    { key: "Built / existing", hex: "#74859a" }, { key: "Unknown", hex: "#a3b1bf" },
+    { key: "Developed (affordable built)", hex: "#74859a" }, { key: "Unknown", hex: "#a3b1bf" },
   ];
-  const UNBUILT = ["Not built", "Approved, not built", "RDP only (not rezoned)"];
+  // "Undeveloped": the affordable / multifamily project has not been built yet
+  const UNBUILT = ["Not developed yet", "Approved, not built", "RDP only (not rezoned)"];
   const buildOf = (s) => s.p.build_status || "Unknown";
   const buildHex = (k) => (BUILDS.find((b) => b.key === k) || BUILDS[5]).hex;
   const densOf = (s) => { const z = s.p.zone || {}; return Math.max(+s.p.max_density_du_ac || 0, +z.max_density_du_ac || 0) || null; };
@@ -473,7 +474,7 @@ a { color: var(--pin); }
       b.setAttribute("aria-pressed", String(!on));
       refresh();
     }));
-    $("#build-chips").innerHTML = `<button class="chip" type="button" id="unbuilt-only" aria-pressed="false" style="--c:#5fd39a" title="Show only land that has not been built on yet"><i></i>Unbuilt land only</button>` +
+    $("#build-chips").innerHTML = `<button class="chip" type="button" id="unbuilt-only" aria-pressed="false" style="--c:#5fd39a" title="Show only sites not yet developed with their affordable / multifamily project"><i></i>Undeveloped sites only</button>` +
       BUILDS.map((b) => `<button class="chip" type="button" aria-pressed="true" data-b="${esc(b.key)}" style="--c:${b.hex}"><i></i>${esc(b.key)}</button>`).join("");
     $("#build-chips").querySelectorAll(".chip[data-b]").forEach((b) => (b.onclick = () => {
       const k = b.dataset.b, on = state.builds.has(k);

@@ -80,7 +80,7 @@ tr.more dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
     <thead><tr>
       <th data-k="municipality">Town</th><th data-k="county">County</th><th data-k="stage">Stage</th>
       <th data-k="confidence">Confidence</th><th data-k="plan_coverage">Plan coverage</th><th data-k="parcel_match">Parcel match</th>
-      <th data-k="sites">Sites</th><th data-k="unbuilt_sites">Unbuilt</th><th data-k="court_status">NJ Courts</th><th data-k="extracted_on">Updated</th>
+      <th data-k="sites">Sites</th><th data-k="unbuilt_sites">Undeveloped</th><th data-k="court_status">NJ Courts</th><th data-k="extracted_on">Updated</th>
     </tr></thead>
     <tbody id="rows"></tbody>
   </table></div>
@@ -107,7 +107,7 @@ tr.more dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
     $("#kpis").innerHTML = [
       [T.length, "towns statewide"], [mapped.length, "towns mapped"], [n((t) => t.stage === "Plan found, queued"), "plans found, queued"],
       [n((t) => t.stage === "Searching for plan"), "still searching"], [T.reduce((a, t) => a + t.sites, 0).toLocaleString(), "sites"],
-      [T.reduce((a, t) => a + t.unbuilt_sites, 0).toLocaleString(), "unbuilt sites"], [cov.length ? cov[Math.floor(cov.length / 2)] + "%" : "—", "median plan coverage"],
+      [T.reduce((a, t) => a + t.unbuilt_sites, 0).toLocaleString(), "sites not yet developed"], [cov.length ? cov[Math.floor(cov.length / 2)] + "%" : "—", "median plan coverage"],
       [n((t) => t.confidence === "High"), "high-confidence towns"],
     ].map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
     $("#bar").innerHTML = STAGES.map((s) => { const c = n((t) => t.stage === s.k); return c ? `<i style="flex:${c};background:${s.c}" title="${s.k}: ${c}"></i>` : ""; }).join("");
