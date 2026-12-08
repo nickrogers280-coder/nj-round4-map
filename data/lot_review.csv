@@ -142,3 +142,9 @@ Union,Scotch Plains,12101,33,not mapped,VLA vacant parcel (RDP analysis only); n
 Union,Scotch Plains,12101,40,not mapped,VLA vacant parcel (RDP analysis only); not a compliance mechanism,Scotch Plains 2025 HEFSP (base.txt) p. 18 Table C
 Union,Scotch Plains,14601,18.02,not mapped,VLA vacant parcel (RDP analysis only); not a compliance mechanism,Scotch Plains 2025 HEFSP (base.txt) p. 18 Table C
 Union,Scotch Plains,12101,21.01,not mapped,"VLA table typo for Elite Properties (Block 1201 Lot 21.01, mapped)",Scotch Plains 2025 HEFSP (base.txt) p. 18 Table C
+Union,Springfield Twp,1701,4,not mapped,"RDP analysis only, not a compliance mechanism (VLA vacant developable parcel, 51 Shunpike Road, 0.53 ac, RDP 2; not rezoned)",Springfield 2025 HEFSP Table C (p. 17)
+Union,Springfield Twp,208,15,not mapped,"Parse artifact: table text, no Block 208 Lot 15 in documents",Amended HEFSP chart (3/12/2026 filing p. 2)
+Union,Springfield Twp,706,21,not mapped,"Parse artifact: ""Lot 10 - 21 (F)(R)"" units column, not a lot",Amended HEFSP chart (3/12/2026 filing p. 2)
+Union,Springfield Twp,810,5,not mapped,"Parse artifact: ""Lot 10 - 5 (F)(R)"" units column, not a lot",Amended HEFSP chart (3/12/2026 filing p. 4)
+Union,Springfield Twp,4001,70,not mapped,"Parse artifact: table text ""Lot 70 ... 2.315"" (70 units); real lot is 4001:2.315 (mapped)",Springfield 2025 HEFSP Table I (p. 46)
+Union,Springfield Twp,2501,55,not mapped,Removed as a Third Round RDP mechanism: Statile Nursery site no longer a realistic development opportunity (2016 plan zoning for 8 affordable units),Springfield 2025 HEFSP Table F note (p. 40)
