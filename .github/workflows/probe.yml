@@ -1,0 +1,26 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          cat > p.py <<'PY'
+          import json, urllib.request, urllib.parse
+          B="https://mapsdep.nj.gov/arcgis/rest/services/Features/"
+          def g(u, **q):
+              q["f"]="json"; return json.load(urllib.request.urlopen(u+"?"+urllib.parse.urlencode(q), timeout=60))
+          for svc in ["Environmental_NJEMS","Environmental","Environmental_mon","Environmental_mon_gw"]:
+              try: d=g(B+svc+"/MapServer")
+              except Exception as e: print(svc,e); continue
+              for l in d.get("layers",[]):
+                  try: m=g(B+f"{svc}/MapServer/{l['id']}")
+                  except Exception: continue
+                  f=[x["name"] for x in m.get("fields") or []]
+                  dt=[x for x in f if any(k in x.upper() for k in ("DATE","YEAR","START","OPEN"))]
+                  print(f"{svc}/{l['id']} {l['name']} | dates: {dt}")
+          for L,w in [("Environmental_NJEMS/MapServer/0","PI_NUMBER='024732' OR SITE_ID='024732'"),("Environmental_NJEMS/MapServer/24","PREFERRED_ID='024732'")]:
+              try: print(L, json.dumps(g(B+L+"/query", where=w, outFields="*", returnGeometry="false"))["features"] if False else json.dumps(g(B+L+"/query", where=w, outFields="*", returnGeometry="false").get("features"))[:3000])
+              except Exception as e: print(L,e)
+          PY
+          python3 p.py
