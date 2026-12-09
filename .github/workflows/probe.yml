@@ -30,4 +30,4 @@ jobs:
           print("SERVICES", [x["name"] for x in d.get("services",[])])
           PY2
           B=https://mapsdep.nj.gov/arcgis/rest/services/Features
-          python3 p.py $B/Utilities/MapServer/8 $B/Land_lu/MapServer $B/Environmental_admin/MapServer $B/Environmental_SRP/MapServer $B/Environmental_GW/MapServer
+          python3 p.py $B/Environmental_mon_gw/MapServer $B/Environmental/MapServer $B/Environmental_mon/MapServer $B/Land_lu/MapServer/2 $B/Land_lu/MapServer/13 $B/Land_lu/MapServer/14
