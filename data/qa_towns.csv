@@ -307,6 +307,7 @@ Somerset,Manville,1811,3,0,0,,,yes,yes
 Somerset,Montgomery,1813,4,50,50,100,,,yes
 Somerset,North Plainfield,1814,4,17,17,100,,yes,yes
 Somerset,Warren,1820,2,88,61,69,114:1; 114.01:22.01; 114.01:22.017; 114.01:57; 5:85.01; 50:20; 50:21; 50:24; 50:25.01; 50:25.02; 50:2501; 50:26; 52:12.02; 52:9; 7.4:6.50; 7.4:6.51; 7.4:6.52; 70.04:24; 70.04:25.01; 74:2.01; 74:3.01; 78:15.03; 78:8; 78:9; 82:12.62; 86.01:29.01; 86.01:31,,yes
+Sussex,Lafayette,1913,5,17,17,100,,yes,yes
 Union,Berkeley Heights,2001,2,63,63,100,,yes,yes
 Union,Clark,2002,3,26,26,100,,yes,yes
 Union,Cranford,2003,2,45,45,100,,yes,yes
@@ -323,6 +324,11 @@ Union,Summit,2018,3,27,27,100,,yes,yes
 Union,Union Twp,2019,2,6,6,100,,yes,yes
 Union,Westfield,2020,5,21,21,100,,yes,yes
 Warren,Allamuchy,2101,5,5,4,80,702:11,yes,yes
+Warren,Alpha,2102,4,0,0,,,,yes
 Warren,Frelinghuysen,2106,5,4,4,100,,,yes
+Warren,Greenwich Twp,2107,8,8,8,100,,,yes
+Warren,Hackettstown,2108,6,12,12,100,,yes,yes
 Warren,Hope,2111,8,0,0,,,,yes
+Warren,Lopatcong,2115,9,0,0,,,yes,yes
+Warren,Pohatcong,2120,4,3,3,100,,,yes
 Warren,Washington Twp,2122,12,34,34,100,,yes,yes
