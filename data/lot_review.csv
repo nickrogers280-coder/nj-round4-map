@@ -583,3 +583,7 @@ Morris,Netcong,23,5,not mapped,"VLA developable-acreage table only (37-2 Center 
 Passaic,Totowa,10,13.01,not mapped,"Multigenerational housing example (725 Totowa Road addition); no affordability controls, not a compliance mechanism",Totowa 2025 HEFSP
 Passaic,Totowa,170.02,2,not mapped,"Vacant land analysis only (DCA OBJECTID 27031, industrial area); not a compliance mechanism",Totowa 2025 HEFSP
 Passaic,Totowa,182,1.1,not mapped,"Vacant land analysis only (DCA OBJECTID 27018, La Serra Garden business); not a compliance mechanism",Totowa 2025 HEFSP
+Salem,Carneys Point,22,4,not mapped,"Delaware Avenue Pumping Station (sewer appendix), not a housing site",Carneys Point 2025 HEFSP
+Salem,Carneys Point,168.01,294,not mapped,OCR/parse artifact of the address 294-394 Merion Avenue (Moores Landing is Block 168.01 Lot 1),Carneys Point 2025 HEFSP
+Salem,Carneys Point,168.01,394,not mapped,OCR/parse artifact of the address 294-394 Merion Avenue (Moores Landing is Block 168.01 Lot 1),Carneys Point 2025 HEFSP
+Salem,Carneys Point,45,175,not mapped,Parse artifact of the address 175 Penns Grove-Auburn Road (Sandy Ridge is Block 45 Lot 33),Carneys Point 2025 HEFSP
