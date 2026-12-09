@@ -554,3 +554,5 @@ frankford-prior-scarc,Prior-round rental bonus,6,6,5,Prior-round bonuses capped 
 frankford-r3-willowglen,Prior-round rental bonus,10,10,6,Third Round
 frankford-r3-capital-care,Prior-round rental bonus,11,11,6,Third Round
 frankford-r3-town-center,Prior-round rental bonus,65,2,6,Third Round; bonuses capped at 36
+boonton-town-division-street-rdp,Transit (1/2 mile),18,8,31,"0.5 per unit within 1/2 mile of Boonton Station: 4 applied to RDP, 4 to the 25% need"
+boonton-town-ah-i,Former retail / office / commercial,17,8,31,0.5 per unit on previously developed commercial land; applied to the 25% need
