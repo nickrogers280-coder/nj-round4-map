@@ -221,7 +221,7 @@ a { color: var(--pin); }
         <div class="row" id="ctx-filters" hidden>
           <select id="transit-f" aria-label="Near transit"><option value="">Any distance to transit</option><option value="train05">Train / light rail / PATH within ½ mi</option><option value="train1">Train / light rail / PATH within 1 mi</option><option value="ferry1">Ferry within 1 mi</option><option value="bus025">Bus stop within ¼ mi</option></select>
           <select id="oz-f" aria-label="Opportunity Zone"><option value="">Any OZ status</option><option value="either">In an Opportunity Zone</option><option value="oz1">In OZ 1.0</option><option value="oz2">In OZ 2.0</option></select>
-          <select id="env-f" aria-label="Sewer, wetlands and NJDEP records"><option value="">Any sewer / environmental status</option><option value="sewer">In a sewer service area</option><option value="dry">Under 10% mapped wetlands</option><option value="clean">No NJDEP records on the lots</option><option value="all">Sewered, under 10% wetlands, no NJDEP records</option><option value="flag">Has an NJDEP record on the lots</option></select>
+          <select id="env-f" aria-label="Sewer, wetlands and NJDEP records"><option value="">Any sewer / environmental status</option><option value="sewer">In a sewer service area</option><option value="dry">Under 10% mapped wetlands</option><option value="clean">No NJDEP records on the lots</option><option value="all">Sewered, under 10% wetlands, no NJDEP records</option><option value="open">Open NJDEP case on the lots</option><option value="noopen">No open NJDEP case</option><option value="flag">Any NJDEP record on the lots</option></select>
         </div>
         <div class="filter-note" id="filter-note" hidden></div>
       </div>
@@ -422,6 +422,8 @@ a { color: var(--pin); }
       if ((state.env === "dry" || state.env === "all") && e.wetPct >= 10) return false;
       if ((state.env === "clean" || state.env === "all") && e.records.length) return false;
       if (state.env === "flag" && !e.records.length) return false;
+      if (state.env === "open" && !openCases(e).length) return false;
+      if (state.env === "noopen" && openCases(e).length) return false;
     }
     return true;
   }
@@ -611,7 +613,7 @@ a { color: var(--pin); }
         <span class="meta">${isPrior(s) ? `<span class="tag" style="--t:#a3b1bf">${esc(roundOf(s))}</span> ` : ""}${esc(p.municipality)}, ${esc(p.county)} · ${where}</span>
         <span class="meta"><span class="tag" style="--t:${buildHex(buildOf(s))}">${esc(buildOf(s))}</span> ${esc(p.mechanism || "Other")}${densOf(s) ? " · " + densOf(s) + " du/ac" : ""}${(p.bonus || []).length ? ` · <span class="tag" style="--t:#ffd166">Bonus</span>` : ""}</span>
         ${s.ctx && (s.ctx.oz1 || s.ctx.oz2 || (s.ctx.train && s.ctx.train.d <= 1)) ? `<span class="meta">${[s.ctx.train && s.ctx.train.d <= 1 ? `${KIND[s.ctx.train.kind].label} ${fmtMi(s.ctx.train.d)}` : "", s.ctx.oz1 ? `<span class="tag" style="--t:${OV.oz1.hex}">OZ 1.0</span>` : "", s.ctx.oz2 ? `<span class="tag" style="--t:${OV.oz2.hex}">OZ 2.0</span>` : ""].filter(Boolean).join(" ")}</span>` : ""}
-        ${s.env && (s.env.records.length || !s.env.sewerShare || s.env.wetPct >= 25) ? `<span class="meta">${[s.env.records.length ? `<span class="tag" style="--t:#ff8a5c">NJDEP record</span>` : "", !s.env.sewerShare ? `<span class="tag" style="--t:#ff8a8a">No sewer</span>` : "", s.env.wetPct >= 25 ? `<span class="tag" style="--t:#57cc99">Wetlands ~${s.env.wetPct}%</span>` : ""].filter(Boolean).join(" ")}</span>` : ""}
+        ${s.env && (s.env.records.length || !s.env.sewerShare || s.env.wetPct >= 25) ? `<span class="meta">${[openCases(s.env).length ? `<span class="tag" style="--t:${OPEN_HEX}">Open NJDEP case</span>` : s.env.records.length ? `<span class="tag" style="--t:#a3b1bf">NJDEP record (closed)</span>` : "", !s.env.sewerShare ? `<span class="tag" style="--t:#ff8a8a">No sewer</span>` : "", s.env.wetPct >= 25 ? `<span class="tag" style="--t:#57cc99">Wetlands ~${s.env.wetPct}%</span>` : ""].filter(Boolean).join(" ")}</span>` : ""}
       </button>`;
     };
     const on = vis.filter((s) => !s.unmapped), off = vis.filter((s) => s.unmapped);
@@ -641,7 +643,7 @@ a { color: var(--pin); }
         <button class="x" id="d-close" type="button" aria-label="Close">×</button>
         <h2>${esc(p.site_name)}</h2>
         <div class="where">${esc(p.municipality)}, ${esc(p.county)} County${p.address ? " · " + esc(p.address) : ""}</div>
-        <div class="tags"><span class="tag" style="--t:${isPrior(s) ? "#a3b1bf" : "#e7edf3"}">${esc(roundOf(s))}</span><span class="tag" style="--t:${s.mech.hex}">${esc(p.mechanism || "Other")}</span><span class="tag" style="--t:${buildHex(buildOf(s))}">${esc(buildOf(s))}</span>${p.site_status ? `<span class="tag" style="--t:#a3b1bf">${esc(p.site_status)}</span>` : ""}</div>
+        <div class="tags"><span class="tag" style="--t:${isPrior(s) ? "#a3b1bf" : "#e7edf3"}">${esc(roundOf(s))}</span><span class="tag" style="--t:${s.mech.hex}">${esc(p.mechanism || "Other")}</span><span class="tag" style="--t:${buildHex(buildOf(s))}">${esc(buildOf(s))}</span>${p.site_status ? `<span class="tag" style="--t:#a3b1bf">${esc(p.site_status)}</span>` : ""}${openCases(s.env).length ? `<span class="tag" style="--t:${OPEN_HEX}">Open NJDEP case</span>` : ""}</div>
       </div>
       <div class="d-body">
         <div class="figs">
@@ -799,7 +801,7 @@ a { color: var(--pin); }
   function exportCSV() {
     const cols = ["county", "municipality", "round", "site_name", "mechanism", "zone_code", "existing_conditions", "affordable_units", "total_units", "max_density_du_ac", "set_aside", "zoning",
       "site_status", "block", "lot", "prop_loc", "owner", "owner_address", "parcel_acres", "net_value", "plan_doc", "plan_page",
-      "total_units_shown", "total_units_basis", "nearest_train", "train_mi", "nearest_ferry", "ferry_mi", "bus_stops_quarter_mi", "oz1_tract", "oz2_tract", "build_status", "bonus_claimed", "bonus_may_qualify", "sewer_service_area", "sewer_plant", "wetlands_acres", "njdep_records"];
+      "total_units_shown", "total_units_basis", "nearest_train", "train_mi", "nearest_ferry", "ferry_mi", "bus_stops_quarter_mi", "oz1_tract", "oz2_tract", "build_status", "bonus_claimed", "bonus_may_qualify", "sewer_service_area", "sewer_plant", "wetlands_acres", "njdep_open_case", "njdep_records"];
     const byId = new Map(SITES.map((x) => [x.id, x]));
     const ctxVal = (f, c) => { const x = (byId.get(f.properties.site_id) || {}).ctx || {};
       return { nearest_train: x.train ? `${x.train.name} (${KIND[x.train.kind].label})` : "", train_mi: x.train ? x.train.d.toFixed(2) : "",
@@ -813,8 +815,9 @@ a { color: var(--pin); }
                bonus_may_qualify: byId.get(f.properties.site_id) ? bonusScreen(byId.get(f.properties.site_id)).map((b) => b[0]).join("; ") : "" }[c]; };
     function envVal(pin) {
       const e = LD.env && LD.env.lots[pin];
-      if (!e) return { sewer_service_area: "", sewer_plant: "", wetlands_acres: "", njdep_records: "" };
+      if (!e) return { sewer_service_area: "", sewer_plant: "", wetlands_acres: "", njdep_open_case: "", njdep_records: "" };
       return { sewer_service_area: e.sw ? "yes" : "no", sewer_plant: e.sw ? LD.env.plants[e.sw[1]] : "", wetlands_acres: e.wt ? e.wt[1] : 0,
+               njdep_open_case: (e.env || []).some(isOpen) ? "yes" : "no",
                njdep_records: (e.env || []).map((r) => `${r.label}${r.id ? " " + r.id : ""}${r.status ? " (" + r.status + ")" : ""}`).join("; ") };
     }
     const ids = new Set(SITES.filter(visible).map((s) => s.id));
@@ -953,10 +956,14 @@ a { color: var(--pin); }
       const checked = s.lots.filter((f) => E.lots[f.properties.pams_pin]).length;
       if (!checked) continue;
       s.env = { checked, sewerShare: sewered / checked, plants: [...pl].filter(Boolean), wetAc, wetPct: area ? Math.round((100 * wetAc) / area) : 0,
-                records: [...recs.values()], near: [...near.values()].sort((a, b) => a.ft - b.ft).slice(0, 5) };
+                records: [...recs.values()].sort((a, b) => isOpen(b) - isOpen(a) || (ENV_ORDER[a.kind] ?? 9) - (ENV_ORDER[b.kind] ?? 9)), near: [...near.values()].sort((a, b) => a.ft - b.ft).slice(0, 5) };
     }
   }
   const ENV_ORDER = { kcsl: 0, cea: 1, deed: 2, chromate: 3, landfill: 4, srp: 5, bda: 6 };
+  // An NJDEP case is open while its KCSL / Site Remediation status reads "Active" (incl. post-remediation and heating-oil tanks).
+  const isOpen = (r) => /\bactive\b/i.test(r.status || "");
+  const openCases = (e) => (e ? e.records.filter(isOpen) : []);
+  const OPEN_HEX = "#ff5d5d";
   function envHTML(s) {
     if (STANDALONE || !s.lots.length) return "";
     const h = `<h3>Sewer, wetlands &amp; NJDEP records</h3>`;
@@ -965,12 +972,14 @@ a { color: var(--pin); }
     const sewer = e.sewerShare >= 0.999 ? `<span class="tag" style="--t:#5fd38d">In a sewer service area</span>` : e.sewerShare > 0
       ? `<span class="tag" style="--t:#f2a541">Partly sewered</span> ${Math.round(e.sewerShare * 100)}% of lots` : `<span class="tag" style="--t:#ff8a8a">Outside sewer service areas</span>`;
     const wet = e.wetAc > 0.01 ? `${e.wetAc.toFixed(2)} ac mapped as wetlands${e.wetPct ? ` (~${e.wetPct}% of the lots)` : ""}` : "None mapped on the lots";
-    const recs = e.records.sort((a, b) => (ENV_ORDER[a.kind] ?? 9) - (ENV_ORDER[b.kind] ?? 9)).map((r) => `<li><b>${esc(r.label)}</b>${r.name ? ": " + esc(r.name) : ""}
+    const open = openCases(e);
+    const recs = e.records.map((r) => `<li>${isOpen(r) ? `<span class="tag" style="--t:${OPEN_HEX}">Open</span> ` : ""}<b>${esc(r.label)}</b>${r.name ? ": " + esc(r.name) : ""}
       <small>${[r.id ? "ID " + esc(r.id) : "", r.status ? esc(r.status) : "", r.closed ? "closed " + esc(r.closed) : "", r.level ? "remedial level " + esc(r.level) : "",
         (r.flags || []).length ? esc(r.flags.join(", ")) : "", s.lots.length > 1 ? "lot " + esc(r.lots.join(", ").replace(/:/g, "/")) : ""].filter(Boolean).join(" · ")}</small></li>`).join("");
     const near = e.near.map((r) => `<li>${esc(r.name || r.label)} <small>${r.ft} ft away${r.status ? " · " + esc(r.status) : ""}${r.id ? " · ID " + esc(r.id) : ""}</small></li>`).join("");
     return h + `<dl class="kv">${row("Sewer", sewer + (e.plants.length ? `<br><small style="color:var(--ink-3)">${esc(e.plants.join("; "))}</small>` : ""))}${row("Wetlands", wet)}
-      ${row("NJDEP records", e.records.length ? `${e.records.length} on the lot${s.lots.length > 1 ? "s" : ""}` : "None on the lots")}</dl>
+      ${row("NJDEP status", open.length ? `<span class="tag" style="--t:${OPEN_HEX}">Open NJDEP case</span> ${open.length} open of ${e.records.length} record${e.records.length > 1 ? "s" : ""}`
+        : e.records.length ? `<span class="tag" style="--t:#a3b1bf">No open case</span> ${e.records.length} closed or on-record item${e.records.length > 1 ? "s" : ""}` : "No records on the lots")}</dl>
       ${recs ? `<ul class="env-list">${recs}</ul>` : ""}
       ${near ? `<details class="docs-more"><summary>Known contaminated sites within 500 ft</summary><ul class="env-list">${near}</ul></details>` : ""}
       <p class="ctx-note">From NJDEP GIS (${esc(LD.env.meta.generated)}): Sewer Service Areas, wetlands from Land Use/Land Cover 2020 (a screen, not a delineation), the Known Contaminated Sites List, Site Remediation cases, CEAs, deed notices, chromate sites and landfills. Look up an ID in <a href="https://www13.state.nj.us/DataMiner/" target="_blank" rel="noopener">NJDEP DataMiner</a>.</p>`;
