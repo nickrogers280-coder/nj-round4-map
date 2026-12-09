@@ -189,7 +189,7 @@ def main():
             since[pid] = d
 
     # Known Contaminated Sites (open cases)
-    kcsl = fetch_all(KCSL, "SITE_ID,PI_NAME,ADDRESS,PI_NUMBER,STATUS,REMEDIAL_L,CEA_STATUS,DN_STATUS,EC_STATUS,NPL_STATUS,CATEGORY,CEA_DATE,DN_DATE,EC_DATE")
+    kcsl = fetch_all(KCSL, "SITE_ID,PI_NAME,ADDRESS,PI_NUMBER,STATUS,REMEDIAL_L,CEA_STATUS,DN_STATUS,EC_STATUS,NPL_STATUS,CATEGORY,STATUS_DT,CEA_DATE,DN_DATE,EC_DATE")
     for a, g in kcsl:
         flags = [lbl for k, lbl in (("CEA_STATUS", "CEA"), ("DN_STATUS", "deed notice"), ("EC_STATUS", "engineering control"), ("NPL_STATUS", "Superfund")) if (a.get(k) or "").strip()]
         item = {"kind": "kcsl", "label": "Known Contaminated Site", "name": (a.get("PI_NAME") or "")[:80], "id": str(a.get("PI_NUMBER") or ""),
@@ -197,6 +197,8 @@ def main():
                 "address": (a.get("ADDRESS") or "").strip()}
         if since.get(item["id"]):
             item["since"] = since[item["id"]]
+        if ymd(a.get("STATUS_DT")):
+            item["status_dt"] = ymd(a["STATUS_DT"])
         for k, lbl in (("CEA_DATE", "CEA"), ("DN_DATE", "deed notice"), ("EC_DATE", "engineering control")):
             if a.get(k):
                 item.setdefault("dates", {})[lbl] = ymd(a[k])

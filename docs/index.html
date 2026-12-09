@@ -753,18 +753,49 @@ a { color: var(--pin); }
     const zRow = (o, page) => `<li><span class="tag" style="--t:${DOC_HEX["Zoning ordinance"]}">Zoning</span>
       <a href="${esc(o.url)}${page ? "#page=" + page : ""}" target="_blank" rel="noopener">${esc(o.number || "Ordinance")}${o.title && o.title !== o.number ? ": " + esc(o.title) : ""}${page ? ", p. " + page : ""}</a>
       <small>${o.posted ? "Adopted " + esc(o.posted) : ""}${o.subject && o.subject !== o.title ? " · " + esc(o.subject) : ""}${o.source === "ecode360" ? " · ecode360" : ""}</small></li>`;
-    if (!hits.length && !all.length && !plan && !zAll.length) { box.innerHTML = ""; return; }
+    const cases = njdepCases(s.env);
+    if (!hits.length && !all.length && !plan && !zAll.length && !cases.length) { box.innerHTML = ""; return; }
     box.innerHTML = `<h3>Documents</h3>
       ${zHits.length ? `<p class="ctx-note" style="margin:0 0 6px">Zoning ordinance${zHits.length > 1 ? "s" : ""} for this site (the standards that govern what can be built):</p>
         <ul class="docs">${zHits.map(([i, pg]) => zRow(zAll[i], pg)).join("")}</ul>` : ""}
       ${hits.length ? `<p class="ctx-note" style="margin:6px 0 6px">Court filings that mention this site (by its block/lot, address, zone or name):</p>
         <ul class="docs">${hits.sort(order).map(([i, pg]) => row(all[i], pg)).join("")}</ul>` : ""}
       ${plan ? `<ul class="docs">${plan}</ul>` : ""}
+      ${cases.length ? `<p class="ctx-note" style="margin:8px 0 6px">NJDEP case files for the lots: each link opens the case in NJDEP DocMiner, with every filing NJDEP has scanned (reports, permits, notices).</p>
+        <ul class="docs">${cases.slice(0, 6).map(caseRow).join("")}</ul>
+        ${cases.length > 6 ? `<details class="docs-more"><summary>${cases.length - 6} more NJDEP case${cases.length - 6 > 1 ? "s" : ""}</summary><ul class="docs">${cases.slice(6).map(caseRow).join("")}</ul></details>` : ""}` : ""}
       ${zRest.length ? `<details class="docs-more"><summary>${zHits.length ? "Other" : ""} ${zRest.length} zoning / housing ordinance${zRest.length === 1 ? "" : "s"} adopted in ${esc(p.municipality)} since mid-2024</summary>
         <ul class="docs">${zRest.map((o) => zRow(o)).join("")}</ul></details>` : ""}
       ${rest.length ? `<details class="docs-more"><summary>${hits.length ? "Other" : "All"} ${rest.length} NJ Courts filing${rest.length === 1 ? "" : "s"} for ${esc(p.municipality)}</summary>
         <ul class="docs">${rest.map(([f]) => row(f)).join("")}</ul></details>` : ""}`;
   }
+  // NJDEP case files: one entry per case ID, linked to its DocMiner folder (every filing NJDEP has scanned, with activity numbers by year).
+  const docminer = (id) => `https://docminer.nj.gov/DocMiner/pi/${encodeURIComponent(id)}/SR`;
+  function njdepCases(e) {
+    if (!e) return [];
+    const by = new Map();
+    for (const r of e.records) {
+      if (!r.id || !/^[A-Z]?\d{4,}$/i.test(r.id)) continue;
+      const c = by.get(r.id) || { id: r.id, name: "", open: false, kinds: [], dates: [] };
+      c.name = c.name || (r.kind === "kcsl" || r.kind === "srp" ? r.name : "") ; c.open = c.open || isOpen(r);
+      if (!c.kinds.includes(r.label)) c.kinds.push(r.label);
+      if (r.status && !c.status) c.status = r.status;
+      const add = (what, d) => d && !c.dates.some((x) => x[0] === what) && c.dates.push([what, d]);
+      add("Remediation began", r.since && (r.kind === "kcsl" || r.kind === "srp") ? r.since : "");
+      add("Status since", r.status_dt);
+      add("CEA established", r.kind === "cea" ? r.since : r.dates && r.dates.CEA);
+      add("Deed notice filed", r.kind === "deed" ? r.since : r.dates && r.dates["deed notice"]);
+      add("Engineering control", r.dates && r.dates["engineering control"]);
+      add("Closed", r.closed);
+      by.set(r.id, c);
+      if (!c.nameAny) c.nameAny = r.name;
+    }
+    return [...by.values()].map((c) => ({ ...c, name: c.name || c.nameAny, dates: c.dates.sort((a, b) => a[1].localeCompare(b[1])) }))
+      .sort((a, b) => b.open - a.open || (a.dates[0] || [, "9"])[1].localeCompare((b.dates[0] || [, "9"])[1]));
+  }
+  const caseRow = (c) => `<li><span class="tag" style="--t:${c.open ? OPEN_HEX : "#a3b1bf"}">${c.open ? "NJDEP open" : "NJDEP"}</span>
+      <a href="${docminer(c.id)}" target="_blank" rel="noopener">${esc(c.name || "Case")} (ID ${esc(c.id)})</a>
+      <small>${[c.status, ...c.dates.map(([k, d]) => `${k} ${d}`)].filter(Boolean).map(esc).join(" · ")}${c.kinds.length ? `<br>${esc(c.kinds.join(", "))}` : ""}</small></li>`;
   const docTitle = (f) => (f.type || f.kind).replace(/\bAnd\b/g, "and").replace(/\bOf\b/g, "of").replace("Order/Certificate", "Order / certificate");
   const DOC_HEX = { "Zoning ordinance": "#ff8a5c", "Ordinance": "#f2a541", "Compliance order": "#5fd38d", "Plan": "#7cc4ff", "Resolution": "#c49cff", "Filing": "#a3b1bf" };
   const DOC_ORDER = { "Ordinance": 0, "Plan": 1, "Compliance order": 2, "Resolution": 3, "Filing": 4 };
@@ -976,17 +1007,17 @@ a { color: var(--pin); }
     const wet = e.wetAc > 0.01 ? `${e.wetAc.toFixed(2)} ac mapped as wetlands${e.wetPct ? ` (~${e.wetPct}% of the lots)` : ""}` : "None mapped on the lots";
     const open = openCases(e);
     const recs = e.records.map((r) => `<li>${isOpen(r) ? `<span class="tag" style="--t:${OPEN_HEX}">Open</span> ` : ""}<b>${esc(r.label)}</b>${r.name ? ": " + esc(r.name) : ""}
-      <small>${[r.id ? "ID " + esc(r.id) : "", r.status ? esc(r.status) : "",
-        r.since ? (isOpen(r) ? "open since " : r.kind === "cea" ? "established " : r.kind === "deed" ? "filed " : "began ") + esc(sinceTxt(r.since)) : (isOpen(r) ? "start date not published" : ""),
+      <small>${[r.id ? `ID <a href="${docminer(r.id)}" target="_blank" rel="noopener">${esc(r.id)}</a>` : "", r.status_dt && isOpen(r) ? "status since " + esc(r.status_dt) : "", r.status ? esc(r.status) : "",
+        r.since ? (isOpen(r) ? "open since " : r.kind === "cea" ? "established " : r.kind === "deed" ? "filed " : "began ") + esc(sinceTxt(r.since)) : (isOpen(r) && !r.status_dt ? "start date not published" : ""),
         r.dates ? Object.entries(r.dates).map(([k, v]) => `${k} ${v}`).map(esc).join(", ") : "", r.closed ? "closed " + esc(r.closed) : "", r.level ? "remedial level " + esc(r.level) : "",
         (r.flags || []).length ? esc(r.flags.join(", ")) : "", s.lots.length > 1 ? "lot " + esc(r.lots.join(", ").replace(/:/g, "/")) : ""].filter(Boolean).join(" · ")}</small></li>`).join("");
     const near = e.near.map((r) => `<li>${esc(r.name || r.label)} <small>${r.ft} ft away${r.status ? " · " + esc(r.status) : ""}${r.id ? " · ID " + esc(r.id) : ""}</small></li>`).join("");
     return h + `<dl class="kv">${row("Sewer", sewer + (e.plants.length ? `<br><small style="color:var(--ink-3)">${esc(e.plants.join("; "))}</small>` : ""))}${row("Wetlands", wet)}
-      ${row("NJDEP status", open.length ? `<span class="tag" style="--t:${OPEN_HEX}">Open NJDEP case</span> ${open.length} open of ${e.records.length} record${e.records.length > 1 ? "s" : ""}${(() => { const d = open.map((r) => r.since).filter(Boolean).sort()[0]; return d ? `<br><small>Oldest open case began ${esc(sinceTxt(d))}</small>` : ""; })()}`
+      ${row("NJDEP status", open.length ? `<span class="tag" style="--t:${OPEN_HEX}">Open NJDEP case</span> ${open.length} open of ${e.records.length} record${e.records.length > 1 ? "s" : ""}${(() => { const d = open.map((r) => r.since || r.status_dt).filter(Boolean).sort()[0]; return d ? `<br><small>Oldest open case on record since ${esc(sinceTxt(d))}</small>` : ""; })()}`
         : e.records.length ? `<span class="tag" style="--t:#a3b1bf">No open case</span> ${e.records.length} closed or on-record item${e.records.length > 1 ? "s" : ""}` : "No records on the lots")}</dl>
       ${recs ? `<ul class="env-list">${recs}</ul>` : ""}
       ${near ? `<details class="docs-more"><summary>Known contaminated sites within 500 ft</summary><ul class="env-list">${near}</ul></details>` : ""}
-      <p class="ctx-note">From NJDEP GIS (${esc(LD.env.meta.generated)}): Sewer Service Areas, wetlands from Land Use/Land Cover 2020 (a screen, not a delineation), the Known Contaminated Sites List, Site Remediation cases, CEAs, deed notices, chromate sites and landfills. Look up an ID in <a href="https://www13.state.nj.us/DataMiner/" target="_blank" rel="noopener">NJDEP DataMiner</a>.</p>`;
+      <p class="ctx-note">From NJDEP GIS (${esc(LD.env.meta.generated)}): Sewer Service Areas, wetlands from Land Use/Land Cover 2020 (a screen, not a delineation), the Known Contaminated Sites List, Site Remediation cases, CEAs, deed notices, chromate sites and landfills. Click an ID to open the case's filings in <a href="https://docminer.nj.gov/DocMiner/" target="_blank" rel="noopener">NJDEP DocMiner</a>.</p>`;
   }
   function ctxHTML(s) {
     if (STANDALONE) return "";
@@ -1099,7 +1130,7 @@ a { color: var(--pin); }
     refresh();
     const sel = selected && SITES.find((x) => x.id === selected);
     if (sel && $("#d-ctx")) $("#d-ctx").innerHTML = ctxHTML(sel);
-    if (sel && $("#d-env")) $("#d-env").innerHTML = envHTML(sel);
+    if (sel && $("#d-env")) { $("#d-env").innerHTML = envHTML(sel); fillDocs(sel); }
     if (sel && $("#d-bonus")) $("#d-bonus").innerHTML = bonusHTML(sel);
   }
   start();
