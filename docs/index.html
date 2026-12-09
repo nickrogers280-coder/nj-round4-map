@@ -964,6 +964,8 @@ a { color: var(--pin); }
   const isOpen = (r) => /\bactive\b/i.test(r.status || "");
   const openCases = (e) => (e ? e.records.filter(isOpen) : []);
   const OPEN_HEX = "#ff5d5d";
+  const yrsSince = (d) => { const t = Date.parse(d); return isNaN(t) ? null : Math.floor((Date.now() - t) / 3.15576e10); };
+  const sinceTxt = (d) => { const y = yrsSince(d); return `${d}${y != null ? ` (${y < 1 ? "under a year" : y + " yr" + (y > 1 ? "s" : "")})` : ""}`; };
   function envHTML(s) {
     if (STANDALONE || !s.lots.length) return "";
     const h = `<h3>Sewer, wetlands &amp; NJDEP records</h3>`;
@@ -974,11 +976,13 @@ a { color: var(--pin); }
     const wet = e.wetAc > 0.01 ? `${e.wetAc.toFixed(2)} ac mapped as wetlands${e.wetPct ? ` (~${e.wetPct}% of the lots)` : ""}` : "None mapped on the lots";
     const open = openCases(e);
     const recs = e.records.map((r) => `<li>${isOpen(r) ? `<span class="tag" style="--t:${OPEN_HEX}">Open</span> ` : ""}<b>${esc(r.label)}</b>${r.name ? ": " + esc(r.name) : ""}
-      <small>${[r.id ? "ID " + esc(r.id) : "", r.status ? esc(r.status) : "", r.closed ? "closed " + esc(r.closed) : "", r.level ? "remedial level " + esc(r.level) : "",
+      <small>${[r.id ? "ID " + esc(r.id) : "", r.status ? esc(r.status) : "",
+        r.since ? (isOpen(r) ? "open since " : r.kind === "cea" ? "established " : r.kind === "deed" ? "filed " : "began ") + esc(sinceTxt(r.since)) : (isOpen(r) ? "start date not published" : ""),
+        r.dates ? Object.entries(r.dates).map(([k, v]) => `${k} ${v}`).map(esc).join(", ") : "", r.closed ? "closed " + esc(r.closed) : "", r.level ? "remedial level " + esc(r.level) : "",
         (r.flags || []).length ? esc(r.flags.join(", ")) : "", s.lots.length > 1 ? "lot " + esc(r.lots.join(", ").replace(/:/g, "/")) : ""].filter(Boolean).join(" · ")}</small></li>`).join("");
     const near = e.near.map((r) => `<li>${esc(r.name || r.label)} <small>${r.ft} ft away${r.status ? " · " + esc(r.status) : ""}${r.id ? " · ID " + esc(r.id) : ""}</small></li>`).join("");
     return h + `<dl class="kv">${row("Sewer", sewer + (e.plants.length ? `<br><small style="color:var(--ink-3)">${esc(e.plants.join("; "))}</small>` : ""))}${row("Wetlands", wet)}
-      ${row("NJDEP status", open.length ? `<span class="tag" style="--t:${OPEN_HEX}">Open NJDEP case</span> ${open.length} open of ${e.records.length} record${e.records.length > 1 ? "s" : ""}`
+      ${row("NJDEP status", open.length ? `<span class="tag" style="--t:${OPEN_HEX}">Open NJDEP case</span> ${open.length} open of ${e.records.length} record${e.records.length > 1 ? "s" : ""}${(() => { const d = open.map((r) => r.since).filter(Boolean).sort()[0]; return d ? `<br><small>Oldest open case began ${esc(sinceTxt(d))}</small>` : ""; })()}`
         : e.records.length ? `<span class="tag" style="--t:#a3b1bf">No open case</span> ${e.records.length} closed or on-record item${e.records.length > 1 ? "s" : ""}` : "No records on the lots")}</dl>
       ${recs ? `<ul class="env-list">${recs}</ul>` : ""}
       ${near ? `<details class="docs-more"><summary>Known contaminated sites within 500 ft</summary><ul class="env-list">${near}</ul></details>` : ""}

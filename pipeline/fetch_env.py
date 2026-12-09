@@ -118,6 +118,13 @@ def fetch_all(url: str, fields: str, where="1=1", offset=5.0, chunk=250) -> list
     return out
 
 
+def ymd(v) -> str:
+    """ArcGIS date (epoch ms) or string -> YYYY-MM-DD."""
+    if isinstance(v, (int, float)) and v > 0:
+        return time.strftime("%Y-%m-%d", time.gmtime(v / 1000))
+    return str(v or "")[:10]
+
+
 def pick(a: dict, *keys) -> str:
     """First non-empty attribute among alternate field names."""
     for k in keys:
@@ -165,23 +172,39 @@ def main():
             name = next((str(a[k]).strip() for k in ("SITE_NAME", "PI_NAME", "NAME", "FACILITY_NAME", "BDA_NAME", "SITENAME", "FAC_NAME") if a.get(k)), "")
             pi = next((str(a[k]) for k in ("PI_NUMBER", "PREF_ID", "PREF_ID_NUM", "PREF_ID_NU", "PREFERRED_ID", "PI_ID", "SITE_ID") if a.get(k)), "")
             item = {"kind": kind, "label": label, "name": name[:80], "id": pi}
+            d = ymd(next((a[k] for k in ("ESTABLISHED_DATE", "FILED_DATE", "START_DATE") if a.get(k)), None))
+            if d:
+                item["since"] = d
             for pin in touching(g):
                 if item not in res[pin]["env"]:
                     res[pin]["env"].append(item)
 
-    # Known Contaminated Sites (open cases) and Site Remediation cases
-    kcsl = fetch_all(KCSL, "SITE_ID,PI_NAME,ADDRESS,PI_NUMBER,STATUS,REMEDIAL_L,CEA_STATUS,DN_STATUS,EC_STATUS,NPL_STATUS,CATEGORY")
+    # Site Remediation cases first: they carry the date remediation began, which KCSL lacks.
+    srp = fetch_all(SRP, "PREFERRED_ID,PI_NAME,ADDRESS,CASE_STATUS,CLOSED_DATE,DATE_REMEDIATION_INITIATED,KCSL,CONFIRMED_CONTAMINATION,CEA,DEED_NOTICE,"
+                         "ENG_CONTROL,REGULATED_UST,NON_REGULATED_UST,UHOT,NPL,REMEDIAL_LEVEL,CEA_DATE,DN_DATE,EC_DATE")
+    since = {}
+    for a, _ in srp:
+        pid, d = pick(a, "PREFERRED_ID"), ymd(a.get("DATE_REMEDIATION_INITIATED"))
+        if pid and d and (pid not in since or d < since[pid]):
+            since[pid] = d
+
+    # Known Contaminated Sites (open cases)
+    kcsl = fetch_all(KCSL, "SITE_ID,PI_NAME,ADDRESS,PI_NUMBER,STATUS,REMEDIAL_L,CEA_STATUS,DN_STATUS,EC_STATUS,NPL_STATUS,CATEGORY,CEA_DATE,DN_DATE,EC_DATE")
     for a, g in kcsl:
         flags = [lbl for k, lbl in (("CEA_STATUS", "CEA"), ("DN_STATUS", "deed notice"), ("EC_STATUS", "engineering control"), ("NPL_STATUS", "Superfund")) if (a.get(k) or "").strip()]
         item = {"kind": "kcsl", "label": "Known Contaminated Site", "name": (a.get("PI_NAME") or "")[:80], "id": str(a.get("PI_NUMBER") or ""),
                 "status": (a.get("STATUS") or "").strip(), "level": (a.get("REMEDIAL_L") or "").strip(), "flags": flags,
                 "address": (a.get("ADDRESS") or "").strip()}
+        if since.get(item["id"]):
+            item["since"] = since[item["id"]]
+        for k, lbl in (("CEA_DATE", "CEA"), ("DN_DATE", "deed notice"), ("EC_DATE", "engineering control")):
+            if a.get(k):
+                item.setdefault("dates", {})[lbl] = ymd(a[k])
         on = set(touching(g, 100))
         for pin in on:
             res[pin]["env"].append(item)
         for pin in set(touching(g, 500)) - on:
             res[pin]["near"].append({**item, "ft": round(lots[pin].distance(g))})
-    srp = fetch_all(SRP, "PREFERRED_ID,PI_NAME,ADDRESS,CASE_STATUS,CLOSED_DATE,KCSL,CONFIRMED_CONTAMINATION,CEA,DEED_NOTICE,ENG_CONTROL,REGULATED_UST,NON_REGULATED_UST,UHO,NPL,REMEDIAL_LEVEL")
     for a, g in srp:
         on = touching(g, 100)
         if not on:
@@ -193,6 +216,8 @@ def main():
         item = {"kind": "srp", "label": "Site Remediation case", "name": pick(a, "PI_NAME", "SITE_NAME", "NAME")[:80], "id": pick(a, "PREFERRED_ID", "PREF_ID", "PI_NUMBER"),
                 "status": pick(a, "CASE_STATUS", "STATUS"), "closed": str(a.get("CLOSED_DATE") or "")[:10] if a.get("CLOSED_DATE") else "",
                 "flags": flags, "address": pick(a, "ADDRESS", "SITE_ADDRESS", "STREET")}
+        if ymd(a.get("DATE_REMEDIATION_INITIATED")):
+            item["since"] = ymd(a["DATE_REMEDIATION_INITIATED"])
         if isinstance(a.get("CLOSED_DATE"), (int, float)):
             item["closed"] = time.strftime("%Y-%m-%d", time.gmtime(a["CLOSED_DATE"] / 1000))
         for pin in on:
