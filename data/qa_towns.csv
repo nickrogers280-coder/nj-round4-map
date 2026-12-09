@@ -7,7 +7,7 @@ Atlantic,Corbin City,0106,1,0,0,,,,yes
 Atlantic,Egg Harbor Twp,0108,2,9,9,100,,yes,yes
 Atlantic,Folsom,0110,8,0,0,,,yes,yes
 Atlantic,Galloway,0111,2,37,30,81,1164:500; 939:506; 941:611; 952.01:54; 978.01:2; 979:406; 997.02:513,yes,yes
-Atlantic,Hamilton Twp,0112,2,24,11,46,1135.01:10.06; 1317:13.01; 1317:13.02; 1317:15; 1317:16; 1317:17.01; 1317:17.02; 1317:17.03; 1317:18; 1323:2; 1323:6; 732:66; 996:37,yes,yes
+Atlantic,Hamilton Twp,0112,2,24,24,100,,yes,yes
 Atlantic,Hammonton,0113,1,18,18,100,,yes,yes
 Atlantic,Linwood,0114,4,27,27,100,,yes,yes
 Atlantic,Mullica,0117,1,0,0,,,yes,yes
@@ -22,9 +22,9 @@ Bergen,Carlstadt,0205,4,32,30,94,55:9; 63:17,yes,yes
 Bergen,Cliffside Park,0206,2,0,0,,,,yes
 Bergen,Closter,0207,1,7,7,100,,yes,yes
 Bergen,Cresskill,0208,7,16,13,81,184:0.32; 88:2; 88:3,yes,yes
-Bergen,Demarest,0209,4,41,29,71,119:1.05; 119:1.06; 120:1.03; 120:1.04; 120:1.55; 23:14; 23:40.01; 23:41.01; 27:269; 49.01:42; 49.01:47.01; 49.01:760,yes,yes
+Bergen,Demarest,0209,4,41,41,100,,yes,yes
 Bergen,Dumont,0210,1,1,1,100,,yes,yes
-Bergen,East Rutherford,0212,1,45,36,80,18:14; 26:1; 26:2; 66:7; 8:1; 8:2; 8:6; 8:7; 92:16,yes,yes
+Bergen,East Rutherford,0212,1,45,45,100,,yes,yes
 Bergen,Elmwood Park,0211,4,2,2,100,,,yes
 Bergen,Englewood,0215,5,22,16,73,1902:501; 2303:30; 2303:6; 2304:35; 2304:9; 2807:1,yes,
 Bergen,Englewood Cliffs,0216,10,46,44,96,1201:10.457; 1201:9.295,yes,yes
@@ -259,7 +259,7 @@ Morris,Dover,1409,4,51,51,100,,yes,yes
 Morris,East Hanover,1410,3,30,23,77,1.01:53.01; 1.01:54; 130.01:2.01; 130.01:3; 42:37; 42:37.268; 42:38,yes,yes
 Morris,Florham Park,1411,7,76,37,49,1281:4; 1401:1.11; 1402:1; 1402:1.01; 1402:102; 1901:3; 1905:5; 1997:9; 201:4; 21H:23; 2702:1; 301:13; 302:2; 302:4; 305:12; 305:5; 3601:23; 3802:1; 3992:2; 40:2; 4101:5; 4101:6; 42.01:26; 42.01:27; 4201:2; 4201:20; 4201:26.27; 4201:38; 4201:79; 4202:4; 4202:5; 4261:2; 4901:71; 503:17; 503:5; 601:112; 902:1; 902:2; 902:5S,yes,yes
 Morris,Hanover,1412,2,46,46,100,,yes,yes
-Morris,Harding,1413,2,21,5,24,1:1; 2:16; 23:5; 25.02:12; 27:2; 32:1.02; 32:4; 32:9.01; 32:9.02; 33.03:19; 33.03:3.01; 33.03:8; 46.01:13.02; 46.01:7; 46.01:8; 46.01:9.01,yes,yes
+Morris,Harding,1413,2,21,21,100,,yes,yes
 Morris,Jefferson,1414,1,6,6,100,,yes,yes
 Morris,Lincoln Park,1416,3,25,25,100,,yes,yes
 Morris,Long Hill,1430,3,21,14,67,10401:1; 10401:4; 11301:1; 11301:23; 11514:31; 11514:32; 11514:6,,yes
@@ -306,6 +306,7 @@ Salem,Pennsville,1709,2,10,10,100,,,
 Salem,Pilesgrove,1710,2,6,6,100,,,yes
 Salem,Pittsgrove,1711,3,24,24,100,,yes,yes
 Salem,Salem,1713,3,8,8,100,,,yes
+Somerset,Bedminster,1801,2,0,0,,,,
 Somerset,Bernards,1802,3,1,1,100,,,
 Somerset,Bernardsville,1803,3,59,32,54,100:2; 100:2.23; 100:2.49; 144:1; 145:1; 145:2; 70:1; 70:10; 70:11; 70:12; 70:2; 70:3; 70:4; 70:5; 70:5.01; 70:6; 70:6.01; 70:6.02; 70:6.03; 70:6.04; 70:6.05; 70:6.06; 70:6.07; 70:6.08; 70:9; 71:12; 98:1,,yes
 Somerset,Bound Brook,1804,6,2,2,100,,,yes
@@ -319,9 +320,14 @@ Somerset,Montgomery,1813,4,50,50,100,,,yes
 Somerset,North Plainfield,1814,4,17,17,100,,yes,yes
 Somerset,Peapack-Gladstone,1815,3,15,15,100,,,yes
 Somerset,Rocky Hill,1817,2,6,6,100,,yes,yes
+Somerset,Somerville,1818,2,3,3,100,,,
 Somerset,South Bound Brook,1819,3,17,17,100,,yes,yes
 Somerset,Warren,1820,2,88,61,69,114:1; 114.01:22.01; 114.01:22.017; 114.01:57; 5:85.01; 50:20; 50:21; 50:24; 50:25.01; 50:25.02; 50:2501; 50:26; 52:12.02; 52:9; 7.4:6.50; 7.4:6.51; 7.4:6.52; 70.04:24; 70.04:25.01; 74:2.01; 74:3.01; 78:15.03; 78:8; 78:9; 82:12.62; 86.01:29.01; 86.01:31,,yes
 Somerset,Watchung,1821,2,18,18,100,,yes,yes
+Sussex,Andover Twp,1902,2,1,1,100,,yes,yes
+Sussex,Branchville,1903,5,11,11,100,,yes,yes
+Sussex,Byram,1904,2,7,7,100,,yes,yes
+Sussex,Frankford,1905,3,7,7,100,,,
 Sussex,Lafayette,1913,5,17,17,100,,yes,yes
 Union,Berkeley Heights,2001,2,63,63,100,,yes,yes
 Union,Clark,2002,3,26,26,100,,yes,yes
