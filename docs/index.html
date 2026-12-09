@@ -165,6 +165,8 @@ a { color: var(--pin); }
 .docs li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 8px; align-items: baseline; }
 .docs li a { color: var(--ink); overflow-wrap: anywhere; }
 .docs li small { grid-column: 2; color: var(--ink-3); font-size: 11.5px; }
+.env-list { list-style: none; margin: 6px 0; padding: 0; display: grid; gap: 6px; font-size: 12.5px; }
+.env-list small { display: block; color: var(--ink-3); font-size: 11.5px; }
 .docs-more summary { cursor: pointer; font-size: 12.5px; color: var(--ink-2); margin: 4px 0 6px; }
 .links a, .copy { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel-2); color: var(--ink); text-decoration: none; font-size: 12.5px; cursor: pointer; }
 .links a:hover, .copy:hover { border-color: var(--pin); }
@@ -219,6 +221,7 @@ a { color: var(--pin); }
         <div class="row" id="ctx-filters" hidden>
           <select id="transit-f" aria-label="Near transit"><option value="">Any distance to transit</option><option value="train05">Train / light rail / PATH within ½ mi</option><option value="train1">Train / light rail / PATH within 1 mi</option><option value="ferry1">Ferry within 1 mi</option><option value="bus025">Bus stop within ¼ mi</option></select>
           <select id="oz-f" aria-label="Opportunity Zone"><option value="">Any OZ status</option><option value="either">In an Opportunity Zone</option><option value="oz1">In OZ 1.0</option><option value="oz2">In OZ 2.0</option></select>
+          <select id="env-f" aria-label="Sewer, wetlands and NJDEP records"><option value="">Any sewer / environmental status</option><option value="sewer">In a sewer service area</option><option value="dry">Under 10% mapped wetlands</option><option value="clean">No NJDEP records on the lots</option><option value="all">Sewered, under 10% wetlands, no NJDEP records</option><option value="flag">Has an NJDEP record on the lots</option></select>
         </div>
         <div class="filter-note" id="filter-note" hidden></div>
       </div>
@@ -325,7 +328,7 @@ a { color: var(--pin); }
   const saleDate = (s) => { s = String(s || ""); if (!/^\d{6}$/.test(s)) return s; const y = +s.slice(0, 2); return `${s.slice(2, 4)}/${s.slice(4, 6)}/${y > 50 ? 19 : 20}${s.slice(0, 2)}`; };
 
   let PARCELS = [], SITES = [], TOWNS = [], map, layers = {}, markers = new Map(), lotLayer = null, outline = null, selected = null, tab = "sites";
-  const state = { transit: "", oz: "", q: "", county: "", town: "", status: "", minUnits: NaN, minAcres: NaN, minDens: NaN, bonus: "", builds: new Set(BUILDS.map((b) => b.key)), mechs: new Set(MECHS.map((m) => m.key)), rounds: new Set(ROUNDS.map((r) => r.key)) };
+  const state = { env: "", transit: "", oz: "", q: "", county: "", town: "", status: "", minUnits: NaN, minAcres: NaN, minDens: NaN, bonus: "", builds: new Set(BUILDS.map((b) => b.key)), mechs: new Set(MECHS.map((m) => m.key)), rounds: new Set(ROUNDS.map((r) => r.key)) };
   let UNMAPPED = [];
   // ---- reference layers: Opportunity Zones and transit
   const OV = {
@@ -334,7 +337,17 @@ a { color: var(--pin); }
     train: { label: "Train, light rail & PATH", hex: "#4ea8ff", kind: "dot" },
     ferry: { label: "Ferry terminals", hex: "#3ddbd9", kind: "dot" },
     bus: { label: "Bus stops", sub: "zoom in to see", hex: "#e9c46a", kind: "dot" },
+    sewer: { label: "Sewer service areas", sub: "NJDEP; colors are NJDEP's", hex: "#8ecae6", kind: "tile", layer: "Utilities/MapServer", show: 8, minZoom: 8, opacity: 0.45 },
+    wet: { label: "Wetlands", sub: "NJDEP land use 2015; zoom in to see", hex: "#57cc99", kind: "tile", layer: "Land_lu/MapServer", show: 13, defs: { 13: "TYPE15='WETLANDS'" }, minZoom: 13, opacity: 0.6 },
   };
+  // NJDEP map services drawn as image tiles (no download: the server renders each tile).
+  const DepTiles = L.TileLayer.extend({
+    getTileUrl(c) {
+      const R = 20037508.342789244, size = (2 * R) / 2 ** c.z, x0 = -R + c.x * size, y1 = R - c.y * size, o = this.options.dep;
+      return `https://mapsdep.nj.gov/arcgis/rest/services/Features/${o.layer}/export?bbox=${x0},${y1 - size},${x0 + size},${y1}&bboxSR=3857&imageSR=3857&size=256,256&format=png32&transparent=true&f=image&layers=show:${o.show}` +
+        (o.defs ? "&layerDefs=" + encodeURIComponent(JSON.stringify(o.defs)) : "");
+    },
+  });
   const KIND = { rail: { label: "Train", hex: "#4ea8ff" }, lightrail: { label: "Light rail", hex: "#9b8cff" }, path: { label: "PATH", hex: "#ff9f1c" },
                  ferry: { label: "Ferry", hex: "#3ddbd9" }, bus: { label: "Bus", hex: "#e9c46a" } };
   const LD = { oz1: null, oz2: null, rail: null, bus: null };
@@ -401,6 +414,14 @@ a { color: var(--pin); }
       if (state.oz === "oz1" && !c.oz1) return false;
       if (state.oz === "oz2" && !c.oz2) return false;
       if (state.oz === "either" && !(c.oz1 || c.oz2)) return false;
+    }
+    if (state.env) {
+      const e = s.env;
+      if (!e) return false;
+      if ((state.env === "sewer" || state.env === "all") && !e.sewerShare) return false;
+      if ((state.env === "dry" || state.env === "all") && e.wetPct >= 10) return false;
+      if ((state.env === "clean" || state.env === "all") && e.records.length) return false;
+      if (state.env === "flag" && !e.records.length) return false;
     }
     return true;
   }
@@ -590,6 +611,7 @@ a { color: var(--pin); }
         <span class="meta">${isPrior(s) ? `<span class="tag" style="--t:#a3b1bf">${esc(roundOf(s))}</span> ` : ""}${esc(p.municipality)}, ${esc(p.county)} · ${where}</span>
         <span class="meta"><span class="tag" style="--t:${buildHex(buildOf(s))}">${esc(buildOf(s))}</span> ${esc(p.mechanism || "Other")}${densOf(s) ? " · " + densOf(s) + " du/ac" : ""}${(p.bonus || []).length ? ` · <span class="tag" style="--t:#ffd166">Bonus</span>` : ""}</span>
         ${s.ctx && (s.ctx.oz1 || s.ctx.oz2 || (s.ctx.train && s.ctx.train.d <= 1)) ? `<span class="meta">${[s.ctx.train && s.ctx.train.d <= 1 ? `${KIND[s.ctx.train.kind].label} ${fmtMi(s.ctx.train.d)}` : "", s.ctx.oz1 ? `<span class="tag" style="--t:${OV.oz1.hex}">OZ 1.0</span>` : "", s.ctx.oz2 ? `<span class="tag" style="--t:${OV.oz2.hex}">OZ 2.0</span>` : ""].filter(Boolean).join(" ")}</span>` : ""}
+        ${s.env && (s.env.records.length || !s.env.sewerShare || s.env.wetPct >= 25) ? `<span class="meta">${[s.env.records.length ? `<span class="tag" style="--t:#ff8a5c">NJDEP record</span>` : "", !s.env.sewerShare ? `<span class="tag" style="--t:#ff8a8a">No sewer</span>` : "", s.env.wetPct >= 25 ? `<span class="tag" style="--t:#57cc99">Wetlands ~${s.env.wetPct}%</span>` : ""].filter(Boolean).join(" ")}</span>` : ""}
       </button>`;
     };
     const on = vis.filter((s) => !s.unmapped), off = vis.filter((s) => s.unmapped);
@@ -659,6 +681,7 @@ a { color: var(--pin); }
           return `<button type="button" data-pin="${esc(r.pams_pin)}" aria-current="${q && r.pams_pin === q.pams_pin}"><span class="mono">${esc(r.block)} · ${esc(r.lot)}</span><span>${esc(titleCase(r.prop_loc || ""))}${r.parcel_acres ? " · " + r.parcel_acres + " ac" : ""}</span></button>`;
         }).join("")}</div></div>` : ""}
         <div class="sec" id="d-ctx">${ctxHTML(s)}</div>
+        <div class="sec" id="d-env">${envHTML(s)}</div>
         <div class="sec" id="d-docs"></div>
         <div class="links">
           ${ll ? `<a href="https://www.google.com/maps/search/?api=1&query=${ll}" target="_blank" rel="noopener">Google Maps</a>
@@ -776,17 +799,24 @@ a { color: var(--pin); }
   function exportCSV() {
     const cols = ["county", "municipality", "round", "site_name", "mechanism", "zone_code", "existing_conditions", "affordable_units", "total_units", "max_density_du_ac", "set_aside", "zoning",
       "site_status", "block", "lot", "prop_loc", "owner", "owner_address", "parcel_acres", "net_value", "plan_doc", "plan_page",
-      "total_units_shown", "total_units_basis", "nearest_train", "train_mi", "nearest_ferry", "ferry_mi", "bus_stops_quarter_mi", "oz1_tract", "oz2_tract", "build_status", "bonus_claimed", "bonus_may_qualify"];
+      "total_units_shown", "total_units_basis", "nearest_train", "train_mi", "nearest_ferry", "ferry_mi", "bus_stops_quarter_mi", "oz1_tract", "oz2_tract", "build_status", "bonus_claimed", "bonus_may_qualify", "sewer_service_area", "sewer_plant", "wetlands_acres", "njdep_records"];
     const byId = new Map(SITES.map((x) => [x.id, x]));
     const ctxVal = (f, c) => { const x = (byId.get(f.properties.site_id) || {}).ctx || {};
       return { nearest_train: x.train ? `${x.train.name} (${KIND[x.train.kind].label})` : "", train_mi: x.train ? x.train.d.toFixed(2) : "",
                nearest_ferry: x.ferry ? x.ferry.name : "", ferry_mi: x.ferry ? x.ferry.d.toFixed(2) : "", bus_stops_quarter_mi: x.bus ? x.bus.n : "",
                oz1_tract: x.oz1 || "", oz2_tract: x.oz2 || "",
                build_status: f.properties.build_status || "",
+               ...envVal(f.properties.pams_pin),
                total_units_shown: byId.get(f.properties.site_id) ? (unitsOf(byId.get(f.properties.site_id)).n ?? "") : "",
                total_units_basis: byId.get(f.properties.site_id) ? unitsOf(byId.get(f.properties.site_id)).how : "",
                bonus_claimed: (f.properties.bonus || []).map((b) => `${b.category}${b.credits != null ? " (" + b.credits + ")" : ""}`).join("; "),
                bonus_may_qualify: byId.get(f.properties.site_id) ? bonusScreen(byId.get(f.properties.site_id)).map((b) => b[0]).join("; ") : "" }[c]; };
+    function envVal(pin) {
+      const e = LD.env && LD.env.lots[pin];
+      if (!e) return { sewer_service_area: "", sewer_plant: "", wetlands_acres: "", njdep_records: "" };
+      return { sewer_service_area: e.sw ? "yes" : "no", sewer_plant: e.sw ? LD.env.plants[e.sw[1]] : "", wetlands_acres: e.wt ? e.wt[1] : 0,
+               njdep_records: (e.env || []).map((r) => `${r.label}${r.id ? " " + r.id : ""}${r.status ? " (" + r.status + ")" : ""}`).join("; ") };
+    }
     const ids = new Set(SITES.filter(visible).map((s) => s.id));
     const rows = PARCELS.filter((f) => ids.has(f.properties.site_id)).map((f) => cols.map((c) => {
       const v = c === "zone_code" ? ((f.properties.zone || {}).zone_code || "") : cols.indexOf(c) >= cols.indexOf("total_units_shown") ? (ctxVal(f, c) ?? "") : (f.properties[c] ?? ""); return /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v;
@@ -806,6 +836,7 @@ a { color: var(--pin); }
     $("#town").addEventListener("change", (e) => { state.town = e.target.value; refresh(true); });
     $("#transit-f").addEventListener("change", (e) => { state.transit = e.target.value; refresh(); });
     $("#oz-f").addEventListener("change", (e) => { state.oz = e.target.value; refresh(); });
+    $("#env-f").addEventListener("change", (e) => { state.env = e.target.value; refresh(); });
     $("#min-units").addEventListener("input", (e) => { state.minUnits = parseFloat(e.target.value); refresh(); });
     $("#min-dens").addEventListener("input", (e) => { state.minDens = parseFloat(e.target.value); refresh(); });
     $("#bonus-f").addEventListener("change", (e) => { state.bonus = e.target.value; refresh(); });
@@ -902,6 +933,48 @@ a { color: var(--pin); }
       ${scr.length ? `<p class="ctx-note" style="color:var(--ink-2)"><b>May also qualify</b> (screening, not in the plan):</p><ul class="ctx-note" style="margin:2px 0 0 16px;padding:0">${scr.map((b) => `<li><b>${esc(b[0])}</b>: ${b[1]}</li>`).join("")}</ul>` : ""}
       <p class="ctx-note">Fourth Round bonus credits, N.J.S.A. 52:27D-311(k): one bonus type per unit; bonus credits are capped at 25% of the town's Fourth Round obligation.</p>`;
   }
+  // Sewer service, wetlands and NJDEP records (pipeline/fetch_env.py), rolled up per site from its lots.
+  function computeEnv() {
+    const E = LD.env, plants = E.plants || [];
+    for (const s of SITES) {
+      if (!s.lots.length) continue;
+      let sewered = 0, wetAc = 0, area = 0;
+      const pl = new Set(), recs = new Map(), near = new Map();
+      for (const f of s.lots) {
+        const pp = f.properties, e = E.lots[pp.pams_pin];
+        area += pp.parcel_acres || 0;
+        if (!e) continue;
+        const lot = `${pp.block}:${pp.lot}`;
+        if (e.sw) { sewered++; pl.add(plants[e.sw[1]]); }
+        if (e.wt) wetAc += e.wt[1];
+        for (const r of e.env || []) { const k = r.kind + "|" + (r.id || r.name); const x = recs.get(k) || { ...r, lots: [] }; x.lots.push(lot); recs.set(k, x); }
+        for (const r of e.near || []) { const k = r.id || r.name; if (!recs.has("kcsl|" + k) && (!near.has(k) || near.get(k).ft > r.ft)) near.set(k, r); }
+      }
+      const checked = s.lots.filter((f) => E.lots[f.properties.pams_pin]).length;
+      if (!checked) continue;
+      s.env = { checked, sewerShare: sewered / checked, plants: [...pl].filter(Boolean), wetAc, wetPct: area ? Math.round((100 * wetAc) / area) : 0,
+                records: [...recs.values()], near: [...near.values()].sort((a, b) => a.ft - b.ft).slice(0, 5) };
+    }
+  }
+  const ENV_ORDER = { kcsl: 0, cea: 1, deed: 2, chromate: 3, landfill: 4, srp: 5, bda: 6 };
+  function envHTML(s) {
+    if (STANDALONE || !s.lots.length) return "";
+    const h = `<h3>Sewer, wetlands &amp; NJDEP records</h3>`;
+    if (!s.env) return h + `<p class="ctx-note">${LD.env ? "These lots have not been checked yet; they will be on the next monthly run." : "Loading NJDEP data…"}</p>`;
+    const e = s.env, row = (k, v) => `<dt>${k}</dt><dd>${v}</dd>`;
+    const sewer = e.sewerShare >= 0.999 ? `<span class="tag" style="--t:#5fd38d">In a sewer service area</span>` : e.sewerShare > 0
+      ? `<span class="tag" style="--t:#f2a541">Partly sewered</span> ${Math.round(e.sewerShare * 100)}% of lots` : `<span class="tag" style="--t:#ff8a8a">Outside sewer service areas</span>`;
+    const wet = e.wetAc > 0.01 ? `${e.wetAc.toFixed(2)} ac mapped as wetlands${e.wetPct ? ` (~${e.wetPct}% of the lots)` : ""}` : "None mapped on the lots";
+    const recs = e.records.sort((a, b) => (ENV_ORDER[a.kind] ?? 9) - (ENV_ORDER[b.kind] ?? 9)).map((r) => `<li><b>${esc(r.label)}</b>${r.name ? ": " + esc(r.name) : ""}
+      <small>${[r.id ? "ID " + esc(r.id) : "", r.status ? esc(r.status) : "", r.closed ? "closed " + esc(r.closed) : "", r.level ? "remedial level " + esc(r.level) : "",
+        (r.flags || []).length ? esc(r.flags.join(", ")) : "", s.lots.length > 1 ? "lot " + esc(r.lots.join(", ").replace(/:/g, "/")) : ""].filter(Boolean).join(" · ")}</small></li>`).join("");
+    const near = e.near.map((r) => `<li>${esc(r.name || r.label)} <small>${r.ft} ft away${r.status ? " · " + esc(r.status) : ""}${r.id ? " · ID " + esc(r.id) : ""}</small></li>`).join("");
+    return h + `<dl class="kv">${row("Sewer", sewer + (e.plants.length ? `<br><small style="color:var(--ink-3)">${esc(e.plants.join("; "))}</small>` : ""))}${row("Wetlands", wet)}
+      ${row("NJDEP records", e.records.length ? `${e.records.length} on the lot${s.lots.length > 1 ? "s" : ""}` : "None on the lots")}</dl>
+      ${recs ? `<ul class="env-list">${recs}</ul>` : ""}
+      ${near ? `<details class="docs-more"><summary>Known contaminated sites within 500 ft</summary><ul class="env-list">${near}</ul></details>` : ""}
+      <p class="ctx-note">From NJDEP GIS (${esc(LD.env.meta.generated)}): Sewer Service Areas, wetlands from Land Use/Land Cover 2015 (a screen, not a delineation), the Known Contaminated Sites List, Site Remediation cases, CEAs, deed notices, chromate sites and landfills. Look up an ID in <a href="https://www13.state.nj.us/DataMiner/" target="_blank" rel="noopener">NJDEP DataMiner</a>.</p>`;
+  }
   function ctxHTML(s) {
     if (STANDALONE) return "";
     if (!s.center) return `<h3>Transit &amp; Opportunity Zones</h3><p class="ctx-note">Shown once the site is located on a lot.</p>`;
@@ -935,6 +1008,11 @@ a { color: var(--pin); }
   }
   async function ensureLayer(k) {
     if (ovLayers[k]) return ovLayers[k];
+    if (OV[k].kind === "tile") {
+      map.getPane("depPane") || (map.createPane("depPane").style.zIndex = 340);
+      return (ovLayers[k] = new DepTiles("", { dep: OV[k], pane: "depPane", minZoom: OV[k].minZoom, opacity: OV[k].opacity, maxZoom: 20,
+        attribution: '<a href="https://gisdata-njdep.opendata.arcgis.com/" target="_blank" rel="noopener">NJDEP</a>' }));
+    }
     if (k === "oz1" || k === "oz2") {
       const fc = LD[k] || (LD[k] = await getJSON(OV[k].url));
       if (!fc) return null;
@@ -977,11 +1055,14 @@ a { color: var(--pin); }
     [LD.rail, LD.bus, LD.oz1, LD.oz2] = await Promise.all([LD.rail || getJSON("data/transit_rail.json"), LD.bus || getJSON("data/transit_bus.json"),
       LD.oz1 || getJSON(OV.oz1.url), LD.oz2 || getJSON(OV.oz2.url)]);
     if (LD.bus) busGrid = buildGrid(LD.bus);
-    if (LD.rail || LD.bus || LD.oz1 || LD.oz2) { computeCtx(); $("#ctx-filters").hidden = false; }
+    LD.env = LD.env || (await getJSON("data/env.json"));
+    if (LD.env) computeEnv();
+    if (LD.rail || LD.bus || LD.oz1 || LD.oz2 || LD.env) { computeCtx(); $("#ctx-filters").hidden = false; }
     else ctxReady = true;
     refresh();
     const sel = selected && SITES.find((x) => x.id === selected);
     if (sel && $("#d-ctx")) $("#d-ctx").innerHTML = ctxHTML(sel);
+    if (sel && $("#d-env")) $("#d-env").innerHTML = envHTML(sel);
     if (sel && $("#d-bonus")) $("#d-bonus").innerHTML = bonusHTML(sel);
   }
   start();
