@@ -24716,7 +24716,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Not developed yet",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "hamilton-mer-prior-society-hill",
    "county": "Mercer",
@@ -24731,7 +24731,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Inclusionary development; 80 affordable units credited to Prior Round",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24760,7 +24760,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Mercer ARC); deed restriction known to have expired",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24789,7 +24789,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Mercer ARC); deed restriction known to have expired",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24804,7 +24804,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 5,
+     "units": 5,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-community-options",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -24818,7 +24826,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Community Options)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24833,7 +24841,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-enable-gallavan",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -24847,7 +24863,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Enable); deed restriction known to have expired",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24862,7 +24878,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 3,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-enable-flock",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -24876,7 +24900,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Enable); deed restriction known to have expired",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24891,7 +24915,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-options",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -24905,7 +24937,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24920,7 +24952,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-arc-murray",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -24934,7 +24974,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Mercer ARC)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24949,7 +24989,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 3,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-arc-compton",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -24963,7 +25011,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Mercer ARC)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -24978,7 +25026,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-arc-phaeton",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -24992,7 +25048,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Mercer ARC)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25007,7 +25063,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 5,
+     "units": 5,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-veterans-center",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25021,7 +25085,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Special needs housing (Mercer County Veterans Center)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25036,7 +25100,22 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 32,
+     "units": 32,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    },
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 18,
+     "units": 18,
+     "page": "28",
+     "notes": "Third Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-project-freedom-kuser",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25050,7 +25129,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Project Freedom supportive housing; 32 units credited to Prior Round and 18 to Round 3",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25065,7 +25144,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 3,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-voca",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25079,7 +25166,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (VOCA)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25094,7 +25181,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 15,
+     "units": 15,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-visitation-homes",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25108,7 +25203,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Three Visitation Homes residences credited 4, 5 and 6 units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25123,7 +25218,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 3,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-allies-redfern",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25137,7 +25240,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Allies)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25152,7 +25255,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 3,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-allies-wilfred",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25166,7 +25277,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Allies)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25181,7 +25292,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 5,
+     "units": 5,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-serv-lohli",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25195,7 +25314,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (SERV)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25210,7 +25329,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 5,
+     "units": 5,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-serv-bainbridge",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25224,7 +25351,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (SERV)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25239,7 +25366,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-serv-colonial",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25253,7 +25388,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (SERV)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25268,7 +25403,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-eden-blue-devil",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25282,7 +25425,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Eden)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25297,7 +25440,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-eden-princeton",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25311,7 +25462,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Eden)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25326,7 +25477,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 8,
+     "units": 8,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-homefront-ii",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25340,7 +25499,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront special needs/family housing; 8 units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25355,7 +25514,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-homefront-iv-moffat",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25369,7 +25536,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront housing; 4 units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25384,7 +25551,22 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    },
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "28",
+     "notes": "Third Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-homefront-iv-francis",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25398,7 +25580,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront housing; 4 units credited to Prior Round and 4 to Round 3",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25413,7 +25595,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "27",
+     "notes": "Prior Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-prior-homefront-transitional",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25427,7 +25617,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront transitional housing; 4 units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25456,7 +25646,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Group home (Mercer ARC); location not stated",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25471,7 +25661,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 78,
+     "units": 78,
+     "page": "28",
+     "notes": "Third Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-r3-project-freedom-alito",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25485,7 +25683,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Project Freedom supportive housing; credited as 54 and 24 units (two phases)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25500,7 +25698,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "28",
+     "notes": "Third Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-r3-homefront-iv-newkirk",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25514,7 +25720,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront housing; 4 units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25529,7 +25735,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 8,
+     "units": 8,
+     "page": "28",
+     "notes": "Third Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-r3-homefront-ix",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25543,7 +25757,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront housing; 8 units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25558,7 +25772,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "28",
+     "notes": "Third Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-r3-homefront-x-greenwood",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25572,7 +25794,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront housing; 4 units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25587,7 +25809,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 8,
+     "units": 8,
+     "page": "28",
+     "notes": "Third Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-r3-homefront-xi-moffat",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25601,7 +25831,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront housing on Moffat Avenue; credited as 4 (Homefront XI) and 4 (Homefront) units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25616,7 +25846,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 7,
+     "units": 16,
+     "page": "28",
+     "notes": "Third Round bonus"
+    }
+   ],
    "site_id": "hamilton-mer-r3-homefront-xvi",
    "county": "Mercer",
    "municipality": "Hamilton Twp",
@@ -25630,7 +25868,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Homefront housing; 16 units (7 bonus credits)",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25659,7 +25897,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Infill affordable units (Capstone); 13 units",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25673,7 +25911,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Not developed yet",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "hamilton-mer-r3-twin-ponds",
    "county": "Mercer",
@@ -25688,7 +25926,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Development with 18 affordable units credited",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25702,7 +25940,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Not developed yet",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "hamilton-mer-r3-brandywine-woods",
    "county": "Mercer",
@@ -25717,7 +25955,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Development with 60 affordable units credited",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25731,7 +25969,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Not developed yet",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "hamilton-mer-r3-enchantment-villas",
    "county": "Mercer",
@@ -25746,7 +25984,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Development with 28 affordable units credited",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25760,7 +25998,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Not developed yet",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "hamilton-mer-r3-homestead",
    "county": "Mercer",
@@ -25775,7 +26013,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Development with 5 affordable units credited",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25789,7 +26027,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Not developed yet",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "hamilton-mer-r3-vintage-court",
    "county": "Mercer",
@@ -25804,7 +26042,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Development with 4 affordable units credited",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
@@ -25818,7 +26056,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Not developed yet",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "hamilton-mer-r3-hamilton-senior-living",
    "county": "Mercer",
@@ -25833,7 +26071,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing / credited",
+   "site_status": "Built (existing, credited)",
    "existing_conditions": "Senior development with 11 affordable units credited",
    "plan_doc": "Hamilton Township Housing Element and Fair Share Plan (adopted by Planning Board June 26, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hamilton-twp/Segment001ofHamiltonHousingElementADOPTED.pdf?VersionId=szws0h2AwEghaCzeDdI2a5oCftEErZLu",
