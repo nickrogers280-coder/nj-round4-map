@@ -1,0 +1,21 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          cat > p.py <<'PY'
+          import json, urllib.request, urllib.parse
+          B="https://mapsdep.nj.gov/arcgis/rest/services/Features/"
+          def g(u, **q):
+              q["f"]="json"; return json.load(urllib.request.urlopen(u+"?"+urllib.parse.urlencode(q), timeout=60))
+          for L in ["Environmental_NJEMS/MapServer/0","Environmental_NJEMS/MapServer/24","Environmental_NJEMS/MapServer/20","Environmental_mon_gw/MapServer/11","Environmental/MapServer/40","Environmental/MapServer/37"]:
+              m=g(B+L); print(L, [x["name"] for x in m.get("fields") or []])
+              r=g(B+L+"/query", where="1=1", outFields="*", returnGeometry="false", resultRecordCount=1)
+              print("  sample", json.dumps((r.get("features") or [{}])[0].get("attributes"))[:1500])
+          for L,w in [("Environmental_NJEMS/MapServer/0","PI_NUMBER LIKE '%24732%'"),("Environmental_NJEMS/MapServer/24","PREFERRED_ID LIKE '%24732%'")]:
+              r=g(B+L+"/query", where=w, outFields="*", returnGeometry="false")
+              print("HIT", L, r.get("error"), json.dumps([f["attributes"] for f in r.get("features",[])])[:2500])
+          PY
+          python3 p.py
