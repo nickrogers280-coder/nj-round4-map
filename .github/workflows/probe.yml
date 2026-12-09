@@ -24,5 +24,10 @@ jobs:
               c = get(u + "/query?where=1%3D1&returnCountOnly=true&f=json")
               print("   count:", c.get("count"))
           PY
+          python3 - <<'PY2'
+          import json, urllib.request
+          d=json.load(urllib.request.urlopen("https://mapsdep.nj.gov/arcgis/rest/services/Features?f=json", timeout=60))
+          print("SERVICES", [x["name"] for x in d.get("services",[])])
+          PY2
           B=https://mapsdep.nj.gov/arcgis/rest/services/Features
-          python3 p.py $B/Utilities/MapServer $B/Utilities/MapServer/13 $B/Land/MapServer/55 $B/Land/MapServer/57 $B/Environmental_NJEMS/MapServer $B/Environmental_NJEMS/MapServer/0 $B/Environmental_NJEMS/MapServer/24 $B/Hydrography/MapServer/22 $B/Land/MapServer
+          python3 p.py $B/Utilities/MapServer/8 $B/Land_lu/MapServer $B/Environmental_admin/MapServer $B/Environmental_SRP/MapServer $B/Environmental_GW/MapServer
