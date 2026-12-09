@@ -1,0 +1,25 @@
+name: Probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          set +e
+          j() { echo "=== $1"; curl -sL -m 60 "$1" | python3 -c "import sys,json
+          try:
+            d=json.load(sys.stdin)
+          except Exception as e:
+            print('not json'); sys.exit()
+          for k in ('title','type','url','name'):
+            if k in d: print(k,':',d[k])
+          for k in ('folders','services','layers'):
+            for x in d.get(k,[]) or []: print(' ',k,x if isinstance(x,str) else (x.get('name'),x.get('type'),x.get('id')))
+          if 'dataSource' in str(d)[:200000]:
+            import re; print(set(re.findall(r'https?://[^\"]*(?:MapServer|FeatureServer)[^\"]*', json.dumps(d)))
+          " ; }
+          j "https://www.arcgis.com/sharing/rest/content/items/7f614776818e4b8580a95efd30528ebe?f=json"
+          j "https://www.arcgis.com/sharing/rest/content/items/c77c09b36a694d3a9e875c238eb72ac0?f=json"
+          echo "=== experience data"; curl -sL -m 60 "https://www.arcgis.com/sharing/rest/content/items/c77c09b36a694d3a9e875c238eb72ac0/data?f=json" | grep -o 'https\?://[^"]*\(MapServer\|FeatureServer\)[^"]*\|"itemId":"[^"]*"' | sort -u | head -30
+          j "https://mapsdep.nj.gov/arcgis/rest/services?f=json"
+          for f in Features Features/Environmental_admin Features/Land_lu Features/Utilities Features/Water Features/Environmental Features/Hydrography; do j "https://mapsdep.nj.gov/arcgis/rest/services/$f?f=json"; done
