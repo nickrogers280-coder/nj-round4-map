@@ -3,8 +3,8 @@
 For each parcel in docs/data/sites.geojson it records:
   - sewer: whether the lot is in an NJDEP Sewer Service Area, and the treatment plant
     (Utilities/MapServer/8, the adopted Water Quality Management Plan areas)
-  - wetlands: acres and share of the lot mapped as wetlands (Land Use/Land Cover 2015,
-    TYPE15 = WETLANDS; Land_lu/MapServer/13). Mapped wetlands are a screen, not a
+  - wetlands: acres and share of the lot mapped as wetlands (NJDEP Land Use/Land Cover 2020,
+    TYPE20 = WETLANDS). Mapped wetlands are a screen, not a
     delineation; an NJDEP Letter of Interpretation decides the real line.
   - NJDEP records on or touching the lot:
       Known Contaminated Sites List (open cases)       Environmental_NJEMS/0
@@ -51,7 +51,8 @@ POLY_LAYERS = {
 SEWER = f"{DEP}/Utilities/MapServer/8"
 KCSL = f"{DEP}/Environmental_NJEMS/MapServer/0"
 SRP = f"{DEP}/Environmental_NJEMS/MapServer/24"
-WET = f"{DEP}/Land_lu/MapServer/13"
+# Land Use/Land Cover 2020 (NJDEP, hosted on NJGIN); TYPE20 = WETLANDS
+WET = "https://services1.arcgis.com/ze0XBzU1FXj94DJq/ArcGIS/rest/services/NJ_Land_Use_Land_Cover_2020/FeatureServer/0"
 
 
 def call(url: str, params: dict, tries=4):
@@ -180,8 +181,8 @@ def main():
     def wet(group):
         env = unary_union([lots[p] for p in group]).envelope
         x0, y0, x1, y1 = env.bounds
-        d = call(WET, {"where": "TYPE15='WETLANDS'", "geometry": f"{x0},{y0},{x1},{y1}", "geometryType": "esriGeometryEnvelope",
-                       "inSR": 3424, "outSR": 3424, "spatialRel": "esriSpatialRelIntersects", "outFields": "LABEL15",
+        d = call(WET, {"where": "TYPE20='WETLANDS'", "geometry": f"{x0},{y0},{x1},{y1}", "geometryType": "esriGeometryEnvelope",
+                       "inSR": 3424, "outSR": 3424, "spatialRel": "esriSpatialRelIntersects", "outFields": "LABEL20",
                        "returnGeometry": "true", "maxAllowableOffset": 2})
         polys = [esri_geom(f["geometry"], "") for f in d.get("features", [])]
         polys = [p for p in polys if p is not None]
@@ -223,7 +224,7 @@ def main():
             c["near"] = r["near"]
         compact[pin] = c
     out = {"meta": {"generated": time.strftime("%Y-%m-%d"), "lots": len(res),
-                    "sources": {"sewer": SEWER, "wetlands": WET + " (LU/LC 2015, TYPE15=WETLANDS)", "kcsl": KCSL, "srp": SRP,
+                    "sources": {"sewer": SEWER, "wetlands": WET + " (LU/LC 2020, TYPE20=WETLANDS)", "kcsl": KCSL, "srp": SRP,
                                 **{k: v[0] for k, v in POLY_LAYERS.items()}}},
            "plants": plants, "lots": compact}
     (ROOT / "docs" / "data" / "env.json").write_text(json.dumps(out, separators=(",", ":")))

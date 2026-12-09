@@ -338,7 +338,7 @@ a { color: var(--pin); }
     ferry: { label: "Ferry terminals", hex: "#3ddbd9", kind: "dot" },
     bus: { label: "Bus stops", sub: "zoom in to see", hex: "#e9c46a", kind: "dot" },
     sewer: { label: "Sewer service areas", sub: "NJDEP; colors are NJDEP's", hex: "#8ecae6", kind: "tile", layer: "Utilities/MapServer", show: 8, minZoom: 8, opacity: 0.45 },
-    wet: { label: "Wetlands", sub: "NJDEP land use 2015; zoom in to see", hex: "#57cc99", kind: "tile", layer: "Land_lu/MapServer", show: 13, defs: { 13: "TYPE15='WETLANDS'" }, minZoom: 13, opacity: 0.6 },
+    wet: { label: "Wetlands", sub: "NJDEP land use 2020; zoom in to see", hex: "#57cc99", kind: "wet" },
   };
   // NJDEP map services drawn as image tiles (no download: the server renders each tile).
   const DepTiles = L.TileLayer.extend({
@@ -973,7 +973,7 @@ a { color: var(--pin); }
       ${row("NJDEP records", e.records.length ? `${e.records.length} on the lot${s.lots.length > 1 ? "s" : ""}` : "None on the lots")}</dl>
       ${recs ? `<ul class="env-list">${recs}</ul>` : ""}
       ${near ? `<details class="docs-more"><summary>Known contaminated sites within 500 ft</summary><ul class="env-list">${near}</ul></details>` : ""}
-      <p class="ctx-note">From NJDEP GIS (${esc(LD.env.meta.generated)}): Sewer Service Areas, wetlands from Land Use/Land Cover 2015 (a screen, not a delineation), the Known Contaminated Sites List, Site Remediation cases, CEAs, deed notices, chromate sites and landfills. Look up an ID in <a href="https://www13.state.nj.us/DataMiner/" target="_blank" rel="noopener">NJDEP DataMiner</a>.</p>`;
+      <p class="ctx-note">From NJDEP GIS (${esc(LD.env.meta.generated)}): Sewer Service Areas, wetlands from Land Use/Land Cover 2020 (a screen, not a delineation), the Known Contaminated Sites List, Site Remediation cases, CEAs, deed notices, chromate sites and landfills. Look up an ID in <a href="https://www13.state.nj.us/DataMiner/" target="_blank" rel="noopener">NJDEP DataMiner</a>.</p>`;
   }
   function ctxHTML(s) {
     if (STANDALONE) return "";
@@ -1008,6 +1008,13 @@ a { color: var(--pin); }
   }
   async function ensureLayer(k) {
     if (ovLayers[k]) return ovLayers[k];
+    if (OV[k].kind === "wet") {
+      map.getPane("depPane") || (map.createPane("depPane").style.zIndex = 340);
+      ovLayers.wet = L.geoJSON(null, { pane: "depPane", style: { color: OV.wet.hex, weight: 0.8, fillColor: OV.wet.hex, fillOpacity: 0.35 },
+        onEachFeature: (f, l) => l.bindTooltip(`Wetlands · ${esc(titleCase(f.properties.LABEL20 || ""))}`, { sticky: true, className: "site-tip" }) });
+      map.on("moveend", syncWet);
+      return ovLayers.wet;
+    }
     if (OV[k].kind === "tile") {
       map.getPane("depPane") || (map.createPane("depPane").style.zIndex = 340);
       return (ovLayers[k] = new DepTiles("", { dep: OV[k], pane: "depPane", minZoom: OV[k].minZoom, opacity: OV[k].opacity, maxZoom: 20,
@@ -1030,11 +1037,28 @@ a { color: var(--pin); }
     }
     return ovLayers[k];
   }
+  // Wetlands (LU/LC 2020) for the area in view, zoom 14+.
+  let wetReq = 0;
+  async function syncWet() {
+    const lyr = ovLayers.wet;
+    if (!lyr || !ovOn.has("wet")) return;
+    if (map.getZoom() < 14) { lyr.clearLayers(); return; }
+    const b = map.getBounds(), id = ++wetReq;
+    const q = new URLSearchParams({ where: "TYPE20='WETLANDS'", geometry: [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()].join(","), geometryType: "esriGeometryEnvelope",
+      inSR: 4326, outSR: 4326, spatialRel: "esriSpatialRelIntersects", outFields: "LABEL20", maxAllowableOffset: 0.00002, resultRecordCount: 2000, f: "geojson" });
+    try {
+      const r = await fetch("https://services1.arcgis.com/ze0XBzU1FXj94DJq/ArcGIS/rest/services/NJ_Land_Use_Land_Cover_2020/FeatureServer/0/query?" + q);
+      const fc = await r.json();
+      if (id !== wetReq) return;
+      lyr.clearLayers(); lyr.addData(fc);
+    } catch {}
+  }
   async function toggleOv(k, on) {
     const lyr = await ensureLayer(k);
     if (!lyr) return false;
     if (on) { ovOn.add(k); lyr.addTo(map); } else { ovOn.delete(k); map.removeLayer(lyr); }
     if (k === "bus") syncBus();
+    if (k === "wet") syncWet();
     try { localStorage.setItem("round4-overlays", JSON.stringify([...ovOn])); } catch {}
     return true;
   }
