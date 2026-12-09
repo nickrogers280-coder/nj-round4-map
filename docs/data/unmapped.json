@@ -14122,7 +14122,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Completed inclusionary for-sale development; 6 of the original 7 affordable 3-bedroom homes remain (one lost to foreclosure)",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14151,7 +14151,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "One moderate-income 2-bedroom condominium, completed 1991",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14166,7 +14166,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "Order para. 6",
+     "notes": "Group home bedrooms"
+    }
+   ],
    "site_id": "evesham-prior-38-fourth-street-community-options",
    "county": "Burlington",
    "municipality": "Evesham",
@@ -14180,7 +14188,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Community Options owns and operates an additional group home facility on Fourth Street that has 4 bedrooms available to clients. This facility has a 30 year deed restriction that was put in place in 2018.",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14195,7 +14203,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "Order para. 6",
+     "notes": "Group home bedrooms"
+    }
+   ],
    "site_id": "evesham-prior-83-north-locust-avenue-community-options",
    "county": "Burlington",
    "municipality": "Evesham",
@@ -14209,7 +14225,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "A 4-bedroom group home on North Locust Avenue is owned and operated by Community Options Inc. The facility has 30 year affordability controls that were put in place in 2018.",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14224,7 +14240,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 64,
+     "units": 64,
+     "page": "Order para. 7",
+     "notes": "Third Round rental bonus (Cornerstone at Marlton)"
+    }
+   ],
    "site_id": "evesham-r3-4-executive-drive-walters-group-evesham",
    "county": "Burlington",
    "municipality": "Evesham",
@@ -14238,7 +14262,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "WFAR Workforce Affordable Residential District",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Cornerstone at Marlton is a recently completed 100% affordable rental community consisting of one, two, and three-bedroom apartments available to low and moderate income households. The 8.7-acre property is currently vacant and is located on the west side of Executive Drive.",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14267,7 +14291,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "C-1 District and Tri-Towne Redevelopment",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "The Inwood at Renaissance Square: mixed-use redevelopment of the former Tri-Towne Plaza with 338 homes (34 affordable)",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14282,7 +14306,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 28,
+     "units": 33,
+     "page": "Order para. 7",
+     "notes": "Third Round rental bonus (Fieldstone / Barclay)"
+    }
+   ],
    "site_id": "evesham-r3-880-890-route-70-east-barclay-chase-fiel",
    "county": "Burlington",
    "municipality": "Evesham",
@@ -14296,7 +14328,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "C-1 District and Aristone Redevelopment",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Completed inclusionary mixed-use development (Aristone Tract): 271 homes in seven buildings, 6,000 sf commercial, clubhouse",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14325,7 +14357,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Former Harvest House furniture store; historic Stokes-Evans House moved toward East Main Street and renovated, with a four-story residential building (15% affordable) behind it",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14354,7 +14386,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "Industrial Park District",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Winding Brook is an attached single family (townhouse) community located on the east side of Sharp Road, just south of the Sharp Road Apartments (MEND) site. Until a few years ago, the properties along Sharp Road had been in the IP Industrial zone as had been recommended in the 1990 Master Plan.",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14383,7 +14415,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "LD District",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Berkshire Woods is an attached single family (townhouse) community located on the east side of North Elmwood Road. The site is within the LD zoning district and the MDR (moderate density residential) Overlay.",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14412,7 +14444,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "AH-1A District",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Congregate independent living facility with 161 suites (177 beds); 24 affordable senior rental studio units (15% set-aside)",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14441,7 +14473,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "Senior housing (Arbor Terrace Marlton) on a formerly vacant lot of the Marlton Executive Campus office park, credited 11 affordable units",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14455,7 +14487,7 @@
    "unmapped_reason": "Lot not found on block"
   },
   {
-   "build_status": "Approved, not built",
+   "build_status": "Not developed yet",
    "bonus": [],
    "site_id": "evesham-r3-870-874-route-70-east-careone-at-evesham",
    "county": "Burlington",
@@ -14470,7 +14502,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Approved",
+   "site_status": "Approved, not built (per plan)",
    "existing_conditions": "The property located at 870-874 Route 70 East is currently developed with the CareOne at Evesham continuing care facility and contains 68 assisted living and Alzheimer\u2019s units in Building A and 159 skilled nursing beds in Building B. The facility was initially approved in 1998 and opened in 2000. In the Spring of 2024, the developer was granted an amended approval to allow for an expansion of the",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14485,7 +14517,15 @@
   },
   {
    "build_status": "Not developed yet",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "100% affordable with municipal contribution",
+     "credits": 6,
+     "units": 6,
+     "page": "Order para. 9 (OCR)",
+     "notes": "Township-owned 100% affordable for-sale; OCR reads \"6 6 12\". Order totals 33 bonus credits; the 19 Cooper/Ballerini rows are unreadable in OCR (draft plan claimed 6 for 19 Cooper)"
+    }
+   ],
    "site_id": "evesham-94-tenth-street-vfw-site",
    "county": "Burlington",
    "municipality": "Evesham",
@@ -14499,7 +14539,7 @@
    "set_aside": "100%",
    "max_density_du_ac": 2.5,
    "zoning": "Pinelands; now single-family at 2.5 du/ac",
-   "site_status": "Township-owned; 100% affordable under current zoning (order 4/29/2026)",
+   "site_status": "Township-owned; 100% affordable planned under current zoning (order 4/29/2026); not built",
    "existing_conditions": "VFW post building and parking on a 1.5-acre Pinelands Regional Growth Area tract with some wetlands; purchased by the Township",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14537,8 +14577,16 @@
    "unmapped_reason": "'TENTH' matches 14 lots; add block/lot"
   },
   {
-   "build_status": "Approved, not built",
-   "bonus": [],
+   "build_status": "Not developed yet",
+   "bonus": [
+    {
+     "category": "Age-restricted",
+     "credits": 1,
+     "units": 28,
+     "page": "Order para. 9",
+     "notes": "Senior rental bonus"
+    }
+   ],
    "site_id": "evesham-dpw-site",
    "county": "Burlington",
    "municipality": "Evesham",
@@ -14552,7 +14600,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Fourth Round RDP mechanism (order 4/29/2026); Planning Board approved age-restricted apartments June 2026 (news report)",
+   "site_status": "Fourth Round RDP mechanism (order 4/29/2026); Planning Board approved age-restricted apartments June 2026 (news report); not built",
    "existing_conditions": "Former Township Department of Public Works property",
    "plan_doc": "Evesham Certificate of Compliance 4/29/2026 (OCR)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/L18425CertificateofCompliance.pdf?VersionId=M2aC7gVpn33sc3r3yUN9AyrjrRmAeBz.",
@@ -14567,7 +14615,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 16,
+     "units": 16,
+     "page": "Order para. 6",
+     "notes": ""
+    }
+   ],
    "site_id": "evesham-prior-inglis-house-gardens",
    "county": "Burlington",
    "municipality": "Evesham",
@@ -14581,7 +14637,7 @@
    "set_aside": "100%",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Completed",
+   "site_status": "Built",
    "existing_conditions": "16 one-bedroom low-income rentals for adults with physical disabilities (HUD 811), controls 40 years from 2003",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
@@ -14610,7 +14666,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Completed 2016",
+   "site_status": "Built 2016",
    "existing_conditions": "Five apartments in two buildings; three deed restricted as affordable in 2016 (30 years)",
    "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
