@@ -6,20 +6,23 @@ jobs:
     steps:
       - run: |
           set +e
-          j() { echo "=== $1"; curl -sL -m 60 "$1" | python3 -c "import sys,json
-          try:
-            d=json.load(sys.stdin)
-          except Exception as e:
-            print('not json'); sys.exit()
-          for k in ('title','type','url','name'):
-            if k in d: print(k,':',d[k])
-          for k in ('folders','services','layers'):
-            for x in d.get(k,[]) or []: print(' ',k,x if isinstance(x,str) else (x.get('name'),x.get('type'),x.get('id')))
-          if 'dataSource' in str(d)[:200000]:
-            import re; print(set(re.findall(r'https?://[^\"]*(?:MapServer|FeatureServer)[^\"]*', json.dumps(d)))
-          " ; }
-          j "https://www.arcgis.com/sharing/rest/content/items/7f614776818e4b8580a95efd30528ebe?f=json"
-          j "https://www.arcgis.com/sharing/rest/content/items/c77c09b36a694d3a9e875c238eb72ac0?f=json"
-          echo "=== experience data"; curl -sL -m 60 "https://www.arcgis.com/sharing/rest/content/items/c77c09b36a694d3a9e875c238eb72ac0/data?f=json" | grep -o 'https\?://[^"]*\(MapServer\|FeatureServer\)[^"]*\|"itemId":"[^"]*"' | sort -u | head -30
-          j "https://mapsdep.nj.gov/arcgis/rest/services?f=json"
-          for f in Features Features/Environmental_admin Features/Land_lu Features/Utilities Features/Water Features/Environmental Features/Hydrography; do j "https://mapsdep.nj.gov/arcgis/rest/services/$f?f=json"; done
+          cat > p.py <<'PY'
+          import json, sys, urllib.request
+          def get(u):
+              try:
+                  return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=60))
+              except Exception as e:
+                  return {"error": str(e)}
+          it = get("https://www.arcgis.com/sharing/rest/content/items/7f614776818e4b8580a95efd30528ebe?f=json")
+          print("SEWER ITEM", it.get("title"), it.get("url"))
+          for u in sys.argv[1:]:
+              d = get(u + "?f=json")
+              print("===", u, "|", d.get("name"), "|", d.get("geometryType"), "| maxRecord", d.get("maxRecordCount"), d.get("error", ""))
+              print("   fields:", ", ".join(f["name"] for f in d.get("fields", []) or [])[:600])
+              for l in d.get("layers", []) or []:
+                  print("   layer", l["id"], l["name"])
+              c = get(u + "/query?where=1%3D1&returnCountOnly=true&f=json")
+              print("   count:", c.get("count"))
+          PY
+          B=https://mapsdep.nj.gov/arcgis/rest/services/Features
+          python3 p.py $B/Utilities/MapServer $B/Utilities/MapServer/13 $B/Land/MapServer/55 $B/Land/MapServer/57 $B/Environmental_NJEMS/MapServer $B/Environmental_NJEMS/MapServer/0 $B/Environmental_NJEMS/MapServer/24 $B/Hydrography/MapServer/22 $B/Land/MapServer
