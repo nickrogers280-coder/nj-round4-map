@@ -16868,7 +16868,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Unknown",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "haddonfield-r3-26-tanner-st",
    "county": "Camden",
@@ -16883,7 +16883,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Acquired; renovation by end of 2025",
+   "site_status": "Acquired; renovation ongoing (existing house)",
    "existing_conditions": "Borough-bought property to be renovated into two affordable rentals (one 2-BR low, one 3-BR moderate)",
    "plan_doc": "Haddonfield Borough Fourth Round HEFSP (Clarke Caton Hintz; adopted 6/4/2025), NJ Courts posting 6/5/2025 (Part 1, 108 pages)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/camden/haddonfield-boro/25.06.04ADOPTEDHaddonfieldFourthRoundHEFSPPart1.pdf?VersionId=Gohj5ptjgm6RqT_vwjnO3eAvgD2jheZU",
@@ -16912,7 +16912,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Renovated and rented",
+   "site_status": "Built (renovated and rented)",
    "existing_conditions": "One 1-BR low-income affordable rental, renovated and occupied",
    "plan_doc": "Haddonfield Borough Fourth Round HEFSP (Clarke Caton Hintz; adopted 6/4/2025), NJ Courts posting 6/5/2025 (Part 1, 108 pages)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/camden/haddonfield-boro/25.06.04ADOPTEDHaddonfieldFourthRoundHEFSPPart1.pdf?VersionId=Gohj5ptjgm6RqT_vwjnO3eAvgD2jheZU",
