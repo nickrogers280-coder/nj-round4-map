@@ -87,19 +87,44 @@ def esri_geom(g: dict, gtype: str):
     return None
 
 
-def fetch_all(url: str, fields: str, where="1=1", offset=5.0, chunk=500) -> list[tuple]:
-    """Every feature of a layer, as (attributes, geometry in State Plane feet)."""
+def fetch_all(url: str, fields: str, where="1=1", offset=5.0, chunk=250) -> list[tuple]:
+    """Every feature of a layer, as (attributes, geometry in State Plane feet).
+
+    Falls back to outFields=* if the named fields are rejected, and gives up on a layer after
+    five chunks in a row fail, so one bad service can't eat the whole run."""
     ids = sorted(call(url, {"where": where, "returnIdsOnly": "true"}).get("objectIds") or [])
-    out = []
+    out, fails = [], 0
     for i in range(0, len(ids), chunk):
-        d = call(url, {"objectIds": ",".join(map(str, ids[i:i + chunk])), "outFields": fields, "outSR": 3424,
-                       "returnGeometry": "true", "maxAllowableOffset": offset})
+        part = ",".join(map(str, ids[i:i + chunk]))
+        q = {"objectIds": part, "outFields": fields, "outSR": 3424, "returnGeometry": "true", "maxAllowableOffset": offset}
+        d = call(url, q, tries=2)
+        if not d and fields != "*":
+            fields = q["outFields"] = "*"
+            d = call(url, q, tries=2)
+        if not d:
+            fails += 1
+            if fails >= 5:
+                print(f"  giving up on {url} after {i // chunk + 1} chunks", flush=True)
+                break
+            continue
+        fails = 0
         for f in d.get("features", []):
             g = esri_geom(f.get("geometry"), d.get("geometryType", ""))
             if g is not None and not g.is_empty:
                 out.append((f["attributes"], g))
-    print(f"  {url.split('/Features/')[1]}: {len(out)} of {len(ids)} features")
+    print(f"  {url.split('/rest/services/')[1]}: {len(out)} of {len(ids)} features", flush=True)
+    if out:
+        print(f"    fields: {', '.join(list(out[0][0])[:40])}", flush=True)
     return out
+
+
+def pick(a: dict, *keys) -> str:
+    """First non-empty attribute among alternate field names."""
+    for k in keys:
+        v = a.get(k)
+        if v not in (None, "", " "):
+            return str(v).strip()
+    return ""
 
 
 def main():
@@ -163,9 +188,9 @@ def main():
         flags = [lbl for k, lbl in (("CONFIRMED_CONTAMINATION", "confirmed contamination"), ("CEA", "CEA"), ("DEED_NOTICE", "deed notice"),
                                     ("ENG_CONTROL", "engineering control"), ("REGULATED_UST", "regulated UST"), ("NON_REGULATED_UST", "UST"),
                                     ("UHO", "home heating oil tank"), ("NPL", "Superfund")) if yes(k)]
-        item = {"kind": "srp", "label": "Site Remediation case", "name": (a.get("PI_NAME") or "")[:80], "id": str(a.get("PREFERRED_ID") or ""),
-                "status": (a.get("CASE_STATUS") or "").strip(), "closed": str(a.get("CLOSED_DATE") or "")[:10] if a.get("CLOSED_DATE") else "",
-                "flags": flags, "address": (a.get("ADDRESS") or "").strip()}
+        item = {"kind": "srp", "label": "Site Remediation case", "name": pick(a, "PI_NAME", "SITE_NAME", "NAME")[:80], "id": pick(a, "PREFERRED_ID", "PREF_ID", "PI_NUMBER"),
+                "status": pick(a, "CASE_STATUS", "STATUS"), "closed": str(a.get("CLOSED_DATE") or "")[:10] if a.get("CLOSED_DATE") else "",
+                "flags": flags, "address": pick(a, "ADDRESS", "SITE_ADDRESS", "STREET")}
         if isinstance(a.get("CLOSED_DATE"), (int, float)):
             item["closed"] = time.strftime("%Y-%m-%d", time.gmtime(a["CLOSED_DATE"] / 1000))
         for pin in on:
