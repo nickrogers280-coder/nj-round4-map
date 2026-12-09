@@ -9574,7 +9574,15 @@
   },
   {
    "build_status": "Not developed yet",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Former retail / office / commercial",
+     "credits": 2,
+     "units": 7,
+     "page": "41-42",
+     "notes": "Redevelopment bonus"
+    }
+   ],
    "site_id": "roseland-10-eisenhower-pkwy",
    "county": "Essex",
    "municipality": "Roseland",
@@ -9588,10 +9596,10 @@
    "set_aside": "20%",
    "max_density_du_ac": null,
    "zoning": "B-2 (to be rezoned)",
-   "site_status": "Proposed; to be rezoned",
+   "site_status": "Proposed; not built (to be rezoned)",
    "existing_conditions": "Small vacant structure and parking",
-   "plan_doc": "Roseland Amended Fourth Round HEFSP (Colliers, Feb 9, 2026; original adopted 6/30/25; amendment adoption line blank)",
-   "plan_url": "https://drive.google.com/file/d/1cdI8dKaY6xHc2wI10TuX5xFqo4NsQE8W/view",
+   "plan_doc": "Roseland Amended Fourth Round HEFSP (adopted March 9, 2026, endorsed March 10, 2026)",
+   "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/essex/roseland-boro/31226RoselandLtrtoCourtenclMarch15documentsfinalsPart1.pdf?VersionId=DNt6QVJOyT4R86g0epQxOn42KeFvuL.x",
    "plan_page": "41-42",
    "notes": "33 stacked multifamily units in developer concept; 7 family rental + 2 redevelopment bonus = 9 credits.",
    "zone": {
@@ -9616,7 +9624,7 @@
     "parking": "",
     "other_standards": "",
     "ordinance_status": "Rezoning intended; ordinance not in plan",
-    "plan_doc": "Roseland Amended Fourth Round HEFSP (Colliers, Feb 9, 2026; original adopted 6/30/25; amendment adoption line blank)",
+    "plan_doc": "Roseland Amended Fourth Round HEFSP (adopted March 9, 2026, endorsed March 10, 2026)",
     "plan_page": "41"
    },
    "units_total": 33,
@@ -9627,7 +9635,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 2,
+     "units": 8,
+     "page": "34",
+     "notes": "Prior Round rental bonus"
+    }
+   ],
    "site_id": "roseland-prior-arbor-terrace",
    "county": "Essex",
    "municipality": "Roseland",
@@ -9641,10 +9657,10 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing",
+   "site_status": "Built (existing assisted living)",
    "existing_conditions": "100-unit assisted living facility; 10% of beds Medicaid-eligible",
-   "plan_doc": "Roseland Amended Fourth Round HEFSP (Colliers, Feb 9, 2026; original adopted 6/30/25; amendment adoption line blank)",
-   "plan_url": "https://drive.google.com/file/d/1cdI8dKaY6xHc2wI10TuX5xFqo4NsQE8W/view",
+   "plan_doc": "Roseland Amended Fourth Round HEFSP (adopted March 9, 2026, endorsed March 10, 2026)",
+   "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/essex/roseland-boro/31226RoselandLtrtoCourtenclMarch15documentsfinalsPart1.pdf?VersionId=DNt6QVJOyT4R86g0epQxOn42KeFvuL.x",
    "plan_page": "33-34",
    "notes": "8 units + 2 rental bonus = 10 Prior Round credits. No address/block/lot given.",
    "zone": null,
@@ -9656,7 +9672,15 @@
   },
   {
    "build_status": "Under construction",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 32,
+     "units": 32,
+     "page": "38-39",
+     "notes": "Third Round rental bonus"
+    }
+   ],
    "site_id": "roseland-r3-146-harrison-ave-kk",
    "county": "Essex",
    "municipality": "Roseland",
@@ -9672,8 +9696,8 @@
    "zoning": "R-10/AH-4",
    "site_status": "Under construction; expected end of 2026",
    "existing_conditions": "Former Bobst North America light industrial/office tract; under construction with 177 apartments (Lot 24.052) and 34 townhouses (Lot 24.053)",
-   "plan_doc": "Roseland Amended Fourth Round HEFSP (Colliers, Feb 9, 2026; original adopted 6/30/25; amendment adoption line blank)",
-   "plan_url": "https://drive.google.com/file/d/1cdI8dKaY6xHc2wI10TuX5xFqo4NsQE8W/view",
+   "plan_doc": "Roseland Amended Fourth Round HEFSP (adopted March 9, 2026, endorsed March 10, 2026)",
+   "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/essex/roseland-boro/31226RoselandLtrtoCourtenclMarch15documentsfinalsPart1.pdf?VersionId=DNt6QVJOyT4R86g0epQxOn42KeFvuL.x",
    "plan_page": "37-38",
    "notes": "32 units + 32 rental bonus to Round 3. Original lots 24.03 and 24.05 subdivided.",
    "zone": {
@@ -9698,7 +9722,7 @@
     "parking": "",
     "other_standards": "",
     "ordinance_status": "Adopted Ord. 09-2020/10-2020 (5/19/2020)",
-    "plan_doc": "Roseland Amended Fourth Round HEFSP (Colliers, Feb 9, 2026; original adopted 6/30/25; amendment adoption line blank)",
+    "plan_doc": "Roseland Amended Fourth Round HEFSP (adopted March 9, 2026, endorsed March 10, 2026)",
     "plan_page": "37-38"
    },
    "units_total": 211,
@@ -9725,8 +9749,8 @@
    "zoning": "R-11/AH-5",
    "site_status": "Approved, not built",
    "existing_conditions": "Part of the former Bobst tract reserved for future senior housing (to be redeveloped by others)",
-   "plan_doc": "Roseland Amended Fourth Round HEFSP (Colliers, Feb 9, 2026; original adopted 6/30/25; amendment adoption line blank)",
-   "plan_url": "https://drive.google.com/file/d/1cdI8dKaY6xHc2wI10TuX5xFqo4NsQE8W/view",
+   "plan_doc": "Roseland Amended Fourth Round HEFSP (adopted March 9, 2026, endorsed March 10, 2026)",
+   "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/essex/roseland-boro/31226RoselandLtrtoCourtenclMarch15documentsfinalsPart1.pdf?VersionId=DNt6QVJOyT4R86g0epQxOn42KeFvuL.x",
    "plan_page": "38",
    "notes": "12 age-restricted rental units to Round 3.",
    "zone": {
@@ -9751,7 +9775,7 @@
     "parking": "",
     "other_standards": "",
     "ordinance_status": "Adopted Ord. 09-2020/10-2020 (5/19/2020)",
-    "plan_doc": "Roseland Amended Fourth Round HEFSP (Colliers, Feb 9, 2026; original adopted 6/30/25; amendment adoption line blank)",
+    "plan_doc": "Roseland Amended Fourth Round HEFSP (adopted March 9, 2026, endorsed March 10, 2026)",
     "plan_page": "38"
    },
    "units_total": 65,
@@ -44520,6 +44544,57 @@
     "ordinance_status": "Adopted Ord. 1832-2021 (12/15/2020)",
     "plan_doc": "West Caldwell Amended 2025 HEFSP (Colliers, Feb 12, 2026; PB adoption line blank; 2025 HEFSP adopted 6/23/25)",
     "plan_page": "67"
+   },
+   "blocks_lots": "",
+   "units_total": null,
+   "units_basis": "total not stated in the plan",
+   "units_estimate": false,
+   "unmapped_reason": "Zone covers an area described in the plan, not listed lots"
+  },
+  {
+   "site_id": "zone-roseland-mandatory-set-aside",
+   "county": "Essex",
+   "municipality": "Roseland",
+   "round": "Round 4",
+   "site_name": "Mandatory affordable set-aside",
+   "address": "",
+   "site_acres": null,
+   "mechanism": "Inclusionary zoning",
+   "total_units": null,
+   "affordable_units": null,
+   "set_aside": "20% for-sale and rental",
+   "max_density_du_ac": null,
+   "zoning": "",
+   "site_status": "Adopted Ord. 06-2026 (3/10/2026)",
+   "existing_conditions": "Town-wide",
+   "plan_doc": "Roseland Ord. 06-2026 (ecode360 LF2643942)",
+   "plan_url": "",
+   "plan_page": "",
+   "notes": "",
+   "zone": {
+    "zone_id": "roseland-mandatory-set-aside",
+    "county": "Essex",
+    "municipality": "Roseland",
+    "zone_code": "",
+    "zone_name": "Mandatory affordable set-aside",
+    "round": "Round 4",
+    "mechanism": "Inclusionary zoning",
+    "applies_to": "Town-wide",
+    "permitted_uses": "Multifamily of 5 or more units at 6 du/ac or more resulting from a rezoning, variance or redevelopment plan",
+    "max_density_du_ac": null,
+    "max_units": null,
+    "set_aside": "20% for-sale and rental",
+    "min_lot_area": "",
+    "min_frontage": "",
+    "max_height": "",
+    "max_building_coverage": "",
+    "max_impervious_coverage": "",
+    "setbacks": "",
+    "parking": "",
+    "other_standards": "Does not apply in the B-1 Business District Overlay Zone (already has a set-aside) or to sites identified in the HEFSP. (\u00a730-1104)",
+    "ordinance_status": "Adopted Ord. 06-2026 (3/10/2026)",
+    "plan_doc": "Roseland Ord. 06-2026 (ecode360 LF2643942)",
+    "plan_page": ""
    },
    "blocks_lots": "",
    "units_total": null,
