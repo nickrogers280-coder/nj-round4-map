@@ -588,3 +588,10 @@ Salem,Carneys Point,168.01,294,not mapped,OCR/parse artifact of the address 294-
 Salem,Carneys Point,168.01,394,not mapped,OCR/parse artifact of the address 294-394 Merion Avenue (Moores Landing is Block 168.01 Lot 1),Carneys Point 2025 HEFSP
 Salem,Carneys Point,45,175,not mapped,Parse artifact of the address 175 Penns Grove-Auburn Road (Sandy Ridge is Block 45 Lot 33),Carneys Point 2025 HEFSP
 Salem,Mannington,1,6,not mapped,OCR of the AH-1 zoning map label (the map is for Block 61 Lot 6),Mannington Ord. 26-02
+Bergen,New Milford,1402,45,"RDP analysis only, not a compliance mechanism","VLA 'Realistic Development Potential Site 2': Borough-owned wooded lot at Main St & Boulevard, 0.84 developable ac (Hirshfeld Brook through center) counted in the 6-unit Fourth Round RDP; no rezoning and not in Table 22. Worth watching as Borough land.","2025 HEFSP Part 2 (Appendix 2 VLA, OCR)"
+Bergen,New Milford,501,16,"OCR error, not a separate lot","VLA note for Block 501 Lot 9 reads 'contiguous with Block 501, Lot 16'; the row below says Lot 10 is contiguous with Lot 9. Lot 10 is part of the former ShopRite site.","2025 HEFSP Part 2 (Appendix 2 VLA, OCR)"
+Bergen,New Milford,906,9,VLA table: constrained,"Steep slopes, water body and flood hazard areas; Lots 9-12 contiguous but not developable.","2025 HEFSP Part 2 (Appendix 2 VLA, OCR)"
+Bergen,New Milford,906,12,VLA table: constrained,"Steep slopes, water body and flood hazard areas; Lots 9-12 contiguous but not developable.","2025 HEFSP Part 2 (Appendix 2 VLA, OCR)"
+Bergen,New Milford,912,3.01,VLA table: too small,Private lot (Rose Lane); Block 912 Lot 1 is less than 0.83 ac even with contiguous Lot 3.01.,"2025 HEFSP Part 2 (Appendix 2 VLA, OCR)"
+Bergen,New Milford,1301,1,VLA table: constrained,Borough-owned; flood hazard area and water body leave less than 0.83 developable ac.,"2025 HEFSP Part 2 (Appendix 2 VLA, OCR)"
+Bergen,New Milford,1301,2,VLA table: constrained,County-owned; flood hazard area and water body leave less than 0.83 developable ac.,"2025 HEFSP Part 2 (Appendix 2 VLA, OCR)"
