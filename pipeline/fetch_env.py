@@ -163,9 +163,11 @@ def main():
     for kind, (url, label) in POLY_LAYERS.items():
         for a, g in fetch_all(url, "*", offset=2):
             name = next((str(a[k]).strip() for k in ("SITE_NAME", "PI_NAME", "NAME", "FACILITY_NAME", "BDA_NAME", "SITENAME", "FAC_NAME") if a.get(k)), "")
-            pi = next((str(a[k]) for k in ("PI_NUMBER", "PREF_ID", "PREFERRED_ID", "PI_ID", "SITE_ID") if a.get(k)), "")
+            pi = next((str(a[k]) for k in ("PI_NUMBER", "PREF_ID", "PREF_ID_NUM", "PREF_ID_NU", "PREFERRED_ID", "PI_ID", "SITE_ID") if a.get(k)), "")
+            item = {"kind": kind, "label": label, "name": name[:80], "id": pi}
             for pin in touching(g):
-                res[pin]["env"].append({"kind": kind, "label": label, "name": name[:80], "id": pi})
+                if item not in res[pin]["env"]:
+                    res[pin]["env"].append(item)
 
     # Known Contaminated Sites (open cases) and Site Remediation cases
     kcsl = fetch_all(KCSL, "SITE_ID,PI_NAME,ADDRESS,PI_NUMBER,STATUS,REMEDIAL_L,CEA_STATUS,DN_STATUS,EC_STATUS,NPL_STATUS,CATEGORY")
@@ -187,7 +189,7 @@ def main():
         yes = lambda k: str(a.get(k) or "").strip().upper() in ("Y", "YES", "TRUE", "1")  # noqa: E731
         flags = [lbl for k, lbl in (("CONFIRMED_CONTAMINATION", "confirmed contamination"), ("CEA", "CEA"), ("DEED_NOTICE", "deed notice"),
                                     ("ENG_CONTROL", "engineering control"), ("REGULATED_UST", "regulated UST"), ("NON_REGULATED_UST", "UST"),
-                                    ("UHO", "home heating oil tank"), ("NPL", "Superfund")) if yes(k)]
+                                    ("UHOT", "home heating oil tank"), ("NPL", "Superfund")) if yes(k)]
         item = {"kind": "srp", "label": "Site Remediation case", "name": pick(a, "PI_NAME", "SITE_NAME", "NAME")[:80], "id": pick(a, "PREFERRED_ID", "PREF_ID", "PI_NUMBER"),
                 "status": pick(a, "CASE_STATUS", "STATUS"), "closed": str(a.get("CLOSED_DATE") or "")[:10] if a.get("CLOSED_DATE") else "",
                 "flags": flags, "address": pick(a, "ADDRESS", "SITE_ADDRESS", "STREET")}
