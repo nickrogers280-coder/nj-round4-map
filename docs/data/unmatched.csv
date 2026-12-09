@@ -74,9 +74,6 @@ dover-prior-age-restricted-rental,Morris,Dover,Age-restricted rental (name illeg
 dover-prior-habitat-spring-baker-ann,Morris,Dover,"Habitat for Humanity - Spring St, Baker St, Ann St",,,No block/lot listed
 east-hanover-prior-nike-bne,Morris,East Hanover,Nike / BNE,96,47.03,Lot not found on block
 east-hanover-prior-nike-bne,Morris,East Hanover,Nike / BNE,96,50.01,Lot not found on block
-hanover-99-mountain-ave-group-home,Morris,Hanover,Morris ARC Group Home - 99 Mountain Ave.,905,16.01,Lot not found on block
-hanover-prior-mountain-ave-arc,Morris,Hanover,Mountain Ave. ARC,908,10.01,Lot not found on block
-hanover-r3-whippany-village,Morris,Hanover,Whippany Village,7402,2.01,Lot not found on block
 mountain-lakes-115-route-46,Morris,Mountain Lakes,115 Route 46,116,5.02,Lot not found on block
 mountain-lakes-115-route-46,Morris,Mountain Lakes,115 Route 46,116,5.06,Lot not found on block
 mountain-lakes-115-route-46,Morris,Mountain Lakes,115 Route 46,116,5.10,Lot not found on block
@@ -131,7 +128,6 @@ maywood-r3-spectrum,Bergen,Maywood,Spectrum for Living,,,No block/lot listed
 maywood-r3-rc-expansion,Bergen,Maywood,West Pleasant Avenue R-C District (apartments over commercial),83,3,Lot not found on block
 maywood-r3-rc-expansion,Bergen,Maywood,West Pleasant Avenue R-C District (apartments over commercial),83,4,Lot not found on block
 maywood-r3-w-pleasant-rdp,Bergen,Maywood,West Pleasant Avenue Redevelopment (Trocano/Maine Evergreen),,,No block/lot listed
-denville-r3-umn-47,Morris,Denville,UMN-47 Palmer Road,40102,4,Lot not found on block
 freehold-twp-r3-three-brooks,Monmouth,Freehold Twp,"The Brooks at Freehold (K. Hovnanian, Three Brooks Rd)",72,88,Lot not found on block
 freehold-twp-r3-regency,Monmouth,Freehold Twp,Regency at Freehold (Parkside at Freehold),,,No lot found at '5 OLD EAGLE'
 freehold-twp-r3-edge,Monmouth,Freehold Twp,The Edge at Freehold (JSM Apartments),,,No lot found at '1101 DEVON'
@@ -1052,8 +1048,6 @@ haddonfield-r3-aho5-haddon-avenue-west,Camden,Haddonfield,Haddon Avenue West (AH
 haddonfield-r3-aho5-haddon-avenue-west,Camden,Haddonfield,Haddon Avenue West (AHO-5 overlay),132,4.02,Lot not found on block
 runnemede-vla-180-9th-ave,Camden,Runnemede,180 9th Ave (Vacant Land Analysis RDP site),135,43.06,Lot not found on block
 runnemede-vla-200-9th-ave,Camden,Runnemede,200 9th Ave (Vacant Land Analysis RDP site),135,43.05,Lot not found on block
-stratford-r3-laurel-mills,Camden,Stratford,Laurel Mills Site,116,14.04,Lot not found on block
-stratford-r3-creekside,Camden,Stratford,Creekside / Former Christian Academy,87.01,6.03,Lot not found on block
 voorhees-r3-bancroft-scattered,Camden,Voorhees,Bancroft Neuro Health scattered group homes and supervised apartments,,,No block/lot listed
 voorhees-r3-qma-group-homes,Camden,Voorhees,Quality Management Associates group homes,,,No block/lot listed
 voorhees-r3-fsbc-oaks-apartments,Camden,Voorhees,Family Services of Burlington County / Oaks Integrated Care supervised apartments,,,No block/lot listed
@@ -2094,3 +2088,80 @@ maplewood-r3-maplewood-country-club-overlay,Essex,Maplewood,Maplewood Country Cl
 maplewood-r3-redevelopment-area-1,Essex,Maplewood,Redevelopment Area 1,31.05,18.01,Lot not found on block
 maplewood-r3-1722-springfield,Essex,Maplewood,1722 Springfield Avenue,,,No lot found at '1722 SPRINGFIELD'
 maplewood-r3-the-gleason,Essex,Maplewood,The Gleason,,,No lot found at '7 W PARKER'
+bloomingdale-r3-meer-tract,Passaic,Bloomingdale,Meer Tract,5105,14.01,Lot not found on block
+bloomingdale-r3-avalon,Passaic,Bloomingdale,Avalon Bloomingdale,5013,67,Lot not found on block
+hawthorne-r3-royal,Passaic,Hawthorne,Royal (Dello Buono),,,No block/lot listed
+hawthorne-r3-chcc,Passaic,Hawthorne,CHCC,,,No block/lot listed
+hawthorne-r3-forest-ave-supportive,Passaic,Hawthorne,Forest Avenue Supportive Housing,,,'FOREST AVE' matches 50 lots; add block/lot
+hawthorne-r3-eccr,Passaic,Hawthorne,"Eastern Christian Children's Retreat (Surrey Place, Goffle Hill Road, Rock Ledge Road)",,,'SURREY PL' matches 13 lots; add block/lot
+hawthorne-prior-westervelt-ddr,Passaic,Hawthorne,Westervelt Developmental Disabilities Residence,,,No block/lot listed
+hawthorne-prior-van-dyke,Passaic,Hawthorne,Van Dyke Assisted Living,,,No block/lot listed
+littlefalls-downtown-rp-remainder,Passaic,Little Falls,"Downtown Redevelopment Plan remainder (Sub-Districts B, C and D)",,,No block/lot listed
+littlefalls-tv-cbd-remainder,Passaic,Little Falls,TV-CBD Zone remainder,,,No block/lot listed
+littlefalls-r3-tv-md,Passaic,Little Falls,Transit Village Medium Density (TV-MD) Zone,79,1.03,Lot not found on block
+littlefalls-r3-115-main-st,Passaic,Little Falls,115 Main Street (Manor at Little Falls),97,12,Lot not found on block
+north-haledon-eccr-28a-peters,Passaic,North Haledon,"Eastern Christian Children's Retreat group home, 28A Peters Lane",,,'PETERS' matches 14 lots; add block/lot
+north-haledon-r3-belmont-estates,Passaic,North Haledon,Belmont Estates Urban Renewal,30,3,Lot not found on block
+north-haledon-r3-belmont-estates,Passaic,North Haledon,Belmont Estates Urban Renewal,30,13.02,Lot not found on block
+north-haledon-r3-belmont-estates,Passaic,North Haledon,Belmont Estates Urban Renewal,30,14,Lot not found on block
+north-haledon-r3-belmont-estates,Passaic,North Haledon,Belmont Estates Urban Renewal,30,27,Lot not found on block
+north-haledon-r3-belmont-estates,Passaic,North Haledon,Belmont Estates Urban Renewal,30,27.02,Lot not found on block
+north-haledon-prior-india-quarry,Passaic,North Haledon,India Quarry (K. Hovnanian),,,No block/lot listed
+north-haledon-prior-squaw-brook-run,Passaic,North Haledon,Squaw Brook Run (Cahill),,,No block/lot listed
+north-haledon-prior-summit-point,Passaic,North Haledon,Summit Point (Laino),,,No block/lot listed
+pompton-lakes-ap-site-lidl,Passaic,Pompton Lakes,"A&P Site / Block 100, Lot 8 Redevelopment Plan (Lidl - Pompton Lakes Town Square)",100,8.02,Lot not found on block
+pompton-lakes-519-ringwood-veterans,Passaic,Pompton Lakes,"Passaic County veterans housing, 519 Ringwood Avenue (former DPW/Recycle Center site)",,,No block/lot listed
+pompton-lakes-r3-senior-housing,Passaic,Pompton Lakes,Pompton Lakes Senior Housing,107,17,Lot not found on block
+pompton-lakes-r3-bethesda,Passaic,Pompton Lakes,Bethesda Lutheran Homes and Services Inc. group home,,,No block/lot listed
+pompton-lakes-r3-community-options-1,Passaic,Pompton Lakes,Community Options Inc. group home (4),,,No block/lot listed
+pompton-lakes-r3-community-options-2,Passaic,Pompton Lakes,Community Options Inc. group home (2),,,No block/lot listed
+pompton-lakes-r3-catholic-charities-1,Passaic,Pompton Lakes,Catholic Charities group home (4),,,No block/lot listed
+pompton-lakes-r3-catholic-charities-2,Passaic,Pompton Lakes,Catholic Charities group home (7),,,No block/lot listed
+pompton-lakes-r3-capadogli,Passaic,Pompton Lakes,Capadogli (Wanaque and Lenox) (Downtown Redevelopment Area),6300,25,Lot not found on block
+pompton-lakes-r3-capadogli,Passaic,Pompton Lakes,Capadogli (Wanaque and Lenox) (Downtown Redevelopment Area),6300,28,Lot not found on block
+pompton-lakes-r3-714-720-hamburg-tpk,Passaic,Pompton Lakes,714-720 Hamburg Turnpike,,,No block/lot listed
+ringwood-r3-greenwood-lake-tpke,Passaic,Ringwood,Greenwood Lake Turnpike Inclusionary Zone,738,48,Lot not found on block
+stratford-east-laurel-road-rdp,Camden,Stratford,East Laurel Road Redevelopment Area,40,6,Lot not found on block
+stratford-r3-laurel-mills,Camden,Stratford,Laurel Mills Site,116,14.04,Lot not found on block
+stratford-r3-creekside,Camden,Stratford,Creekside / Former Christian Academy,87.01,6.03,Lot not found on block
+hanover-99-mountain-ave-group-home,Morris,Hanover,Morris ARC Group Home - 99 Mountain Ave.,905,16.01,Lot not found on block
+hanover-prior-mountain-ave-arc,Morris,Hanover,Mountain Ave. ARC,908,10.01,Lot not found on block
+hanover-r3-whippany-village,Morris,Hanover,Whippany Village,7402,2.01,Lot not found on block
+hanover-r3-pine-plaza,Morris,Hanover,"Pine Plaza Redevelopment (JMF; market-rate townhouses, affordable off-site)",4001,10,Lot not found on block
+hanover-r3-pine-plaza,Morris,Hanover,"Pine Plaza Redevelopment (JMF; market-rate townhouses, affordable off-site)",4001,11,Lot not found on block
+hanover-r3-pine-plaza,Morris,Hanover,"Pine Plaza Redevelopment (JMF; market-rate townhouses, affordable off-site)",4001,12,Lot not found on block
+hanover-r3-pine-plaza,Morris,Hanover,"Pine Plaza Redevelopment (JMF; market-rate townhouses, affordable off-site)",4001,13,Lot not found on block
+hanover-r3-pine-plaza,Morris,Hanover,"Pine Plaza Redevelopment (JMF; market-rate townhouses, affordable off-site)",4001,14,Lot not found on block
+denville-r3-ram-toll,Morris,Denville,RAM Associates / Toll Bros,40001,4,Lot not found on block
+denville-r3-ram-toll,Morris,Denville,RAM Associates / Toll Bros,40203,1,Lot not found on block
+denville-r3-redmond-press,Morris,Denville,Redmond Press,31207,16,Lot not found on block
+denville-r3-redmond-press,Morris,Denville,Redmond Press,31207,17,Lot not found on block
+denville-r3-bacala,Morris,Denville,Bacala Group (382 Franklin Road),21101,5,Lot not found on block
+denville-r3-lennar,Morris,Denville,Lennar Homes,30601,18,Lot not found on block
+denville-r3-habitat,Morris,Denville,Habitat for Humanity,,,No block/lot listed
+denville-r3-mcha-family-sales,Morris,Denville,Morris County Housing Authority family sales,,,No block/lot listed
+denville-r3-palmar,Morris,Denville,Palmar Subdivision,,,No block/lot listed
+denville-prior-cooks-pond,Morris,Denville,Cook's Pond,,,No block/lot listed
+denville-prior-peer-place,Morris,Denville,Peer Place (Morris County Housing Authority),,,No block/lot listed
+denville-r3-umn-47,Morris,Denville,UMN-47 Palmer Road,40102,4,Lot not found on block
+woodland-park-bank-of-new-york,Passaic,Woodland Park,Bank of New York site,85,7.01,Lot not found on block
+woodland-park-bank-of-new-york,Passaic,Woodland Park,Bank of New York site,85,7.02,Lot not found on block
+woodland-park-bank-of-new-york,Passaic,Woodland Park,Bank of New York site,85,13.01,Lot not found on block
+woodland-park-r3-garret-pointe,Passaic,Woodland Park,Garret Pointe,85,14,Lot not found on block
+salem-senior-village,Salem,Salem,Salem Senior Village Apartments,,,'HIRES' matches 8 lots; add block/lot
+salem-historic-homes,Salem,Salem,Salem Historic Homes I & II / Carpenter Street Redevelopment Plan,,,No block/lot listed
+salem-nelson-house,Salem,Salem,Nelson House - Washington Hall Condominiums,,,No block/lot listed
+salem-community-complex,Salem,Salem,City of Salem Community Complex,,,No block/lot listed
+manville-south-main-rehab-area,Somerset,Manville,South Main Street Rehabilitation Area,,,No block/lot listed
+manville-r3-arc-group-home,Somerset,Manville,ARC Community Housing Opportunity (ARC of Somerset County),,,No block/lot listed
+montgomery-pike-run,Somerset,Montgomery,Pike Run (Bellemead) - extension of expiring controls,5001,1,Lot not found on block
+montgomery-r3-grove,Somerset,Montgomery,Grove at Montgomery (Country Club Meadows PUD),4001,33,Lot not found on block
+montgomery-r3-grove,Somerset,Montgomery,Grove at Montgomery (Country Club Meadows PUD),4001,33.01,Lot not found on block
+montgomery-r3-grove,Somerset,Montgomery,Grove at Montgomery (Country Club Meadows PUD),5023,2,Lot not found on block
+montgomery-r3-harlingen-village,Somerset,Montgomery,Harlingen Village,6001,33,Lot not found on block
+montgomery-r3-harlingen-village,Somerset,Montgomery,Harlingen Village,6001,34,Lot not found on block
+montgomery-r3-harlingen-village,Somerset,Montgomery,Harlingen Village,6001,34.01,Lot not found on block
+montgomery-r3-harlingen-village,Somerset,Montgomery,Harlingen Village,6001,35,Lot not found on block
+montgomery-r3-harlingen-village,Somerset,Montgomery,Harlingen Village,6001,36,Lot not found on block
+montgomery-prior-delta,Somerset,Montgomery,Delta Community Support Group Home,,,'OPOSSUM' matches 50 lots; add block/lot
+north-plainfield-r3-villa-maria,Somerset,North Plainfield,Villa Maria Site,110,2.14,Lot not found on block
