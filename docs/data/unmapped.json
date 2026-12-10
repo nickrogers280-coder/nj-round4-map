@@ -23414,7 +23414,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "14",
+     "notes": "Prior Round, special needs rental"
+    }
+   ],
    "site_id": "wyckoff-prior-eccr-holly-lodge",
    "county": "Bergen",
    "municipality": "Wyckoff",
@@ -23443,7 +23451,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "14",
+     "notes": "Prior Round, special needs rental"
+    }
+   ],
    "site_id": "wyckoff-prior-eccr-oak-lodge",
    "county": "Bergen",
    "municipality": "Wyckoff",
@@ -23472,7 +23488,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "14",
+     "notes": "Prior Round, special needs rental"
+    }
+   ],
    "site_id": "wyckoff-prior-eccr-willow-lodge",
    "county": "Bergen",
    "municipality": "Wyckoff",
@@ -23530,7 +23554,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 13,
+     "units": 13,
+     "page": "13",
+     "notes": "Prior Round"
+    }
+   ],
    "site_id": "wyckoff-prior-fieldstone-manor",
    "county": "Bergen",
    "municipality": "Wyckoff",
