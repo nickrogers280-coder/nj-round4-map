@@ -21,7 +21,7 @@ Bergen,Bogota,0204,2,25,24,96,64.01:6.03,yes,yes
 Bergen,Carlstadt,0205,4,32,30,94,55:9; 63:17,yes,yes
 Bergen,Cliffside Park,0206,2,0,0,,,,yes
 Bergen,Closter,0207,1,7,7,100,,yes,yes
-Bergen,Cresskill,0208,7,16,13,81,184:0.32; 88:2; 88:3,yes,yes
+Bergen,Cresskill,0208,7,16,16,100,,yes,yes
 Bergen,Demarest,0209,4,41,41,100,,yes,yes
 Bergen,Dumont,0210,1,1,1,100,,yes,yes
 Bergen,East Rutherford,0212,1,45,45,100,,yes,yes
@@ -214,8 +214,9 @@ Mercer,Hopewell Borough,1105,3,11,9,82,25:19; 28:15,yes,yes
 Mercer,Hopewell Twp,1106,3,11,11,100,,,yes
 Mercer,Lawrence Twp,1107,1,49,49,100,,yes,yes
 Mercer,Pennington,1108,3,20,18,90,201:6; 201:7,yes,yes
+Mercer,Princeton,1114,3,102,102,100,,yes,yes
 Mercer,Robbinsville,1112,4,6,6,100,,,yes
-Mercer,West Windsor,1113,4,60,47,78,15.14:1401; 22:3.01; 47:1; 47:2; 47:3; 47:4; 47:5; 5:15; 8:13; 86:2; 86:58; 86:98.02; 9:714.16,yes,yes
+Mercer,West Windsor,1113,4,60,60,100,,yes,yes
 Middlesex,Cranbury,1202,4,14,14,100,,,
 Middlesex,Dunellen,1203,1,6,2,33,34:28; 49:29; 85:2; 86:5,yes,yes
 Middlesex,East Brunswick,1204,3,76,76,100,,,yes
@@ -271,11 +272,15 @@ Monmouth,Sea Bright,1342,5,6,6,100,,yes,yes
 Monmouth,Sea Girt,1343,6,54,54,100,,yes,yes
 Monmouth,Shrewsbury Borough,1344,3,21,19,90,30:13; 30:16,yes,yes
 Monmouth,Spring Lake,1347,3,1,1,100,,yes,yes
+Monmouth,Spring Lake Heights,1348,8,13,13,100,,yes,yes
+Monmouth,Tinton Falls,1349,3,12,12,100,,yes,yes
 Monmouth,Union Beach,1350,2,0,0,,,yes,
 Monmouth,Upper Freehold,1351,6,14,13,93,15:37,yes,yes
 Monmouth,Wall,1352,2,23,23,100,,,yes
 Morris,Boonton (Town),1401,2,0,0,,,yes,yes
+Morris,Boonton Twp,1402,2,3,3,100,,yes,yes
 Morris,Chatham Borough,1404,3,9,9,100,,yes,yes
+Morris,Chatham Twp,1405,1,7,7,100,,yes,yes
 Morris,Chester Borough,1406,4,18,16,89,101:113; 133:2.8,yes,yes
 Morris,Denville,1408,2,20,20,100,,yes,yes
 Morris,Dover,1409,4,51,51,100,,yes,yes
@@ -284,15 +289,16 @@ Morris,Florham Park,1411,7,76,37,49,1281:4; 1401:1.11; 1402:1; 1402:1.01; 1402:1
 Morris,Hanover,1412,2,46,46,100,,yes,yes
 Morris,Harding,1413,2,21,21,100,,yes,yes
 Morris,Jefferson,1414,1,6,6,100,,yes,yes
+Morris,Kinnelon,1415,2,8,8,100,,yes,yes
 Morris,Lincoln Park,1416,3,25,25,100,,yes,yes
 Morris,Long Hill,1430,3,21,14,67,10401:1; 10401:4; 11301:1; 11301:23; 11514:31; 11514:32; 11514:6,,yes
 Morris,Madison,1417,11,13,12,92,2801:4501,yes,yes
-Morris,Mendham Borough,1418,1,7,3,43,101:111; 18.01:5; 201:79; 81:20,yes,yes
+Morris,Mendham Borough,1418,1,7,7,100,,yes,yes
 Morris,Mendham Twp,1419,2,5,2,40,107:21; 143:7; 147:42.15,yes,yes
 Morris,Mine Hill,1420,6,22,20,91,1303:1; 204:1,yes,yes
 Morris,Montville,1421,2,44,44,100,,yes,yes
 Morris,Morris Plains,1423,3,7,6,86,121:1,yes,yes
-Morris,Morris Twp,1422,2,12,8,67,10001:7; 601:1; 9101:4; 9101:5,yes,yes
+Morris,Morris Twp,1422,2,12,12,100,,yes,yes
 Morris,Mount Arlington,1426,1,0,0,,,,
 Morris,Mount Olive,1427,2,11,11,100,,,yes
 Morris,Mountain Lakes,1425,2,22,12,55,116:105; 116:115; 116:3; 116:3X; 116:5; 118.03:9; 6:420; 7:333; 7:415; 7:425,yes,yes
