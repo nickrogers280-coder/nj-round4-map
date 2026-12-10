@@ -28,11 +28,11 @@ Bergen,East Rutherford,0212,1,45,45,100,,yes,yes
 Bergen,Edgewater,0213,3,38,38,100,,yes,yes
 Bergen,Elmwood Park,0211,4,2,2,100,,,yes
 Bergen,Emerson,0214,4,11,11,100,,yes,yes
-Bergen,Englewood,0215,5,22,16,73,1902:501; 2303:30; 2303:6; 2304:35; 2304:9; 2807:1,yes,
+Bergen,Englewood,0215,5,22,22,100,,yes,
 Bergen,Englewood Cliffs,0216,10,46,44,96,1201:10.457; 1201:9.295,yes,yes
 Bergen,Fairview,0218,4,6,6,100,,yes,yes
 Bergen,Fort Lee,0219,1,4,4,100,,yes,yes
-Bergen,Franklin Lakes,0220,2,70,60,86,1406:2; 1406:2.01; 1424.01:1; 1424.01:2; 1424.01:5; 1424.01:6; 1424.01:7; 1424.01:8; 1513:1; 1519.01:1,yes,yes
+Bergen,Franklin Lakes,0220,2,70,70,100,,yes,yes
 Bergen,Garfield,0221,1,0,0,,,,
 Bergen,Glen Rock,0222,1,9,9,100,,yes,yes
 Bergen,Hackensack,0223,3,38,38,100,,yes,yes
@@ -69,7 +69,7 @@ Bergen,Rockleigh,0255,3,3,2,67,105:1,yes,yes
 Bergen,Rutherford,0256,1,36,36,100,,yes,yes
 Bergen,Saddle Brook,0257,4,31,30,97,1710:28,yes,yes
 Bergen,Saddle River,0258,3,15,15,100,,yes,yes
-Bergen,South Hackensack,0259,6,5,3,60,3:17; 3:2,yes,yes
+Bergen,South Hackensack,0259,6,5,5,100,,yes,yes
 Bergen,Teaneck,0260,2,12,11,92,4905:11,yes,yes
 Bergen,Tenafly,0261,3,32,27,84,1009:9; 1011:15; 1011:18; 1301:13; 1301:2,yes,yes
 Bergen,Teterboro,0262,1,0,0,,,,
@@ -78,10 +78,10 @@ Bergen,Waldwick,0264,2,26,26,100,,yes,yes
 Bergen,Wallington,0265,2,25,13,52,7:13; 7:14; 70:1; 70:404; 70:80; 70.01:1.01; 70.01:1.02; 70.01:2; 70.01:4.01; 70.01:4.02; 70.01:4.03; 70.01:4.04,,yes
 Bergen,Washington,,1,9,0,0,10:2.03; 13:71; 17:28; 21:38; 21:73; 4:24; 41:26; 6.01:3.01; 6.02:3,,yes
 Bergen,Washington Twp,0266,5,10,10,100,,yes,yes
-Bergen,Westwood,0267,7,29,24,83,1601:3; 1607:6; 801:16; 801:18; 801:182,yes,yes
+Bergen,Westwood,0267,7,29,29,100,,yes,yes
 Bergen,Wood-Ridge,0269,3,0,0,,,yes,yes
 Bergen,Woodcliff Lake,0268,4,16,15,94,302:1.1,yes,yes
-Bergen,Wyckoff,0270,16,66,61,92,216:12.01; 216:13.04; 222:41.01; 516:2; 516:52,yes,yes
+Bergen,Wyckoff,0270,16,66,66,100,,yes,yes
 Burlington,Beverly,0302,1,12,10,83,1280:5.01; 625:219,,yes
 Burlington,Bordentown City,0303,2,0,0,,,,yes
 Burlington,Bordentown Twp,0304,4,22,18,82,1.01:6; 1.01:9; 57:1.02; 57:1.06,,yes
