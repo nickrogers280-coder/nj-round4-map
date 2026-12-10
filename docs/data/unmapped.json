@@ -6456,7 +6456,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 39,
+     "units": 39,
+     "page": "18",
+     "notes": "Rental bonus toward the 445-unit RDP (112 total, all claimed)"
+    }
+   ],
    "site_id": "franklin-lakes-r3-mccoy-place",
    "county": "Bergen",
    "municipality": "Franklin Lakes",
@@ -6485,7 +6493,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 8,
+     "units": 8,
+     "page": "19",
+     "notes": "Rental bonus toward the 445-unit RDP (112 total, all claimed)"
+    }
+   ],
    "site_id": "franklin-lakes-r3-franklin-manor",
    "county": "Bergen",
    "municipality": "Franklin Lakes",
@@ -49145,6 +49161,57 @@
     "ordinance_status": "Proposed Ch. 37 replacement filed NJ Courts 3/2/2026 (adoption not confirmed)",
     "plan_doc": "Elmwood Park proposed Ordinance repealing/replacing Ch. 37 and proposed Market Street & Vicinity Redevelopment Plan amendment (NJ Courts, posted 3/2/2026)",
     "plan_page": "Ord. pp. 12-13"
+   },
+   "blocks_lots": "",
+   "units_total": null,
+   "units_basis": "total not stated in the plan",
+   "units_estimate": false,
+   "unmapped_reason": "Zone covers an area described in the plan, not listed lots"
+  },
+  {
+   "site_id": "zone-franklin-lakes-mandatory-set-aside",
+   "county": "Bergen",
+   "municipality": "Franklin Lakes",
+   "round": "Round 4",
+   "site_name": "Mandatory set-aside Mandatory affordable housing set-aside ordinance",
+   "address": "",
+   "site_acres": null,
+   "mechanism": "Inclusionary zoning",
+   "total_units": null,
+   "affordable_units": null,
+   "set_aside": "15% rental / 20% for-sale",
+   "max_density_du_ac": null,
+   "zoning": "Mandatory set-aside",
+   "site_status": "Adopted (Third Round); Chapter 135 affordable housing article replaced 3/3/2026 (ecode360 LF2645719)",
+   "existing_conditions": "Town-wide: all multifamily residential development not currently permitted that receives approval or new zoning",
+   "plan_doc": "Franklin Lakes 2025 Fourth Round HEFSP (Kyle + McManus; PB adopted 6/19/2025; filed 6/20/2025)",
+   "plan_url": "",
+   "plan_page": "24 (PDF p. 28)",
+   "notes": "",
+   "zone": {
+    "zone_id": "franklin-lakes-mandatory-set-aside",
+    "county": "Bergen",
+    "municipality": "Franklin Lakes",
+    "zone_code": "Mandatory set-aside",
+    "zone_name": "Mandatory affordable housing set-aside ordinance",
+    "round": "Round 4",
+    "mechanism": "Inclusionary zoning",
+    "applies_to": "Town-wide: all multifamily residential development not currently permitted that receives approval or new zoning",
+    "permitted_uses": "Multifamily residential",
+    "max_density_du_ac": null,
+    "max_units": null,
+    "set_aside": "15% rental / 20% for-sale",
+    "min_lot_area": "",
+    "min_frontage": "",
+    "max_height": "",
+    "max_building_coverage": "",
+    "max_impervious_coverage": "",
+    "setbacks": "",
+    "parking": "",
+    "other_standards": "Third Round ordinance relied on for Fourth Round unmet need. Affordable units per UHAC.",
+    "ordinance_status": "Adopted (Third Round); Chapter 135 affordable housing article replaced 3/3/2026 (ecode360 LF2645719)",
+    "plan_doc": "Franklin Lakes 2025 Fourth Round HEFSP (Kyle + McManus; PB adopted 6/19/2025; filed 6/20/2025)",
+    "plan_page": "24 (PDF p. 28)"
    },
    "blocks_lots": "",
    "units_total": null,
