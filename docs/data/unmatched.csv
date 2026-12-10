@@ -110,7 +110,7 @@ maywood-r3-nipd,Bergen,Maywood,NIPD of New Jersey,,,No block/lot listed
 maywood-r3-spectrum,Bergen,Maywood,Spectrum for Living,,,No block/lot listed
 maywood-r3-rc-expansion,Bergen,Maywood,West Pleasant Avenue R-C District (apartments over commercial),83,3,Lot not found on block
 maywood-r3-rc-expansion,Bergen,Maywood,West Pleasant Avenue R-C District (apartments over commercial),83,4,Lot not found on block
-maywood-r3-w-pleasant-rdp,Bergen,Maywood,West Pleasant Avenue Redevelopment (Trocano/Maine Evergreen),,,No block/lot listed
+maywood-r3-mchr,Bergen,Maywood,Maywood Center for Health and Rehabilitation,,,No block/lot listed
 brielle-route-71-overlay,Monmouth,Brielle,Route 71 Inclusionary Overlay (C-1 parcels on Union Avenue),,,No block/lot listed
 freehold-twp-r3-chesterfield,Monmouth,Freehold Twp,Chesterfield Apartments expansion (Treetop Development),41,5.06,Lot not found on block
 freehold-twp-r3-three-brooks,Monmouth,Freehold Twp,"The Brooks at Freehold (K. Hovnanian, Three Brooks Rd)",72,88,Lot not found on block
@@ -688,6 +688,7 @@ ridgefield-park-prior-bcha-family,Bergen,Ridgefield Park,Bergen County Housing A
 ridgefield-park-prior-special-needs,Bergen,Ridgefield Park,Special needs housing,,,No block/lot listed
 rockleigh-prior-spectrum-for-living,Bergen,Rockleigh,Spectrum for Living supervised apartments,,,No block/lot listed
 saddle-brook-r3-ahoz-2,Bergen,Saddle Brook,AHOZ-2 B-2 Business Zone Overlay 1 (north side of Market St),705,30,Lot not found on block
+saddle-brook-r3-ahoz-2,Bergen,Saddle Brook,AHOZ-2 B-2 Business Zone Overlay 1 (north side of Market St),705,34,Lot not found on block
 saddle-brook-r3-ahoz-3,Bergen,Saddle Brook,AHOZ-3 B-2 Business Zone Overlay 2 (south side of Market St),708,4,Lot not found on block
 saddle-brook-r3-midland-commons-expansion,Bergen,Saddle Brook,Midland Commons Expansion,402,4,Lot not found on block
 saddle-brook-r3-midland-commons-expansion,Bergen,Saddle Brook,Midland Commons Expansion,402,5,Lot not found on block
@@ -2763,3 +2764,31 @@ roxbury-prior-152-mountain,Morris,Roxbury,152 Mountain Avenue group home,,,No bl
 roxbury-prior-buy-down,Morris,Roxbury,Buy-down units,,,No block/lot listed
 washington-twp-morris-r3-community-hope,Morris,Washington Twp (Morris),Community Hope,3.01,7.1,Lot not found on block
 washington-twp-morris-prior-peachtree,Morris,Washington Twp (Morris),Peachtree Village,3.01,20,Lot not found on block
+berkeley-r4-manitou-homes-for-all,Ocean,Berkeley,"Homes for All, Manitou Park",,,No block/lot listed
+berkeley-r4-manitou-phase-4,Ocean,Berkeley,"Homes for All, Manitou Park Phase 4",,,No block/lot listed
+berkeley-r4-ocean-inc-1,Ocean,Berkeley,"OCEAN, Inc. No. 1",39,110.01,Lot not found on block
+berkeley-r4-ocean-inc-2,Ocean,Berkeley,"OCEAN, Inc. No. 2",569,14,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",6,33,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",8,29,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",8,30,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",10.01,1,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",10.01,2,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",10.01,3,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",10.01,4,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",10.01,5,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",11.01,1,Lot not found on block
+barnegat-light-r4-aho-north,Ocean,Barnegat Light,"Affordable housing overlay, Broadway and Central Avenue (4th to 10th Streets)",11.01,2,Lot not found on block
+barnegat-light-r4-aho-south,Ocean,Barnegat Light,"Affordable housing overlay, Central Avenue (14th to 19th Streets)",30,4,Lot not found on block
+barnegat-light-r4-aho-south,Ocean,Barnegat Light,"Affordable housing overlay, Central Avenue (14th to 19th Streets)",30,5,Lot not found on block
+brick-r4-hannan,Ocean,Brick,Hannan Avenue homes,,,No block/lot listed
+brick-r4-victorian-gardens,Ocean,Brick,Victorian Gardens,,,No block/lot listed
+brick-r4-brightview,Ocean,Brick,Brightview Assisted Living,,,No block/lot listed
+brick-prior-timber-ridge,Ocean,Brick,Timber Ridge,,,No block/lot listed
+brick-prior-conway,Ocean,Brick,George J. Conway Apartments,,,No block/lot listed
+brick-prior-fried,Ocean,Brick,David M. Fried Apartments,,,No block/lot listed
+brick-prior-forge-pond,Ocean,Brick,Chambers Bridge Residence (Forge Pond),,,No block/lot listed
+brick-r3-brandywine,Ocean,Brick,Brandywine,,,No block/lot listed
+brick-r3-reflections,Ocean,Brick,Brandywine Reflections / The Gables,,,No block/lot listed
+brick-r3-shorrock,Ocean,Brick,Shorrock Care Center,,,No block/lot listed
+brick-r3-worthington,Ocean,Brick,The Worthington,,,No block/lot listed
+brick-r3-veterans,Ocean,Brick,Veterans housing,,,No block/lot listed
