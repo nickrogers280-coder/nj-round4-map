@@ -108,18 +108,18 @@ Burlington,Pemberton Twp,0329,1,4,4,100,,,
 Burlington,Riverside,0330,1,0,0,,,,yes
 Burlington,Riverton,0331,1,2,2,100,,yes,yes
 Burlington,Southampton,0333,6,2,1,50,903:20,yes,yes
-Burlington,Springfield Twp,0334,5,6,1,17,303:8.02; 502:21; 801:2.01; 801:2.04; 801:9.02,,yes
+Burlington,Springfield Twp,0334,5,6,6,100,,,yes
 Burlington,Westampton,0337,2,24,20,83,201:10; 201:11; 401:4; 404:18,,yes
 Burlington,Willingboro,0338,2,5,5,100,,,yes
 Camden,Audubon,0401,2,3,1,33,151:1.01; 153:3,yes,yes
 Camden,Barrington,0403,8,5,3,60,14:1.01; 57:16,yes,yes
 Camden,Berlin Borough,0405,1,2,0,0,1700:1; 1700:3,,yes
-Camden,Cherry Hill,0409,2,48,46,96,519.11:2; 526.06:30,yes,yes
+Camden,Cherry Hill,0409,2,48,48,100,,yes,yes
 Camden,Collingswood,0412,4,33,33,100,,yes,yes
 Camden,Gibbsboro,0413,2,9,9,100,,,yes
 Camden,Gloucester Twp,0415,2,6,6,100,,,yes
 Camden,Haddon,0416,3,16,16,100,,yes,yes
-Camden,Haddon Heights,0418,3,36,24,67,134:201; 134:203; 134:205; 134:209; 134:217; 24:24; 25:17; 25:18; 25:4; 25:5; 25:7; 26:12,yes,yes
+Camden,Haddon Heights,0418,3,36,36,100,,yes,yes
 Camden,Haddonfield,0417,5,43,43,100,,yes,yes
 Camden,Magnolia,0423,1,1,1,100,,yes,yes
 Camden,Pine Hill,0428,3,3,2,67,24.01:79,yes,yes
@@ -151,7 +151,7 @@ Essex,Bloomfield,0702,1,17,17,100,,,
 Essex,Caldwell,0703,2,3,3,100,,yes,yes
 Essex,Cedar Grove,0704,3,29,29,100,,yes,yes
 Essex,Fairfield Twp,0707,2,47,47,100,,yes,yes
-Essex,Glen Ridge,0708,1,6,4,67,76:7; 92:20,yes,yes
+Essex,Glen Ridge,0708,1,6,6,100,,yes,yes
 Essex,Livingston,0710,2,24,24,100,,yes,yes
 Essex,Maplewood,0711,2,76,76,100,,yes,yes
 Essex,Millburn,0712,4,13,13,100,,yes,yes
@@ -163,7 +163,7 @@ Essex,Verona,0720,4,12,11,92,103:2,yes,yes
 Essex,West Caldwell,0721,5,17,16,94,1600:3,yes,yes
 Essex,West Orange,0722,1,36,31,86,155:40.04; 36.01:6; 66:1; 66:5; 66:7,yes,yes
 Gloucester,Deptford,0802,3,80,74,92,233:23; 233:24; 233:31; 233:32; 398:12; 5.01:16.04,yes,yes
-Gloucester,East Greenwich,0803,4,22,16,73,14.01:4; 1704:9; 401:24.01; 401:24.30; 402:1; 402:1.01,,yes
+Gloucester,East Greenwich,0803,4,22,22,100,,,yes
 Gloucester,Elk,0804,9,27,6,22,170:14; 171:6; 171:9; 174:1; 213:3; 52:12.02; 53:1; 54:26.03; 54:31; 55:5; 55.01:1; 55.02:1; 55.03:1; 55.04:1; 55.05:1; 56:4; 62:3.01; 63:2.01; 63:2.02; 65:4.02; 68:7.02,yes,yes
 Gloucester,Franklin Twp,0805,2,10,10,100,,yes,yes
 Gloucester,Harrison Twp,0808,3,29,11,38,36:1; 41:8.02; 41.01:3; 5:12; 5:17.01; 5:4; 5:8; 56:1; 56:1.02; 56:11; 56:11.01; 56:16; 56:3.01; 56:3.02; 56:4.01; 56:4.02; 56:5; 57.26:22.03,,
@@ -187,13 +187,17 @@ Hudson,Union City,0910,3,3,1,33,37:10; 37:9,,yes
 Hunterdon,Alexandria,1001,6,9,8,89,14:15.03,,yes
 Hunterdon,Bethlehem,1002,3,4,4,100,,yes,yes
 Hunterdon,Califon,1004,3,1,1,100,,,yes
+Hunterdon,Clinton Town,1005,5,9,9,100,,,yes
 Hunterdon,Clinton Twp,1006,8,36,36,100,,yes,yes
 Hunterdon,Delaware,1007,3,5,4,80,39:4,,yes
 Hunterdon,East Amwell,1008,6,15,10,67,11:17; 13:17; 41:101; 42:1; 8:1117,,yes
 Hunterdon,Flemington,1009,5,42,42,100,,yes,yes
+Hunterdon,Franklin Twp,1010,7,5,5,100,,yes,yes
 Hunterdon,Frenchtown,1011,4,0,0,,,,
+Hunterdon,Hampton,1013,3,3,3,100,,,yes
 Hunterdon,High Bridge,1014,2,10,5,50,19.03:87; 26:16; 7:79; 8:4; 9:81,yes,yes
 Hunterdon,Holland,1015,5,0,0,,,,yes
+Hunterdon,Kingwood,1016,10,19,19,100,,,yes
 Hunterdon,Lambertville,1017,2,23,21,91,1003:3; 1073:22.01,yes,yes
 Hunterdon,Lebanon Borough,1018,3,5,5,100,,yes,yes
 Hunterdon,Lebanon Twp,1019,3,0,0,,,yes,yes
@@ -201,12 +205,14 @@ Hunterdon,Milford,1020,11,3,3,100,,,yes
 Hunterdon,Raritan Twp,1021,2,21,21,100,,yes,yes
 Hunterdon,Readington,1022,3,32,31,97,5.11:2,,yes
 Hunterdon,Stockton,1023,6,0,0,,,yes,yes
+Hunterdon,Union Twp,1025,6,1,1,100,,,yes
 Hunterdon,West Amwell,1026,6,32,8,25,21:12; 21:12.02; 21:13; 21:14; 21:14.01; 21:15; 21:16; 21:17; 21:18; 21:19; 23:1; 23:10; 23:10.01; 23:10.02; 23:11; 23:12; 23:13; 23:28; 23:3; 23:32; 23:4; 23:4.01; 23:6; 8:23.05,yes,yes
 Mercer,East Windsor,1101,4,34,33,97,87:28.02,yes,yes
 Mercer,Hamilton Twp,1103,2,26,26,100,,,yes
 Mercer,Hightstown,1104,3,5,5,100,,,
 Mercer,Hopewell Borough,1105,3,11,9,82,25:19; 28:15,yes,yes
 Mercer,Hopewell Twp,1106,3,11,11,100,,,yes
+Mercer,Lawrence Twp,1107,1,49,49,100,,yes,yes
 Mercer,Pennington,1108,3,20,18,90,201:6; 201:7,yes,yes
 Mercer,Robbinsville,1112,4,6,6,100,,,yes
 Mercer,West Windsor,1113,4,60,47,78,15.14:1401; 22:3.01; 47:1; 47:2; 47:3; 47:4; 47:5; 5:15; 8:13; 86:2; 86:58; 86:98.02; 9:714.16,yes,yes
