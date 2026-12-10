@@ -111,6 +111,7 @@ maywood-r3-spectrum,Bergen,Maywood,Spectrum for Living,,,No block/lot listed
 maywood-r3-rc-expansion,Bergen,Maywood,West Pleasant Avenue R-C District (apartments over commercial),83,3,Lot not found on block
 maywood-r3-rc-expansion,Bergen,Maywood,West Pleasant Avenue R-C District (apartments over commercial),83,4,Lot not found on block
 maywood-r3-w-pleasant-rdp,Bergen,Maywood,West Pleasant Avenue Redevelopment (Trocano/Maine Evergreen),,,No block/lot listed
+brielle-route-71-overlay,Monmouth,Brielle,Route 71 Inclusionary Overlay (C-1 parcels on Union Avenue),,,No block/lot listed
 freehold-twp-r3-chesterfield,Monmouth,Freehold Twp,Chesterfield Apartments expansion (Treetop Development),41,5.06,Lot not found on block
 freehold-twp-r3-three-brooks,Monmouth,Freehold Twp,"The Brooks at Freehold (K. Hovnanian, Three Brooks Rd)",72,88,Lot not found on block
 freehold-twp-r3-regency,Monmouth,Freehold Twp,Regency at Freehold (Parkside at Freehold),,,No lot found at '5 OLD EAGLE'
@@ -139,11 +140,12 @@ aberdeen-aho-county-road-industrial,Monmouth,Aberdeen,County Road Light Industri
 aberdeen-aho-county-road-industrial,Monmouth,Aberdeen,County Road Light Industrial Sites,229,3,Lot not found on block
 aberdeen-aho-county-road-industrial,Monmouth,Aberdeen,County Road Light Industrial Sites,229,4,Lot not found on block
 aberdeen-aho-county-road-industrial,Monmouth,Aberdeen,County Road Light Industrial Sites,229,5,Lot not found on block
-colts-neck-prior-the-grande,Monmouth,Colts Neck,The Grande,,,No block/lot listed
+colts-neck-prior-the-grande,Monmouth,Colts Neck,The Grande,,,No lot found at '22 PARKER;addr:34 FEDERAL'
 colts-neck-prior-amboy-road,Monmouth,Colts Neck,Amboy Road Associates,39,11.01,Lot not found on block
 colts-neck-r3-mauro,Monmouth,Colts Neck,Mauro (Route 704 / Cross Street),10,2,Lot not found on block
 colts-neck-r3-mauro,Monmouth,Colts Neck,Mauro (Route 704 / Cross Street),10,2.01,Lot not found on block
 colts-neck-r3-mauro,Monmouth,Colts Neck,Mauro (Route 704 / Cross Street),31.1,6,Lot not found on block
+colts-neck-r3-countryside,Monmouth,Colts Neck,Countryside Developers,172,15,Lot not found on block
 colts-neck-r3-area1-overlay,Monmouth,Colts Neck,Area 1 Overlay District,46,17,Lot not found on block
 eatontown-prior-meadowbrook-i,Monmouth,Eatontown,Meadowbrook I,,,No block/lot listed
 eatontown-prior-pine-tree,Monmouth,Eatontown,Pine Tree Manor Mobile Home Park,,,No block/lot listed
@@ -1432,21 +1434,6 @@ hamilton-mer-r3-homestead,Mercer,Hamilton Twp,The Homestead,,,No block/lot liste
 hamilton-mer-r3-vintage-court,Mercer,Hamilton Twp,Vintage Court,,,No block/lot listed
 hamilton-mer-r3-hamilton-senior-living,Mercer,Hamilton Twp,Hamilton Senior Living,,,No block/lot listed
 hightstown-r3-habitat-scattered,Mercer,Hightstown,Habitat for Humanity (scattered sites),,,No block/lot listed
-hopewell-twp-brandon-farms-extension,Mercer,Hopewell Twp,Brandon Farms Extension of Controls,,,No block/lot listed
-hopewell-twp-pcdi,Mercer,Hopewell Twp,Princeton Child Development Institute Buildings 1 and 2,,,No block/lot listed
-hopewell-twp-arc-mercer,Mercer,Hopewell Twp,ARC Mercer Group Homes,,,No block/lot listed
-hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,3.01,Lot not found on block
-hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,5.01,Lot not found on block
-hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,6.01,Lot not found on block
-hopewell-twp-r3-hopewell-gardens,Mercer,Hopewell Twp,Hopewell Gardens,,,No block/lot listed
-hopewell-twp-prior-cifa,Mercer,Hopewell Twp,CIFA Group Home,,,No block/lot listed
-hopewell-twp-prior-community-options,Mercer,Hopewell Twp,Community Options Group Home,,,No block/lot listed
-hopewell-twp-prior-homefront,Mercer,Hopewell Twp,HomeFront Group Home,,,No block/lot listed
-hopewell-twp-prior-wrick-avenue,Mercer,Hopewell Twp,Wrick Avenue Group Home,,,'WRICK' matches 16 lots; add block/lot
-hopewell-twp-prior-minnietown-lane,Mercer,Hopewell Twp,Minnietown Lane Group Home,,,'MINNIETOWN' matches 16 lots; add block/lot
-hopewell-twp-prior-project-freedom,Mercer,Hopewell Twp,Project Freedom,,,No block/lot listed
-hopewell-twp-prior-brandon-farms,Mercer,Hopewell Twp,Brandon Farms,,,No block/lot listed
-hopewell-twp-prior-pennington-pointe,Mercer,Hopewell Twp,Pennington Pointe,,,No block/lot listed
 pennington-blackwell,Mercer,Pennington,Blackwell - Brookside Avenue,,,No block/lot listed
 pennington-pennington-point,Mercer,Pennington,Pennington Point,,,No block/lot listed
 pennington-prior-capital-health-heritage,Mercer,Pennington,Capital Health - Heritage (American Properties),,,No block/lot listed
@@ -2520,3 +2507,18 @@ wantage-prior-scarc,Sussex,Wantage,SCARC group home,,,No block/lot listed
 wantage-prior-morgan,Sussex,Wantage,Morgan group home (Phoenix Properties NJ),,,No block/lot listed
 wantage-prior-rebeccas,Sussex,Wantage,Rebecca's Homestead group home,,,No block/lot listed
 washington-boro-downtown,Warren,Washington Borough,Downtown Redevelopment Area,,,No block/lot listed
+hopewell-twp-brandon-farms-extension,Mercer,Hopewell Twp,Brandon Farms Extension of Controls,,,No block/lot listed
+hopewell-twp-pcdi,Mercer,Hopewell Twp,Princeton Child Development Institute Buildings 1 and 2,,,No block/lot listed
+hopewell-twp-arc-mercer,Mercer,Hopewell Twp,ARC Mercer Group Homes,,,No block/lot listed
+hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,3.01,Lot not found on block
+hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,5.01,Lot not found on block
+hopewell-twp-r3-cf-hopewell,Mercer,Hopewell Twp,CF Hopewell (Hopewell Parc / Campus North / Wedge),93,6.01,Lot not found on block
+hopewell-twp-r3-hopewell-gardens,Mercer,Hopewell Twp,Hopewell Gardens,,,No block/lot listed
+hopewell-twp-prior-cifa,Mercer,Hopewell Twp,CIFA Group Home,,,No block/lot listed
+hopewell-twp-prior-community-options,Mercer,Hopewell Twp,Community Options Group Home,,,No block/lot listed
+hopewell-twp-prior-homefront,Mercer,Hopewell Twp,HomeFront Group Home,,,No block/lot listed
+hopewell-twp-prior-wrick-avenue,Mercer,Hopewell Twp,Wrick Avenue Group Home,,,'WRICK' matches 16 lots; add block/lot
+hopewell-twp-prior-minnietown-lane,Mercer,Hopewell Twp,Minnietown Lane Group Home,,,'MINNIETOWN' matches 16 lots; add block/lot
+hopewell-twp-prior-project-freedom,Mercer,Hopewell Twp,Project Freedom,,,No block/lot listed
+hopewell-twp-prior-brandon-farms,Mercer,Hopewell Twp,Brandon Farms,,,No block/lot listed
+hopewell-twp-prior-pennington-pointe,Mercer,Hopewell Twp,Pennington Pointe,,,No block/lot listed
