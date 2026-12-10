@@ -1369,7 +1369,7 @@ Gloucester,Franklin Twp,4811,2,not mapped,"Developer interest, ""potential site 
 Gloucester,Franklin Twp,4811,4,not mapped,"Developer interest, ""potential site for future consideration""; not rezoned or credited","Franklin Twp Fourth Round HEFSP, p. 24, 33"
 Gloucester,Franklin Twp,5401,63,not mapped,Developer interest; plan finds it not suitable for affordable housing,"Franklin Twp Fourth Round HEFSP, p. 24-25"
 Essex,Millburn,1904,12,not mapped,"Reading error: ""12 AH Units"" sits beside ""Lots 72-75"" in the scanned table","Millburn Fourth Round HEFSP, p. 25"
-Gloucester,Franklin Twp,1902,1457,not mapped,"Reading error: 1457 is the Fries Mill Road street number","Franklin Twp Fourth Round HEFSP, p. 32"
+Gloucester,Franklin Twp,1902,1457,not mapped,Reading error: 1457 is the Fries Mill Road street number,"Franklin Twp Fourth Round HEFSP, p. 32"
 Gloucester,Woolwich,12,1,not mapped,Small parcel taken out of the MUD zone by Ord. 2026-03 and rezoned to CC; not a compliance mechanism,"Ord. 2026-03, Section 2"
 Gloucester,Woolwich,12,2.01,not mapped,Small parcel taken out of the MUD zone by Ord. 2026-03 and rezoned to CC; not a compliance mechanism,"Ord. 2026-03, Section 2"
 Gloucester,Woolwich,12,3.01,not mapped,Small parcel taken out of the MUD zone by Ord. 2026-03 and rezoned to CC; not a compliance mechanism,"Ord. 2026-03, Section 2"
@@ -1378,3 +1378,25 @@ Gloucester,Woolwich,12,4.01,not mapped,Small parcel taken out of the MUD zone by
 Gloucester,Woolwich,18,132,not mapped,Reading error: 132 is the credit count beside the Block 18 entry,"Woolwich court filings, March 2026"
 Gloucester,Woolwich,18,4.031,not mapped,Reading error: Lot 4.03 with footnote 1,"Woolwich court filings, March 2026"
 Gloucester,Woolwich,61,1546,not mapped,Reading error: credit counts run into the table cell,"Woolwich court filings, March 2026"
+Burlington,Burlington City,203,1,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,203,2.02,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,207,1.01,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,226,1.02,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,226,1.03,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,226,1.05,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,226,1.06,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,226,1.07,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,226,1.08,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,226,1.10,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,66,42,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,66,11,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,66,41,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,66,61.01,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,221,3.05,not mapped,"City-owned land named only as a commercial/jobs redevelopment area (former US Pipe, Burlington Mart, Route 130); no housing or credits proposed",HE&FSP p. 11
+Burlington,Burlington City,141,10,verify,"Plan text says Block 141 Lots 8-17, but Ord. 10-2024 lists Lots 8, 9 and 11-17 without Lot 10",HE&FSP p. 7; Attachment 2
+Burlington,Burlington City,1,3,not mapped,Rest of the 2004 Commerce Square redevelopment area; not in the 2022 Riverwalk Station housing amendment,"HE&FSP Attachment 1, p. 1"
+Burlington,Burlington City,1,3.01,not mapped,Rest of the 2004 Commerce Square redevelopment area; not in the 2022 Riverwalk Station housing amendment,"HE&FSP Attachment 1, p. 1"
+Burlington,Burlington City,1,8,not mapped,Rest of the 2004 Commerce Square redevelopment area; not in the 2022 Riverwalk Station housing amendment,"HE&FSP Attachment 1, p. 1"
+Burlington,Burlington City,1.01,1,not mapped,Rest of the 2004 Commerce Square redevelopment area; not in the 2022 Riverwalk Station housing amendment,"HE&FSP Attachment 1, p. 1"
+Burlington,Burlington City,1.01,1.01,not mapped,Rest of the 2004 Commerce Square redevelopment area; not in the 2022 Riverwalk Station housing amendment,"HE&FSP Attachment 1, p. 1"
+Burlington,Burlington City,1.01,1.02,not mapped,Rest of the 2004 Commerce Square redevelopment area; not in the 2022 Riverwalk Station housing amendment,"HE&FSP Attachment 1, p. 1"
