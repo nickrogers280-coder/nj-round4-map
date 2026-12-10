@@ -1277,6 +1277,8 @@ mountlaurel-r3-jefferson-apts,Burlington,Mount Laurel,Chase Tract - Jefferson Ap
 mountlaurel-r3-jefferson-apts,Burlington,Mount Laurel,Chase Tract - Jefferson Apartments,304,3.01,Lot not found on block
 mountlaurel-r3-haddon-point,Burlington,Mount Laurel,ARI Site - Haddon Point,302.15,10,Lot not found on block
 mountlaurel-r3-brightview,Burlington,Mount Laurel,Brightview Assisted Living (formerly Sunrise),510.01,6.02,Lot not found on block
+mountlaurel-r3-brightview,Burlington,Mount Laurel,Brightview Assisted Living (formerly Sunrise),510.01,6.03,Lot not found on block
+mountlaurel-r3-brightview,Burlington,Mount Laurel,Brightview Assisted Living (formerly Sunrise),510.01,6.04,Lot not found on block
 mountlaurel-r3-fshd-stanley-family,Burlington,Mount Laurel,Fair Share Housing Development 100% Affordable Family (Stanley),302.15,3.01,Lot not found on block
 mountlaurel-r3-fshd-stanley-family,Burlington,Mount Laurel,Fair Share Housing Development 100% Affordable Family (Stanley),302.15,3.02,Lot not found on block
 mountlaurel-r3-fshd-ml-senior-roosevelt,Burlington,Mount Laurel,Fair Share Housing Development 100% Affordable Senior (ML Senior / The Roosevelt),302.15,3.01,Lot not found on block
@@ -2631,3 +2633,10 @@ delran-r3-stellwag,Burlington,Delran,Stellwag / Foxtail Creek,,,No block/lot lis
 delran-r3-salt-light,Burlington,Delran,Salt & Light / Summerhill supportive housing,13.04,2,Lot not found on block
 delran-prior-community-options-83-n-locust,Burlington,Delran,Community Options group home,12,6.09,Lot not found on block
 eastampton-tcah-ingerman,Burlington,Eastampton,TCAH 100% Affordable Housing (Ingerman),200,7.01,Lot not found on block
+franklin-hunterdon-prior-accessory-apartments,Hunterdon,Franklin Twp,Accessory Apartment Program (11 units),,,No block/lot listed
+clinton-town-r3-holiday-inn-independent,Hunterdon,Clinton Town,Holiday Inn Independent Living,3,2.2,Lot not found on block
+clinton-town-r3-holiday-inn-assisted,Hunterdon,Clinton Town,Holiday Inn Assisted Living,,,No block/lot listed
+clinton-town-r3-view-22,Hunterdon,Clinton Town,View 22 (A&P Redevelopment),,,No block/lot listed
+clinton-town-r3-alton-place,Hunterdon,Clinton Town,Alton Place,,,No block/lot listed
+clinton-town-prior-twin-ponds,Hunterdon,Clinton Town,Twin Ponds,,,No block/lot listed
+clinton-town-r3-halstead-place,Hunterdon,Clinton Town,Halstead Place,,,No block/lot listed
