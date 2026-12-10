@@ -40,7 +40,7 @@ Bergen,Ho-Ho-Kus,0228,2,15,6,40,1014:1; 1014:3; 1014:98; 1905:5; 802:1; 802:10; 
 Bergen,Leonia,0229,2,21,20,95,1203:4,yes,yes
 Bergen,Little Ferry,0230,2,5,5,100,,yes,yes
 Bergen,Lodi,0231,2,0,0,,,yes,yes
-Bergen,Mahwah,0233,2,21,4,19,132:4; 135:59; 139:41; 152:68.01; 161:5; 167:45.02; 170:10.01; 170:11; 180:1.01; 180:2; 2:15; 21:21; 21:22; 70:37; 82:1; 82:3; 82:30,,yes
+Bergen,Mahwah,0233,2,21,21,100,,,yes
 Bergen,Maywood,0234,5,42,27,64,126:43; 126:44; 131:17; 131:9; 132:1; 132:2; 134:1; 69:13; 69:17; 69:18; 69:3; 69:4; 69:5; 86:17; 86:18,yes,yes
 Bergen,Midland Park,0235,4,12,12,100,,yes,yes
 Bergen,New Milford,0238,6,18,18,100,,yes,yes
@@ -50,9 +50,9 @@ Bergen,Oakland,0242,10,26,26,100,,yes,yes
 Bergen,Old Tappan,0243,5,18,18,100,,yes,yes
 Bergen,Paramus,0246,3,12,12,100,,yes,yes
 Bergen,Park Ridge,0247,4,26,22,85,1514:2; 2402:1; 2407:1; 3201:9,yes,yes
-Bergen,Ramsey,0248,2,50,15,30,139:41; 1702:2.21; 3801:2; 3801:7; 3803:2; 3803:9; 3804:1; 3804:14; 3804:6; 4201:1; 4201:4; 4202:2; 4601:34; 4601:35; 4601:41; 4601:43; 4603:1; 4603:10; 4603:2; 4603:3; 4603:5; 4603:6; 4603:73; 4603:74; 4603:8; 4603:9; 4603:9.01; 4703:1.01; 4703:1.02; 4703:15; 4703:17; 4703:18; 4808:2; 4808:7; 506:9,yes,yes
+Bergen,Ramsey,0248,2,50,50,100,,yes,yes
 Bergen,Ridgefield,0249,2,7,4,57,404:1; 404:2; 503:1,yes,yes
-Bergen,Ridgefield Park,0250,3,48,14,29,115:41; 116:41; 151:5; 151:6; 151:6.01; 151:7; 151:7.01; 20.01:2.02; 24.04:60; 57.01:1; 63.01:1; 64:1; 64:14; 64:19; 64:20; 65:17; 65:18; 65:19; 65:20; 65:21; 65:22; 65:23; 86:11; 86:12; 86:13; 86:14; 87:10; 87:11; 87:13; 87:14; 87:15; 87:7; 87:8; 87:9,yes,yes
+Bergen,Ridgefield Park,0250,3,48,48,100,,yes,yes
 Bergen,Ridgewood,0251,1,28,17,61,2005:2; 2507:187.01; 2904:19; 2904:20; 2904:21; 2904:22; 2904:23; 2904:24; 2904:25; 2904:26; 2904:27,yes,yes
 Bergen,River Edge,0252,2,31,27,87,1005:12; 1005:6.01; 1413:4; 1418:2.01,yes,yes
 Bergen,River Vale,0253,1,33,33,100,,yes,yes
@@ -119,7 +119,7 @@ Camden,Winslow,0436,2,35,34,97,2903:94,yes,yes
 Cape May,Avalon,0501,4,0,0,,,yes,yes
 Cape May,Cape May,0502,2,44,44,100,,yes,yes
 Cape May,Cape May Point,0503,1,0,0,,,yes,
-Cape May,Middle Twp,0506,2,55,37,67,1021:307; 1033:200; 1048:101; 1058:11; 1081:201; 1081:3; 1084:505; 1086:705; 472:317; 475.01:137; 645:703; 908:511; 942:311; 949:303; 949:307; 949:311; 96.01:109; 965:209,,yes
+Cape May,Middle Twp,0506,2,55,55,100,,,yes
 Cape May,North Wildwood,0507,3,5,5,100,,yes,yes
 Cape May,Ocean City,0508,7,13,12,92,213:22,yes,yes
 Cape May,Sea Isle City,0509,10,5,5,100,,yes,yes
@@ -170,7 +170,7 @@ Hudson,Union City,0910,3,3,1,33,37:10; 37:9,,yes
 Hunterdon,Alexandria,1001,6,9,8,89,14:15.03,,yes
 Hunterdon,Bethlehem,1002,3,4,4,100,,yes,yes
 Hunterdon,Califon,1004,3,1,1,100,,,yes
-Hunterdon,Clinton Twp,1006,8,36,18,50,30:30; 4:20; 4:22; 4:23; 47:18; 47:19; 68:3; 74:16; 74:17.01; 74:18; 79.01:4; 79.02:23; 79.02:23.01; 79.02:23.02; 79.02:7; 79.02:7.1100; 79.02:7.4100; 79.10:10,yes,yes
+Hunterdon,Clinton Twp,1006,8,36,36,100,,yes,yes
 Hunterdon,Delaware,1007,3,5,4,80,39:4,,yes
 Hunterdon,East Amwell,1008,6,15,10,67,11:17; 13:17; 41:101; 42:1; 8:1117,,yes
 Hunterdon,Flemington,1009,5,42,42,100,,yes,yes
@@ -335,6 +335,9 @@ Sussex,Hardyston,1911,13,14,14,100,,yes,yes
 Sussex,Lafayette,1913,5,17,17,100,,yes,yes
 Sussex,Montague,1914,2,1,1,100,,,yes
 Sussex,Newton,1915,3,35,35,100,,,yes
+Sussex,Stanhope,1919,1,15,15,100,,yes,
+Sussex,Vernon,1922,3,8,8,100,,,
+Sussex,Wantage,1924,2,0,0,,,,yes
 Union,Berkeley Heights,2001,2,63,63,100,,yes,yes
 Union,Clark,2002,3,26,26,100,,yes,yes
 Union,Cranford,2003,2,45,45,100,,yes,yes
@@ -357,5 +360,8 @@ Warren,Greenwich Twp,2107,8,8,8,100,,,yes
 Warren,Hackettstown,2108,6,12,12,100,,yes,yes
 Warren,Hope,2111,8,0,0,,,,yes
 Warren,Lopatcong,2115,9,0,0,,,yes,yes
+Warren,Mansfield Twp,2116,9,6,6,100,,yes,yes
 Warren,Pohatcong,2120,4,3,3,100,,,yes
+Warren,Washington Borough,2121,7,14,14,100,,yes,yes
 Warren,Washington Twp,2122,12,34,34,100,,yes,yes
+Warren,White,2123,4,1,1,100,,yes,yes
