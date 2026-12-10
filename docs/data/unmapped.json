@@ -26823,7 +26823,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 6,
+     "units": 6,
+     "page": "67",
+     "notes": "Third Round"
+    }
+   ],
    "site_id": "westwindsor-r3-maneely-toll",
    "county": "Mercer",
    "municipality": "West Windsor",
@@ -26852,7 +26860,15 @@
   },
   {
    "build_status": "Under construction",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 100,
+     "units": 100,
+     "page": "67",
+     "notes": "Third Round"
+    }
+   ],
    "site_id": "westwindsor-r3-w-squared",
    "county": "Mercer",
    "municipality": "West Windsor",
@@ -26865,14 +26881,38 @@
    "affordable_units": 146,
    "set_aside": "16.5%",
    "max_density_du_ac": null,
-   "zoning": "RP-1 Princeton Junction Redevelopment Plan District",
+   "zoning": "RP-1 Princeton Junction Redevelopment Plan District (amended Ord. 2026-17, adopted 2026)",
    "site_status": "Under construction (2022-2026)",
    "existing_conditions": "Mixed-use development, 868 units incl. 146 affordable, under construction",
    "plan_doc": "West Windsor HEFSP (revised, adopted 2/4/2026)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/west-windsor-twp/WWHEFSPRevisedAdopted2426.pdf?VersionId=QEiO_NMY2uPjAkJXgyP4Ae8TD81rg2AA",
    "plan_page": "75",
-   "notes": "144 credits + 100 bonus.",
-   "zone": null,
+   "notes": "144 credits + 100 bonus. 868 units/146 affordable as approved Oct 2021 (the 27-bed Atria component was dropped; senior part is now 10% of 165 beds). Ord. 2026-17 (2026) now allows 733 family units at 16.64% affordable plus up to 170 assisted living units at 10%.",
+   "zone": {
+    "zone_id": "westwindsor-rp-1",
+    "county": "Mercer",
+    "municipality": "West Windsor",
+    "zone_code": "RP-1",
+    "zone_name": "RP-1 Princeton Junction Redevelopment Plan District",
+    "round": "Round 3",
+    "mechanism": "Redevelopment",
+    "applies_to": "Block 6 Lots 54, 55.01 and 76 (W Squared)",
+    "permitted_uses": "Multifamily, townhouses, stacked townhouses, senior housing, special needs housing, live-work units; retail, office, hotel",
+    "max_density_du_ac": null,
+    "max_units": 733,
+    "set_aside": "16.64% of family units; 10% of assisted living units",
+    "min_lot_area": "Entire district, planned as one tract (phasing allowed)",
+    "min_frontage": "",
+    "max_height": "4 stories; mixed-use 5 stories (fifth floor stepped back 6 ft); senior housing 6 stories / 85 ft",
+    "max_building_coverage": "",
+    "max_impervious_coverage": "95% improvement coverage",
+    "setbacks": "",
+    "parking": "1.4375 spaces per unit; 2.0 per townhouse; 0.5 per senior unit",
+    "other_standards": "733 family units plus up to 170 assisted living / memory care units. At least 17,000 sf of indoor non-residential space. 37% low-income and 13% very-low-income of affordable units.",
+    "ordinance_status": "Adopted Ord. 2026-17 (2026), amending \u00a7200-260",
+    "plan_doc": "Ord. 2026-17 (ecode360 New Laws LF2835120)",
+    "plan_page": "2-4"
+   },
    "units_total": 868,
    "units_basis": "from the plan",
    "units_estimate": false,
