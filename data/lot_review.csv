@@ -1343,3 +1343,8 @@ Bergen,Franklin Lakes,1424.01,7,not mapped,"Plan history section writes Block 14
 Bergen,Franklin Lakes,1424.01,8,not mapped,"Plan history section writes Block 1424.01 for the Sunrise site; the site is mapped as Block 1424 Lots 1, 2, 5-8","2025 HEFSP, history section vs. Sunrise section"
 Bergen,Franklin Lakes,1513,1,not mapped,"Plan text for AHO-1 says Lot 1; the adopted zoning map (Ord. 1785) puts the overlay shopping center on Lot 2, which is mapped",2025 HEFSP p. 22; Ord. 1785
 Bergen,Franklin Lakes,1519.01,1,not mapped,2018 RDP calculation writes Block 1519.01 for Franklin Manor; the site is mapped as Block 1519 Lot 1 per the plan,"Plan and Implementing docs Part 1, p. 104"
+Bergen,Westwood,801,1,not mapped,"Plan body gives this lot for Westwood House; it is 0.126 ac and cannot hold 182 apartments. Table 20 says Lot 18, which is mapped",2025 HE&FSP pp. 35-37
+Bergen,Westwood,801,16,not mapped,"OCR of the 2018 settlement for Westwood House; Lot 16 is 0.01 ac in the vacant land table. Table 20 says Lot 18, which is mapped",2025 HE&FSP App. A-4; VLA table
+Bergen,Westwood,801,182,not mapped,"Reading error: 182 is the unit count (""Block 801 Lot 1, 182 dwellings"")",2025 HE&FSP
+Bergen,Westwood,1601,3,not mapped,"Reading error: 3 is the unit count (""Block 1601 Lot 13, 3 dwellings"")",2025 HE&FSP
+Bergen,Westwood,1607,6,not mapped,"Reading error: 6 is the unit count (""Block 1607 Lot 24, 6 dwellings"")",2025 HE&FSP
