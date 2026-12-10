@@ -189,11 +189,11 @@ Mercer,East Windsor,1101,4,34,33,97,87:28.02,yes,yes
 Mercer,Hamilton Twp,1103,2,26,26,100,,,yes
 Mercer,Hightstown,1104,3,5,5,100,,,
 Mercer,Hopewell Borough,1105,3,11,9,82,25:19; 28:15,yes,yes
-Mercer,Hopewell Twp,1106,3,11,9,82,33:26.94; 78.06:22.91,,yes
+Mercer,Hopewell Twp,1106,3,11,11,100,,,yes
 Mercer,Pennington,1108,3,20,18,90,201:6; 201:7,yes,yes
 Mercer,Robbinsville,1112,4,6,6,100,,,yes
 Mercer,West Windsor,1113,4,60,47,78,15.14:1401; 22:3.01; 47:1; 47:2; 47:3; 47:4; 47:5; 5:15; 8:13; 86:2; 86:58; 86:98.02; 9:714.16,yes,yes
-Middlesex,Cranbury,1202,4,14,6,43,18:44.08; 18:44.26; 18.07:35.15; 18.07:35.19; 18.07:35.25; 18.07:35.30; 2.01:1; 20:10.01,,
+Middlesex,Cranbury,1202,4,14,14,100,,,
 Middlesex,Dunellen,1203,1,6,2,33,34:28; 49:29; 85:2; 86:5,yes,yes
 Middlesex,East Brunswick,1204,3,76,76,100,,,yes
 Middlesex,Highland Park,1207,2,0,0,,,,
@@ -216,8 +216,8 @@ Monmouth,Atlantic Highlands,1305,1,0,0,,,yes,
 Monmouth,Avon-by-the-Sea,1306,2,10,4,40,3:1; 3:2; 3:3; 3:4; 4.02:1; 4.02:2.01,yes,yes
 Monmouth,Belmar,1307,2,25,20,80,40:1; 40:2; 40:25; 76:1; 76:13,yes,yes
 Monmouth,Bradley Beach,1308,5,20,18,90,32:17; 32:18,yes,yes
-Monmouth,Brielle,1309,2,42,6,14,66.01:4; 66.01:5; 66.01:6; 70.01:10; 70.01:11; 70.01:12; 70.01:8; 70.01:9; 71.01:1; 71.01:2; 71.01:3; 71.01:4; 77.01:1; 77.01:2; 77.01:3; 77.01:4; 77.01:5; 78.01:1; 78.01:2; 78.01:3; 78.01:4; 78.01:5; 78.02:1; 78.02:10; 78.02:11; 78.02:12; 78.02:13; 78.02:2; 78.02:21; 78.02:3; 78.02:4; 78.02:5; 78.02:6; 78.02:7; 78.02:8; 78.02:9,yes,yes
-Monmouth,Colts Neck,1310,2,20,16,80,172:15; 53:4; 53:5; 53:7,,yes
+Monmouth,Brielle,1309,2,42,42,100,,yes,yes
+Monmouth,Colts Neck,1310,2,20,20,100,,,yes
 Monmouth,Eatontown,1312,9,18,18,100,,yes,yes
 Monmouth,Englishtown,1313,3,2,2,100,,,
 Monmouth,Fair Haven,1314,3,1,1,100,,yes,
@@ -256,7 +256,7 @@ Morris,Chatham Borough,1404,3,9,9,100,,yes,yes
 Morris,Chester Borough,1406,4,18,16,89,101:113; 133:2.8,yes,yes
 Morris,Denville,1408,2,20,20,100,,yes,yes
 Morris,Dover,1409,4,51,51,100,,yes,yes
-Morris,East Hanover,1410,3,30,23,77,1.01:53.01; 1.01:54; 130.01:2.01; 130.01:3; 42:37; 42:37.268; 42:38,yes,yes
+Morris,East Hanover,1410,3,30,30,100,,yes,yes
 Morris,Florham Park,1411,7,76,37,49,1281:4; 1401:1.11; 1402:1; 1402:1.01; 1402:102; 1901:3; 1905:5; 1997:9; 201:4; 21H:23; 2702:1; 301:13; 302:2; 302:4; 305:12; 305:5; 3601:23; 3802:1; 3992:2; 40:2; 4101:5; 4101:6; 42.01:26; 42.01:27; 4201:2; 4201:20; 4201:26.27; 4201:38; 4201:79; 4202:4; 4202:5; 4261:2; 4901:71; 503:17; 503:5; 601:112; 902:1; 902:2; 902:5S,yes,yes
 Morris,Hanover,1412,2,46,46,100,,yes,yes
 Morris,Harding,1413,2,21,21,100,,yes,yes
