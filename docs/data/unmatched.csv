@@ -2537,9 +2537,10 @@ emerson-r3-block-419,Bergen,Emerson,Block 419 Redevelopment,419,10,Lot not found
 emerson-r3-161-kinderkamack,Bergen,Emerson,161 Kinderkamack Road,616,1,Lot not found on block
 emerson-r3-161-kinderkamack,Bergen,Emerson,161 Kinderkamack Road,616,2,Lot not found on block
 emerson-r3-group-homes,Bergen,Emerson,Two group homes,,,No block/lot listed
-emerson-r3-5-pine,Bergen,Emerson,"Group home, 5 Pine Drive",,,'5 PINE D' matches 4 lots; add block/lot
+emerson-r3-5-pine,Bergen,Emerson,"Group home, 5 Pine Drive",,,No block/lot listed
 emerson-prior-new-concepts,Bergen,Emerson,New Concepts for Living group home,,,No block/lot listed
 fort-lee-r3-69-main,Bergen,Fort Lee,69 Main Street,4355,13.02,Lot not found on block
+montvale-reckitt,Bergen,Montvale,"Reckitt Benckiser site, 1 Philips Parkway",,,No block/lot listed
 montvale-r3-mi3,Bergen,Montvale,"MI-3 overlay, downtown east of the tracks",,,No block/lot listed
 montvale-r3-village-springs,Bergen,Montvale,Village Springs at Montvale,1903,7,Lot not found on block
 montvale-prior-greenway,Bergen,Montvale,Greenway (Summit Ridge),,,No block/lot listed
@@ -2547,3 +2548,22 @@ montvale-prior-bear-brook,Bergen,Montvale,Bear Brook / US Cable,,,No block/lot l
 montvale-prior-charlestowne,Bergen,Montvale,Charlestowne Court (Baldanza),,,No block/lot listed
 montvale-prior-nottingham,Bergen,Montvale,Nottingham Manor,,,No block/lot listed
 montvale-prior-valley-view,Bergen,Montvale,Valley View (Axxin / K. Hovnanian),,,No block/lot listed
+oradell-r3-fey-place,Bergen,Oradell,"New Milford Avenue, 2-12 Fey Place",,,No block/lot listed
+oradell-r3-387-kinderkamack,Bergen,Oradell,387-393 Kinderkamack Road,,,No lot found at '387 KINDERKAMACK'
+oradell-r3-420-kinderkamack,Bergen,Oradell,420 Kinderkamack Road,,,No lot found at '420 KINDERKAMACK'
+oradell-r3-white-beeches,Bergen,Oradell,White Beeches overlay,,,No block/lot listed
+oradell-r3-habitat-westervelt,Bergen,Oradell,"Habitat for Humanity, Westervelt Place",,,No block/lot listed
+hackensack-1-essex,Bergen,Hackensack,1 Essex Street,,,No block/lot listed
+hackensack-60-kansas,Bergen,Hackensack,60 Kansas Street (Hackensack Housing Authority),,,No block/lot listed
+hackensack-io-1,Bergen,Hackensack,IO-1 Inclusionary Overlay Zone,,,No block/lot listed
+hackensack-prior-251-railroad,Bergen,Hackensack,251 West Railroad Avenue,,,No lot found at '251 W RAILROAD'
+hackensack-prior-clinton,Bergen,Hackensack,Clinton Terrace,,,'164 CLINTON' matches 24 lots; add block/lot
+hackensack-prior-franklin,Bergen,Hackensack,Franklin Gardens,,,No block/lot listed
+hackensack-prior-pulaski,Bergen,Hackensack,Pulaski Place,,,No block/lot listed
+hackensack-prior-dizenzo,Bergen,Hackensack,Patrick DiZenzo Court,,,No lot found at '175 W RAILROAD'
+hackensack-prior-union,Bergen,Hackensack,"Advance Housing, 75 Union Street",,,No block/lot listed
+hackensack-prior-kansas25,Bergen,Hackensack,"Advance Housing, 25 Kansas Street",,,No block/lot listed
+hackensack-prior-clark,Bergen,Hackensack,"Advance Housing, 279 Clark Street",,,'279 CLARK' matches 32 lots; add block/lot
+hackensack-prior-orchard,Bergen,Hackensack,"Advance Housing, 10 Orchard Street",,,No block/lot listed
+hackensack-prior-heath451,Bergen,Hackensack,"Advance Housing, 451 Heath Place",,,'451 HEATH' matches 12 lots; add block/lot
+hackensack-prior-heath461,Bergen,Hackensack,"Advance Housing, 461 Heath Place",,,'461 HEATH' matches 14 lots; add block/lot
