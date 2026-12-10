@@ -1293,3 +1293,13 @@ Somerset,Warren,114,1,not mapped,Pre-subdivision lot for Woodland Acres (Table B
 Somerset,Warren,114.01,22.01,not mapped,"Table B/G block error for Savo House; plan text says Block 114 Lot 22.01, mapped there","Amended HEFSP (2/25/2026) p.28, 30, 44"
 Somerset,Warren,114.01,22.017,not mapped,Scan misread of Lot 22.01 (Savo House),June 2025 HEFSP Table B
 Somerset,Warren,114.01,57,not mapped,Not a lot: 57 is the Woodland Acres unit count run into the lot list,June 2025 HEFSP Table E
+Bergen,Palisades Park,724,14,not mapped,Borough-owned parcel in Table 15 (possible redevelopment / RDP math); plan does not name it as a compliance mechanism. May be part of the Route 5 senior site: see not_found.csv,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,725,1,not mapped,Borough-owned parcel in Table 15 (possible redevelopment / RDP math); plan does not name it as a compliance mechanism. May be part of the Route 5 senior site: see not_found.csv,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,726,1,not mapped,Borough-owned parcel in Table 15 (possible redevelopment / RDP math); plan does not name it as a compliance mechanism. May be part of the Route 5 senior site: see not_found.csv,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,419,12,not mapped,Vacant land analysis only: too small,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,428,3,not mapped,Vacant land analysis only: wetlands,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,433,7,not mapped,Vacant land analysis only: adjacent to the 14th and Edsall site but not listed in it,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,433,8,not mapped,Vacant land analysis only: adjacent to the 14th and Edsall site but not listed in it,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,614,23,not mapped,Vacant land analysis only: too small,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,615,10,not mapped,Vacant land analysis only: too small,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
+Bergen,Palisades Park,734,1,not mapped,Vacant land analysis only: Boro Hall; wetlands,"Palisades Park Fourth Round HEFSP (June 2, 2025; adopted copy filed 6/30/25)"
