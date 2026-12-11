@@ -898,9 +898,6 @@ haddonfield-r3-aho5-haddon-avenue-west,Camden,Haddonfield,Haddon Avenue West (AH
 haddonfield-r3-aho5-haddon-avenue-west,Camden,Haddonfield,Haddon Avenue West (AHO-5 overlay),132,4.02,Lot not found on block
 runnemede-vla-180-9th-ave,Camden,Runnemede,180 9th Ave (Vacant Land Analysis RDP site),135,43.06,Lot not found on block
 runnemede-vla-200-9th-ave,Camden,Runnemede,200 9th Ave (Vacant Land Analysis RDP site),135,43.05,Lot not found on block
-voorhees-r3-bancroft-scattered,Camden,Voorhees,Bancroft Neuro Health scattered group homes and supervised apartments,,,No block/lot listed
-voorhees-r3-qma-group-homes,Camden,Voorhees,Quality Management Associates group homes,,,No block/lot listed
-voorhees-r3-fsbc-oaks-apartments,Camden,Voorhees,Family Services of Burlington County / Oaks Integrated Care supervised apartments,,,No block/lot listed
 middle-prior-meadowlark-run,Cape May,Middle Twp,Conifer American Dream / Meadowlark Run,1523,4,Lot not found on block
 middle-r3-indian-trail-redevelopment,Cape May,Middle Twp,Indian Trail Redevelopment Area,,,No block/lot listed
 middle-r3-oyster-shunpike,Cape May,Middle Twp,Oyster at Shunpike,348.02,3,Lot not found on block
@@ -2860,3 +2857,7 @@ hillsborough-r3-larken,Somerset,Hillsborough,The Larken Project,178,10,Lot not f
 hillsborough-r3-larken,Somerset,Hillsborough,The Larken Project,178,11,Lot not found on block
 hillsborough-r3-sherman-phase1,Somerset,Hillsborough,RPM - Sherman Phase 1 (Concord Urban Renewal Associates),86,21,Lot not found on block
 hillsborough-r3-sherman-phase2-mm,Somerset,Hillsborough,M&M Realty - Sherman Phase 2,86,21,Lot not found on block
+voorhees-r3-bancroft-scattered,Camden,Voorhees,Bancroft Neuro Health scattered group homes and supervised apartments,,,No block/lot listed
+voorhees-r3-qma-group-homes,Camden,Voorhees,Quality Management Associates group homes,,,No block/lot listed
+voorhees-r3-fsbc-oaks-apartments,Camden,Voorhees,Family Services of Burlington County / Oaks Integrated Care supervised apartments,,,No block/lot listed
+voorhees-r3-echelon-glen-group-homes,Camden,Voorhees,Echelon Glen supervised apartments,,,No block/lot listed
