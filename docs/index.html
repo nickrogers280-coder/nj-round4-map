@@ -819,12 +819,29 @@ a { color: var(--pin); }
     if (mobile) $("#side").classList.add("collapsed");
     renderList();
     if (s.lots.length) drawOutline(s, pin); else if (outline) { outline.remove(); outline = null; }
-    if (!pin && s.bounds.isValid()) {
-      const opts = mobile ? { paddingTopLeft: [30, 30], paddingBottomRight: [30, map.getSize().y * 0.7], maxZoom: 18 }
-                          : { paddingTopLeft: [40, 40], paddingBottomRight: [430, 40], maxZoom: 18 };
-      fly ? map.flyToBounds(s.bounds, { ...opts, duration: 1.1 }) : map.fitBounds(s.bounds, opts);
+    // Sites not matched to lots yet have no outline: go to their town (or county) instead and say so.
+    const where = s.bounds.isValid() ? s.bounds : areaBounds(s.p);
+    note(s.bounds.isValid() ? "" : where ? `${s.p.site_name} isn't matched to tax lots yet, so the map shows ${s.p.municipality}.` : `${s.p.site_name} isn't on the map yet.`);
+    if (!pin && where) {
+      const opts = mobile ? { paddingTopLeft: [30, 30], paddingBottomRight: [30, map.getSize().y * 0.7], maxZoom: s.bounds.isValid() ? 18 : 14 }
+                          : { paddingTopLeft: [40, 40], paddingBottomRight: [430, 40], maxZoom: s.bounds.isValid() ? 18 : 14 };
+      fly ? map.flyToBounds(where, { ...opts, duration: 1.1 }) : map.fitBounds(where, opts);
     }
     try { history.replaceState(null, "", "#" + id); } catch {}
+  }
+  const AREA = new Map();
+  function areaBounds(p) {
+    for (const [k, test] of [[p.county + "|" + p.municipality, (q) => q.county === p.county && q.municipality === p.municipality], [p.county, (q) => q.county === p.county]]) {
+      if (!AREA.has(k)) { const f = PARCELS.filter((x) => test(x.properties)); AREA.set(k, f.length ? boundsOf(f) : null); }
+      if (AREA.get(k) && AREA.get(k).isValid()) return AREA.get(k);
+    }
+    return null;
+  }
+  let noteEl = null, noteT = 0;
+  function note(msg) {
+    if (!noteEl) { noteEl = document.createElement("div"); noteEl.className = "banner"; noteEl.setAttribute("role", "status"); $(".body").appendChild(noteEl); }
+    clearTimeout(noteT); noteEl.textContent = msg; noteEl.hidden = !msg;
+    if (msg) noteT = setTimeout(() => (noteEl.hidden = true), 6000);
   }
   function drawOutline(s, pin) {
     if (outline) outline.remove();
