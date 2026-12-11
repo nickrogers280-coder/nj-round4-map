@@ -16302,7 +16302,15 @@
   },
   {
    "build_status": "Under construction",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Other",
+     "credits": 8,
+     "units": 16,
+     "page": "43-44",
+     "notes": "Monroe 2025 HEFSP: Fourth Round rental bonus on 16 senior rental units (plan calls it a rental bonus; 75-unit 100% affordable senior project)"
+    }
+   ],
    "site_id": "monroe-gl-mews-st-mary",
    "county": "Gloucester",
    "municipality": "Monroe Twp",
