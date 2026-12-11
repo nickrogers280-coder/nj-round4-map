@@ -1213,11 +1213,6 @@ east-greenwich-prior-royal-crescent,Gloucester,East Greenwich,Royal Crescent / A
 east-greenwich-prior-royal-crescent,Gloucester,East Greenwich,Royal Crescent / Atlantic Five,14.02,8,Lot not found on block
 east-greenwich-prior-royal-crescent,Gloucester,East Greenwich,Royal Crescent / Atlantic Five,14.02,9,Lot not found on block
 east-greenwich-prior-gatherings,Gloucester,East Greenwich,Gatherings at East Greenwich,206,10,Lot not found on block
-elk-aura-2,Gloucester,Elk,Aura 2 (formerly part of Latham Park),,,No block/lot listed
-elk-silvergate-phase-6,Gloucester,Elk,Silvergate Phase 6 (Villages at Still Run),,,No block/lot listed
-elk-r3-silvergate-phase-4,Gloucester,Elk,Silvergate Phase 4 (Villages at Still Run),,,No block/lot listed
-elk-r3-aura-1,Gloucester,Elk,Aura 1,,,No block/lot listed
-elk-r3-scioto-28th-ave,Gloucester,Elk,Scioto Properties group home (103 28th Ave),,,No lot found at '103 28TH'
 harrison-twp-prior-walnut-glen,Gloucester,Harrison Twp,Walnut Glen / Spring Mill,57,22.03,Lot not found on block
 brigantine-prior-4901-harbour,Atlantic,Brigantine,"Market-to-affordable condos, 4901 Harbour Blvd (Units S4, B4, A1)",,,'4901 HARBOR' matches 50 lots; add block/lot
 brigantine-4901-harbour,Atlantic,Brigantine,"Market-to-affordable condos, 4901 Harbour Blvd (Units H3, C17)",,,'4901 HARBOR' matches 50 lots; add block/lot
@@ -2786,3 +2781,16 @@ moorestown-prior-lenola-school,Burlington,Moorestown,Lenola School,,,No block/lo
 moorestown-prior-stokes-place,Burlington,Moorestown,Stokes Place,,,No block/lot listed
 moorestown-prior-teaberry-run,Burlington,Moorestown,Teaberry Run,,,No block/lot listed
 moorestown-mend-extensions-r4,Burlington,Moorestown,MEND rental units: Fourth Round extensions of expiring controls,,,No block/lot listed
+elk-aura-2,Gloucester,Elk,Aura 2 (formerly part of Latham Park),,,No block/lot listed
+elk-silvergate-phase-6,Gloucester,Elk,Silvergate Phase 6 (Villages at Still Run),,,No block/lot listed
+elk-r3-silvergate-phase-4,Gloucester,Elk,Silvergate Phase 4 (Villages at Still Run),,,No block/lot listed
+elk-r3-aura-1,Gloucester,Elk,Aura 1,,,No block/lot listed
+elk-r3-scioto-28th-ave,Gloucester,Elk,Scioto Properties group home (103 28th Ave),,,No lot found at '103 28TH'
+elk-villages-at-still-run-area,Gloucester,Elk,Villages at Still Run Redevelopment Area (formerly Silvergate GDP),56,4,Lot not found on block
+little-egg-harbor-prior-harbor-house,Ocean,Little Egg Harbor,Harbor House,285,5,Lot not found on block
+little-egg-harbor-r3-oak-lane,Ocean,Little Egg Harbor,Oak Lane (The Willows),292,10,Lot not found on block
+little-egg-harbor-r3-oak-lane,Ocean,Little Egg Harbor,Oak Lane (The Willows),292,11,Lot not found on block
+little-egg-harbor-r3-oak-lane,Ocean,Little Egg Harbor,Oak Lane (The Willows),292,12.01,Lot not found on block
+seaside-park-north-ocean-ave-rio,Ocean,Seaside Park,North Ocean Avenue Residential Inclusionary Overlay (Block 91),91,52,Lot not found on block
+surf-city-ah-overlay,Ocean,Surf City,Affordable Housing Overlay Zone (Long Beach Boulevard Business Zone),13,8.01,Lot not found on block
+surf-city-ah-overlay,Ocean,Surf City,Affordable Housing Overlay Zone (Long Beach Boulevard Business Zone),26,17,Lot not found on block
