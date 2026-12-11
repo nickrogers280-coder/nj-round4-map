@@ -118,7 +118,9 @@ def town_text(k: str, ch: dict) -> str:
 
 
 def send(changes: dict, subs: list[dict]) -> int:
-    user, pw = os.environ.get("ALERTS_SMTP_USER"), os.environ.get("ALERTS_SMTP_PASS")
+    # Gmail shows app passwords in groups of four; pasted spaces or a stray newline break the login.
+    user = (os.environ.get("ALERTS_SMTP_USER") or "").strip()
+    pw = "".join((os.environ.get("ALERTS_SMTP_PASS") or "").split())
     if not user or not pw:
         print("No SMTP secrets: not sending email.")
         return 0
@@ -127,7 +129,13 @@ def send(changes: dict, subs: list[dict]) -> int:
     sender = os.environ.get("ALERTS_FROM") or f"NJ Fair Share Sites <{user}>"
     sent = 0
     with smtplib.SMTP_SSL(host, port, timeout=60) as smtp:
-        smtp.login(user, pw)
+        try:
+            smtp.login(user, pw)
+        except (smtplib.SMTPException, OSError) as err:
+            print(f"Gmail refused the login for the sending account ({type(err).__name__}: {err}). "
+                  f"Check that ALERTS_SMTP_PASS is an app password made on the same account as ALERTS_SMTP_USER "
+                  f"({len(pw)} characters received; Gmail app passwords are 16).", file=sys.stderr)
+            raise
         for s in subs:
             counties = set(s.get("alert_counties") or [])
             mine = {k: v for k, v in changes.items() if not counties or k.split("|", 1)[0] in counties}
