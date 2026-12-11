@@ -93,13 +93,13 @@ Burlington,Delran,0310,1,17,17,100,,yes,yes
 Burlington,Eastampton,0311,1,13,13,100,,,yes
 Burlington,Edgewater Park,0312,1,0,0,,,,
 Burlington,Evesham,0313,2,79,79,100,,yes,yes
-Burlington,Florence,0315,1,35,32,91,126.02:1; 126.02:1.02; 170:11.01,,
+Burlington,Florence,0315,1,35,35,100,,,
 Burlington,Hainesport,0316,4,17,11,65,106.02:12; 106.02:7; 110:10; 110:10.02; 24.02:0; 98:9,,yes
 Burlington,Lumberton,0317,7,2,1,50,22:8.01,,yes
 Burlington,Mansfield Twp,0318,4,10,3,30,33.01:19.03; 41:11.01; 41:2.01; 41:4.01; 42:2.01; 70:2; 70:6,yes,yes
 Burlington,Maple Shade,0319,2,12,12,100,,,yes
 Burlington,Medford,0320,4,22,22,100,,yes,yes
-Burlington,Moorestown,0322,2,24,21,88,5200:13; 7401:3; 800:4,yes,yes
+Burlington,Moorestown,0322,2,24,24,100,,yes,yes
 Burlington,Mount Holly,0323,1,48,48,100,,yes,yes
 Burlington,Mount Laurel,0324,4,49,49,100,,yes,yes
 Burlington,North Hanover,0326,1,2,0,0,905:23; 905:24,yes,yes
@@ -164,7 +164,7 @@ Essex,West Caldwell,0721,5,17,16,94,1600:3,yes,yes
 Essex,West Orange,0722,1,36,31,86,155:40.04; 36.01:6; 66:1; 66:5; 66:7,yes,yes
 Gloucester,Deptford,0802,3,80,74,92,233:23; 233:24; 233:31; 233:32; 398:12; 5.01:16.04,yes,yes
 Gloucester,East Greenwich,0803,4,22,22,100,,,yes
-Gloucester,Elk,0804,9,27,6,22,170:14; 171:6; 171:9; 174:1; 213:3; 52:12.02; 53:1; 54:26.03; 54:31; 55:5; 55.01:1; 55.02:1; 55.03:1; 55.04:1; 55.05:1; 56:4; 62:3.01; 63:2.01; 63:2.02; 65:4.02; 68:7.02,yes,yes
+Gloucester,Elk,0804,9,27,27,100,,yes,yes
 Gloucester,Franklin Twp,0805,2,10,10,100,,yes,yes
 Gloucester,Harrison Twp,0808,3,29,11,38,36:1; 41:8.02; 41.01:3; 5:12; 5:17.01; 5:4; 5:8; 56:1; 56:1.02; 56:11; 56:11.01; 56:16; 56:3.01; 56:3.02; 56:4.01; 56:4.02; 56:5; 57.26:22.03,,
 Gloucester,Logan,0809,6,35,35,100,,yes,yes
@@ -318,11 +318,13 @@ Ocean,Berkeley,1506,2,19,19,100,,yes,yes
 Ocean,Brick,1507,2,2,2,100,,yes,yes
 Ocean,Harvey Cedars,1510,2,12,12,100,,yes,yes
 Ocean,Lacey,1513,2,30,22,73,1311:2167; 1466:528; 1489:616; 1626.05:546; 1837.01:1; 1837.01:48; 345:113; 400:14,yes,yes
+Ocean,Lakehurst,1514,4,22,22,100,,yes,yes
 Ocean,Manchester,1519,8,35,35,100,,yes,yes
 Ocean,Ocean Twp,1521,2,14,14,100,,yes,yes
 Ocean,Pine Beach,1523,8,60,60,100,,yes,yes
 Ocean,Plumsted,1524,4,5,5,100,,yes,yes
 Ocean,Point Pleasant,1525,2,16,16,100,,yes,yes
+Ocean,South Toms River,1530,1,16,16,100,,yes,
 Ocean,Stafford,1531,2,12,12,100,,yes,yes
 Ocean,Toms River,1508,2,46,46,100,,,yes
 Passaic,Bloomingdale,1601,3,13,13,100,,,yes
@@ -394,6 +396,7 @@ Warren,Frelinghuysen,2106,5,4,4,100,,,yes
 Warren,Greenwich Twp,2107,8,8,8,100,,,yes
 Warren,Hackettstown,2108,6,12,12,100,,yes,yes
 Warren,Hope,2111,8,0,0,,,,yes
+Warren,Independence,2112,3,9,9,100,,,yes
 Warren,Lopatcong,2115,9,0,0,,,yes,yes
 Warren,Mansfield Twp,2116,9,6,6,100,,yes,yes
 Warren,Pohatcong,2120,4,3,3,100,,,yes
