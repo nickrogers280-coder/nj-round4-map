@@ -1406,8 +1406,6 @@ upper-twp-prior-osprey-cove,Cape May,Upper Twp,Osprey Cove / 2058 South Shore Rd
 upper-twp-prior-habitat,Cape May,Upper Twp,Habitat for Humanity 100% affordable homes,,,No block/lot listed
 upper-twp-prior-holly-berry,Cape May,Upper Twp,Holly Berry (90 Route 50),,,No lot found at '90 ROUTE 50'
 upper-twp-prior-foxborough-group-home,Cape May,Upper Twp,"Special needs housing, 8 Foxborough Road",,,No block/lot listed
-high-bridge-r3-db-zone,Hunterdon,High Bridge,Downtown Business (DB) Zone,,,No block/lot listed
-high-bridge-r3-muc-zone,Hunterdon,High Bridge,Mixed-Use Corridor (MUC) Zone,,,No block/lot listed
 highlands-prior-monmouth-highlands-apts,Monmouth,Highlands,Monmouth Highlands Apartments,20,5.01,Lot not found on block
 highlands-prior-monmouth-highlands-apts,Monmouth,Highlands,Monmouth Highlands Apartments,20,5.02,Lot not found on block
 highlands-prior-monmouth-highlands-apts,Monmouth,Highlands,Monmouth Highlands Apartments,20,5.03,Lot not found on block
@@ -2821,3 +2819,5 @@ secaucus-prior-xchange,Hudson,Secaucus,XChange at Secaucus Junction,5.02,3.04,Lo
 secaucus-prior-riverside-court,Hudson,Secaucus,Riverside Court,,,No block/lot listed
 secaucus-prior-osprey-cove,Hudson,Secaucus,Osprey Cove,21,1,Lot not found on block
 secaucus-r3-waverton,Hudson,Secaucus,The Waverton (family rentals),,,No block/lot listed
+high-bridge-r3-db-zone,Hunterdon,High Bridge,Downtown Business (DB) Zone,,,No block/lot listed
+high-bridge-r3-muc-zone,Hunterdon,High Bridge,Mixed-Use Corridor (MUC) Zone,,,No block/lot listed
