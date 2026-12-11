@@ -1,0 +1,43 @@
+name: Town update alerts
+on:
+  schedule:
+    - cron: "43 12 * * *"   # daily, 7:43 am Eastern (standard time)
+  workflow_dispatch:
+concurrency:
+  group: alerts
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Find changes and email subscribers
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          ALERTS_SMTP_USER: ${{ secrets.ALERTS_SMTP_USER }}
+          ALERTS_SMTP_PASS: ${{ secrets.ALERTS_SMTP_PASS }}
+          ALERTS_SMTP_HOST: ${{ secrets.ALERTS_SMTP_HOST }}
+          ALERTS_FROM: ${{ secrets.ALERTS_FROM }}
+        run: python -u pipeline/alerts.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/keep && cp data/alerts_state.json /tmp/keep/ && { cp docs/data/updates.json /tmp/keep/ 2>/dev/null || true; }
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/keep/alerts_state.json data/ && { cp /tmp/keep/updates.json docs/data/ 2>/dev/null || true; }
+            git add data/alerts_state.json docs/data/updates.json 2>/dev/null || git add data/alerts_state.json
+            git diff --cached --quiet && echo "No changes" && exit 0
+            git commit -q -m "Town update alerts $(date -u +%F)"
+            git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

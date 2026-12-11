@@ -62,3 +62,38 @@ end $$;
 drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created after insert on auth.users
   for each row execute function public.on_signup();
+
+-- ---------------------------------------------------------------- town update alerts
+-- "Email me when towns are updated": set at sign-up (checkbox) or later from the account menu.
+-- alert_counties empty / null = every county. unsub_token powers the one-click unsubscribe link.
+alter table public.profiles add column if not exists alerts boolean not null default false;
+alter table public.profiles add column if not exists alert_counties text[];
+alter table public.profiles add column if not exists unsub_token uuid not null default gen_random_uuid();
+
+create or replace function public.on_signup() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.profiles (id, email, name, company, alerts, created_at)
+  values (new.id, new.email, new.raw_user_meta_data ->> 'name', new.raw_user_meta_data ->> 'company',
+          coalesce((new.raw_user_meta_data ->> 'alerts')::boolean, false), now())
+  on conflict (id) do nothing;
+  return new;
+end $$;
+
+-- One-click unsubscribe from the email link, no sign-in needed.
+create or replace function public.unsubscribe(token uuid) returns boolean
+language plpgsql security definer set search_path = public as $$
+declare n int;
+begin
+  update public.profiles set alerts = false where unsub_token = token;
+  get diagnostics n = row_count;
+  return n > 0;
+end $$;
+grant execute on function public.unsubscribe(uuid) to anon, authenticated;
+
+drop view if exists public.user_report;
+create view public.user_report with (security_invoker = true) as
+  select p.email, p.name, p.company, p.created_at as signed_up, p.last_seen, p.alerts,
+         coalesce(array_to_string(p.alert_counties, ', '), case when p.alerts then 'All' end) as alert_counties,
+         (select count(*) from public.visits v where v.user_id = p.id) as visits
+  from public.profiles p order by p.last_seen desc nulls last;

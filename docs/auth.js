@@ -20,7 +20,18 @@
   #gate .msg{margin-top:12px;font-size:13px;min-height:1em}
   #gate .msg.err{color:#ff8a8a}#gate .msg.ok{color:#5fd38d}
   #acct{position:fixed;right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,env(safe-area-inset-bottom,0px));z-index:4000;font:12px Inter,system-ui,sans-serif;background:#141b23;border:1px solid #2a3542;color:#a3b1bf;border-radius:999px;padding:4px 10px}
-  #acct a{color:#4cc2ff;cursor:pointer;margin-left:6px}`;
+  #acct a{color:#4cc2ff;cursor:pointer;margin-left:6px}
+  #gate .chk{display:flex;gap:8px;align-items:flex-start;margin-top:14px;font-size:13px;color:#e7edf3;cursor:pointer}
+  #gate .chk input{width:auto;margin-top:3px;accent-color:#4cc2ff}
+  #alerts-box{position:fixed;right:max(10px,env(safe-area-inset-right,0px));bottom:calc(max(10px,env(safe-area-inset-bottom,0px)) + 34px);z-index:4001;width:min(320px,calc(100vw - 20px));max-height:70vh;overflow:auto;background:#141b23;border:1px solid #2a3542;border-radius:10px;padding:14px;font:13px/1.45 Inter,system-ui,sans-serif;color:#e7edf3;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+  #alerts-box h2{margin:0 0 6px;font:600 15px "Space Grotesk",Inter,sans-serif}
+  #alerts-box p{margin:0 0 10px;color:#a3b1bf;font-size:12.5px}
+  #alerts-box label{display:flex;gap:8px;align-items:center;margin:4px 0;cursor:pointer}
+  #alerts-box input{accent-color:#4cc2ff}
+  #alerts-box .cty{columns:2;margin:6px 0 10px;font-size:12.5px}
+  #alerts-box .row{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+  #alerts-box button{border:1px solid #2a3542;background:none;color:#e7edf3;border-radius:6px;padding:6px 12px;cursor:pointer;font:inherit}
+  #alerts-box button.go{background:#4cc2ff;color:#04121c;border-color:#4cc2ff;font-weight:700}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
   const gate = document.createElement("div");
   gate.id = "gate";
@@ -45,7 +56,9 @@
     if (m === "signup") {
       $("gate-sub").textContent = "Create a free account to open the map.";
       f.innerHTML = field("g-name", "Name", "text", "name") + field("g-co", "Company (optional)", "text", "organization").replace(" required", "") +
-        field("g-email", "Email", "email", "email") + field("g-pw", "Password (8+ characters)", "password", "new-password") + `<button class="go" type="submit">Create account</button>`;
+        field("g-email", "Email", "email", "email") + field("g-pw", "Password (8+ characters)", "password", "new-password") +
+        `<label class="chk"><input id="g-alerts" type="checkbox"> Email me when towns are updated (new court filings, zoning ordinances and sites)</label>` +
+        `<button class="go" type="submit">Create account</button>`;
       alt.innerHTML = `<span>Have an account?</span><a data-v="signin">Sign in</a>`;
     } else if (m === "signin") {
       $("gate-sub").textContent = "Sign in to open the map.";
@@ -74,7 +87,7 @@
         if (!v("g-name")) throw new Error("Enter your name.");
         if (v("g-pw").length < 8) throw new Error("Use at least 8 characters for the password.");
         const { data, error } = await sb.auth.signUp({ email: v("g-email"), password: $("g-pw").value,
-          options: { data: { name: v("g-name"), company: v("g-co") }, emailRedirectTo: location.href.split("#")[0] } });
+          options: { data: { name: v("g-name"), company: v("g-co"), alerts: !!($("g-alerts") && $("g-alerts").checked) }, emailRedirectTo: location.href.split("#")[0] } });
         if (error) throw error;
         if (data.session) return enter(data.session);
         msg("Check your email for a link to confirm your account, then come back here.", "ok");
@@ -109,10 +122,37 @@
     } catch {}
     const tag = document.createElement("div");
     tag.id = "acct";
-    tag.innerHTML = `${(md.name || u.email).replace(/[<>&"]/g, "")}<a>Sign out</a>`;
-    tag.querySelector("a").onclick = async () => { await sb.auth.signOut(); location.reload(); };
+    tag.innerHTML = `${(md.name || u.email).replace(/[<>&"]/g, "")}<a data-a="alerts">Email alerts</a><a data-a="out">Sign out</a>`;
+    tag.querySelector('[data-a="out"]').onclick = async () => { await sb.auth.signOut(); location.reload(); };
+    tag.querySelector('[data-a="alerts"]').onclick = () => alertsBox(u);
     document.body.appendChild(tag);
     document.dispatchEvent(new CustomEvent("auth:ready", { detail: { sb, user: u } }));
+  }
+
+  // Email alert settings: on/off and which counties (none ticked = every county).
+  const COUNTIES = ["Atlantic", "Bergen", "Burlington", "Camden", "Cape May", "Cumberland", "Essex", "Gloucester", "Hudson", "Hunterdon", "Mercer",
+    "Middlesex", "Monmouth", "Morris", "Ocean", "Passaic", "Salem", "Somerset", "Sussex", "Union", "Warren"];
+  async function alertsBox(u) {
+    const old = document.getElementById("alerts-box"); if (old) { old.remove(); return; }
+    const { data } = await sb.from("profiles").select("alerts,alert_counties").eq("id", u.id).maybeSingle();
+    const on = !!(data && data.alerts), mine = new Set((data && data.alert_counties) || []);
+    const box = document.createElement("div");
+    box.id = "alerts-box"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "Email alerts");
+    box.innerHTML = `<h2>Email alerts</h2><p>A daily email when a town gets new court filings, zoning ordinances or sites. Sent to ${u.email.replace(/[<>&"]/g, "")}.</p>
+      <label><input type="checkbox" id="al-on"${on ? " checked" : ""}> Email me when towns are updated</label>
+      <p style="margin-top:10px">Only these counties (leave all unticked for every county):</p>
+      <div class="cty">${COUNTIES.map((c) => `<label><input type="checkbox" value="${c}"${mine.has(c) ? " checked" : ""}> ${c}</label>`).join("")}</div>
+      <div class="msg" id="al-msg" role="status" style="font-size:12.5px;min-height:1em"></div>
+      <div class="row"><button type="button" id="al-close">Close</button><button type="button" class="go" id="al-save">Save</button></div>`;
+    document.body.appendChild(box);
+    box.querySelector("#al-close").onclick = () => box.remove();
+    box.querySelector("#al-save").onclick = async () => {
+      const counties = [...box.querySelectorAll(".cty input:checked")].map((i) => i.value);
+      const { error } = await sb.from("profiles").update({ alerts: box.querySelector("#al-on").checked, alert_counties: counties.length ? counties : null }).eq("id", u.id);
+      const m = box.querySelector("#al-msg");
+      m.textContent = error ? "Couldn't save: " + error.message : box.querySelector("#al-on").checked ? "Saved. Alerts are on." : "Saved. Alerts are off.";
+      m.style.color = error ? "#ff8a8a" : "#5fd38d";
+    };
   }
 
   async function start() {

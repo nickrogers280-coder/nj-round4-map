@@ -54,18 +54,19 @@ td.num { font-family:"IBM Plex Mono",monospace; text-align:right; }
         <div class="kpi"><b>${users.length}</b><span>accounts</span></div>
         <div class="kpi"><b>${users.filter((u) => u.last_seen && new Date(u.last_seen) > week).length}</b><span>active in the last 7 days</span></div>
         <div class="kpi"><b>${users.filter((u) => new Date(u.signed_up) > week).length}</b><span>new this week</span></div>
-        <div class="kpi"><b>${users.reduce((a, u) => a + (u.visits || 0), 0)}</b><span>visits</span></div></div>
+        <div class="kpi"><b>${users.reduce((a, u) => a + (u.visits || 0), 0)}</b><span>visits</span></div>
+        <div class="kpi"><b>${users.filter((u) => u.alerts).length}</b><span>signed up for alerts</span></div></div>
       <div class="bar"><input id="q" type="search" placeholder="Filter by name, email or company" aria-label="Filter users"><button id="csv" type="button">Copy as CSV</button></div>
-      <div class="wrap"><table><thead><tr><th>Email</th><th>Name</th><th>Company</th><th>Signed up</th><th>Last visit</th><th>Visits</th></tr></thead><tbody id="rows"></tbody></table></div>`;
+      <div class="wrap"><table><thead><tr><th>Email</th><th>Name</th><th>Company</th><th>Signed up</th><th>Last visit</th><th>Visits</th><th>Alerts</th></tr></thead><tbody id="rows"></tbody></table></div>`;
     const render = () => {
       const q = document.getElementById("q").value.toLowerCase();
       const list = users.filter((u) => !q || [u.email, u.name, u.company].join(" ").toLowerCase().includes(q));
-      document.getElementById("rows").innerHTML = list.map((u) => `<tr><td>${esc(u.email)}</td><td>${esc(u.name)}</td><td>${esc(u.company)}</td><td>${day(u.signed_up)}</td><td>${day(u.last_seen)}</td><td class="num">${u.visits || 0}</td></tr>`).join("")
+      document.getElementById("rows").innerHTML = list.map((u) => `<tr><td>${esc(u.email)}</td><td>${esc(u.name)}</td><td>${esc(u.company)}</td><td>${day(u.signed_up)}</td><td>${day(u.last_seen)}</td><td class="num">${u.visits || 0}</td><td>${u.alerts ? esc(u.alert_counties || "All") : ""}</td></tr>`).join("")
         || `<tr><td colspan="6" class="note">No users match.</td></tr>`;
     };
     document.getElementById("q").addEventListener("input", render);
     document.getElementById("csv").onclick = async (e) => {
-      const csv = ["email,name,company,signed_up,last_seen,visits", ...users.map((u) => [u.email, u.name, u.company, u.signed_up, u.last_seen, u.visits].map((v) => `"${String(v ?? "").replace(/"/g, '""')}"`).join(","))].join("\n");
+      const csv = ["email,name,company,signed_up,last_seen,visits,alerts,alert_counties", ...users.map((u) => [u.email, u.name, u.company, u.signed_up, u.last_seen, u.visits, u.alerts ? "yes" : "no", u.alerts ? (u.alert_counties || "All") : ""].map((v) => `"${String(v ?? "").replace(/"/g, '""')}"`).join(","))].join("\n");
       try { await navigator.clipboard.writeText(csv); e.target.textContent = "Copied"; } catch { e.target.textContent = "Copy blocked by the browser"; }
       setTimeout(() => (e.target.textContent = "Copy as CSV"), 1500);
     };

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unsubscribe from town alerts</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px; background: #0d1218; color: #e7edf3; font: 15px/1.5 Inter, system-ui, sans-serif; }
+  main { width: min(420px, 100%); background: #141b23; border: 1px solid #2a3542; border-radius: 12px; padding: 24px; }
+  h1 { margin: 0 0 8px; font-size: 20px; } p { margin: 0 0 10px; color: #a3b1bf; } a { color: #4cc2ff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Town update alerts</h1>
+  <p id="m" role="status">Unsubscribing…</p>
+  <p><a href="./">Back to the map</a></p>
+</main>
+<script src="auth-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+(async () => {
+  const m = document.getElementById("m"), t = new URLSearchParams(location.search).get("t") || "", cfg = window.AUTH_CONFIG || {};
+  if (!/^[0-9a-f-]{36}$/i.test(t) || !cfg.url) { m.textContent = "This unsubscribe link isn't valid. Sign in to the map and turn alerts off from Email alerts in the account menu."; return; }
+  try {
+    const sb = window.supabase.createClient(cfg.url, cfg.anonKey);
+    const { data, error } = await sb.rpc("unsubscribe", { token: t });
+    m.textContent = error ? "Something went wrong: " + error.message : data ? "You're unsubscribed. You won't get town update emails anymore." : "This link didn't match an account; you may already be unsubscribed.";
+  } catch (e) { m.textContent = "Something went wrong. Try again, or turn alerts off from the account menu on the map."; }
+})();
+</script>
+</body>
+</html>
