@@ -65,7 +65,7 @@ Bergen,Ridgewood,0251,1,28,28,100,,yes,yes
 Bergen,River Edge,0252,2,31,31,100,,yes,yes
 Bergen,River Vale,0253,1,33,33,100,,yes,yes
 Bergen,Rochelle Park,0254,5,10,10,100,,yes,
-Bergen,Rockleigh,0255,3,3,2,67,105:1,yes,yes
+Bergen,Rockleigh,0255,3,3,3,100,,yes,yes
 Bergen,Rutherford,0256,1,36,36,100,,yes,yes
 Bergen,Saddle Brook,0257,4,31,31,100,,yes,yes
 Bergen,Saddle River,0258,3,15,15,100,,yes,yes
@@ -94,7 +94,7 @@ Burlington,Eastampton,0311,1,13,13,100,,,yes
 Burlington,Edgewater Park,0312,1,0,0,,,,
 Burlington,Evesham,0313,2,79,79,100,,yes,yes
 Burlington,Florence,0315,1,35,35,100,,,
-Burlington,Hainesport,0316,4,17,11,65,106.02:12; 106.02:7; 110:10; 110:10.02; 24.02:0; 98:9,,yes
+Burlington,Hainesport,0316,4,17,17,100,,,yes
 Burlington,Lumberton,0317,7,2,1,50,22:8.01,,yes
 Burlington,Mansfield Twp,0318,4,10,3,30,33.01:19.03; 41:11.01; 41:2.01; 41:4.01; 42:2.01; 70:2; 70:6,yes,yes
 Burlington,Maple Shade,0319,2,12,12,100,,,yes
@@ -246,10 +246,10 @@ Monmouth,Eatontown,1312,9,18,18,100,,yes,yes
 Monmouth,Englishtown,1313,3,2,2,100,,,
 Monmouth,Fair Haven,1314,3,1,1,100,,yes,
 Monmouth,Farmingdale,1315,2,4,3,75,4:2,yes,yes
-Monmouth,Freehold Borough,1316,3,22,20,91,34:31; 34:37,yes,yes
+Monmouth,Freehold Borough,1316,3,22,22,100,,yes,yes
 Monmouth,Freehold Twp,1317,5,26,26,100,,yes,yes
 Monmouth,Hazlet,1318,2,14,14,100,,yes,yes
-Monmouth,Highlands,1319,3,5,0,0,101:27; 101:30; 102:8; 102:9; 105.107:1.1,yes,yes
+Monmouth,Highlands,1319,3,5,5,100,,yes,yes
 Monmouth,Holmdel,1320,6,5,5,100,,,yes
 Monmouth,Howell,1321,7,88,88,100,,,yes
 Monmouth,Keansburg,1323,4,2,2,100,,,yes
@@ -285,7 +285,7 @@ Morris,Chester Borough,1406,4,18,16,89,101:113; 133:2.8,yes,yes
 Morris,Denville,1408,2,20,20,100,,yes,yes
 Morris,Dover,1409,4,51,51,100,,yes,yes
 Morris,East Hanover,1410,3,30,30,100,,yes,yes
-Morris,Florham Park,1411,7,76,37,49,1281:4; 1401:1.11; 1402:1; 1402:1.01; 1402:102; 1901:3; 1905:5; 1997:9; 201:4; 21H:23; 2702:1; 301:13; 302:2; 302:4; 305:12; 305:5; 3601:23; 3802:1; 3992:2; 40:2; 4101:5; 4101:6; 42.01:26; 42.01:27; 4201:2; 4201:20; 4201:26.27; 4201:38; 4201:79; 4202:4; 4202:5; 4261:2; 4901:71; 503:17; 503:5; 601:112; 902:1; 902:2; 902:5S,yes,yes
+Morris,Florham Park,1411,7,76,76,100,,yes,yes
 Morris,Hanover,1412,2,46,46,100,,yes,yes
 Morris,Harding,1413,2,21,21,100,,yes,yes
 Morris,Jefferson,1414,1,6,6,100,,yes,yes
@@ -362,6 +362,7 @@ Somerset,Bridgewater,1806,2,23,23,100,,,yes
 Somerset,Far Hills,1807,2,32,32,100,,,yes
 Somerset,Franklin Twp,1808,4,7,7,100,,,
 Somerset,Green Brook,1809,4,57,57,100,,yes,yes
+Somerset,Hillsborough,1810,4,0,0,,,yes,
 Somerset,Manville,1811,3,0,0,,,yes,yes
 Somerset,Montgomery,1813,4,50,50,100,,,yes
 Somerset,North Plainfield,1814,4,17,17,100,,yes,yes
