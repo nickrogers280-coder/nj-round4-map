@@ -6,7 +6,7 @@ Atlantic,Buena Vista,0105,3,1,1,100,,yes,yes
 Atlantic,Corbin City,0106,1,0,0,,,,yes
 Atlantic,Egg Harbor Twp,0108,2,9,9,100,,yes,yes
 Atlantic,Folsom,0110,8,0,0,,,yes,yes
-Atlantic,Galloway,0111,2,37,30,81,1164:500; 939:506; 941:611; 952.01:54; 978.01:2; 979:406; 997.02:513,yes,yes
+Atlantic,Galloway,0111,2,37,37,100,,yes,yes
 Atlantic,Hamilton Twp,0112,2,24,24,100,,yes,yes
 Atlantic,Hammonton,0113,1,18,18,100,,yes,yes
 Atlantic,Linwood,0114,4,27,27,100,,yes,yes
@@ -14,7 +14,7 @@ Atlantic,Mullica,0117,1,0,0,,,yes,yes
 Atlantic,Northfield,0118,4,17,17,100,,yes,yes
 Atlantic,Somers Point,0121,3,15,15,100,,yes,yes
 Atlantic,Ventnor,0122,2,0,0,,,yes,yes
-Bergen,Allendale,0201,1,10,8,80,406:14.3; 506:2,yes,yes
+Bergen,Allendale,0201,1,10,10,100,,yes,yes
 Bergen,Alpine,0202,4,3,3,100,,yes,yes
 Bergen,Bergenfield,0203,2,0,0,,,,yes
 Bergen,Bogota,0204,2,25,24,96,64.01:6.03,yes,yes
@@ -40,7 +40,7 @@ Bergen,Harrington Park,0224,3,27,26,96,107:2,yes,yes
 Bergen,Hasbrouck Heights,0225,2,22,20,91,47:1; 47:17,yes,yes
 Bergen,Haworth,0226,5,6,4,67,1100:11; 1700:8,yes,yes
 Bergen,Hillsdale,0227,9,28,21,75,1207:11; 1208:14; 1209:5; 1209:6; 1210:6; 1210:7; 1212:13,yes,yes
-Bergen,Ho-Ho-Kus,0228,2,15,6,40,1014:1; 1014:3; 1014:98; 1905:5; 802:1; 802:10; 802:2; 802:3; 802:4,yes,yes
+Bergen,Ho-Ho-Kus,0228,2,15,15,100,,yes,yes
 Bergen,Leonia,0229,2,21,20,95,1203:4,yes,yes
 Bergen,Little Ferry,0230,2,5,5,100,,yes,yes
 Bergen,Lodi,0231,2,0,0,,,yes,yes
@@ -59,7 +59,7 @@ Bergen,Palisades Park,0245,2,14,14,100,,yes,yes
 Bergen,Paramus,0246,3,12,12,100,,yes,yes
 Bergen,Park Ridge,0247,4,26,22,85,1514:2; 2402:1; 2407:1; 3201:9,yes,yes
 Bergen,Ramsey,0248,2,50,50,100,,yes,yes
-Bergen,Ridgefield,0249,2,7,4,57,404:1; 404:2; 503:1,yes,yes
+Bergen,Ridgefield,0249,2,7,7,100,,yes,yes
 Bergen,Ridgefield Park,0250,3,48,48,100,,yes,yes
 Bergen,Ridgewood,0251,1,28,28,100,,yes,yes
 Bergen,River Edge,0252,2,31,31,100,,yes,yes
@@ -109,7 +109,7 @@ Burlington,Riverside,0330,1,0,0,,,,yes
 Burlington,Riverton,0331,1,2,2,100,,yes,yes
 Burlington,Southampton,0333,6,2,1,50,903:20,yes,yes
 Burlington,Springfield Twp,0334,5,6,6,100,,,yes
-Burlington,Westampton,0337,2,24,20,83,201:10; 201:11; 401:4; 404:18,,yes
+Burlington,Westampton,0337,2,24,24,100,,,yes
 Burlington,Willingboro,0338,2,5,5,100,,,yes
 Camden,Audubon,0401,2,3,1,33,151:1.01; 153:3,yes,yes
 Camden,Barrington,0403,8,5,3,60,14:1.01; 57:16,yes,yes
@@ -340,6 +340,7 @@ Passaic,North Haledon,1606,3,15,15,100,,yes,yes
 Passaic,Pompton Lakes,1609,3,76,76,100,,yes,yes
 Passaic,Ringwood,1611,2,7,7,100,,yes,yes
 Passaic,Totowa,1612,3,11,11,100,,yes,yes
+Passaic,Wanaque,1613,1,3,3,100,,yes,yes
 Passaic,West Milford,1615,2,0,0,,,yes,yes
 Passaic,Woodland Park,1616,21,44,44,100,,yes,yes
 Salem,Carneys Point,1702,3,10,10,100,,,yes
@@ -375,6 +376,7 @@ Sussex,Franklin,1906,1,0,0,,,,
 Sussex,Fredon,1907,2,3,3,100,,yes,yes
 Sussex,Green,1908,1,2,2,100,,,yes
 Sussex,Hardyston,1911,13,14,14,100,,yes,yes
+Sussex,Hopatcong,1912,1,0,0,,,yes,yes
 Sussex,Lafayette,1913,5,17,17,100,,yes,yes
 Sussex,Montague,1914,2,1,1,100,,,yes
 Sussex,Newton,1915,3,35,35,100,,,yes
@@ -403,6 +405,7 @@ Warren,Greenwich Twp,2107,8,8,8,100,,,yes
 Warren,Hackettstown,2108,6,12,12,100,,yes,yes
 Warren,Hope,2111,8,0,0,,,,yes
 Warren,Independence,2112,3,9,9,100,,,yes
+Warren,Knowlton,2113,1,0,0,,,yes,yes
 Warren,Lopatcong,2115,9,0,0,,,yes,yes
 Warren,Mansfield Twp,2116,9,6,6,100,,yes,yes
 Warren,Pohatcong,2120,4,3,3,100,,,yes
