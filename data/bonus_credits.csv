@@ -1103,3 +1103,15 @@ washington-gl-prior-county-house-village,Prior-round rental bonus,50,50,2025 pla
 washington-gl-prior-mill-stream,Prior-round rental bonus,96,81,2025 plan p.39; order ¶6,Prior Round rental bonus
 washington-gl-r3-washington-square,Prior-round rental bonus,70,70,2025 plan p.39; order ¶7,Third Round rental bonus
 washington-gl-r3-blackwood-family,Prior-round rental bonus,27,27,2025 plan p.39; order ¶7,Third Round rental bonus (proposed project)
+old-bridge-hilendale,Transit (1/2 mile),60,30,"38, 40",Opposite Old Bridge commuter bus terminus; plan does not name the category (0.5 per unit).
+old-bridge-mill-creek,Transit (1/2 mile),75,37,"38, 40, 46",NJ Transit bus stop within 1/2 mile; category inferred from 0.5/unit and plan text.
+old-bridge-woodhaven-john-wall-road,Supportive / special needs,50,50,"38, 40","50 special-needs units, 1.0 bonus each."
+old-bridge-nj-transit-north-meleta,Transit (1/2 mile),22,11,"38, 40",Transit village site at the commuter lot.
+old-bridge-nj-transit-south-meleta,Transit (1/2 mile),14,7,"39, 40",Transit village site at the commuter lot.
+old-bridge-rotary-senior-housing,Supportive / special needs,2,2,"39, 40",2 special-needs non-age-restricted units.
+old-bridge-rotary-senior-housing,Age-restricted,201,16,"39, 40, 70",Capped at 16 age-restricted rental bonus credits (10% rule). Controls extended via renewed HAP / LIHTC.
+old-bridge-r3-vista-at-old-bridge,Prior-round rental bonus,72,72,35-36 (Table 25),Third Round rental bonus.
+old-bridge-r3-foxboro,Prior-round rental bonus,30,30,35-36 (Table 25),Third Round rental bonus.
+old-bridge-r3-avalon-bay,Prior-round rental bonus,38,38,35-36 (Table 25),Third Round rental bonus.
+old-bridge-r3-alfieri,Prior-round rental bonus,106,40,35-36 (Table 25),Third Round rental bonus.
+old-bridge-r3-brunetti-oaks-ii,Prior-round rental bonus,430,78,35-36 (Table 25),Third Round rental bonus on 299 family + 131 age-restricted rentals.
