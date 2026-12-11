@@ -126,6 +126,8 @@
     tag.querySelector('[data-a="out"]').onclick = async () => { await sb.auth.signOut(); location.reload(); };
     tag.querySelector('[data-a="alerts"]').onclick = () => alertsBox(u);
     document.body.appendChild(tag);
+    // Admins get a link to the user list (docs/admin.html).
+    sb.rpc("is_admin").then(({ data }) => { if (data) tag.insertAdjacentHTML("beforeend", `<a href="admin.html" style="text-decoration:none">Admin</a>`); }).catch(() => {});
     document.dispatchEvent(new CustomEvent("auth:ready", { detail: { sb, user: u } }));
   }
 
