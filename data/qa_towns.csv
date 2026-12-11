@@ -75,7 +75,7 @@ Bergen,Tenafly,0261,3,32,32,100,,yes,yes
 Bergen,Teterboro,0262,1,0,0,,,,
 Bergen,Upper Saddle River,0263,6,29,18,62,102:14; 102:15; 105:1; 1301:1; 1301:11; 1301:116; 1301:118; 1301:123; 1301:124; 1301:125; 1301:3,yes,yes
 Bergen,Waldwick,0264,2,26,26,100,,yes,yes
-Bergen,Wallington,0265,2,25,13,52,7:13; 7:14; 70:1; 70:404; 70:80; 70.01:1.01; 70.01:1.02; 70.01:2; 70.01:4.01; 70.01:4.02; 70.01:4.03; 70.01:4.04,,yes
+Bergen,Wallington,0265,2,25,25,100,,,yes
 Bergen,Washington Twp,0266,5,10,10,100,,yes,yes
 Bergen,Westwood,0267,7,29,29,100,,yes,yes
 Bergen,Wood-Ridge,0269,3,0,0,,,yes,yes
@@ -182,7 +182,7 @@ Hudson,Guttenberg,0903,1,3,3,100,,yes,yes
 Hudson,Harrison,0904,3,31,21,68,103:2.8; 11:30; 196:10; 196:6; 196:8; 196:9; 78:1; 78:8; 86:1.01; 86:70,,yes
 Hudson,Hoboken,0905,2,35,35,100,,,
 Hudson,Kearny,0907,4,9,6,67,169:3; 169:4; 169:5,,yes
-Hudson,Secaucus,0909,4,15,11,73,132:2; 227:4.03; 227:4.04; 52:4.03,yes,yes
+Hudson,Secaucus,0909,4,15,15,100,,yes,yes
 Hudson,Union City,0910,3,3,1,33,37:10; 37:9,,yes
 Hunterdon,Alexandria,1001,6,9,8,89,14:15.03,,yes
 Hunterdon,Bethlehem,1002,3,4,4,100,,yes,yes
@@ -195,7 +195,7 @@ Hunterdon,Flemington,1009,5,42,42,100,,yes,yes
 Hunterdon,Franklin Twp,1010,7,5,5,100,,yes,yes
 Hunterdon,Frenchtown,1011,4,0,0,,,,
 Hunterdon,Hampton,1013,3,3,3,100,,,yes
-Hunterdon,High Bridge,1014,2,10,5,50,19.03:87; 26:16; 7:79; 8:4; 9:81,yes,yes
+Hunterdon,High Bridge,1014,2,10,10,100,,yes,yes
 Hunterdon,Holland,1015,5,0,0,,,,yes
 Hunterdon,Kingwood,1016,10,19,19,100,,,yes
 Hunterdon,Lambertville,1017,2,23,23,100,,yes,yes
@@ -228,7 +228,7 @@ Middlesex,Monroe Twp,1212,2,47,47,100,,,yes
 Middlesex,North Brunswick,1214,1,0,0,,,,yes
 Middlesex,Old Bridge,1215,2,57,57,100,,yes,yes
 Middlesex,Piscataway,1217,3,50,47,94,1301:84; 1901:32; 3301:24,yes,yes
-Middlesex,Plainsboro,1218,5,15,12,80,104:1.01; 104:1.04; 104:4,,yes
+Middlesex,Plainsboro,1218,5,15,15,100,,,yes
 Middlesex,Sayreville,1219,2,65,65,100,,yes,yes
 Middlesex,South Amboy,1220,1,0,0,,,,yes
 Middlesex,South Plainfield,1222,6,37,37,100,,yes,yes
@@ -270,7 +270,7 @@ Monmouth,Red Bank,1339,2,70,70,100,,yes,yes
 Monmouth,Rumson,1341,2,3,3,100,,yes,
 Monmouth,Sea Bright,1342,5,6,6,100,,yes,yes
 Monmouth,Sea Girt,1343,6,54,54,100,,yes,yes
-Monmouth,Shrewsbury Borough,1344,3,21,19,90,30:13; 30:16,yes,yes
+Monmouth,Shrewsbury Borough,1344,3,21,21,100,,yes,yes
 Monmouth,Spring Lake,1347,3,1,1,100,,yes,yes
 Monmouth,Spring Lake Heights,1348,8,13,13,100,,yes,yes
 Monmouth,Tinton Falls,1349,3,12,12,100,,yes,yes
@@ -365,6 +365,7 @@ Somerset,Manville,1811,3,0,0,,,yes,yes
 Somerset,Montgomery,1813,4,50,50,100,,,yes
 Somerset,North Plainfield,1814,4,17,17,100,,yes,yes
 Somerset,Peapack-Gladstone,1815,3,15,15,100,,,yes
+Somerset,Raritan,1816,15,31,31,100,,yes,yes
 Somerset,Rocky Hill,1817,2,6,6,100,,yes,yes
 Somerset,Somerville,1818,2,3,3,100,,,
 Somerset,South Bound Brook,1819,3,17,17,100,,yes,yes
@@ -407,6 +408,7 @@ Warren,Frelinghuysen,2106,5,4,4,100,,,yes
 Warren,Greenwich Twp,2107,8,8,8,100,,,yes
 Warren,Hackettstown,2108,6,12,12,100,,yes,yes
 Warren,Hardwick,2109,10,1,1,100,,,yes
+Warren,Harmony,2110,12,9,9,100,,,yes
 Warren,Hope,2111,8,0,0,,,,yes
 Warren,Independence,2112,3,9,9,100,,,yes
 Warren,Knowlton,2113,1,0,0,,,yes,yes
