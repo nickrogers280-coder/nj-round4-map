@@ -870,34 +870,6 @@ maple-shade-rpm,Burlington,Maple Shade,RPM 100% affordable senior / developmenta
 maple-shade-r3-mews,Burlington,Maple Shade,Maple Shade Mews,,,No block/lot listed
 maple-shade-r3-arbors,Burlington,Maple Shade,The Arbors (gut rehabilitation),,,No block/lot listed
 maple-shade-r3-family-services,Burlington,Maple Shade,Family Services Supportive Housing,,,No block/lot listed
-moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.01,Lot not found on block
-moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.02,Lot not found on block
-moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.03,Lot not found on block
-moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.05,Lot not found on block
-moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.06,Lot not found on block
-moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.07,Lot not found on block
-moorestown-r3-cornerstone-walters,Burlington,Moorestown,"Cornerstone at Moorestown (Walters Group), Borton Landing Road",,,No block/lot listed
-moorestown-r3-mall-pearl,Burlington,Moorestown,Bel Canto / Moorestown Mall Phase I (Pearl Apartments),,,No block/lot listed
-moorestown-r3-community-options,Burlington,Moorestown,Community Options group homes,,,No block/lot listed
-moorestown-r3-beech-street,Burlington,Moorestown,Beech Street (MEND),,,No block/lot listed
-moorestown-r3-clover-apartments,Burlington,Moorestown,Clover Apartments (MEND),,,No block/lot listed
-moorestown-r3-moorestown-court,Burlington,Moorestown,Moorestown Court (MEND),,,No block/lot listed
-moorestown-r3-musser-court,Burlington,Moorestown,Musser Court (MEND),,,No block/lot listed
-moorestown-r3-470-n-church,Burlington,Moorestown,470 N. Church Street,,,No lot found at '470 N CHURCH'
-moorestown-r3-kmart-plaza,Burlington,Moorestown,Former Kmart Plaza (inclusionary overlay),,,No block/lot listed
-moorestown-r3-lenola-shopping-center,Burlington,Moorestown,Lenola Shopping Center (inclusionary overlay),,,No block/lot listed
-moorestown-prior-courthouse,Burlington,Moorestown,Courthouse (MEND),,,No block/lot listed
-moorestown-prior-firehouse,Burlington,Moorestown,Firehouse (MEND),,,No block/lot listed
-moorestown-prior-66-68-e-second,Burlington,Moorestown,66-68 E. Second Street,,,No lot found at '66-68 E SECOND'
-moorestown-prior-124-e-second,Burlington,Moorestown,124 E. Second Street,,,No lot found at '124 E SECOND'
-moorestown-prior-203-205-w-second,Burlington,Moorestown,203-205 W. Second Street,,,No lot found at '203-205 W SECOND'
-moorestown-prior-albany-acres,Burlington,Moorestown,Albany Acres,,,No block/lot listed
-moorestown-prior-baylor-arms,Burlington,Moorestown,Baylor Arms (formerly Chestertowne Village),,,No block/lot listed
-moorestown-prior-cedar-court,Burlington,Moorestown,Cedar Court (468 N. Church St.),,,No lot found at '468 N CHURCH'
-moorestown-prior-colonial-arms,Burlington,Moorestown,Colonial Arms,,,No block/lot listed
-moorestown-prior-lenola-school,Burlington,Moorestown,Lenola School,,,No block/lot listed
-moorestown-prior-stokes-place,Burlington,Moorestown,Stokes Place,,,No block/lot listed
-moorestown-prior-teaberry-run,Burlington,Moorestown,Teaberry Run,,,No block/lot listed
 mount-holly-r3-overlay-site-a,Burlington,Mount Holly,Third Round inclusionary overlay Site A,66.02,6,Lot not found on block
 mount-holly-r3-overlay-site-c,Burlington,Mount Holly,Third Round inclusionary overlay Site C,112,15,Lot not found on block
 riverton-baptist-home,Burlington,Riverton,Baptist Home,3.04,1,Lot not found on block
@@ -2785,3 +2757,32 @@ florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,
 florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,24,Lot not found on block
 florence-r3-oaks-florence-tollgate,Burlington,Florence,"Oaks Integrated alternative living, Florence Tollgate",,,'FLORENCE TOLLGATE' matches 50 lots; add block/lot
 florence-r3-oaks-79-riverbank,Burlington,Florence,"Oaks Integrated alternative living, 79 Riverbank Drive",,,No lot found at '79 RIVERBANK'
+moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.01,Lot not found on block
+moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.02,Lot not found on block
+moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.03,Lot not found on block
+moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.05,Lot not found on block
+moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.06,Lot not found on block
+moorestown-r3-sbar-blvd,Burlington,Moorestown,Sbar Boulevard (Domenica Foundation site),100,1.07,Lot not found on block
+moorestown-r3-cornerstone-walters,Burlington,Moorestown,"Cornerstone at Moorestown (Walters Group), Borton Landing Road",,,No block/lot listed
+moorestown-r3-mall-pearl,Burlington,Moorestown,Bel Canto / Moorestown Mall Phase I (Pearl Apartments),,,No block/lot listed
+moorestown-r3-community-options,Burlington,Moorestown,Community Options group homes,,,No block/lot listed
+moorestown-r3-beech-street,Burlington,Moorestown,Beech Street (MEND),,,No block/lot listed
+moorestown-r3-clover-apartments,Burlington,Moorestown,Clover Apartments (MEND),,,No block/lot listed
+moorestown-r3-moorestown-court,Burlington,Moorestown,Moorestown Court (MEND),,,No block/lot listed
+moorestown-r3-musser-court,Burlington,Moorestown,Musser Court (MEND),,,No block/lot listed
+moorestown-r3-470-n-church,Burlington,Moorestown,470 N. Church Street,,,No lot found at '470 N CHURCH'
+moorestown-r3-kmart-plaza,Burlington,Moorestown,Former Kmart Plaza (inclusionary overlay),,,No block/lot listed
+moorestown-r3-lenola-shopping-center,Burlington,Moorestown,Lenola Shopping Center (inclusionary overlay),,,No block/lot listed
+moorestown-prior-courthouse,Burlington,Moorestown,Courthouse (MEND),,,No block/lot listed
+moorestown-prior-firehouse,Burlington,Moorestown,Firehouse (MEND),,,No block/lot listed
+moorestown-prior-66-68-e-second,Burlington,Moorestown,66-68 E. Second Street,,,No lot found at '66-68 E SECOND'
+moorestown-prior-124-e-second,Burlington,Moorestown,124 E. Second Street,,,No lot found at '124 E SECOND'
+moorestown-prior-203-205-w-second,Burlington,Moorestown,203-205 W. Second Street,,,No lot found at '203-205 W SECOND'
+moorestown-prior-albany-acres,Burlington,Moorestown,Albany Acres,,,No block/lot listed
+moorestown-prior-baylor-arms,Burlington,Moorestown,Baylor Arms (formerly Chestertowne Village),,,No block/lot listed
+moorestown-prior-cedar-court,Burlington,Moorestown,Cedar Court (468 N. Church St.),,,No lot found at '468 N CHURCH'
+moorestown-prior-colonial-arms,Burlington,Moorestown,Colonial Arms,,,No block/lot listed
+moorestown-prior-lenola-school,Burlington,Moorestown,Lenola School,,,No block/lot listed
+moorestown-prior-stokes-place,Burlington,Moorestown,Stokes Place,,,No block/lot listed
+moorestown-prior-teaberry-run,Burlington,Moorestown,Teaberry Run,,,No block/lot listed
+moorestown-mend-extensions-r4,Burlington,Moorestown,MEND rental units: Fourth Round extensions of expiring controls,,,No block/lot listed
