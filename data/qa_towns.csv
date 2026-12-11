@@ -104,7 +104,7 @@ Burlington,Moorestown,0322,2,24,24,100,,yes,yes
 Burlington,Mount Holly,0323,1,48,48,100,,yes,yes
 Burlington,Mount Laurel,0324,4,49,49,100,,yes,yes
 Burlington,North Hanover,0326,1,2,2,100,,yes,yes
-Burlington,Palmyra,0327,1,41,7,17,135.01:1; 138:1; 138:2; 138:3; 139:1; 140:1; 140:2; 140:3; 142.01:1; 143:1; 144:1; 145:1; 146:1; 146:2; 154:2.01; 154:4.01; 156:1; 156:1.01; 156:1.02; 156:1.03; 156:1.04; 156:1.05; 156:1.06; 156:16; 156:2; 156:2.01; 156:3.01; 156:4.01; 156:5.01; 156:6.01; 156.01:1; 156.01:1.02; 156.01:1.03; 156.01:5.01,,
+Burlington,Palmyra,0327,1,41,41,100,,,
 Burlington,Pemberton Twp,0329,1,4,4,100,,,
 Burlington,Riverside,0330,1,0,0,,,,yes
 Burlington,Riverton,0331,1,2,2,100,,yes,yes
@@ -112,9 +112,9 @@ Burlington,Southampton,0333,6,2,1,50,903:20,yes,yes
 Burlington,Springfield Twp,0334,5,6,6,100,,,yes
 Burlington,Westampton,0337,2,24,24,100,,,yes
 Burlington,Willingboro,0338,2,5,5,100,,,yes
-Camden,Audubon,0401,2,3,1,33,151:1.01; 153:3,yes,yes
+Camden,Audubon,0401,2,3,3,100,,yes,yes
 Camden,Barrington,0403,8,5,3,60,14:1.01; 57:16,yes,yes
-Camden,Berlin Borough,0405,1,2,0,0,1700:1; 1700:3,,yes
+Camden,Berlin Borough,0405,1,2,2,100,,,yes
 Camden,Cherry Hill,0409,2,48,48,100,,yes,yes
 Camden,Collingswood,0412,4,33,33,100,,yes,yes
 Camden,Gibbsboro,0413,2,9,9,100,,,yes
@@ -128,7 +128,7 @@ Camden,Oaklyn,0426,1,0,0,,,yes,
 Camden,Pine Hill,0428,3,3,2,67,24.01:79,yes,yes
 Camden,Runnemede,0430,1,5,5,100,,yes,yes
 Camden,Stratford,0432,2,43,43,100,,yes,yes
-Camden,Voorhees,0434,2,20,17,85,100:18; 2203:13.05; 2203:13.07,,yes
+Camden,Voorhees,0434,2,20,20,100,,,yes
 Camden,Waterford,0435,2,0,0,,,,yes
 Camden,Winslow,0436,2,35,34,97,2903:94,yes,yes
 Cape May,Avalon,0501,4,0,0,,,yes,yes
