@@ -710,15 +710,6 @@ cinnaminson-r3-habitat-bellview,Burlington,Cinnaminson,Habitat for Humanity - So
 cinnaminson-r3-habitat-bellview,Burlington,Cinnaminson,Habitat for Humanity - South Bellview Avenue,423,14,Lot not found on block
 cinnaminson-r3-habitat-existing,Burlington,Cinnaminson,Habitat for Humanity - existing for-sale units,303,4.02,Lot not found on block
 cinnaminson-prior-k-land-cresmont,Burlington,Cinnaminson,K-Land (Cresmont) family rentals,,,No block/lot listed
-florence-r3-duffy-mend,Burlington,Florence,Duffy School / MEND senior apartments,45,13,Lot not found on block
-florence-r3-duffy-mend,Burlington,Florence,Duffy School / MEND senior apartments,45,14,Lot not found on block
-florence-r3-duffy-mend,Burlington,Florence,Duffy School / MEND senior apartments,45,15,Lot not found on block
-florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,4,Lot not found on block
-florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,11.01,Lot not found on block
-florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,11.02,Lot not found on block
-florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,24,Lot not found on block
-florence-r3-oaks-florence-tollgate,Burlington,Florence,"Oaks Integrated alternative living, Florence Tollgate",,,'FLORENCE TOLLGATE' matches 50 lots; add block/lot
-florence-r3-oaks-79-riverbank,Burlington,Florence,"Oaks Integrated alternative living, 79 Riverbank Drive",,,No lot found at '79 RIVERBANK'
 evesham-prior-faybrooke-drive-tenby-lane-hewlings-driv,Burlington,Evesham,Westbury Chase,,,'FAYBROOKE' matches 45 lots; add block/lot
 evesham-prior-maresfield-court-evesboro-downs,Burlington,Evesham,Evesboro Downs,24.2,1,Lot not found on block
 evesham-prior-38-fourth-street-community-options,Burlington,Evesham,Community Options,117,6.01,Lot not found on block
@@ -2785,3 +2776,12 @@ brick-r3-shorrock,Ocean,Brick,Shorrock Care Center,,,No block/lot listed
 brick-r3-worthington,Ocean,Brick,The Worthington,,,No block/lot listed
 brick-r3-veterans,Ocean,Brick,Veterans housing,,,No block/lot listed
 independence-prior-liberty-house,Warren,Independence,Liberty House,,,'PETERSBURG' matches 50 lots; add block/lot
+florence-r3-duffy-mend,Burlington,Florence,Duffy School / MEND senior apartments,45,13,Lot not found on block
+florence-r3-duffy-mend,Burlington,Florence,Duffy School / MEND senior apartments,45,14,Lot not found on block
+florence-r3-duffy-mend,Burlington,Florence,Duffy School / MEND senior apartments,45,15,Lot not found on block
+florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,4,Lot not found on block
+florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,11.01,Lot not found on block
+florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,11.02,Lot not found on block
+florence-r3-weiss,Burlington,Florence,Weiss / Florence Associates Redevelopment,160.01,24,Lot not found on block
+florence-r3-oaks-florence-tollgate,Burlington,Florence,"Oaks Integrated alternative living, Florence Tollgate",,,'FLORENCE TOLLGATE' matches 50 lots; add block/lot
+florence-r3-oaks-79-riverbank,Burlington,Florence,"Oaks Integrated alternative living, 79 Riverbank Drive",,,No lot found at '79 RIVERBANK'
