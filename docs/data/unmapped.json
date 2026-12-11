@@ -12615,7 +12615,22 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 4,
+     "page": "Compliance order para. 7; HEFSP p. 22-23",
+     "notes": "Prior Round rental bonus"
+    },
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 5,
+     "page": "Compliance order para. 8; HEFSP p. 22-23",
+     "notes": "Third Round rental bonus"
+    }
+   ],
    "site_id": "rockleigh-prior-spectrum-for-living",
    "county": "Bergen",
    "municipality": "Rockleigh",
@@ -12629,7 +12644,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Built 1998 (CO October 1998); 1 bedroom credited to Round 4",
+   "site_status": "Built 1998 (CO October 1998); 1 bedroom credited to Round 4; court-certified 5/15/2026",
    "existing_conditions": "16-bedroom supervised apartment complex for low-income adults with developmental disabilities, on Borough-owned land leased to Spectrum for 50 years from 1/1/1998",
    "plan_doc": "Rockleigh Fourth Round HE&FSP (Polyniak/Knight, 6/12/2025; adopted by PB 6/23/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/bergen/rockleigh-boro/62425RockleighFourthRoundHousingElementandFairSharePlanPart1.pdf?VersionId=5ms74d1ThzV4906fMQmiQZDWkwxHIxiL",
@@ -21171,7 +21186,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 32,
+     "units": 32,
+     "page": "35-36 (Table E)",
+     "notes": "Third Round rental bonus"
+    }
+   ],
    "site_id": "florham-park-r3-sun-valley-iii",
    "county": "Morris",
    "municipality": "Florham Park",
@@ -71786,6 +71809,57 @@
     "ordinance_status": "Adopted",
     "plan_doc": "Hillsborough 2025 HEFSP (Beahm, PB adopted 6/12/25; full copy from township website, court filing is pp. 1-24 only)",
     "plan_page": "34"
+   },
+   "blocks_lots": "",
+   "units_total": null,
+   "units_basis": "total not stated in the plan",
+   "units_estimate": false,
+   "unmapped_reason": "Zone covers an area described in the plan, not listed lots"
+  },
+  {
+   "site_id": "zone-rockleigh-boroughwide-setaside",
+   "county": "Bergen",
+   "municipality": "Rockleigh",
+   "round": "Round 4",
+   "site_name": "Mandatory set-aside Borough-wide Mandatory Set-Aside (Ch. 36 Sec. 36-5)",
+   "address": "",
+   "site_acres": null,
+   "mechanism": "Inclusionary zoning",
+   "total_units": null,
+   "affordable_units": null,
+   "set_aside": "20%",
+   "max_density_du_ac": null,
+   "zoning": "Mandatory set-aside",
+   "site_status": "Adopted Ord. 2026-2 (repealing/replacing Ch. 36; filed with the court 3/4/2026)",
+   "existing_conditions": "Borough-wide",
+   "plan_doc": "Rockleigh Ord. 2026-2 (court filing 3/4/2026)",
+   "plan_url": "",
+   "plan_page": "Ord. 2026-2 p. 16-17",
+   "notes": "",
+   "zone": {
+    "zone_id": "rockleigh-boroughwide-setaside",
+    "county": "Bergen",
+    "municipality": "Rockleigh",
+    "zone_code": "Mandatory set-aside",
+    "zone_name": "Borough-wide Mandatory Set-Aside (Ch. 36 Sec. 36-5)",
+    "round": "Round 4",
+    "mechanism": "Inclusionary zoning",
+    "applies_to": "Borough-wide",
+    "permitted_uses": "Any development (other than single-family detached) of 5+ new units created by rezoning, use/density variance, redevelopment or rehabilitation plan at 6+ du/ac",
+    "max_density_du_ac": null,
+    "max_units": null,
+    "set_aside": "20%",
+    "min_lot_area": "",
+    "min_frontage": "",
+    "max_height": "",
+    "max_building_coverage": "",
+    "max_impervious_coverage": "",
+    "setbacks": "",
+    "parking": "",
+    "other_standards": "Does not give a right to rezoning or variance; does not apply to sites/zones with their own HEFSP standards; no subdividing projects to avoid the threshold",
+    "ordinance_status": "Adopted Ord. 2026-2 (repealing/replacing Ch. 36; filed with the court 3/4/2026)",
+    "plan_doc": "Rockleigh Ord. 2026-2 (court filing 3/4/2026)",
+    "plan_page": "Ord. 2026-2 p. 16-17"
    },
    "blocks_lots": "",
    "units_total": null,
