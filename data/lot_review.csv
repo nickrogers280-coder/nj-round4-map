@@ -1665,3 +1665,13 @@ Monmouth,Belmar,40,25,not a lot,"OCR artifact: ""Lots 1, 2, 25 MON-L-000414-25""
 Morris,Long Hill,10100,7,not a site,"OCR split of ""Lot 7. 01"" in Ord. 597-26; the lot is 10100:7.01 (Tifa site, mapped)",Ord. 597-26
 Morris,Long Hill,11301,1,not a site,Named only in a CSH Board of Adjustment approval condition (improvements related to adjoining lots); not a compliance mechanism,HEFSP App. A BOA resolution
 Morris,Long Hill,11301,23,not a site,Plan text typo: CSH Lot 23 is in Block 11401 per the BOA resolution and Ord. 595-26 (mapped as 11401:23),HEFSP p. 27; Ord. 595-26
+Morris,Mountain Lakes,6,420,text artifact,"Street number parsed as a lot: ""420 Boulevard (Block 6 Lot 14)""; the site is mapped by its real lot",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,7,333,text artifact,"Street number parsed as a lot: ""333 Route 46 (Block 7 Lot 7)""; the site is mapped by its real lot",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,7,415,text artifact,"Street number parsed as a lot: ""415 Boulevard (Block 7 Lot 8)""; the site is mapped by its real lot",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,7,425,text artifact,"Street number parsed as a lot: ""425 Boulevard (Block 7 Lot 9)""; the site is mapped by its real lot",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,116,115,text artifact,"Street number parsed as a lot: ""115 Route 46 (Block 116 Lots 5.01-5.52)""; the site is mapped by its real lot",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,116,105,text artifact,"Street number parsed as a lot: ""105 Route 46 (Block 116 Lot 6)""; the site is mapped by its real lot",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,116,5,merged,"Old lot number of 115 Route 46 (2019 settlement); now Lots 5.01-5.52, mapped as mountain-lakes-115-route-46",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,116,3,historical,"Old lot number of the King of Kings / Enclave site; now Lots 10-49, mapped as mountain-lakes-r3-enclave",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,116,3X,historical,"Old lot number (Lot 3.0X) of the Enclave site; now Lots 10-49, mapped as mountain-lakes-r3-enclave",Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
+Morris,Mountain Lakes,118.03,9,context only,Neighboring lot named only in an Ord. 26-3 setback rule for the 49 Bloomfield overlay; not a site,Amended HEFSP 2026 / 2025 HEFSP Appendix C (2019 settlement)
