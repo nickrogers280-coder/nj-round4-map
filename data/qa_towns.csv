@@ -44,6 +44,7 @@ Bergen,Ho-Ho-Kus,0228,2,15,15,100,,yes,yes
 Bergen,Leonia,0229,2,21,20,95,1203:4,yes,yes
 Bergen,Little Ferry,0230,2,5,5,100,,yes,yes
 Bergen,Lodi,0231,2,0,0,,,yes,yes
+Bergen,Lyndhurst,0232,1,0,0,,,yes,yes
 Bergen,Mahwah,0233,2,21,21,100,,,yes
 Bergen,Maywood,0234,5,42,42,100,,yes,yes
 Bergen,Midland Park,0235,4,12,12,100,,yes,yes
@@ -122,6 +123,8 @@ Camden,Haddon,0416,3,16,16,100,,yes,yes
 Camden,Haddon Heights,0418,3,36,36,100,,yes,yes
 Camden,Haddonfield,0417,5,43,43,100,,yes,yes
 Camden,Magnolia,0423,1,1,1,100,,yes,yes
+Camden,Merchantville,0424,1,0,0,,,,
+Camden,Oaklyn,0426,1,0,0,,,yes,
 Camden,Pine Hill,0428,3,3,2,67,24.01:79,yes,yes
 Camden,Runnemede,0430,1,5,5,100,,yes,yes
 Camden,Stratford,0432,2,43,43,100,,yes,yes
@@ -208,6 +211,7 @@ Hunterdon,Stockton,1023,6,0,0,,,yes,yes
 Hunterdon,Union Twp,1025,6,1,1,100,,,yes
 Hunterdon,West Amwell,1026,6,32,8,25,21:12; 21:12.02; 21:13; 21:14; 21:14.01; 21:15; 21:16; 21:17; 21:18; 21:19; 23:1; 23:10; 23:10.01; 23:10.02; 23:11; 23:12; 23:13; 23:28; 23:3; 23:32; 23:4; 23:4.01; 23:6; 8:23.05,yes,yes
 Mercer,East Windsor,1101,4,34,33,97,87:28.02,yes,yes
+Mercer,Ewing,1102,3,0,0,,,,yes
 Mercer,Hamilton Twp,1103,2,26,26,100,,,yes
 Mercer,Hightstown,1104,3,5,5,100,,,
 Mercer,Hopewell Borough,1105,3,11,9,82,25:19; 28:15,yes,yes
@@ -386,7 +390,9 @@ Sussex,Hopatcong,1912,1,0,0,,,yes,yes
 Sussex,Lafayette,1913,5,17,17,100,,yes,yes
 Sussex,Montague,1914,2,1,1,100,,,yes
 Sussex,Newton,1915,3,35,35,100,,,yes
+Sussex,Sparta,1918,3,0,0,,,yes,yes
 Sussex,Stanhope,1919,1,15,15,100,,yes,
+Sussex,Stillwater,1920,3,0,0,,,,yes
 Sussex,Vernon,1922,3,8,8,100,,,
 Sussex,Wantage,1924,2,0,0,,,,yes
 Union,Berkeley Heights,2001,2,63,63,100,,yes,yes
