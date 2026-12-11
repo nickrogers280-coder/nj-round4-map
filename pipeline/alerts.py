@@ -122,8 +122,8 @@ def send(changes: dict, subs: list[dict]) -> int:
     if not user or not pw:
         print("No SMTP secrets: not sending email.")
         return 0
-    host = os.environ.get("ALERTS_SMTP_HOST", "smtp.gmail.com")
-    port = int(os.environ.get("ALERTS_SMTP_PORT", "465"))
+    host = os.environ.get("ALERTS_SMTP_HOST") or "smtp.gmail.com"
+    port = int(os.environ.get("ALERTS_SMTP_PORT") or "465")
     sender = os.environ.get("ALERTS_FROM") or f"NJ Fair Share Sites <{user}>"
     sent = 0
     with smtplib.SMTP_SSL(host, port, timeout=60) as smtp:
