@@ -1019,14 +1019,6 @@ monroe-gl-prior-mimosa-ridge,Gloucester,Monroe Twp,Mimosa Ridge,110.102,20,Lot n
 monroe-gl-prior-mimosa-ridge,Gloucester,Monroe Twp,Mimosa Ridge,110.102,21,Lot not found on block
 monroe-gl-prior-mimosa-ridge,Gloucester,Monroe Twp,Mimosa Ridge,110.103,17,Lot not found on block
 monroe-gl-prior-mimosa-ridge,Gloucester,Monroe Twp,Mimosa Ridge,110.103,18,Lot not found on block
-teaneck-r3-alfred-avenue,Bergen,Teaneck,Alfred Avenue Rezoning (R-MO3): 329 Alfred Ave / 1085 Decatur Ave and 359 Alfred Ave,6002,1,Lot not found on block
-teaneck-r3-alfred-avenue,Bergen,Teaneck,Alfred Avenue Rezoning (R-MO3): 329 Alfred Ave / 1085 Decatur Ave and 359 Alfred Ave,6002,2,Lot not found on block
-teaneck-r3-supportive-shared-housing,Bergen,Teaneck,Supportive Shared Housing,,,No block/lot listed
-teaneck-r3-teaneck-senior-citizens-addition,Bergen,Teaneck,Teaneck Senior Citizens Addition,,,No block/lot listed
-teaneck-r3-single-family-homes-bergen-county-housing-authority,Bergen,Teaneck,Single-Family Homes (Bergen County Housing Authority),,,No block/lot listed
-teaneck-r3-the-brookdale,Bergen,Teaneck,The Brookdale,,,No block/lot listed
-teaneck-r3-764-new-bridge-road,Bergen,Teaneck,764 New Bridge Road,,,No block/lot listed
-teaneck-r3-1775-windsor,Bergen,Teaneck,1775 Windsor Road (Avalon Bay),,,No lot found at '1775 WINDSOR'
 hoboken-303-madison,Hudson,Hoboken,Site 3: 303 Madison Street,49,2.01,Lot not found on block
 hoboken-1417-adams,Hudson,Hoboken,Site 20: 1417-1429 Adams Street,121,7.01,Lot not found on block
 hoboken-hha-rdp,Hudson,Hoboken,Hoboken Housing Authority Redevelopment Plan,,,No block/lot listed
@@ -2822,3 +2814,33 @@ shrewsburyboro-r3-ivy,Monmouth,Shrewsbury Borough,Ivy Development,,,No block/lot
 shrewsburyboro-r3-chelsea,Monmouth,Shrewsbury Borough,The Chelsea Assisted Living,,,No block/lot listed
 shrewsburyboro-r3-arc-group-home,Monmouth,Shrewsbury Borough,ARC of Monmouth Group Home,,,No block/lot listed
 shrewsburyboro-r3-sunrise,Monmouth,Shrewsbury Borough,Sunrise Assisted Living,,,No block/lot listed
+jackson-rutherford,Ocean,Jackson,Rutherford,11701,9,Lot not found on block
+jackson-ah1-block-1250,Ocean,Jackson,"AH-I overlay lots, Block 1250",1250,1,Lot not found on block
+jackson-ah1-block-1250,Ocean,Jackson,"AH-I overlay lots, Block 1250",1250,2,Lot not found on block
+jackson-ah1-block-1250,Ocean,Jackson,"AH-I overlay lots, Block 1250",1250,3,Lot not found on block
+jackson-ah1-block-1250,Ocean,Jackson,"AH-I overlay lots, Block 1250",1250,22,Lot not found on block
+jackson-r3-holly-oaks,Ocean,Jackson,Holly Oaks,14801,5,Lot not found on block
+jackson-r3-maplewood-estates,Ocean,Jackson,DVT Enterprises (Maplewood Estates),17201,1,Lot not found on block
+jackson-r3-maplewood-estates,Ocean,Jackson,DVT Enterprises (Maplewood Estates),17201,37,Lot not found on block
+jackson-r3-maplewood-estates,Ocean,Jackson,DVT Enterprises (Maplewood Estates),17201,38,Lot not found on block
+jackson-r3-middletree-snhplp,Ocean,Jackson,Special Needs Housing Partnership Loan Program (Middletree Home),,,No block/lot listed
+jackson-r3-village-green,Ocean,Jackson,"Village Green (Leigh Realty North Tract, Site No. 10)",,,No block/lot listed
+jackson-r3-rg2-associates,Ocean,Jackson,RG-2 Associates (Site No. 12),19403,31,Lot not found on block
+jackson-prior-willow-pointe,Ocean,Jackson,Vista Center / Willow Pointe (Site No. 1),,,No block/lot listed
+jackson-prior-west-lake-village,Ocean,Jackson,West Lake Village (Site No. 3),,,No block/lot listed
+jackson-prior-bella-terra,Ocean,Jackson,Bella Terra,,,No block/lot listed
+jackson-prior-sunrise,Ocean,Jackson,Sunrise of Jackson,,,No block/lot listed
+jackson-prior-orchards-bartley,Ocean,Jackson,The Orchards at Bartley,,,No block/lot listed
+jackson-prior-tomorrows-hope,Ocean,Jackson,Tomorrow's Hope,91,19.03,Lot not found on block
+jackson-prior-windsor-crescent,Ocean,Jackson,Windsor Crescent / CIS,,,No block/lot listed
+jackson-prior-dsnj-group-home,Ocean,Jackson,Developmental Services of NJ group home,75.28,14,Lot not found on block
+jackson-prior-jackson-woods,Ocean,Jackson,Leigh / Jackson Woods (Site No. 2),,,No block/lot listed
+teaneck-r3-alfred-avenue,Bergen,Teaneck,Alfred Avenue Rezoning (R-MO3): 329 Alfred Ave / 1085 Decatur Ave and 359 Alfred Ave,6002,1,Lot not found on block
+teaneck-r3-alfred-avenue,Bergen,Teaneck,Alfred Avenue Rezoning (R-MO3): 329 Alfred Ave / 1085 Decatur Ave and 359 Alfred Ave,6002,2,Lot not found on block
+teaneck-r3-supportive-shared-housing,Bergen,Teaneck,Supportive Shared Housing,,,No block/lot listed
+teaneck-r3-teaneck-senior-citizens-addition,Bergen,Teaneck,Teaneck Senior Citizens Addition,,,No block/lot listed
+teaneck-r3-single-family-homes-bergen-county-housing-authority,Bergen,Teaneck,Single-Family Homes (Bergen County Housing Authority),,,No block/lot listed
+teaneck-r3-the-brookdale,Bergen,Teaneck,The Brookdale,,,No block/lot listed
+teaneck-r3-764-new-bridge-road,Bergen,Teaneck,764 New Bridge Road,,,No block/lot listed
+teaneck-r3-1775-windsor,Bergen,Teaneck,1775 Windsor Road (Avalon Bay),,,No lot found at '1775 WINDSOR'
+teaneck-r3-east-oakdene,Bergen,Teaneck,East Oakdene rowhouse overlay (R-RO),,,'OAKDENE' matches 50 lots; add block/lot
