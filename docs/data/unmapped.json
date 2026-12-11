@@ -25473,7 +25473,22 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 2,
+     "units": 6,
+     "page": "HEFSP p. 30-31, 45",
+     "notes": "2 rental bonus credits from this development applied to the 10-unit Third Round RDP"
+    },
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 5,
+     "units": 10,
+     "page": "HEFSP p. 30, 45",
+     "notes": "Prior Round table lists 5 rental bonus credits without naming the project; Monmouth Highlands is the only family rental credited there (Ptak Towers is senior). The 15 Third Round and 7 Fourth Round unmet-need bonus credits in the 2025 plan were removed by the 2/19/2026 consent order / March 2026 amendment"
+    }
+   ],
    "site_id": "highlands-prior-monmouth-highlands-apts",
    "county": "Monmouth",
    "municipality": "Highlands",
@@ -25487,7 +25502,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing, deed restricted",
+   "site_status": "Built; existing 16-unit family rental, deed restricted",
    "existing_conditions": "16-unit family rental complex managed by the Affordable Housing Alliance; 6 units deed restricted by the Resolution Trust Corporation, the other 10 given 30-year deed restrictions on turnover (2 very low, 3 low, 5 moderate)",
    "plan_doc": "Highlands Borough Fourth Round HEFSP (Land Use Board adopted 6/12/2025; NJ Courts 6/13/2025), as amended March 2026 (HEFSP amendment endorsed by R 26-082)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/monmouth/highlands-boro/HighlandsHEFSPforsubmissiontoprogramPart1.pdf?VersionId=ClEM2hP6MIWAIcw2SP.l3TojM4uotS30",
@@ -25516,7 +25531,7 @@
    "set_aside": "20% for-sale and rental",
    "max_density_du_ac": null,
    "zoning": "Amended CBD Redevelopment Plan (adopted 9/18/2024)",
-   "site_status": "Redevelopment plan adopted 9/18/2024; units TBD",
+   "site_status": "Not built; CBD redevelopment plan adopted 9/18/2024 (units TBD)",
    "existing_conditions": "Downtown along Bay Avenue; in the 100-year floodplain",
    "plan_doc": "Highlands Borough Fourth Round HEFSP (Land Use Board adopted 6/12/2025; NJ Courts 6/13/2025), as amended March 2026 (HEFSP amendment endorsed by R 26-082)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/monmouth/highlands-boro/HighlandsHEFSPforsubmissiontoprogramPart1.pdf?VersionId=ClEM2hP6MIWAIcw2SP.l3TojM4uotS30",
