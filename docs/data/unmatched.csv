@@ -1489,10 +1489,6 @@ oceanport-r3-fm-acutecare,Monmouth,Oceanport,Fort Monmouth AcuteCare,,,No block/
 oceanport-r3-fm-nurses-quarters,Monmouth,Oceanport,Fort Monmouth Nurses Quarters,,,No block/lot listed
 oceanport-r3-fm-lunch-break,Monmouth,Oceanport,"Lunch Break family rental (Fort Monmouth, County leased property)",,,No block/lot listed
 oceanport-r3-fm-habcore,Monmouth,Oceanport,HABcore supportive housing (Fort Monmouth),,,No block/lot listed
-shrewsburyboro-r3-ivy,Monmouth,Shrewsbury Borough,Ivy Development,,,No block/lot listed
-shrewsburyboro-r3-chelsea,Monmouth,Shrewsbury Borough,The Chelsea Assisted Living,,,No block/lot listed
-shrewsburyboro-r3-arc-group-home,Monmouth,Shrewsbury Borough,ARC of Monmouth Group Home,,,No block/lot listed
-shrewsburyboro-r3-sunrise,Monmouth,Shrewsbury Borough,Sunrise Assisted Living,,,No block/lot listed
 upperfreehold-r3-overlay-15-37-06,Monmouth,Upper Freehold,Third Round overlay - Block 15 Lot 37.06,15,37.06,Lot not found on block
 upperfreehold-prior-supportive-housing,Monmouth,Upper Freehold,Supportive/special needs units (Prior Round),,,No block/lot listed
 chathamboro-r3-bcuw-bowers-lane,Morris,Chatham Borough,BCUW (former Post Office Plaza) / 17-37 Bowers Lane,121,17,Lot not found on block
@@ -2822,3 +2818,7 @@ plainsboro-r3-place-at-plainsboro,Middlesex,Plainsboro,The Place at Plainsboro,,
 plainsboro-r3-icon-riverwalk,Middlesex,Plainsboro,Icon at Riverwalk (hospital independent living),,,No block/lot listed
 plainsboro-prior-princeton-crossing,Middlesex,Plainsboro,Princeton Crossing,,,No block/lot listed
 plainsboro-prior-millstone,Middlesex,Plainsboro,Millstone Apartments (Lakeview Terrace),,,No block/lot listed
+shrewsburyboro-r3-ivy,Monmouth,Shrewsbury Borough,Ivy Development,,,No block/lot listed
+shrewsburyboro-r3-chelsea,Monmouth,Shrewsbury Borough,The Chelsea Assisted Living,,,No block/lot listed
+shrewsburyboro-r3-arc-group-home,Monmouth,Shrewsbury Borough,ARC of Monmouth Group Home,,,No block/lot listed
+shrewsburyboro-r3-sunrise,Monmouth,Shrewsbury Borough,Sunrise Assisted Living,,,No block/lot listed
