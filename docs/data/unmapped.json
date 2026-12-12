@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "items": [
   {
    "build_status": "Under construction",
@@ -20593,12 +20593,12 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Area in need of redevelopment designated 4/1/2025; redevelopment plan being written",
+   "site_status": "Area in need of redevelopment (4/1/2025); redevelopment plan being written; not built",
    "existing_conditions": "Dilapidated State Theatre and adjoining CVS",
    "plan_doc": "Union City Fourth Round HEFSP (adopted by Planning Board 6/24/25)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/hudson/union-city/UnionCityFourthRoundHEFSPADOPTED62425compressed8x11Part1.pdf?VersionId=9PPVrJABdq0pvvDYgS3IEf2golvt2XEX",
    "plan_page": "Fair Share Plan, 4700 Bergenline Avenue",
-   "notes": "About 165 residential units over commercial; affordable units or payment in lieu ($220,000/unit). No block/lot given.",
+   "notes": "About 165 residential units over commercial. The 8/5/2026 compliance order requires payment in lieu ($220,000/unit) rather than on-site affordable units. No block/lot given.",
    "zone": null,
    "units_total": 165,
    "units_basis": "from the plan",
@@ -23567,7 +23567,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Approved, not built",
+   "build_status": "Developed (affordable built)",
    "bonus": [],
    "site_id": "hightstown-r3-habitat-scattered",
    "county": "Mercer",
@@ -23582,7 +23582,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Existing, approved, proposed",
+   "site_status": "Partly built: existing, approved and proposed scattered homes",
    "existing_conditions": "Scattered for-sale family homes, some existing and some approved or proposed",
    "plan_doc": "Consent Order Final Compliance Certification (May 27, 2026)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/mercer/hightstown-boro/Resolution2025118Endorse4thRoundAffordableHousingHightstown.pdf?VersionId=3vbxN1RXNFlDaAfiz5fC2X_jl7LXbDoI",
@@ -59696,7 +59696,7 @@
    "existing_conditions": "City-wide: any board approval, rezoning, use variance, redevelopment or rehabilitation plan that increases density",
    "plan_doc": "Union City compliance order (8/5/2026)",
    "plan_url": "",
-   "plan_page": "Order para. 4",
+   "plan_page": "Plan p. 48; Order para. 4",
    "notes": "",
    "zone": {
     "zone_id": "unioncity-sliding-scale-setaside",
@@ -59718,10 +59718,10 @@
     "max_impervious_coverage": "",
     "setbacks": "",
     "parking": "",
-    "other_standards": "Payment in lieu allowed at $220,000 per unit with no cap (development fee ordinance amendment approved 1/30/2025).",
+    "other_standards": "Applies where an approval, rezoning, use variance, redevelopment or rehabilitation plan increases density above that permitted as of the plan date. 1-for-1 density bonus for each required affordable unit in redevelopment projects under 50 units. Payment in lieu allowed at $220,000 per unit with no cap (development fee ordinance amendment approved 1/30/2025).",
     "ordinance_status": "Adopted (per compliance order)",
     "plan_doc": "Union City compliance order (8/5/2026)",
-    "plan_page": "Order para. 4"
+    "plan_page": "Plan p. 48; Order para. 4"
    },
    "blocks_lots": "",
    "units_total": null,
