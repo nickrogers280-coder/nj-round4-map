@@ -14178,7 +14178,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "Amended HEFSP 2026 (court 3/13/2026) p. 38 (court p. 51)",
+     "notes": "Third Round RDP rental bonus (special needs)"
+    }
+   ],
    "site_id": "collingswood-r3-bancroft",
    "county": "Camden",
    "municipality": "Collingswood",
@@ -14207,7 +14215,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 2,
+     "units": 2,
+     "page": "Amended HEFSP 2026 (court 3/13/2026) p. 38 (court p. 51)",
+     "notes": "Third Round RDP rental bonus (special needs)"
+    }
+   ],
    "site_id": "collingswood-r3-center-family-services",
    "county": "Camden",
    "municipality": "Collingswood",
