@@ -13105,8 +13105,8 @@
      "category": "100% affordable with municipal contribution",
      "credits": 6,
      "units": 6,
-     "page": "Order para. 9 (OCR)",
-     "notes": "Township-owned 100% affordable for-sale; OCR reads \"6 6 12\". Order totals 33 bonus credits; the 19 Cooper/Ballerini rows are unreadable in OCR (draft plan claimed 6 for 19 Cooper)"
+     "page": "Amended plan p.47; order para. 9",
+     "notes": "Township-owned 100% affordable for-sale; 6 credits + 6 bonus. Fourth Round bonus total 32.5 of a 33 maximum."
     }
    ],
    "site_id": "evesham-94-tenth-street-vfw-site",
@@ -13124,9 +13124,9 @@
    "zoning": "Pinelands; now single-family at 2.5 du/ac",
    "site_status": "Township-owned; 100% affordable planned under current zoning (order 4/29/2026); not built",
    "existing_conditions": "VFW post building and parking on a 1.5-acre Pinelands Regional Growth Area tract with some wetlands; purchased by the Township",
-   "plan_doc": "Evesham Township Fourth Round HEFSP, DRAFT dated 5/22/2025 (CME Associates; endorsed by Council Res. 205-2025 6/11/2025)",
-   "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/250522EveshamFourthRoundFairSharePlanDRAFT.pdf?VersionId=5bITuTF0e1JOQj2BOW0bd9Gj8LlAMoqh",
-   "plan_page": "47-54",
+   "plan_doc": "Evesham Amended Fourth Round HEFSP, CME Associates 2/2/2026 (PB Res. 2026-PB-04, memorialized 2/19/2026)",
+   "plan_url": "https://evesham-nj.org/government/forms/community-development/master-plan-documents/2389-02-19-2026-adopted-amended-evesham-fourth-round-fair-share-plan-w-appendices/file",
+   "plan_page": "47, 49-50",
    "notes": "Plan says Block 165, multiple lots (no lot numbers); mapped by street hint. Township to buy and build 2 two-family dwellings for veterans. Compliance order 4/29/2026 counts 6 family for-sale units (draft plan said 4 veterans units).",
    "zone": {
     "zone_id": "evesham-vfw-site",
@@ -13158,43 +13158,6 @@
    "units_estimate": false,
    "blocks_lots": "addr:TENTH",
    "unmapped_reason": "'TENTH' matches 14 lots; add block/lot"
-  },
-  {
-   "build_status": "Not developed yet",
-   "bonus": [
-    {
-     "category": "Age-restricted",
-     "credits": 1,
-     "units": 28,
-     "page": "Order para. 9",
-     "notes": "Senior rental bonus"
-    }
-   ],
-   "site_id": "evesham-dpw-site",
-   "county": "Burlington",
-   "municipality": "Evesham",
-   "round": "Round 4",
-   "site_name": "DPW Site (senior rental)",
-   "address": "Former Township DPW site, Evesboro-Medford Road",
-   "site_acres": null,
-   "mechanism": "100% affordable",
-   "total_units": null,
-   "affordable_units": 28,
-   "set_aside": "",
-   "max_density_du_ac": null,
-   "zoning": "",
-   "site_status": "Fourth Round RDP mechanism (order 4/29/2026); Planning Board approved age-restricted apartments June 2026 (news report); not built",
-   "existing_conditions": "Former Township Department of Public Works property",
-   "plan_doc": "Evesham Certificate of Compliance 4/29/2026 (OCR)",
-   "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/burlington/evesham-twp/L18425CertificateofCompliance.pdf?VersionId=M2aC7gVpn33sc3r3yUN9AyrjrRmAeBz.",
-   "plan_page": "7",
-   "notes": "New in the 2026 amended plan: 28 senior rental units + 1 bonus = 29 credits. Not in the May 2025 draft plan; no block/lot in any readable document. Local news (70and73.com, 2026) reports a developer plan for 57 senior affordable rental apartments on the former DPW property on Evesboro-Medford Road; not confirmed by a plan document.",
-   "zone": null,
-   "units_total": 28,
-   "units_basis": "all units affordable",
-   "units_estimate": false,
-   "blocks_lots": "",
-   "unmapped_reason": "No block/lot listed"
   },
   {
    "build_status": "Developed (affordable built)",
