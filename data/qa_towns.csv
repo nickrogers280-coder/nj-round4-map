@@ -148,6 +148,7 @@ Cape May,Woodbine,0516,5,0,0,,,,yes
 Cumberland,Bridgeton,0601,5,91,90,99,133:20,,yes
 Cumberland,Hopewell Twp,0607,2,0,0,,,yes,
 Cumberland,Maurice River,0609,6,1,0,0,220:5,yes,yes
+Cumberland,Upper Deerfield,0613,7,15,15,100,,,yes
 Cumberland,Vineland,0614,2,7,7,100,,yes,yes
 Essex,Belleville,0701,3,6,6,100,,,yes
 Essex,Bloomfield,0702,1,17,17,100,,,
@@ -176,6 +177,7 @@ Gloucester,Monroe Twp,0811,1,62,62,100,,yes,yes
 Gloucester,Paulsboro,0814,2,3,3,100,,yes,yes
 Gloucester,Swedesboro,0817,2,5,4,80,52:3,,yes
 Gloucester,Washington Twp,0818,1,31,31,100,,yes,yes
+Gloucester,Wenonah,0819,6,6,6,100,,yes,yes
 Gloucester,West Deptford,0820,2,111,111,100,,yes,yes
 Gloucester,Woodbury Heights,0823,2,9,5,56,109:8; 86:6; 86:8; 86:83,yes,yes
 Gloucester,Woolwich,0824,3,22,22,100,,yes,yes
@@ -262,7 +264,7 @@ Monmouth,Keyport,1324,2,2,2,100,,yes,yes
 Monmouth,Lake Como,1346,3,8,8,100,,yes,
 Monmouth,Little Silver,1325,6,31,31,100,,yes,yes
 Monmouth,Manalapan,1328,5,24,21,88,30:7; 66:8.01; 66.21:1,,yes
-Monmouth,Manasquan,1329,2,10,8,80,64:2; 64:3,yes,yes
+Monmouth,Manasquan,1329,2,10,10,100,,yes,yes
 Monmouth,Marlboro,1330,5,85,85,100,,,yes
 Monmouth,Matawan,1331,2,0,0,,,,
 Monmouth,Millstone,1333,2,27,27,100,,,yes
