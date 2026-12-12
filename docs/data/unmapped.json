@@ -24197,7 +24197,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 94,
+     "units": 94,
+     "page": "Plan p.30; order para. 7",
+     "notes": "Third Round family rental bonus"
+    }
+   ],
    "site_id": "winslow-r3-christ-care-ii",
    "county": "Camden",
    "municipality": "Winslow",
@@ -24250,7 +24258,15 @@
   },
   {
    "build_status": "Under construction",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 60,
+     "units": 60,
+     "page": "Plan p.30; order para. 7",
+     "notes": "Third Round family rental bonus"
+    }
+   ],
    "site_id": "winslow-r3-christ-care-iii",
    "county": "Camden",
    "municipality": "Winslow",
