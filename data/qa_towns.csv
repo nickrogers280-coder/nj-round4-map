@@ -36,7 +36,7 @@ Bergen,Franklin Lakes,0220,2,70,70,100,,yes,yes
 Bergen,Garfield,0221,1,0,0,,,,
 Bergen,Glen Rock,0222,1,9,9,100,,yes,yes
 Bergen,Hackensack,0223,3,38,38,100,,yes,yes
-Bergen,Harrington Park,0224,3,27,26,96,107:2,yes,yes
+Bergen,Harrington Park,0224,3,27,27,100,,yes,yes
 Bergen,Hasbrouck Heights,0225,2,22,20,91,47:1; 47:17,yes,yes
 Bergen,Haworth,0226,5,6,4,67,1100:11; 1700:8,yes,yes
 Bergen,Hillsdale,0227,9,28,21,75,1207:11; 1208:14; 1209:5; 1209:6; 1210:6; 1210:7; 1212:13,yes,yes
@@ -311,6 +311,7 @@ Morris,Mount Arlington,1426,1,0,0,,,,
 Morris,Mount Olive,1427,2,11,11,100,,,yes
 Morris,Mountain Lakes,1425,2,22,22,100,,yes,yes
 Morris,Netcong,1428,6,38,38,100,,yes,yes
+Morris,Parsippany-Troy Hills,1429,7,38,38,100,,yes,yes
 Morris,Randolph,1432,3,101,101,100,,yes,yes
 Morris,Rockaway Borough,1434,3,10,10,100,,yes,yes
 Morris,Rockaway Twp,1435,4,25,25,100,,yes,yes
