@@ -74,7 +74,7 @@ Bergen,South Hackensack,0259,6,5,5,100,,yes,yes
 Bergen,Teaneck,0260,2,12,12,100,,yes,yes
 Bergen,Tenafly,0261,3,32,32,100,,yes,yes
 Bergen,Teterboro,0262,1,0,0,,,,
-Bergen,Upper Saddle River,0263,6,29,18,62,102:14; 102:15; 105:1; 1301:1; 1301:11; 1301:116; 1301:118; 1301:123; 1301:124; 1301:125; 1301:3,yes,yes
+Bergen,Upper Saddle River,0263,6,29,29,100,,yes,yes
 Bergen,Waldwick,0264,2,26,26,100,,yes,yes
 Bergen,Wallington,0265,2,25,25,100,,,yes
 Bergen,Washington Twp,0266,5,10,10,100,,yes,yes
@@ -97,7 +97,7 @@ Burlington,Evesham,0313,2,79,79,100,,yes,yes
 Burlington,Florence,0315,1,35,35,100,,,
 Burlington,Hainesport,0316,4,17,17,100,,,yes
 Burlington,Lumberton,0317,7,2,1,50,22:8.01,,yes
-Burlington,Mansfield Twp,0318,4,10,3,30,33.01:19.03; 41:11.01; 41:2.01; 41:4.01; 42:2.01; 70:2; 70:6,yes,yes
+Burlington,Mansfield Twp,0318,4,10,10,100,,yes,yes
 Burlington,Maple Shade,0319,2,12,12,100,,,yes
 Burlington,Medford,0320,4,22,22,100,,yes,yes
 Burlington,Moorestown,0322,2,24,24,100,,yes,yes
@@ -113,7 +113,7 @@ Burlington,Springfield Twp,0334,5,6,6,100,,,yes
 Burlington,Westampton,0337,2,24,24,100,,,yes
 Burlington,Willingboro,0338,2,5,5,100,,,yes
 Camden,Audubon,0401,2,3,3,100,,yes,yes
-Camden,Barrington,0403,8,5,3,60,14:1.01; 57:16,yes,yes
+Camden,Barrington,0403,8,5,5,100,,yes,yes
 Camden,Berlin Borough,0405,1,2,2,100,,,yes
 Camden,Cherry Hill,0409,2,48,48,100,,yes,yes
 Camden,Collingswood,0412,4,33,33,100,,yes,yes
