@@ -24436,60 +24436,15 @@
   },
   {
    "build_status": "Not developed yet",
-   "bonus": [],
-   "site_id": "upper-twp-beasleys-point-redevelopment",
-   "county": "Cape May",
-   "municipality": "Upper Twp",
-   "round": "Round 4",
-   "site_name": "Beasley's Point Redevelopment",
-   "address": "",
-   "site_acres": null,
-   "mechanism": "Redevelopment",
-   "total_units": null,
-   "affordable_units": 46,
-   "set_aside": "",
-   "max_density_du_ac": null,
-   "zoning": "",
-   "site_status": "Redevelopment plan being revised (order condition)",
-   "existing_conditions": "",
-   "plan_doc": "Upper Twp compliance consent order 5/19/2026 (NJ Courts), listing the adopted HE&FSP dated 6/20/2025",
-   "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/cape-may/upper-twp/UpperTownship5.19.pdf?VersionId=recgKr4ae.ZFmoZ9klbSihKsh0crgOhm",
-   "plan_page": "order \u00b67-8",
-   "notes": "Order credits 14 units + 1.5 bonus and 32 units (46 units, 47.5 credits) to the Fourth Round. Unit yield to be clarified when the revised redevelopment plan and developer's agreement are adopted. No block/lot in the readable documents (the plan text is garbled).",
-   "zone": {
-    "zone_id": "upper-twp-beasleys-point-rp",
-    "county": "Cape May",
-    "municipality": "Upper Twp",
-    "zone_code": "Beasley's Point RP",
-    "zone_name": "Beasley's Point Redevelopment Plan",
-    "round": "Round 4",
-    "mechanism": "Redevelopment",
-    "applies_to": "Beasley's Point redevelopment area (former power plant area; lots not in readable documents)",
-    "permitted_uses": "Inclusionary residential redevelopment",
-    "max_density_du_ac": null,
-    "max_units": null,
-    "set_aside": "",
-    "min_lot_area": "",
-    "min_frontage": "",
-    "max_height": "",
-    "max_building_coverage": "",
-    "max_impervious_coverage": "",
-    "setbacks": "",
-    "parking": "",
-    "other_standards": "Order requires the township to clarify market and affordable unit yield and file the adopted revised redevelopment plan and developer's agreement within 30 days of adoption.",
-    "ordinance_status": "Redevelopment plan revisions pending (order 5/19/2026)",
-    "plan_doc": "Upper Twp compliance consent order 5/19/2026 (NJ Courts), listing the adopted HE&FSP dated 6/20/2025",
-    "plan_page": "order \u00b67-8"
-   },
-   "units_total": null,
-   "units_basis": "total not stated in the plan",
-   "units_estimate": false,
-   "blocks_lots": "",
-   "unmapped_reason": "No block/lot listed"
-  },
-  {
-   "build_status": "Not developed yet",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 26,
+     "units": 79,
+     "page": "order \u00b66",
+     "notes": "Third Round senior rentals: 79 units + 26 bonus (deferred, durational adjustment)"
+    }
+   ],
    "site_id": "upper-twp-r3-stagecoach-road",
    "county": "Cape May",
    "municipality": "Upper Twp",
@@ -24576,7 +24531,15 @@
   },
   {
    "build_status": "Not developed yet",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 48,
+     "units": 48,
+     "page": "order \u00b66",
+     "notes": "Third Round family rentals: 48 units + 48 bonus (deferred, durational adjustment)"
+    }
+   ],
    "site_id": "upper-twp-r3-south-beasley-redevelopment",
    "county": "Cape May",
    "municipality": "Upper Twp",
@@ -24634,7 +24597,15 @@
   },
   {
    "build_status": "Not developed yet",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 2,
+     "units": 2,
+     "page": "order \u00b66",
+     "notes": "Third Round family rentals: 2 units + 2 bonus (deferred)"
+    }
+   ],
    "site_id": "upper-twp-r3-g2-ventures",
    "county": "Cape May",
    "municipality": "Upper Twp",
@@ -24692,7 +24663,15 @@
   },
   {
    "build_status": "Not developed yet",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 20,
+     "units": 20,
+     "page": "order \u00b65",
+     "notes": "Prior Round: 20 units + 20 bonus"
+    }
+   ],
    "site_id": "upper-twp-prior-osprey-cove",
    "county": "Cape May",
    "municipality": "Upper Twp",
@@ -24750,7 +24729,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 1,
+     "units": 1,
+     "page": "order \u00b65",
+     "notes": "Prior Round: 1 unit + 1 bonus"
+    }
+   ],
    "site_id": "upper-twp-prior-holly-berry",
    "county": "Cape May",
    "municipality": "Upper Twp",
@@ -24779,7 +24766,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 3,
+     "page": "order \u00b65",
+     "notes": "Prior Round special needs: 3 bedrooms + 3 bonus"
+    }
+   ],
    "site_id": "upper-twp-prior-foxborough-group-home",
    "county": "Cape May",
    "municipality": "Upper Twp",
