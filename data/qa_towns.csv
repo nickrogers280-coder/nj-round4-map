@@ -39,7 +39,7 @@ Bergen,Hackensack,0223,3,38,38,100,,yes,yes
 Bergen,Harrington Park,0224,3,27,27,100,,yes,yes
 Bergen,Hasbrouck Heights,0225,2,22,20,91,47:1; 47:17,yes,yes
 Bergen,Haworth,0226,5,6,4,67,1100:11; 1700:8,yes,yes
-Bergen,Hillsdale,0227,9,28,21,75,1207:11; 1208:14; 1209:5; 1209:6; 1210:6; 1210:7; 1212:13,yes,yes
+Bergen,Hillsdale,0227,9,28,28,100,,yes,yes
 Bergen,Ho-Ho-Kus,0228,2,15,15,100,,yes,yes
 Bergen,Leonia,0229,2,21,20,95,1203:4,yes,yes
 Bergen,Little Ferry,0230,2,5,5,100,,yes,yes
@@ -67,7 +67,7 @@ Bergen,River Edge,0252,2,31,31,100,,yes,yes
 Bergen,River Vale,0253,1,33,33,100,,yes,yes
 Bergen,Rochelle Park,0254,5,10,10,100,,yes,
 Bergen,Rockleigh,0255,3,3,3,100,,yes,yes
-Bergen,Rutherford,0256,1,36,36,100,,yes,yes
+Bergen,Rutherford,0256,2,36,36,100,,yes,yes
 Bergen,Saddle Brook,0257,4,31,31,100,,yes,yes
 Bergen,Saddle River,0258,3,15,15,100,,yes,yes
 Bergen,South Hackensack,0259,6,5,5,100,,yes,yes
@@ -203,7 +203,7 @@ Hunterdon,Frenchtown,1011,4,0,0,,,,
 Hunterdon,Hampton,1013,3,3,3,100,,,yes
 Hunterdon,High Bridge,1014,2,10,10,100,,yes,yes
 Hunterdon,Holland,1015,5,0,0,,,,yes
-Hunterdon,Kingwood,1016,10,19,19,100,,,yes
+Hunterdon,Kingwood,1016,11,19,19,100,,,yes
 Hunterdon,Lambertville,1017,2,23,23,100,,yes,yes
 Hunterdon,Lebanon Borough,1018,3,5,5,100,,yes,yes
 Hunterdon,Lebanon Twp,1019,3,0,0,,,yes,yes
