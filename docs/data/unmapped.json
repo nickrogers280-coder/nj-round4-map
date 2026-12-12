@@ -911,7 +911,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 6,
+     "units": 6,
+     "page": "Plan p. 33 (Table 24)",
+     "notes": "Third Round RDP bonus credits"
+    }
+   ],
    "site_id": "oldtappan-r3-central-ave",
    "county": "Bergen",
    "municipality": "Old Tappan",
@@ -927,7 +935,7 @@
    "zoning": "",
    "site_status": "Completed",
    "existing_conditions": "Completed inclusionary development",
-   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
+   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; revised plan dated 1/28/26 adopted 3/11/26)",
    "plan_url": "",
    "plan_page": "p. 33",
    "notes": "6 units + 6 bonus credits (Third Round). No block/lot in the plan.",
@@ -940,7 +948,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 2,
+     "units": 4,
+     "page": "Plan p. 33 (Table 24)",
+     "notes": "Third Round RDP bonus credits"
+    }
+   ],
    "site_id": "oldtappan-r3-bcuw-madeline",
    "county": "Bergen",
    "municipality": "Old Tappan",
@@ -956,7 +972,7 @@
    "zoning": "",
    "site_status": "Completed",
    "existing_conditions": "Completed Bergen County United Way/Madeline affordable units",
-   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
+   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; revised plan dated 1/28/26 adopted 3/11/26)",
    "plan_url": "",
    "plan_page": "p. 33",
    "notes": "4 units + 2 bonus credits. No address or block/lot in the plan.",
@@ -969,7 +985,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 29,
+     "page": "Plan p. 32 (Table 23)",
+     "notes": "Prior Round bonus on senior rental housing"
+    }
+   ],
    "site_id": "oldtappan-prior-russell-ave",
    "county": "Bergen",
    "municipality": "Old Tappan",
@@ -985,7 +1009,7 @@
    "zoning": "",
    "site_status": "Completed",
    "existing_conditions": "Senior rental housing",
-   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
+   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; revised plan dated 1/28/26 adopted 3/11/26)",
    "plan_url": "",
    "plan_page": "pp. 1, 32-33",
    "notes": "29 units + 4 bonuses = 33 Prior Round credits; 3 surplus carried to the Third Round. No block/lot in the plan.",
@@ -998,7 +1022,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 8,
+     "units": 8,
+     "page": "Plan p. 32 (Table 23)",
+     "notes": "Prior Round (1987-1999) bonus credits"
+    }
+   ],
    "site_id": "oldtappan-prior-winding-creek",
    "county": "Bergen",
    "municipality": "Old Tappan",
@@ -1014,7 +1046,7 @@
    "zoning": "",
    "site_status": "Completed",
    "existing_conditions": "Inclusionary development",
-   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
+   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; revised plan dated 1/28/26 adopted 3/11/26)",
    "plan_url": "",
    "plan_page": "pp. 1, 32",
    "notes": "8 units + 8 bonuses. No block/lot in the plan.",
@@ -1043,7 +1075,7 @@
    "zoning": "",
    "site_status": "Completed",
    "existing_conditions": "Inclusionary development",
-   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
+   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; revised plan dated 1/28/26 adopted 3/11/26)",
    "plan_url": "",
    "plan_page": "pp. 1, 32",
    "notes": "9 units; 14 more units were transferred by RCA to Jersey City. No block/lot in the plan.",
@@ -1072,7 +1104,7 @@
    "zoning": "",
    "site_status": "Completed",
    "existing_conditions": "Inclusionary development",
-   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
+   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; revised plan dated 1/28/26 adopted 3/11/26)",
    "plan_url": "",
    "plan_page": "pp. 1, 32",
    "notes": "6 units; 7 more units were transferred by RCA to Jersey City. No block/lot in the plan.",
@@ -1085,7 +1117,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 8,
+     "units": 8,
+     "page": "Plan p. 32 (Table 23)",
+     "notes": "Prior Round (1987-1999) bonus credits"
+    }
+   ],
    "site_id": "oldtappan-prior-dorotockeys-run",
    "county": "Bergen",
    "municipality": "Old Tappan",
@@ -1101,7 +1141,7 @@
    "zoning": "",
    "site_status": "Completed",
    "existing_conditions": "Inclusionary development",
-   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
+   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; revised plan dated 1/28/26 adopted 3/11/26)",
    "plan_url": "",
    "plan_page": "pp. 1, 32",
    "notes": "8 units + 8 bonuses. No block/lot in the plan.",
@@ -53068,57 +53108,6 @@
     "ordinance_status": "Adopted Ord. 21:04 (Aug 2021)",
     "plan_doc": "Norwood Fourth Round HEFSP, amended 3/15/26 (Drive; orig. adopted 6/4/25, court-filed 6/27/25); Ord. 2026-05 (adopted 5/13/26)",
     "plan_page": "pp. 21, 23; Program recommendation p. 7"
-   },
-   "blocks_lots": "",
-   "units_total": null,
-   "units_basis": "total not stated in the plan",
-   "units_estimate": false,
-   "unmapped_reason": "Zone covers an area described in the plan, not listed lots"
-  },
-  {
-   "site_id": "zone-oldtappan-mandatory-setaside",
-   "county": "Bergen",
-   "municipality": "Old Tappan",
-   "round": "Round 4",
-   "site_name": "\u00a7255-122 Affordable Housing Mandatory Set-Aside",
-   "address": "",
-   "site_acres": null,
-   "mechanism": "Inclusionary zoning",
-   "total_units": null,
-   "affordable_units": null,
-   "set_aside": "20% rental and for-sale",
-   "max_density_du_ac": null,
-   "zoning": "\u00a7255-122",
-   "site_status": "Draft amendment in the plan appendix (Third Round ordinance was 15% rental / 20% for-sale)",
-   "existing_conditions": "Town-wide: any site that gets a rezoning, variance or redevelopment plan producing multifamily development of 5 or more units",
-   "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
-   "plan_url": "",
-   "plan_page": "p. 36; appendix",
-   "notes": "",
-   "zone": {
-    "zone_id": "oldtappan-mandatory-setaside",
-    "county": "Bergen",
-    "municipality": "Old Tappan",
-    "zone_code": "\u00a7255-122",
-    "zone_name": "Affordable Housing Mandatory Set-Aside",
-    "round": "Round 4",
-    "mechanism": "Inclusionary zoning",
-    "applies_to": "Town-wide: any site that gets a rezoning, variance or redevelopment plan producing multifamily development of 5 or more units",
-    "permitted_uses": "",
-    "max_density_du_ac": null,
-    "max_units": null,
-    "set_aside": "20% rental and for-sale",
-    "min_lot_area": "",
-    "min_frontage": "",
-    "max_height": "",
-    "max_building_coverage": "",
-    "max_impervious_coverage": "",
-    "setbacks": "",
-    "parking": "",
-    "other_standards": "",
-    "ordinance_status": "Draft amendment in the plan appendix (Third Round ordinance was 15% rental / 20% for-sale)",
-    "plan_doc": "Old Tappan HEFSP (adopted 6/11/25; amended 3/11/26)",
-    "plan_page": "p. 36; appendix"
    },
    "blocks_lots": "",
    "units_total": null,
