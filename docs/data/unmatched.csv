@@ -245,16 +245,6 @@ mount-olive-r3-habitat-lozier,Morris,Mount Olive,Morris Habitat for Humanity (Lo
 mount-olive-r3-habitat-hatakawanna,Morris,Mount Olive,Morris Habitat for Humanity (Hatakawanna Terrace),,,'HATAKAWANNA' matches 15 lots; add block/lot
 mount-olive-r3-dorlan,Morris,Mount Olive,Dorlan (Mine Hill Road),,,'MINE HILL RD' matches 50 lots; add block/lot
 morris-twp-r3-95-mt-kemble,Morris,Morris Twp,95 Mt. Kemble Avenue,5605,8,Lot not found on block
-montville-r3-sterling-route-202,Morris,Montville,Route 202 Overlay Zone (Sterling Montville),56,6.02,Lot not found on block
-montville-r3-sterling-route-202,Morris,Montville,Route 202 Overlay Zone (Sterling Montville),56,11.01,Lot not found on block
-montville-r3-sterling-route-202,Morris,Montville,Route 202 Overlay Zone (Sterling Montville),56,12.01,Lot not found on block
-montville-r3-mill-creek-modera,Morris,Montville,Mill Creek (Modera),159,5.01,Lot not found on block
-montville-r3-avalon-bay,Morris,Montville,Avalon Bay,1367,34,Lot not found on block
-montville-r3-towaco-station,Morris,Montville,Towaco Station / Shops on Main,40,48,Lot not found on block
-montville-r3-towaco-station,Morris,Montville,Towaco Station / Shops on Main,40,49,Lot not found on block
-montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,19,Lot not found on block
-montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,21,Lot not found on block
-montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,22,Lot not found on block
 mendham-borough-r3-apt-6-main,Morris,Mendham Borough,"Low/mod apartment, 6 Main Street",,,No lot found at '6 MAIN'
 mendham-borough-r3-apt-106-emain,Morris,Mendham Borough,"Low/mod apartment, 106 E. Main Street",,,No lot found at '106 E MAIN'
 boonton-town-division-street-rdp,Morris,Boonton (Town),Division Street Redevelopment Plan (incremental units),,,No block/lot listed
@@ -2884,3 +2874,13 @@ jefferson-prior-alpha,Morris,Jefferson,Alpha Development group home,513,21,Lot n
 jefferson-prior-chc,Morris,Jefferson,Center for Humanistic Change of NJ,,,No block/lot listed
 jefferson-prior-diocese,Morris,Jefferson,"Dept. of Persons with Disabilities, Diocese of Paterson",,,No block/lot listed
 jefferson-prior-habitat-homes,Morris,Jefferson,Habitat for Humanity Homes (4),,,No block/lot listed
+montville-r3-sterling-route-202,Morris,Montville,Route 202 Overlay Zone (Sterling Montville),56,6.02,Lot not found on block
+montville-r3-sterling-route-202,Morris,Montville,Route 202 Overlay Zone (Sterling Montville),56,11.01,Lot not found on block
+montville-r3-sterling-route-202,Morris,Montville,Route 202 Overlay Zone (Sterling Montville),56,12.01,Lot not found on block
+montville-r3-mill-creek-modera,Morris,Montville,Mill Creek (Modera),159,5.01,Lot not found on block
+montville-r3-avalon-bay,Morris,Montville,Avalon Bay,1367,34,Lot not found on block
+montville-r3-towaco-station,Morris,Montville,Towaco Station / Shops on Main,40,48,Lot not found on block
+montville-r3-towaco-station,Morris,Montville,Towaco Station / Shops on Main,40,49,Lot not found on block
+montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,19,Lot not found on block
+montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,21,Lot not found on block
+montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,22,Lot not found on block
