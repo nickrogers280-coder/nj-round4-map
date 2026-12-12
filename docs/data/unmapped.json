@@ -1700,7 +1700,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 3,
+     "units": 3,
+     "page": "2025 HEFSP Table 22 (p.20)",
+     "notes": "Third Round rental bonus on the 3 BCUW family rental units. The 2025 plan also claimed 2 former-commercial bonus credits for 72-76 Schraalenburgh Road (4 units), but the 2026 amendment Table 1 drops that project and claims no Fourth Round bonus credits."
+    }
+   ],
    "site_id": "harringtonpark-r3-bcuw-schraalenburgh",
    "county": "Bergen",
    "municipality": "Harrington Park",
