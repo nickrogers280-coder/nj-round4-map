@@ -58,7 +58,7 @@ Bergen,Old Tappan,0243,5,18,18,100,,yes,yes
 Bergen,Oradell,0244,2,15,15,100,,yes,yes
 Bergen,Palisades Park,0245,2,14,14,100,,yes,yes
 Bergen,Paramus,0246,3,12,12,100,,yes,yes
-Bergen,Park Ridge,0247,4,26,22,85,1514:2; 2402:1; 2407:1; 3201:9,yes,yes
+Bergen,Park Ridge,0247,4,26,26,100,,yes,yes
 Bergen,Ramsey,0248,2,50,50,100,,yes,yes
 Bergen,Ridgefield,0249,2,7,7,100,,yes,yes
 Bergen,Ridgefield Park,0250,3,48,48,100,,yes,yes
@@ -80,7 +80,7 @@ Bergen,Wallington,0265,2,25,25,100,,,yes
 Bergen,Washington Twp,0266,5,10,10,100,,yes,yes
 Bergen,Westwood,0267,7,29,29,100,,yes,yes
 Bergen,Wood-Ridge,0269,3,0,0,,,yes,yes
-Bergen,Woodcliff Lake,0268,4,16,15,94,302:1.1,yes,yes
+Bergen,Woodcliff Lake,0268,4,16,16,100,,yes,yes
 Bergen,Wyckoff,0270,16,66,66,100,,yes,yes
 Burlington,Beverly,0302,1,12,10,83,1280:5.01; 625:219,,yes
 Burlington,Bordentown City,0303,2,0,0,,,,yes
