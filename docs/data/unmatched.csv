@@ -1020,8 +1020,20 @@ readington-da-conoco-red-oak,Hunterdon,Readington,Conoco / former Red Oak / adja
 readington-da-ace-electric,Hunterdon,Readington,Ace Electric / former pool site,,,No block/lot listed
 readington-da-harriets-garage,Hunterdon,Readington,Harriet's Mobile Home Park garage,,,No block/lot listed
 readington-da-smith-farms,Hunterdon,Readington,Smith Farms,,,No block/lot listed
-dunellen-r3-the-nell,Middlesex,Dunellen,"The Nell (former Art Color Factory, Downtown Site #3)",83,1,Lot not found on block
-dunellen-r3-364-368-north-ave,Middlesex,Dunellen,364-368 North Avenue mixed-use,,,No lot found at '364 NORTH AV'
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,2,16,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,2,17,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,33,14.01,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,33,19,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,33,20,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,34,31,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,34,32,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,34,33,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,34,34,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,51,1,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,66,10.01,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,66,10.02,Lot not found on block
+dunellen-downtown-core,Middlesex,Dunellen,Downtown Redevelopment Area - Downtown Core,66,11,Lot not found on block
+dunellen-downtown-flex-transition,Middlesex,Dunellen,Downtown Redevelopment Area - Flex Transition Area,86,5,Lot not found on block
 mahwah-prior-ramapo-brae,Bergen,Mahwah,Ramapo Brae,,,No block/lot listed
 mahwah-prior-society-hill-1,Bergen,Mahwah,Society Hill - Village I,,,No block/lot listed
 mahwah-prior-society-hill-2,Bergen,Mahwah,Society Hill - Village II,,,No block/lot listed
@@ -1105,7 +1117,6 @@ east-greenwich-prior-royal-crescent,Gloucester,East Greenwich,Royal Crescent / A
 east-greenwich-prior-royal-crescent,Gloucester,East Greenwich,Royal Crescent / Atlantic Five,14.02,8,Lot not found on block
 east-greenwich-prior-royal-crescent,Gloucester,East Greenwich,Royal Crescent / Atlantic Five,14.02,9,Lot not found on block
 east-greenwich-prior-gatherings,Gloucester,East Greenwich,Gatherings at East Greenwich,206,10,Lot not found on block
-harrison-twp-prior-walnut-glen,Gloucester,Harrison Twp,Walnut Glen / Spring Mill,57,22.03,Lot not found on block
 brigantine-prior-4901-harbour,Atlantic,Brigantine,"Market-to-affordable condos, 4901 Harbour Blvd (Units S4, B4, A1)",,,'4901 HARBOR' matches 50 lots; add block/lot
 brigantine-4901-harbour,Atlantic,Brigantine,"Market-to-affordable condos, 4901 Harbour Blvd (Units H3, C17)",,,'4901 HARBOR' matches 50 lots; add block/lot
 mountlaurel-rodeway-inn,Burlington,Mount Laurel,Rodeway Inn Mt. Laurel,1306.01,7.02,Lot not found on block
