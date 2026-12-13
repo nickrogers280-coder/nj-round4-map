@@ -33,9 +33,6 @@ englewood-prior-psch-knickerbocker,Bergen,Englewood,"PSCH group home, Knickerboc
 englewood-prior-morse,Bergen,Englewood,167-169 Morse,,,No block/lot listed
 englewood-prior-garrett,Bergen,Englewood,Garrett Apartments,,,No block/lot listed
 englewood-prior-first-baptist,Bergen,Englewood,First Baptist Church,,,No block/lot listed
-littleferry-prior-caring-house,Bergen,Little Ferry,Caring House Group Home,,,No block/lot listed
-littleferry-prior-advance-housing,Bergen,Little Ferry,Advance Housing Group Home,,,No block/lot listed
-littleferry-prior-royale-realty,Bergen,Little Ferry,Royale Realty,,,No block/lot listed
 norwood-r3-arbor-terrace,Bergen,Norwood,Atria Assisted Living (now Arbor Terrace),,,No block/lot listed
 norwood-prior-norwood-gardens,Bergen,Norwood,Norwood Gardens,,,No block/lot listed
 norwood-prior-sutton-place,Bergen,Norwood,Sutton Place Apartments,,,No block/lot listed
@@ -553,11 +550,6 @@ manchester-prior-habitat-hwy-539,Ocean,Manchester,Habitat for Humanity - Hwy 539
 manchester-prior-gh-affinity,Ocean,Manchester,Affinity Partners Network Services group home,129,34,Lot not found on block
 manchester-prior-gh-devereux,Ocean,Manchester,Devereux Foundation group home,143,22,Lot not found on block
 manchester-prior-crestwood,Ocean,Manchester,Crestwood (credits without controls),,,No block/lot listed
-absecon-train-station-overlay,Atlantic,Absecon,Train Station Area Overlay District,,,No block/lot listed
-absecon-prior-absecon-gardens,Atlantic,Absecon,Absecon Gardens,,,No block/lot listed
-absecon-prior-ab-visions-senior,Atlantic,Absecon,AB Visions (Senior),,,No block/lot listed
-absecon-r3-ab-visions-family,Atlantic,Absecon,AB Visions (Family),,,No block/lot listed
-absecon-prior-conifer,Atlantic,Absecon,Conifer Realty,,,No block/lot listed
 corbin-city-prior-trailer-mobile-home,Atlantic,Corbin City,Trailer and Mobile Home District (credits without controls),,,No block/lot listed
 egg-harbor-twp-r3-rubenstein-reserve-at-grace,Atlantic,Egg Harbor Twp,Rubenstein / Reserve at Grace,,,No block/lot listed
 egg-harbor-twp-r3-caring-5061-spruce,Atlantic,Egg Harbor Twp,"Caring, Inc. group home, 5061 Spruce Ave",3801,54.03,Lot not found on block
@@ -2881,3 +2873,11 @@ montville-r3-towaco-station,Morris,Montville,Towaco Station / Shops on Main,40,4
 montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,19,Lot not found on block
 montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,21,Lot not found on block
 montville-r3-briar-hill,Morris,Montville,Briar Hill,52.03,22,Lot not found on block
+absecon-train-station-overlay,Atlantic,Absecon,Train Station Area Overlay District,,,No block/lot listed
+absecon-prior-absecon-gardens,Atlantic,Absecon,Absecon Gardens,,,No block/lot listed
+absecon-prior-ab-visions-senior,Atlantic,Absecon,AB Visions (Senior),,,No block/lot listed
+absecon-r3-ab-visions-family,Atlantic,Absecon,AB Visions (Family),,,No block/lot listed
+absecon-prior-conifer,Atlantic,Absecon,Conifer Realty,,,No block/lot listed
+littleferry-prior-caring-house,Bergen,Little Ferry,Caring House Group Home,,,No block/lot listed
+littleferry-prior-advance-housing,Bergen,Little Ferry,Advance Housing Group Home,,,No block/lot listed
+littleferry-prior-royale-realty,Bergen,Little Ferry,Royale Realty,,,No block/lot listed
