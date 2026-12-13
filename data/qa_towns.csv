@@ -190,13 +190,13 @@ Hudson,Jersey City,0906,2,0,0,,,,yes
 Hudson,Kearny,0907,4,9,6,67,169:3; 169:4; 169:5,,yes
 Hudson,Secaucus,0909,4,15,15,100,,yes,yes
 Hudson,Union City,0910,3,3,3,100,,,yes
-Hunterdon,Alexandria,1001,6,9,8,89,14:15.03,,yes
+Hunterdon,Alexandria,1001,6,9,9,100,,,yes
 Hunterdon,Bethlehem,1002,3,4,4,100,,yes,yes
 Hunterdon,Califon,1004,3,1,1,100,,,yes
 Hunterdon,Clinton Town,1005,5,9,9,100,,,yes
 Hunterdon,Clinton Twp,1006,8,36,36,100,,yes,yes
 Hunterdon,Delaware,1007,3,5,4,80,39:4,,yes
-Hunterdon,East Amwell,1008,6,15,10,67,11:17; 13:17; 41:101; 42:1; 8:1117,,yes
+Hunterdon,East Amwell,1008,6,15,15,100,,,yes
 Hunterdon,Flemington,1009,5,42,42,100,,yes,yes
 Hunterdon,Franklin Twp,1010,7,5,5,100,,yes,yes
 Hunterdon,Frenchtown,1011,4,0,0,,,,
@@ -212,7 +212,7 @@ Hunterdon,Raritan Twp,1021,2,21,21,100,,yes,yes
 Hunterdon,Readington,1022,3,32,32,100,,,yes
 Hunterdon,Stockton,1023,6,0,0,,,yes,yes
 Hunterdon,Union Twp,1025,6,1,1,100,,,yes
-Hunterdon,West Amwell,1026,6,32,8,25,21:12; 21:12.02; 21:13; 21:14; 21:14.01; 21:15; 21:16; 21:17; 21:18; 21:19; 23:1; 23:10; 23:10.01; 23:10.02; 23:11; 23:12; 23:13; 23:28; 23:3; 23:32; 23:4; 23:4.01; 23:6; 8:23.05,yes,yes
+Hunterdon,West Amwell,1026,6,32,32,100,,yes,yes
 Mercer,East Windsor,1101,4,34,33,97,87:28.02,yes,yes
 Mercer,Ewing,1102,3,0,0,,,,yes
 Mercer,Hamilton Twp,1103,2,26,26,100,,,yes
