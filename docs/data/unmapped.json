@@ -21414,7 +21414,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "31-32",
+     "notes": "Prior Round rental bonus (Third Round JOR); confirmed in 2/11/2026 FSHC mediation agreement"
+    }
+   ],
    "site_id": "west-amwell-prior-community-options",
    "county": "Hunterdon",
    "municipality": "West Amwell",
