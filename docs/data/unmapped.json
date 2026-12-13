@@ -23396,8 +23396,16 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Approved, not built",
-   "bonus": [],
+   "build_status": "Not developed yet",
+   "bonus": [
+    {
+     "category": "Other",
+     "credits": 1.5,
+     "units": 4,
+     "page": "23",
+     "notes": "Plan claims 1.5 bonus credits because the project is in a redevelopment area (capped by prospective need); approved in compliance order 4/23/2026"
+    }
+   ],
    "site_id": "avon-by-the-sea-801-main-street",
    "county": "Monmouth",
    "municipality": "Avon-by-the-Sea",
@@ -23411,12 +23419,12 @@
    "set_aside": "15% rental / 20% for-sale",
    "max_density_du_ac": 16,
    "zoning": "North End Redevelopment Overlay (GC)",
-   "site_status": "Approved (PB resolution 2/9/2023)",
+   "site_status": "Approved, not built (PB resolution 2/9/2023)",
    "existing_conditions": "",
    "plan_doc": "Avon-by-the-Sea Fourth Round HEFSP (adopted 6/23/2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/monmouth/avon-sea-boro/62325AvonbytheSeaFourthRoundHEFSPADOPTED.pdf?VersionId=TpcrtbHs6UrVuL1vffU1wz_UrOIWYhff",
    "plan_page": "23",
-   "notes": "15 three-bedroom townhouses + 4 affordable (two 1BR, two 2BR) in Building D; 45 parking spaces; 4 credits + 1.5 bonus toward RDP.",
+   "notes": "15 three-bedroom townhouses + 4 affordable (two 1BR, two 2BR) in Building D; 45 parking spaces; 4 credits + 1.5 bonus toward RDP. Compliance order 4/23/2026 credits 4 units + 1.5 bonus.",
    "zone": {
     "zone_id": "avon-by-the-sea-north-end-overlay",
     "county": "Monmouth",
