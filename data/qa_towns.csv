@@ -82,11 +82,11 @@ Bergen,Westwood,0267,7,29,29,100,,yes,yes
 Bergen,Wood-Ridge,0269,3,0,0,,,yes,yes
 Bergen,Woodcliff Lake,0268,4,16,16,100,,yes,yes
 Bergen,Wyckoff,0270,16,66,66,100,,yes,yes
-Burlington,Beverly,0302,1,12,10,83,1280:5.01; 625:219,,yes
+Burlington,Beverly,0302,1,12,12,100,,,yes
 Burlington,Bordentown City,0303,2,0,0,,,,yes
 Burlington,Bordentown Twp,0304,4,22,22,100,,,yes
 Burlington,Burlington City,0305,1,20,20,100,,,yes
-Burlington,Burlington Twp,0306,3,2,1,50,105:5,,yes
+Burlington,Burlington Twp,0306,3,2,2,100,,,yes
 Burlington,Chesterfield,0307,4,10,10,100,,,yes
 Burlington,Cinnaminson,0308,3,37,37,100,,yes,yes
 Burlington,Delanco,0309,2,0,0,,,,yes
@@ -96,7 +96,7 @@ Burlington,Edgewater Park,0312,1,0,0,,,,
 Burlington,Evesham,0313,2,79,79,100,,yes,yes
 Burlington,Florence,0315,1,35,35,100,,,
 Burlington,Hainesport,0316,4,17,17,100,,,yes
-Burlington,Lumberton,0317,7,2,1,50,22:8.01,,yes
+Burlington,Lumberton,0317,7,2,2,100,,,yes
 Burlington,Mansfield Twp,0318,4,10,10,100,,yes,yes
 Burlington,Maple Shade,0319,2,12,12,100,,,yes
 Burlington,Medford,0320,4,22,22,100,,yes,yes
