@@ -10278,7 +10278,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 1,
+     "units": 1,
+     "page": "Table 2 (p.6)",
+     "notes": "Prior Round rental bonus"
+    }
+   ],
    "site_id": "alexandria-prior-sky-manor-rental",
    "county": "Hunterdon",
    "municipality": "Alexandria",
@@ -10307,7 +10315,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "Table 3 (p.7)",
+     "notes": "Round Three supportive/special needs rental bonus; 5/20/2026 order"
+    }
+   ],
    "site_id": "alexandria-r3-arc-hunterdon-15-01",
    "county": "Hunterdon",
    "municipality": "Alexandria",
@@ -10336,7 +10352,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 4,
+     "units": 4,
+     "page": "Table 3 (p.7)",
+     "notes": "Round Three supportive/special needs rental bonus; 5/20/2026 order"
+    }
+   ],
    "site_id": "alexandria-r3-arc-hunterdon-15-02",
    "county": "Hunterdon",
    "municipality": "Alexandria",
