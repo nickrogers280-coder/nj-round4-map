@@ -170,7 +170,7 @@ Gloucester,Deptford,0802,3,80,80,100,,yes,yes
 Gloucester,East Greenwich,0803,4,22,22,100,,,yes
 Gloucester,Elk,0804,9,27,27,100,,yes,yes
 Gloucester,Franklin Twp,0805,2,10,10,100,,yes,yes
-Gloucester,Harrison Twp,0808,3,29,11,38,36:1; 41:8.02; 41.01:3; 5:12; 5:17.01; 5:4; 5:8; 56:1; 56:1.02; 56:11; 56:11.01; 56:16; 56:3.01; 56:3.02; 56:4.01; 56:4.02; 56:5; 57.26:22.03,,
+Gloucester,Harrison Twp,0808,3,29,29,100,,,
 Gloucester,Logan,0809,6,35,35,100,,yes,yes
 Gloucester,Mantua,0810,7,12,9,75,273:24; 273:4; 273:5,,yes
 Gloucester,Monroe Twp,0811,1,62,62,100,,yes,yes
@@ -179,7 +179,7 @@ Gloucester,Swedesboro,0817,2,5,4,80,52:3,,yes
 Gloucester,Washington Twp,0818,1,31,31,100,,yes,yes
 Gloucester,Wenonah,0819,6,6,6,100,,yes,yes
 Gloucester,West Deptford,0820,2,111,111,100,,yes,yes
-Gloucester,Woodbury Heights,0823,2,9,5,56,109:8; 86:6; 86:8; 86:83,yes,yes
+Gloucester,Woodbury Heights,0823,2,9,9,100,,yes,yes
 Gloucester,Woolwich,0824,3,22,22,100,,yes,yes
 Hudson,Bayonne,0901,3,2,2,100,,yes,yes
 Hudson,East Newark,0902,12,0,0,,,,yes
@@ -225,7 +225,7 @@ Mercer,Princeton,1114,3,102,102,100,,yes,yes
 Mercer,Robbinsville,1112,4,6,6,100,,,yes
 Mercer,West Windsor,1113,4,60,60,100,,yes,yes
 Middlesex,Cranbury,1202,4,14,14,100,,,
-Middlesex,Dunellen,1203,1,6,2,33,34:28; 49:29; 85:2; 86:5,yes,yes
+Middlesex,Dunellen,1203,1,6,6,100,,yes,yes
 Middlesex,East Brunswick,1204,3,76,76,100,,,yes
 Middlesex,Highland Park,1207,2,0,0,,,,
 Middlesex,Metuchen,1209,4,0,0,,,,
@@ -252,7 +252,7 @@ Monmouth,Colts Neck,1310,2,20,20,100,,,yes
 Monmouth,Eatontown,1312,9,18,18,100,,yes,yes
 Monmouth,Englishtown,1313,3,2,2,100,,,
 Monmouth,Fair Haven,1314,3,1,1,100,,yes,
-Monmouth,Farmingdale,1315,2,4,3,75,4:2,yes,yes
+Monmouth,Farmingdale,1315,2,4,4,100,,yes,yes
 Monmouth,Freehold Borough,1316,3,22,22,100,,yes,yes
 Monmouth,Freehold Twp,1317,5,26,26,100,,yes,yes
 Monmouth,Hazlet,1318,2,14,14,100,,yes,yes
