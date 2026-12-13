@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "items": [
   {
    "build_status": "Under construction",
@@ -6162,7 +6162,15 @@
   },
   {
    "build_status": "Not developed yet",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "100% affordable with municipal contribution",
+     "credits": 83,
+     "units": 83,
+     "page": "5",
+     "notes": "Amended HEFSP 2/18/26 p.5 chart: up to 83 bonus credits, category (8); MOA Res. 26-97"
+    }
+   ],
    "site_id": "piscataway-macedonia-church",
    "county": "Middlesex",
    "municipality": "Piscataway",
@@ -6176,7 +6184,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Proposed; MOA Res. 26-97",
+   "site_status": "Proposed, not built (MOA Res. 26-97)",
    "existing_conditions": "",
    "plan_doc": "Piscataway Amended Fourth Round HEFSP (Harbor Consultants, 2/18/26; PB adopted 3/11/26)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/middlesex/piscataway-twp/PiscatawayAmendedFourthRoundHEFSP21826.pdf",
@@ -8824,7 +8832,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 23,
+     "units": 55,
+     "page": "court p. 61 table",
+     "notes": "Third Round RDP table: 23 bonus credits (text says 55 rental bonus; 32 surplus applied to unmet need)"
+    }
+   ],
    "site_id": "west-orange-r3-valley-road-residential",
    "county": "Essex",
    "municipality": "West Orange",
