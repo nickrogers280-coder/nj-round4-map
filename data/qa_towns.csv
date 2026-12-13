@@ -234,7 +234,7 @@ Middlesex,Milltown,1211,3,0,0,,,,
 Middlesex,Monroe Twp,1212,2,47,47,100,,,yes
 Middlesex,North Brunswick,1214,1,0,0,,,,yes
 Middlesex,Old Bridge,1215,2,57,57,100,,yes,yes
-Middlesex,Piscataway,1217,3,50,47,94,1301:84; 1901:32; 3301:24,yes,yes
+Middlesex,Piscataway,1217,3,50,50,100,,yes,yes
 Middlesex,Plainsboro,1218,5,15,15,100,,,yes
 Middlesex,Sayreville,1219,2,65,65,100,,yes,yes
 Middlesex,South Amboy,1220,1,0,0,,,,yes
@@ -244,7 +244,7 @@ Monmouth,Allenhurst,1302,1,25,25,100,,yes,yes
 Monmouth,Allentown,1303,2,0,0,,,yes,yes
 Monmouth,Asbury Park,1304,1,3,3,100,,,yes
 Monmouth,Atlantic Highlands,1305,1,0,0,,,yes,
-Monmouth,Avon-by-the-Sea,1306,2,10,4,40,3:1; 3:2; 3:3; 3:4; 4.02:1; 4.02:2.01,yes,yes
+Monmouth,Avon-by-the-Sea,1306,2,10,10,100,,yes,yes
 Monmouth,Belmar,1307,2,25,25,100,,yes,yes
 Monmouth,Bradley Beach,1308,5,20,20,100,,yes,yes
 Monmouth,Brielle,1309,2,42,42,100,,yes,yes
@@ -270,7 +270,7 @@ Monmouth,Matawan,1331,2,0,0,,,,
 Monmouth,Millstone,1333,2,27,27,100,,,yes
 Monmouth,Monmouth Beach,1334,6,4,2,50,26:19; 26:20.01,yes,yes
 Monmouth,Neptune City,1336,2,0,0,,,yes,
-Monmouth,Neptune Twp,1335,3,75,11,15,1:1; 1:2; 1.01:3; 1000:1; 1000:10.01; 1000:11.02; 1000:12.01; 1000:2; 1000:6; 1006:14.01; 1006:17; 1006:18; 1006:4; 1008:10; 1008:11; 1008:12; 1008:13; 1008:14; 1008:14.02; 1008:24; 178:4; 178:4.01; 178:5; 178:6; 179:4; 179:5; 194:1; 194:173; 194:178; 194:2; 194:3; 195:1; 195:1.01; 195:167; 195:172; 195:2; 195:3; 217:482; 217:484; 217:487,yes,yes
+Monmouth,Neptune Twp,1335,3,75,75,100,,yes,yes
 Monmouth,Ocean Twp,1337,2,10,9,90,1.02:33.01,yes,
 Monmouth,Oceanport,1338,6,2,2,100,,yes,yes
 Monmouth,Red Bank,1339,2,70,70,100,,yes,yes
