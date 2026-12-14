@@ -142,12 +142,12 @@ Cape May,Stone Harbor,0510,2,2,2,100,,yes,yes
 Cape May,Upper Twp,0511,4,0,0,,,yes,yes
 Cape May,West Cape May,0512,2,2,2,100,,yes,yes
 Cape May,West Wildwood,0513,2,0,0,,,yes,yes
-Cape May,Wildwood,0514,3,3,2,67,145:5,yes,yes
+Cape May,Wildwood,0514,3,3,3,100,,yes,yes
 Cape May,Wildwood Crest,0515,3,0,0,,,yes,
 Cape May,Woodbine,0516,5,0,0,,,,yes
-Cumberland,Bridgeton,0601,5,91,90,99,133:20,,yes
+Cumberland,Bridgeton,0601,5,91,91,100,,,yes
 Cumberland,Hopewell Twp,0607,2,0,0,,,yes,
-Cumberland,Maurice River,0609,6,1,0,0,220:5,yes,yes
+Cumberland,Maurice River,0609,6,1,1,100,,yes,yes
 Cumberland,Upper Deerfield,0613,7,15,15,100,,,yes
 Cumberland,Vineland,0614,2,7,7,100,,yes,yes
 Essex,Belleville,0701,3,6,6,100,,,yes
@@ -164,7 +164,7 @@ Essex,North Caldwell,0715,2,12,12,100,,yes,yes
 Essex,Roseland,0718,2,12,12,100,,yes,yes
 Essex,South Orange,0719,3,9,9,100,,yes,yes
 Essex,Verona,0720,4,12,11,92,103:2,yes,yes
-Essex,West Caldwell,0721,5,17,16,94,1600:3,yes,yes
+Essex,West Caldwell,0721,5,17,17,100,,yes,yes
 Essex,West Orange,0722,1,36,36,100,,yes,yes
 Gloucester,Deptford,0802,3,80,80,100,,yes,yes
 Gloucester,East Greenwich,0803,4,22,22,100,,,yes
