@@ -17,7 +17,7 @@ Atlantic,Ventnor,0122,2,0,0,,,yes,yes
 Bergen,Allendale,0201,1,10,10,100,,yes,yes
 Bergen,Alpine,0202,4,3,3,100,,yes,yes
 Bergen,Bergenfield,0203,2,0,0,,,,yes
-Bergen,Bogota,0204,2,25,24,96,64.01:6.03,yes,yes
+Bergen,Bogota,0204,2,25,25,100,,yes,yes
 Bergen,Carlstadt,0205,4,32,32,100,,yes,yes
 Bergen,Cliffside Park,0206,2,0,0,,,,yes
 Bergen,Closter,0207,1,7,7,100,,yes,yes
@@ -414,7 +414,7 @@ Union,Springfield Twp,2017,2,39,39,100,,yes,yes
 Union,Summit,2018,3,27,27,100,,yes,yes
 Union,Union Twp,2019,2,6,6,100,,yes,yes
 Union,Westfield,2020,5,21,21,100,,yes,yes
-Warren,Allamuchy,2101,5,5,4,80,702:11,yes,yes
+Warren,Allamuchy,2101,5,5,5,100,,yes,yes
 Warren,Alpha,2102,4,0,0,,,,yes
 Warren,Frelinghuysen,2106,5,4,4,100,,,yes
 Warren,Greenwich Twp,2107,8,8,8,100,,,yes
