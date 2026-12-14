@@ -398,8 +398,6 @@ south-orange-r3-vose-taylor,Essex,South Orange,Vose + Taylor,,,No block/lot list
 south-orange-r3-second-sloan,Essex,South Orange,Second + Sloan,,,No block/lot listed
 south-orange-r3-6-8-south-orange-ave,Essex,South Orange,6-8 South Orange Avenue,,,No block/lot listed
 south-orange-r3-202-south-orange-ave,Essex,South Orange,202 South Orange Avenue,,,No block/lot listed
-west-caldwell-r3-heritage,Essex,West Caldwell,Heritage at West Caldwell,,,No lot found at '236 CLINTON'
-west-caldwell-r3-greenwich-house,Essex,West Caldwell,Greenwich House,1600,11.01,Lot not found on block
 glen-ridge-r5-overlay,Essex,Glen Ridge,R-5 Overlay Zone (Glenridge Avenue),,,No block/lot listed
 glen-ridge-r3-prd-country-club,Essex,Glen Ridge,Glen Ridge Country Club PRD Zone,,,No block/lot listed
 glen-ridge-r3-baldwin-street,Essex,Glen Ridge,Baldwin Street Redevelopment (Clarus Glen Ridge),,,No block/lot listed
@@ -412,14 +410,6 @@ west-orange-r3-valley-road-residential,Essex,West Orange,Valley Road Residential
 west-orange-r3-stonehill,Essex,West Orange,Stonehill (100 & 200 Executive Drive),155,40.02,Lot not found on block
 west-orange-r3-stonehill,Essex,West Orange,Stonehill (100 & 200 Executive Drive),155,42.02,Lot not found on block
 north-caldwell-25-bloomfield-ave,Essex,North Caldwell,25 Bloomfield Avenue mixed-use inclusionary,,,No lot found at '25 BLOOMFIELD'
-montclair-lackawanna-plaza,Essex,Montclair,Lackawanna Plaza Redevelopment,,,'LACKAWANNA' matches 11 lots; add block/lot
-montclair-montclair-center-gateway-ph2,Essex,Montclair,Montclair Center Gateway Phase 2 Redevelopment Area,,,No block/lot listed
-montclair-walnut-greenwood-area,Essex,Montclair,Walnut Street/Greenwood Avenue Area,,,No block/lot listed
-montclair-acme-516-valley-rd,Essex,Montclair,Acme Shopping Center,,,No lot found at '516 VALLEY'
-montclair-mountain-ave-station,Essex,Montclair,Mountain Avenue Train Station apartment,,,No block/lot listed
-montclair-homecorp-miller-st,Essex,Montclair,HOMECorp Miller Street properties (9-27 Miller St),,,'MILLER' matches 11 lots; add block/lot
-montclair-homecorp-william-st,Essex,Montclair,HOMECorp William Street properties,,,'WILLIAM' matches 25 lots; add block/lot
-montclair-102-pine-st-convent,Essex,Montclair,Our Lady of Mt. Carmel former convent,,,No lot found at '102 PINE'
 livingston-r3-70-south-orange-ave,Essex,Livingston,70 South Orange Avenue,,,No lot found at '70 SOUTH ORANGE'
 livingston-r3-care-one,Essex,Livingston,Care One at Livingston,,,No block/lot listed
 livingston-r3-pulte-jkha,Essex,Livingston,Pulte Homes (JKHA),,,No block/lot listed
@@ -857,6 +847,7 @@ middle-prior-meadowlark-run,Cape May,Middle Twp,Conifer American Dream / Meadowl
 middle-r3-indian-trail-redevelopment,Cape May,Middle Twp,Indian Trail Redevelopment Area,,,No block/lot listed
 middle-r3-oyster-shunpike,Cape May,Middle Twp,Oyster at Shunpike,348.02,3,Lot not found on block
 west-cape-may-r3-habitat-willow-avenue,Cape May,West Cape May,"Habitat for Humanity homes, Willow Avenue",21.02,27,Lot not found on block
+wildwood-lily-mae,Cape May,Wildwood,Lily Mae Apartments,145,5,Lot not found on block
 bridgeton-hope-vi-infill-parcels,Cumberland,Bridgeton,Hope VI Redevelopment Area in-fill parcels,121,8.02,Lot not found on block
 bridgeton-r3-mill-creek,Cumberland,Bridgeton,Mill Creek Housing Project,,,No block/lot listed
 hopewell-cumberland-r3-hopewell-place,Cumberland,Hopewell Twp,Hopewell Place,,,'OLD STAGECOACH' matches 13 lots; add block/lot
@@ -2899,3 +2890,22 @@ haddonfield-r3-202-haddonfield-commons,Camden,Haddonfield,Scattered site - 202 H
 haddonfield-r3-aho5-haddon-avenue-west,Camden,Haddonfield,Haddon Avenue West (AHO-5 overlay),132,4,Lot not found on block
 haddonfield-r3-aho5-haddon-avenue-west,Camden,Haddonfield,Haddon Avenue West (AHO-5 overlay),132,4.01,Lot not found on block
 haddonfield-r3-aho5-haddon-avenue-west,Camden,Haddonfield,Haddon Avenue West (AHO-5 overlay),132,4.02,Lot not found on block
+montclair-lackawanna-plaza,Essex,Montclair,Lackawanna Plaza Redevelopment,,,'LACKAWANNA' matches 11 lots; add block/lot
+montclair-montclair-center-gateway-ph2,Essex,Montclair,Montclair Center Gateway Phase 2 Redevelopment Area,,,No block/lot listed
+montclair-walnut-greenwood-area,Essex,Montclair,Walnut Street/Greenwood Avenue Area,,,No block/lot listed
+montclair-acme-516-valley-rd,Essex,Montclair,Acme Shopping Center (516 Valley Road),,,No block/lot listed
+montclair-mountain-ave-station,Essex,Montclair,Mountain Avenue Train Station apartment,,,No block/lot listed
+montclair-102-pine-st-convent,Essex,Montclair,Our Lady of Mt. Carmel former convent (102 Pine St),,,No block/lot listed
+montclair-r3-siena,Essex,Montclair,Siena,,,No block/lot listed
+montclair-r3-alister,Essex,Montclair,Alister,,,No block/lot listed
+montclair-r3-valley-and-bloom,Essex,Montclair,Valley & Bloom,,,No block/lot listed
+montclair-r3-montclarion-ii,Essex,Montclair,Montclarion II,,,No block/lot listed
+montclair-r3-the-vestry,Essex,Montclair,The Vestry,,,No block/lot listed
+montclair-r3-two-south-willow,Essex,Montclair,Two South Willow,,,No block/lot listed
+montclair-r3-the-clair,Essex,Montclair,The Clair,,,No block/lot listed
+montclair-r3-talbot-village,Essex,Montclair,Talbot Village,,,No block/lot listed
+montclair-prior-union-gardens,Essex,Montclair,Union Gardens,,,No block/lot listed
+montclair-r3-the-mews,Essex,Montclair,The Mews (Pine Street),,,No block/lot listed
+montclair-r3-montclarion-i,Essex,Montclair,The Montclarion / Montclarion I (Pine Street),,,No block/lot listed
+west-caldwell-r3-heritage,Essex,West Caldwell,Heritage at West Caldwell,,,No lot found at '236 CLINTON'
+west-caldwell-r3-greenwich-house,Essex,West Caldwell,Greenwich House,1600,11.01,Lot not found on block
