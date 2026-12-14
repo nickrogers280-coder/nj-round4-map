@@ -571,9 +571,6 @@ hammonton-prior-hammonton-manor,Atlantic,Hammonton,Hammonton Manor,,,No block/lo
 hammonton-prior-arc-i-ii,Atlantic,Hammonton,ARC I and ARC II group homes,,,No block/lot listed
 linwood-caring-1803-shore,Atlantic,Linwood,"Caring, Inc. group home (1803 Shore Road)",28.10,10,Lot not found on block
 linwood-surfside-recovery,Atlantic,Linwood,Surfside Recovery (transitional living),177,7.01,Lot not found on block
-northfield-r3-mason-wabash,Atlantic,Northfield,Mason Properties (Mill Road / Wabash Avenue),52,4.01,Lot not found on block
-northfield-r3-mgs-cresson-ave,Atlantic,Northfield,MGS Development (Cresson Avenue),,,'CRESSON' matches 16 lots; add block/lot
-northfield-prior-butterfly-116-oakcrest,Atlantic,Northfield,Butterfly Properties (116 Oakcrest),,,No lot found at '116 OAKCREST'
 somers-point-prior-plantation-bay,Atlantic,Somers Point,Plantation Bay aka Greate Bay West,1945,2.02,Lot not found on block
 somers-point-90-broadway,Atlantic,Somers Point,90 Broadway,2018,1.08,Lot not found on block
 somers-point-90-broadway,Atlantic,Somers Point,90 Broadway,2018,2.02,Lot not found on block
@@ -2908,3 +2905,5 @@ summit-r3-overlay-4,Union,Summit,Overlay Zone 4 (CRBD Downtown),2704,1-12,Lot no
 summit-r3-our-house-glendale,Union,Summit,"Our House Group Home, 43 Glendale Ave",246,4,Lot not found on block
 summit-r3-habitat-39-morris,Union,Summit,"Habitat for Humanity, 39 Morris Ave",3908,7.01-7.06,Lot not found on block
 summit-r3-50-parmley,Union,Summit,"Hilltop, 50 Parmley Place",,,'50 PARMLEY' matches 26 lots; add block/lot
+northfield-r3-mgs-cresson-ave,Atlantic,Northfield,MGS Development (Cresson Avenue),,,'CRESSON' matches 16 lots; add block/lot
+northfield-prior-butterfly-116-oakcrest,Atlantic,Northfield,Butterfly Properties (116 Oakcrest),,,No lot found at '116 OAKCREST'
