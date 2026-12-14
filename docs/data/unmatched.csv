@@ -1791,24 +1791,6 @@ toms-river-prior-toms-river-crescent,Ocean,Toms River,Toms River Crescent,230,2,
 toms-river-r3-michaels-gateway-70,Ocean,Toms River,Michaels / Eagle's Crest / Gateway 70,145.01,1.02,Lot not found on block
 toms-river-prior-autumn-ridge,Ocean,Toms River,Autumn Ridge / Homes for All,172,11.01,Lot not found on block
 toms-river-r3-dover-shopping-center,Ocean,Toms River,Dover Shopping Center Associates,410,25,Lot not found on block
-summit-franklin-place,Union,Summit,Franklin Place,3401,7-20,Lot not found on block
-summit-st-teresa,Union,Summit,St. Teresa's 100% Affordable Development,,,No lot found at 'ST. TERESA'
-summit-557-565-morris,Union,Summit,"Tyrconnell Park, 557-565 Morris Avenue",,,No lot found at '557 MORRIS'
-summit-r3-providence-crossing,Union,Summit,Providence Crossing Townhouses,1604,7,Lot not found on block
-summit-r3-promenade,Union,Summit,Promenade Mixed-Use Development,404,2,Lot not found on block
-summit-r3-promenade,Union,Summit,Promenade Mixed-Use Development,404,3,Lot not found on block
-summit-r3-promenade,Union,Summit,Promenade Mixed-Use Development,404,4,Lot not found on block
-summit-r3-our-house-glendale,Union,Summit,"Our House Group Home, 43 Glendale Ave",246,4,Lot not found on block
-summit-r3-habitat-39-morris,Union,Summit,"Habitat for Humanity, 39 Morris Ave",3908,7.01-7.06,Lot not found on block
-summit-r3-50-parmley,Union,Summit,"Hilltop, 50 Parmley Place",,,'50 PARMLEY' matches 26 lots; add block/lot
-summit-r3-overlay-2,Union,Summit,Overlay Zone 2,3310,2,Lot not found on block
-summit-r3-overlay-4,Union,Summit,Overlay Zone 4,1908,1-8,Lot not found on block
-summit-r3-overlay-4,Union,Summit,Overlay Zone 4,1909,1-8,Lot not found on block
-summit-r3-overlay-4,Union,Summit,Overlay Zone 4,2601,1-8,Lot not found on block
-summit-r3-overlay-4,Union,Summit,Overlay Zone 4,2602,1-8,Lot not found on block
-summit-r3-overlay-4,Union,Summit,Overlay Zone 4,2604,1-8,Lot not found on block
-summit-r3-overlay-4,Union,Summit,Overlay Zone 4,2614,1-11,Lot not found on block
-summit-r3-overlay-4,Union,Summit,Overlay Zone 4,2704,1-12,Lot not found on block
 maplewood-r3-maplewood-country-club-overlay,Essex,Maplewood,Maplewood Country Club Overlay Zone,,,No block/lot listed
 maplewood-r3-redevelopment-area-1,Essex,Maplewood,Redevelopment Area 1,31.05,18.01,Lot not found on block
 maplewood-r3-1722-springfield,Essex,Maplewood,1722 Springfield Avenue,,,No lot found at '1722 SPRINGFIELD'
@@ -2909,3 +2891,21 @@ montclair-r3-the-mews,Essex,Montclair,The Mews (Pine Street),,,No block/lot list
 montclair-r3-montclarion-i,Essex,Montclair,The Montclarion / Montclarion I (Pine Street),,,No block/lot listed
 west-caldwell-r3-heritage,Essex,West Caldwell,Heritage at West Caldwell,,,No lot found at '236 CLINTON'
 west-caldwell-r3-greenwich-house,Essex,West Caldwell,Greenwich House,1600,11.01,Lot not found on block
+summit-r3-providence-crossing,Union,Summit,Providence Crossing Townhouses,1604,7,Lot not found on block
+summit-r3-promenade,Union,Summit,Promenade Mixed-Use Development,404,2,Lot not found on block
+summit-r3-promenade,Union,Summit,Promenade Mixed-Use Development,404,3,Lot not found on block
+summit-r3-promenade,Union,Summit,Promenade Mixed-Use Development,404,4,Lot not found on block
+summit-our-house-390-morris,Union,Summit,"Our House, 390 Morris Avenue (extension of controls)",,,'390 MORRIS' matches 50 lots; add block/lot
+summit-our-house-103-park,Union,Summit,"Our House, 103 Park Avenue (extension of controls)",,,'103 PARK' matches 36 lots; add block/lot
+summit-st-teresa,Union,Summit,St. Teresa's 100% Affordable Development,,,No lot found at 'ST. TERESA'
+summit-r3-overlay-2,Union,Summit,Overlay Zone 2B (Broad St / Industrial Place / Summit Ave),3310,2,Lot not found on block
+summit-r3-overlay-4,Union,Summit,Overlay Zone 4 (CRBD Downtown),1908,1-8,Lot not found on block
+summit-r3-overlay-4,Union,Summit,Overlay Zone 4 (CRBD Downtown),1909,1-8,Lot not found on block
+summit-r3-overlay-4,Union,Summit,Overlay Zone 4 (CRBD Downtown),2601,1-8,Lot not found on block
+summit-r3-overlay-4,Union,Summit,Overlay Zone 4 (CRBD Downtown),2602,1-8,Lot not found on block
+summit-r3-overlay-4,Union,Summit,Overlay Zone 4 (CRBD Downtown),2604,1-8,Lot not found on block
+summit-r3-overlay-4,Union,Summit,Overlay Zone 4 (CRBD Downtown),2614,1-11,Lot not found on block
+summit-r3-overlay-4,Union,Summit,Overlay Zone 4 (CRBD Downtown),2704,1-12,Lot not found on block
+summit-r3-our-house-glendale,Union,Summit,"Our House Group Home, 43 Glendale Ave",246,4,Lot not found on block
+summit-r3-habitat-39-morris,Union,Summit,"Habitat for Humanity, 39 Morris Ave",3908,7.01-7.06,Lot not found on block
+summit-r3-50-parmley,Union,Summit,"Hilltop, 50 Parmley Place",,,'50 PARMLEY' matches 26 lots; add block/lot
