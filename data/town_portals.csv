@@ -1,0 +1,565 @@
+county,municipality,mun_code,website,platform,portal_url,source,checked_on
+Atlantic,Absecon,0101,,unknown,,,2026-12-15
+Atlantic,Atlantic City,0102,,unknown,,,2026-12-15
+Atlantic,Brigantine,0103,,unknown,,,2026-12-15
+Atlantic,Buena,0104,,unknown,,,2026-12-15
+Atlantic,Buena Vista,0105,,unknown,,,2026-12-15
+Atlantic,Corbin City,0106,,unknown,,,2026-12-15
+Atlantic,Egg Harbor City,0107,,unknown,,,2026-12-15
+Atlantic,Egg Harbor Twp,0108,,unknown,,,2026-12-15
+Atlantic,Estell Manor,0109,,unknown,,,2026-12-15
+Atlantic,Folsom,0110,,unknown,,,2026-12-15
+Atlantic,Galloway,0111,,unknown,,,2026-12-15
+Atlantic,Hamilton Twp,0112,,unknown,,,2026-12-15
+Atlantic,Hammonton,0113,,unknown,,,2026-12-15
+Atlantic,Linwood,0114,,unknown,,,2026-12-15
+Atlantic,Longport,0115,,unknown,,,2026-12-15
+Atlantic,Margate City,0116,,unknown,,,2026-12-15
+Atlantic,Mullica,0117,,unknown,,,2026-12-15
+Atlantic,Northfield,0118,,unknown,,,2026-12-15
+Atlantic,Pleasantville,0119,,unknown,,,2026-12-15
+Atlantic,Port Republic,0120,,unknown,,,2026-12-15
+Atlantic,Somers Point,0121,,unknown,,,2026-12-15
+Atlantic,Ventnor,0122,,unknown,,,2026-12-15
+Atlantic,Weymouth,0123,,unknown,,,2026-12-15
+Bergen,Allendale,0201,,unknown,,,2026-12-15
+Bergen,Alpine,0202,,unknown,,,2026-12-15
+Bergen,Bergenfield,0203,,unknown,,,2026-12-15
+Bergen,Bogota,0204,,unknown,,,2026-12-15
+Bergen,Carlstadt,0205,,unknown,,,2026-12-15
+Bergen,Cliffside Park,0206,,unknown,,,2026-12-15
+Bergen,Closter,0207,,unknown,,,2026-12-15
+Bergen,Cresskill,0208,,unknown,,,2026-12-15
+Bergen,Demarest,0209,,unknown,,,2026-12-15
+Bergen,Dumont,0210,,unknown,,,2026-12-15
+Bergen,East Rutherford,0212,,unknown,,,2026-12-15
+Bergen,Edgewater,0213,,unknown,,,2026-12-15
+Bergen,Elmwood Park,0211,,unknown,,,2026-12-15
+Bergen,Emerson,0214,,unknown,,,2026-12-15
+Bergen,Englewood,0215,,unknown,,,2026-12-15
+Bergen,Englewood Cliffs,0216,,unknown,,,2026-12-15
+Bergen,Fair Lawn,0217,,unknown,,,2026-12-15
+Bergen,Fairview,0218,,unknown,,,2026-12-15
+Bergen,Fort Lee,0219,,unknown,,,2026-12-15
+Bergen,Franklin Lakes,0220,,unknown,,,2026-12-15
+Bergen,Garfield,0221,,unknown,,,2026-12-15
+Bergen,Glen Rock,0222,,unknown,,,2026-12-15
+Bergen,Hackensack,0223,,unknown,,,2026-12-15
+Bergen,Harrington Park,0224,,unknown,,,2026-12-15
+Bergen,Hasbrouck Heights,0225,,unknown,,,2026-12-15
+Bergen,Haworth,0226,,unknown,,,2026-12-15
+Bergen,Hillsdale,0227,,unknown,,,2026-12-15
+Bergen,Ho-Ho-Kus,0228,,unknown,,,2026-12-15
+Bergen,Leonia,0229,,unknown,,,2026-12-15
+Bergen,Little Ferry,0230,,unknown,,,2026-12-15
+Bergen,Lodi,0231,,unknown,,,2026-12-15
+Bergen,Lyndhurst,0232,,unknown,,,2026-12-15
+Bergen,Mahwah,0233,,unknown,,,2026-12-15
+Bergen,Maywood,0234,,unknown,,,2026-12-15
+Bergen,Midland Park,0235,,unknown,,,2026-12-15
+Bergen,Montvale,0236,,unknown,,,2026-12-15
+Bergen,Moonachie,0237,,unknown,,,2026-12-15
+Bergen,New Milford,0238,,unknown,,,2026-12-15
+Bergen,North Arlington,0239,,unknown,,,2026-12-15
+Bergen,Northvale,0240,,unknown,,,2026-12-15
+Bergen,Norwood,0241,,unknown,,,2026-12-15
+Bergen,Oakland,0242,,unknown,,,2026-12-15
+Bergen,Old Tappan,0243,,unknown,,,2026-12-15
+Bergen,Oradell,0244,,unknown,,,2026-12-15
+Bergen,Palisades Park,0245,,unknown,,,2026-12-15
+Bergen,Paramus,0246,,unknown,,,2026-12-15
+Bergen,Park Ridge,0247,,unknown,,,2026-12-15
+Bergen,Ramsey,0248,,unknown,,,2026-12-15
+Bergen,Ridgefield,0249,,unknown,,,2026-12-15
+Bergen,Ridgefield Park,0250,,unknown,,,2026-12-15
+Bergen,Ridgewood,0251,,unknown,,,2026-12-15
+Bergen,River Edge,0252,,unknown,,,2026-12-15
+Bergen,River Vale,0253,,unknown,,,2026-12-15
+Bergen,Rochelle Park,0254,,unknown,,,2026-12-15
+Bergen,Rockleigh,0255,,unknown,,,2026-12-15
+Bergen,Rutherford,0256,,unknown,,,2026-12-15
+Bergen,Saddle Brook,0257,,unknown,,,2026-12-15
+Bergen,Saddle River,0258,,unknown,,,2026-12-15
+Bergen,South Hackensack,0259,,unknown,,,2026-12-15
+Bergen,Teaneck,0260,,unknown,,,2026-12-15
+Bergen,Tenafly,0261,,unknown,,,2026-12-15
+Bergen,Teterboro,0262,,unknown,,,2026-12-15
+Bergen,Upper Saddle River,0263,,unknown,,,2026-12-15
+Bergen,Waldwick,0264,,unknown,,,2026-12-15
+Bergen,Wallington,0265,,unknown,,,2026-12-15
+Bergen,Washington Twp,0266,,unknown,,,2026-12-15
+Bergen,Westwood,0267,,unknown,,,2026-12-15
+Bergen,Wood-Ridge,0269,,unknown,,,2026-12-15
+Bergen,Woodcliff Lake,0268,,unknown,,,2026-12-15
+Bergen,Wyckoff,0270,,unknown,,,2026-12-15
+Burlington,Bass River,0301,,unknown,,,2026-12-15
+Burlington,Beverly,0302,,unknown,,,2026-12-15
+Burlington,Bordentown City,0303,,unknown,,,2026-12-15
+Burlington,Bordentown Twp,0304,,unknown,,,2026-12-15
+Burlington,Burlington City,0305,,unknown,,,2026-12-15
+Burlington,Burlington Twp,0306,,unknown,,,2026-12-15
+Burlington,Chesterfield,0307,,unknown,,,2026-12-15
+Burlington,Cinnaminson,0308,,unknown,,,2026-12-15
+Burlington,Delanco,0309,,unknown,,,2026-12-15
+Burlington,Delran,0310,,unknown,,,2026-12-15
+Burlington,Eastampton,0311,,unknown,,,2026-12-15
+Burlington,Edgewater Park,0312,,unknown,,,2026-12-15
+Burlington,Evesham,0313,,unknown,,,2026-12-15
+Burlington,Fieldsboro,0314,,unknown,,,2026-12-15
+Burlington,Florence,0315,,unknown,,,2026-12-15
+Burlington,Hainesport,0316,,unknown,,,2026-12-15
+Burlington,Lumberton,0317,,unknown,,,2026-12-15
+Burlington,Mansfield Twp,0318,,unknown,,,2026-12-15
+Burlington,Maple Shade,0319,,unknown,,,2026-12-15
+Burlington,Medford,0320,,unknown,,,2026-12-15
+Burlington,Medford Lakes,0321,,unknown,,,2026-12-15
+Burlington,Moorestown,0322,,unknown,,,2026-12-15
+Burlington,Mount Holly,0323,,unknown,,,2026-12-15
+Burlington,Mount Laurel,0324,,unknown,,,2026-12-15
+Burlington,New Hanover,0325,,unknown,,,2026-12-15
+Burlington,North Hanover,0326,,unknown,,,2026-12-15
+Burlington,Palmyra,0327,,unknown,,,2026-12-15
+Burlington,Pemberton Borough,0328,,unknown,,,2026-12-15
+Burlington,Pemberton Twp,0329,,unknown,,,2026-12-15
+Burlington,Riverside,0330,,unknown,,,2026-12-15
+Burlington,Riverton,0331,,unknown,,,2026-12-15
+Burlington,Shamong,0332,,unknown,,,2026-12-15
+Burlington,Southampton,0333,,unknown,,,2026-12-15
+Burlington,Springfield Twp,0334,,unknown,,,2026-12-15
+Burlington,Tabernacle,0335,,unknown,,,2026-12-15
+Burlington,Washington Twp,0336,,unknown,,,2026-12-15
+Burlington,Westampton,0337,,unknown,,,2026-12-15
+Burlington,Willingboro,0338,,unknown,,,2026-12-15
+Burlington,Woodland,0339,,unknown,,,2026-12-15
+Burlington,Wrightstown,0340,,unknown,,,2026-12-15
+Camden,Audubon,0401,,unknown,,,2026-12-15
+Camden,Audubon Park,0402,,unknown,,,2026-12-15
+Camden,Barrington,0403,,unknown,,,2026-12-15
+Camden,Bellmawr,0404,,unknown,,,2026-12-15
+Camden,Berlin Borough,0405,,unknown,,,2026-12-15
+Camden,Berlin Twp,0406,,unknown,,,2026-12-15
+Camden,Brooklawn,0407,,unknown,,,2026-12-15
+Camden,Camden,0408,,unknown,,,2026-12-15
+Camden,Cherry Hill,0409,,unknown,,,2026-12-15
+Camden,Chesilhurst,0410,,unknown,,,2026-12-15
+Camden,Clementon,0411,,unknown,,,2026-12-15
+Camden,Collingswood,0412,,unknown,,,2026-12-15
+Camden,Gibbsboro,0413,,unknown,,,2026-12-15
+Camden,Gloucester City,0414,,unknown,,,2026-12-15
+Camden,Gloucester Twp,0415,,unknown,,,2026-12-15
+Camden,Haddon,0416,,unknown,,,2026-12-15
+Camden,Haddon Heights,0418,,unknown,,,2026-12-15
+Camden,Haddonfield,0417,,unknown,,,2026-12-15
+Camden,Hi-Nella,0419,,unknown,,,2026-12-15
+Camden,Laurel Springs,0420,,unknown,,,2026-12-15
+Camden,Lawnside,0421,,unknown,,,2026-12-15
+Camden,Lindenwold,0422,,unknown,,,2026-12-15
+Camden,Magnolia,0423,,unknown,,,2026-12-15
+Camden,Merchantville,0424,,unknown,,,2026-12-15
+Camden,Mount Ephraim,0425,,unknown,,,2026-12-15
+Camden,Oaklyn,0426,,unknown,,,2026-12-15
+Camden,Pennsauken,0427,,unknown,,,2026-12-15
+Camden,Pine Hill,0428,,unknown,,,2026-12-15
+Camden,Runnemede,0430,,unknown,,,2026-12-15
+Camden,Somerdale,0431,,unknown,,,2026-12-15
+Camden,Stratford,0432,,unknown,,,2026-12-15
+Camden,Tavistock,0433,,unknown,,,2026-12-15
+Camden,Voorhees,0434,,unknown,,,2026-12-15
+Camden,Waterford,0435,,unknown,,,2026-12-15
+Camden,Winslow,0436,,unknown,,,2026-12-15
+Camden,Woodlynne,0437,,unknown,,,2026-12-15
+Cape May,Avalon,0501,,unknown,,,2026-12-15
+Cape May,Cape May,0502,,unknown,,,2026-12-15
+Cape May,Cape May Point,0503,,unknown,,,2026-12-15
+Cape May,Dennis,0504,,unknown,,,2026-12-15
+Cape May,Lower Twp,0505,,unknown,,,2026-12-15
+Cape May,Middle Twp,0506,,unknown,,,2026-12-15
+Cape May,North Wildwood,0507,,unknown,,,2026-12-15
+Cape May,Ocean City,0508,,unknown,,,2026-12-15
+Cape May,Sea Isle City,0509,,unknown,,,2026-12-15
+Cape May,Stone Harbor,0510,,unknown,,,2026-12-15
+Cape May,Upper Twp,0511,,unknown,,,2026-12-15
+Cape May,West Cape May,0512,,unknown,,,2026-12-15
+Cape May,West Wildwood,0513,,unknown,,,2026-12-15
+Cape May,Wildwood,0514,,unknown,,,2026-12-15
+Cape May,Wildwood Crest,0515,,unknown,,,2026-12-15
+Cape May,Woodbine,0516,,unknown,,,2026-12-15
+Cumberland,Bridgeton,0601,,unknown,,,2026-12-15
+Cumberland,Commercial,0602,,unknown,,,2026-12-15
+Cumberland,Deerfield,0603,,unknown,,,2026-12-15
+Cumberland,Downe,0604,,unknown,,,2026-12-15
+Cumberland,Fairfield Twp,0605,,unknown,,,2026-12-15
+Cumberland,Greenwich Twp,0606,,unknown,,,2026-12-15
+Cumberland,Hopewell Twp,0607,,unknown,,,2026-12-15
+Cumberland,Lawrence Twp,0608,,unknown,,,2026-12-15
+Cumberland,Maurice River,0609,,unknown,,,2026-12-15
+Cumberland,Millville,0610,,unknown,,,2026-12-15
+Cumberland,Shiloh,0611,,unknown,,,2026-12-15
+Cumberland,Stow Creek,0612,,unknown,,,2026-12-15
+Cumberland,Upper Deerfield,0613,,unknown,,,2026-12-15
+Cumberland,Vineland,0614,,unknown,,,2026-12-15
+Essex,Belleville,0701,,unknown,,,2026-12-15
+Essex,Bloomfield,0702,,unknown,,,2026-12-15
+Essex,Caldwell,0703,,unknown,,,2026-12-15
+Essex,Cedar Grove,0704,,unknown,,,2026-12-15
+Essex,East Orange,0705,,unknown,,,2026-12-15
+Essex,Essex Fells,0706,,unknown,,,2026-12-15
+Essex,Fairfield Twp,0707,,unknown,,,2026-12-15
+Essex,Glen Ridge,0708,,unknown,,,2026-12-15
+Essex,Irvington,0709,,unknown,,,2026-12-15
+Essex,Livingston,0710,,unknown,,,2026-12-15
+Essex,Maplewood,0711,,unknown,,,2026-12-15
+Essex,Millburn,0712,,unknown,,,2026-12-15
+Essex,Montclair,0713,,unknown,,,2026-12-15
+Essex,Newark,0714,,unknown,,,2026-12-15
+Essex,North Caldwell,0715,,unknown,,,2026-12-15
+Essex,Nutley,0716,,unknown,,,2026-12-15
+Essex,Orange,0717,,unknown,,,2026-12-15
+Essex,Roseland,0718,,unknown,,,2026-12-15
+Essex,South Orange,0719,,unknown,,,2026-12-15
+Essex,Verona,0720,,unknown,,,2026-12-15
+Essex,West Caldwell,0721,,unknown,,,2026-12-15
+Essex,West Orange,0722,,unknown,,,2026-12-15
+Gloucester,Clayton,0801,,unknown,,,2026-12-15
+Gloucester,Deptford,0802,,unknown,,,2026-12-15
+Gloucester,East Greenwich,0803,,unknown,,,2026-12-15
+Gloucester,Elk,0804,,unknown,,,2026-12-15
+Gloucester,Franklin Twp,0805,,unknown,,,2026-12-15
+Gloucester,Glassboro,0806,,unknown,,,2026-12-15
+Gloucester,Greenwich Twp,0807,,unknown,,,2026-12-15
+Gloucester,Harrison Twp,0808,,unknown,,,2026-12-15
+Gloucester,Logan,0809,,unknown,,,2026-12-15
+Gloucester,Mantua,0810,,unknown,,,2026-12-15
+Gloucester,Monroe Twp,0811,,unknown,,,2026-12-15
+Gloucester,National Park,0812,,unknown,,,2026-12-15
+Gloucester,Newfield,0813,,unknown,,,2026-12-15
+Gloucester,Paulsboro,0814,,unknown,,,2026-12-15
+Gloucester,Pitman,0815,,unknown,,,2026-12-15
+Gloucester,South Harrison,0816,,unknown,,,2026-12-15
+Gloucester,Swedesboro,0817,,unknown,,,2026-12-15
+Gloucester,Washington Twp,0818,,unknown,,,2026-12-15
+Gloucester,Wenonah,0819,,unknown,,,2026-12-15
+Gloucester,West Deptford,0820,,unknown,,,2026-12-15
+Gloucester,Westville,0821,,unknown,,,2026-12-15
+Gloucester,Woodbury,0822,,unknown,,,2026-12-15
+Gloucester,Woodbury Heights,0823,,unknown,,,2026-12-15
+Gloucester,Woolwich,0824,,unknown,,,2026-12-15
+Hudson,Bayonne,0901,,unknown,,,2026-12-15
+Hudson,East Newark,0902,,unknown,,,2026-12-15
+Hudson,Guttenberg,0903,,unknown,,,2026-12-15
+Hudson,Harrison,0904,,unknown,,,2026-12-15
+Hudson,Hoboken,0905,,unknown,,,2026-12-15
+Hudson,Jersey City,0906,,unknown,,,2026-12-15
+Hudson,Kearny,0907,,unknown,,,2026-12-15
+Hudson,North Bergen,0908,,unknown,,,2026-12-15
+Hudson,Secaucus,0909,,unknown,,,2026-12-15
+Hudson,Union City,0910,,unknown,,,2026-12-15
+Hudson,Weehawken,0911,,unknown,,,2026-12-15
+Hudson,West New York,0912,,unknown,,,2026-12-15
+Hunterdon,Alexandria,1001,,unknown,,,2026-12-15
+Hunterdon,Bethlehem,1002,,unknown,,,2026-12-15
+Hunterdon,Bloomsbury,1003,,unknown,,,2026-12-15
+Hunterdon,Califon,1004,,unknown,,,2026-12-15
+Hunterdon,Clinton Town,1005,,unknown,,,2026-12-15
+Hunterdon,Clinton Twp,1006,,unknown,,,2026-12-15
+Hunterdon,Delaware,1007,,unknown,,,2026-12-15
+Hunterdon,East Amwell,1008,,unknown,,,2026-12-15
+Hunterdon,Flemington,1009,,unknown,,,2026-12-15
+Hunterdon,Franklin Twp,1010,,unknown,,,2026-12-15
+Hunterdon,Frenchtown,1011,,unknown,,,2026-12-15
+Hunterdon,Glen Gardner,1012,,unknown,,,2026-12-15
+Hunterdon,Hampton,1013,,unknown,,,2026-12-15
+Hunterdon,High Bridge,1014,,unknown,,,2026-12-15
+Hunterdon,Holland,1015,,unknown,,,2026-12-15
+Hunterdon,Kingwood,1016,,unknown,,,2026-12-15
+Hunterdon,Lambertville,1017,,unknown,,,2026-12-15
+Hunterdon,Lebanon Borough,1018,,unknown,,,2026-12-15
+Hunterdon,Lebanon Twp,1019,,unknown,,,2026-12-15
+Hunterdon,Milford,1020,,unknown,,,2026-12-15
+Hunterdon,Raritan Twp,1021,,unknown,,,2026-12-15
+Hunterdon,Readington,1022,,unknown,,,2026-12-15
+Hunterdon,Stockton,1023,,unknown,,,2026-12-15
+Hunterdon,Tewksbury,1024,,unknown,,,2026-12-15
+Hunterdon,Union Twp,1025,,unknown,,,2026-12-15
+Hunterdon,West Amwell,1026,,unknown,,,2026-12-15
+Mercer,East Windsor,1101,,unknown,,,2026-12-15
+Mercer,Ewing,1102,,unknown,,,2026-12-15
+Mercer,Hamilton Twp,1103,,unknown,,,2026-12-15
+Mercer,Hightstown,1104,,unknown,,,2026-12-15
+Mercer,Hopewell Borough,1105,,unknown,,,2026-12-15
+Mercer,Hopewell Twp,1106,,unknown,,,2026-12-15
+Mercer,Lawrence Twp,1107,,unknown,,,2026-12-15
+Mercer,Pennington,1108,,unknown,,,2026-12-15
+Mercer,Princeton,1114,,unknown,,,2026-12-15
+Mercer,Robbinsville,1112,,unknown,,,2026-12-15
+Mercer,Trenton,1111,,unknown,,,2026-12-15
+Mercer,West Windsor,1113,,unknown,,,2026-12-15
+Middlesex,Carteret,1201,,unknown,,,2026-12-15
+Middlesex,Cranbury,1202,,unknown,,,2026-12-15
+Middlesex,Dunellen,1203,,unknown,,,2026-12-15
+Middlesex,East Brunswick,1204,,unknown,,,2026-12-15
+Middlesex,Edison,1205,,unknown,,,2026-12-15
+Middlesex,Helmetta,1206,,unknown,,,2026-12-15
+Middlesex,Highland Park,1207,,unknown,,,2026-12-15
+Middlesex,Jamesburg,1208,,unknown,,,2026-12-15
+Middlesex,Metuchen,1209,,unknown,,,2026-12-15
+Middlesex,Middlesex,1210,,unknown,,,2026-12-15
+Middlesex,Milltown,1211,,unknown,,,2026-12-15
+Middlesex,Monroe Twp,1212,,unknown,,,2026-12-15
+Middlesex,New Brunswick,1213,,unknown,,,2026-12-15
+Middlesex,North Brunswick,1214,,unknown,,,2026-12-15
+Middlesex,Old Bridge,1215,,unknown,,,2026-12-15
+Middlesex,Perth Amboy,1216,,unknown,,,2026-12-15
+Middlesex,Piscataway,1217,,unknown,,,2026-12-15
+Middlesex,Plainsboro,1218,,unknown,,,2026-12-15
+Middlesex,Sayreville,1219,,unknown,,,2026-12-15
+Middlesex,South Amboy,1220,,unknown,,,2026-12-15
+Middlesex,South Brunswick,1221,,unknown,,,2026-12-15
+Middlesex,South Plainfield,1222,,unknown,,,2026-12-15
+Middlesex,South River,1223,,unknown,,,2026-12-15
+Middlesex,Spotswood,1224,,unknown,,,2026-12-15
+Middlesex,Woodbridge,1225,,unknown,,,2026-12-15
+Monmouth,Aberdeen,1301,,unknown,,,2026-12-15
+Monmouth,Allenhurst,1302,,unknown,,,2026-12-15
+Monmouth,Allentown,1303,,unknown,,,2026-12-15
+Monmouth,Asbury Park,1304,,unknown,,,2026-12-15
+Monmouth,Atlantic Highlands,1305,,unknown,,,2026-12-15
+Monmouth,Avon-by-the-Sea,1306,,unknown,,,2026-12-15
+Monmouth,Belmar,1307,,unknown,,,2026-12-15
+Monmouth,Bradley Beach,1308,,unknown,,,2026-12-15
+Monmouth,Brielle,1309,,unknown,,,2026-12-15
+Monmouth,Colts Neck,1310,,unknown,,,2026-12-15
+Monmouth,Deal,1311,,unknown,,,2026-12-15
+Monmouth,Eatontown,1312,,unknown,,,2026-12-15
+Monmouth,Englishtown,1313,,unknown,,,2026-12-15
+Monmouth,Fair Haven,1314,,unknown,,,2026-12-15
+Monmouth,Farmingdale,1315,,unknown,,,2026-12-15
+Monmouth,Freehold Borough,1316,,unknown,,,2026-12-15
+Monmouth,Freehold Twp,1317,,unknown,,,2026-12-15
+Monmouth,Hazlet,1318,,unknown,,,2026-12-15
+Monmouth,Highlands,1319,,unknown,,,2026-12-15
+Monmouth,Holmdel,1320,,unknown,,,2026-12-15
+Monmouth,Howell,1321,,unknown,,,2026-12-15
+Monmouth,Interlaken,1322,,unknown,,,2026-12-15
+Monmouth,Keansburg,1323,,unknown,,,2026-12-15
+Monmouth,Keyport,1324,,unknown,,,2026-12-15
+Monmouth,Lake Como,1346,,unknown,,,2026-12-15
+Monmouth,Little Silver,1325,,unknown,,,2026-12-15
+Monmouth,Loch Arbour,1326,,unknown,,,2026-12-15
+Monmouth,Long Branch,1327,,unknown,,,2026-12-15
+Monmouth,Manalapan,1328,,unknown,,,2026-12-15
+Monmouth,Manasquan,1329,,unknown,,,2026-12-15
+Monmouth,Marlboro,1330,,unknown,,,2026-12-15
+Monmouth,Matawan,1331,,unknown,,,2026-12-15
+Monmouth,Middletown,1332,,unknown,,,2026-12-15
+Monmouth,Millstone,1333,,unknown,,,2026-12-15
+Monmouth,Monmouth Beach,1334,,unknown,,,2026-12-15
+Monmouth,Neptune City,1336,,unknown,,,2026-12-15
+Monmouth,Neptune Twp,1335,,unknown,,,2026-12-15
+Monmouth,Ocean Twp,1337,,unknown,,,2026-12-15
+Monmouth,Oceanport,1338,,unknown,,,2026-12-15
+Monmouth,Red Bank,1339,,unknown,,,2026-12-15
+Monmouth,Roosevelt,1340,,unknown,,,2026-12-15
+Monmouth,Rumson,1341,,unknown,,,2026-12-15
+Monmouth,Sea Bright,1342,,unknown,,,2026-12-15
+Monmouth,Sea Girt,1343,,unknown,,,2026-12-15
+Monmouth,Shrewsbury Borough,1344,,unknown,,,2026-12-15
+Monmouth,Shrewsbury Twp,1345,,unknown,,,2026-12-15
+Monmouth,Spring Lake,1347,,unknown,,,2026-12-15
+Monmouth,Spring Lake Heights,1348,,unknown,,,2026-12-15
+Monmouth,Tinton Falls,1349,,unknown,,,2026-12-15
+Monmouth,Union Beach,1350,,unknown,,,2026-12-15
+Monmouth,Upper Freehold,1351,,unknown,,,2026-12-15
+Monmouth,Wall,1352,,unknown,,,2026-12-15
+Monmouth,West Long Branch,1353,,unknown,,,2026-12-15
+Morris,Boonton (Town),1401,,unknown,,,2026-12-15
+Morris,Boonton Twp,1402,,unknown,,,2026-12-15
+Morris,Butler,1403,,unknown,,,2026-12-15
+Morris,Chatham Borough,1404,,unknown,,,2026-12-15
+Morris,Chatham Twp,1405,,unknown,,,2026-12-15
+Morris,Chester Borough,1406,,unknown,,,2026-12-15
+Morris,Chester Twp,1407,,unknown,,,2026-12-15
+Morris,Denville,1408,,unknown,,,2026-12-15
+Morris,Dover,1409,,unknown,,,2026-12-15
+Morris,East Hanover,1410,,unknown,,,2026-12-15
+Morris,Florham Park,1411,,unknown,,,2026-12-15
+Morris,Hanover,1412,,unknown,,,2026-12-15
+Morris,Harding,1413,,unknown,,,2026-12-15
+Morris,Jefferson,1414,,unknown,,,2026-12-15
+Morris,Kinnelon,1415,,unknown,,,2026-12-15
+Morris,Lincoln Park,1416,,unknown,,,2026-12-15
+Morris,Long Hill,1430,,unknown,,,2026-12-15
+Morris,Madison,1417,,unknown,,,2026-12-15
+Morris,Mendham Borough,1418,,unknown,,,2026-12-15
+Morris,Mendham Twp,1419,,unknown,,,2026-12-15
+Morris,Mine Hill,1420,,unknown,,,2026-12-15
+Morris,Montville,1421,,unknown,,,2026-12-15
+Morris,Morris Plains,1423,,unknown,,,2026-12-15
+Morris,Morris Twp,1422,,unknown,,,2026-12-15
+Morris,Morristown,1424,,unknown,,,2026-12-15
+Morris,Mount Arlington,1426,,unknown,,,2026-12-15
+Morris,Mount Olive,1427,,unknown,,,2026-12-15
+Morris,Mountain Lakes,1425,,unknown,,,2026-12-15
+Morris,Netcong,1428,,unknown,,,2026-12-15
+Morris,Parsippany-Troy Hills,1429,,unknown,,,2026-12-15
+Morris,Pequannock,1431,,unknown,,,2026-12-15
+Morris,Randolph,1432,,unknown,,,2026-12-15
+Morris,Riverdale,1433,,unknown,,,2026-12-15
+Morris,Rockaway Borough,1434,,unknown,,,2026-12-15
+Morris,Rockaway Twp,1435,,unknown,,,2026-12-15
+Morris,Roxbury,1436,,unknown,,,2026-12-15
+Morris,Victory Gardens,1437,,unknown,,,2026-12-15
+Morris,Washington Twp (Morris),1438,,unknown,,,2026-12-15
+Morris,Wharton,1439,,unknown,,,2026-12-15
+Ocean,Barnegat,1501,,unknown,,,2026-12-15
+Ocean,Barnegat Light,1502,,unknown,,,2026-12-15
+Ocean,Bay Head,1503,,unknown,,,2026-12-15
+Ocean,Beach Haven,1504,,unknown,,,2026-12-15
+Ocean,Beachwood,1505,,unknown,,,2026-12-15
+Ocean,Berkeley,1506,,unknown,,,2026-12-15
+Ocean,Brick,1507,,unknown,,,2026-12-15
+Ocean,Eagleswood,1509,,unknown,,,2026-12-15
+Ocean,Harvey Cedars,1510,,unknown,,,2026-12-15
+Ocean,Island Heights,1511,,unknown,,,2026-12-15
+Ocean,Jackson,1512,,unknown,,,2026-12-15
+Ocean,Lacey,1513,,unknown,,,2026-12-15
+Ocean,Lakehurst,1514,,unknown,,,2026-12-15
+Ocean,Lakewood,1515,,unknown,,,2026-12-15
+Ocean,Lavallette,1516,,unknown,,,2026-12-15
+Ocean,Little Egg Harbor,1517,,unknown,,,2026-12-15
+Ocean,Long Beach,1518,,unknown,,,2026-12-15
+Ocean,Manchester,1519,,unknown,,,2026-12-15
+Ocean,Mantoloking,1520,,unknown,,,2026-12-15
+Ocean,Ocean Gate,1522,,unknown,,,2026-12-15
+Ocean,Ocean Twp,1521,,unknown,,,2026-12-15
+Ocean,Pine Beach,1523,,unknown,,,2026-12-15
+Ocean,Plumsted,1524,,unknown,,,2026-12-15
+Ocean,Point Pleasant,1525,,unknown,,,2026-12-15
+Ocean,Point Pleasant Beach,1526,,unknown,,,2026-12-15
+Ocean,Seaside Heights,1527,,unknown,,,2026-12-15
+Ocean,Seaside Park,1528,,unknown,,,2026-12-15
+Ocean,Ship Bottom,1529,,unknown,,,2026-12-15
+Ocean,South Toms River,1530,,unknown,,,2026-12-15
+Ocean,Stafford,1531,,unknown,,,2026-12-15
+Ocean,Surf City,1532,,unknown,,,2026-12-15
+Ocean,Toms River,1508,,unknown,,,2026-12-15
+Ocean,Tuckerton,1533,,unknown,,,2026-12-15
+Passaic,Bloomingdale,1601,,unknown,,,2026-12-15
+Passaic,Clifton,1602,,unknown,,,2026-12-15
+Passaic,Haledon,1603,,unknown,,,2026-12-15
+Passaic,Hawthorne,1604,,unknown,,,2026-12-15
+Passaic,Little Falls,1605,,unknown,,,2026-12-15
+Passaic,North Haledon,1606,,unknown,,,2026-12-15
+Passaic,Passaic,1607,,unknown,,,2026-12-15
+Passaic,Paterson,1608,,unknown,,,2026-12-15
+Passaic,Pompton Lakes,1609,,unknown,,,2026-12-15
+Passaic,Prospect Park,1610,,unknown,,,2026-12-15
+Passaic,Ringwood,1611,,unknown,,,2026-12-15
+Passaic,Totowa,1612,,unknown,,,2026-12-15
+Passaic,Wanaque,1613,,unknown,,,2026-12-15
+Passaic,Wayne,1614,,unknown,,,2026-12-15
+Passaic,West Milford,1615,,unknown,,,2026-12-15
+Passaic,Woodland Park,1616,,unknown,,,2026-12-15
+Salem,Alloway,1701,,unknown,,,2026-12-15
+Salem,Carneys Point,1702,,unknown,,,2026-12-15
+Salem,Elmer,1703,,unknown,,,2026-12-15
+Salem,Elsinboro,1704,,unknown,,,2026-12-15
+Salem,Lower Alloway Creek,1705,,unknown,,,2026-12-15
+Salem,Mannington,1706,,unknown,,,2026-12-15
+Salem,Oldmans,1707,,unknown,,,2026-12-15
+Salem,Penns Grove,1708,,unknown,,,2026-12-15
+Salem,Pennsville,1709,,unknown,,,2026-12-15
+Salem,Pilesgrove,1710,,unknown,,,2026-12-15
+Salem,Pittsgrove,1711,,unknown,,,2026-12-15
+Salem,Quinton,1712,,unknown,,,2026-12-15
+Salem,Salem,1713,,unknown,,,2026-12-15
+Salem,Upper Pittsgrove,1714,,unknown,,,2026-12-15
+Salem,Woodstown,1715,,unknown,,,2026-12-15
+Somerset,Bedminster,1801,,unknown,,,2026-12-15
+Somerset,Bernards,1802,,unknown,,,2026-12-15
+Somerset,Bernardsville,1803,,unknown,,,2026-12-15
+Somerset,Bound Brook,1804,,unknown,,,2026-12-15
+Somerset,Branchburg,1805,,unknown,,,2026-12-15
+Somerset,Bridgewater,1806,,unknown,,,2026-12-15
+Somerset,Far Hills,1807,,unknown,,,2026-12-15
+Somerset,Franklin Twp,1808,,unknown,,,2026-12-15
+Somerset,Green Brook,1809,,unknown,,,2026-12-15
+Somerset,Hillsborough,1810,,unknown,,,2026-12-15
+Somerset,Manville,1811,,unknown,,,2026-12-15
+Somerset,Millstone,1812,,unknown,,,2026-12-15
+Somerset,Montgomery,1813,,unknown,,,2026-12-15
+Somerset,North Plainfield,1814,,unknown,,,2026-12-15
+Somerset,Peapack-Gladstone,1815,,unknown,,,2026-12-15
+Somerset,Raritan,1816,,unknown,,,2026-12-15
+Somerset,Rocky Hill,1817,,unknown,,,2026-12-15
+Somerset,Somerville,1818,,unknown,,,2026-12-15
+Somerset,South Bound Brook,1819,,unknown,,,2026-12-15
+Somerset,Warren,1820,,unknown,,,2026-12-15
+Somerset,Watchung,1821,,unknown,,,2026-12-15
+Sussex,Andover Borough,1901,,unknown,,,2026-12-15
+Sussex,Andover Twp,1902,,unknown,,,2026-12-15
+Sussex,Branchville,1903,,unknown,,,2026-12-15
+Sussex,Byram,1904,,unknown,,,2026-12-15
+Sussex,Frankford,1905,,unknown,,,2026-12-15
+Sussex,Franklin,1906,,unknown,,,2026-12-15
+Sussex,Fredon,1907,,unknown,,,2026-12-15
+Sussex,Green,1908,,unknown,,,2026-12-15
+Sussex,Hamburg,1909,,unknown,,,2026-12-15
+Sussex,Hampton Twp,1910,,unknown,,,2026-12-15
+Sussex,Hardyston,1911,,unknown,,,2026-12-15
+Sussex,Hopatcong,1912,,unknown,,,2026-12-15
+Sussex,Lafayette,1913,,unknown,,,2026-12-15
+Sussex,Montague,1914,,unknown,,,2026-12-15
+Sussex,Newton,1915,,unknown,,,2026-12-15
+Sussex,Ogdensburg,1916,,unknown,,,2026-12-15
+Sussex,Sandyston,1917,,unknown,,,2026-12-15
+Sussex,Sparta,1918,,unknown,,,2026-12-15
+Sussex,Stanhope,1919,,unknown,,,2026-12-15
+Sussex,Stillwater,1920,,unknown,,,2026-12-15
+Sussex,Sussex,1921,,unknown,,,2026-12-15
+Sussex,Vernon,1922,,unknown,,,2026-12-15
+Sussex,Walpack,1923,,unknown,,,2026-12-15
+Sussex,Wantage,1924,,unknown,,,2026-12-15
+Union,Berkeley Heights,2001,,unknown,,,2026-12-15
+Union,Clark,2002,,unknown,,,2026-12-15
+Union,Cranford,2003,,unknown,,,2026-12-15
+Union,Elizabeth,2004,,unknown,,,2026-12-15
+Union,Fanwood,2005,,unknown,,,2026-12-15
+Union,Garwood,2006,,unknown,,,2026-12-15
+Union,Hillside,2007,,unknown,,,2026-12-15
+Union,Kenilworth,2008,,unknown,,,2026-12-15
+Union,Linden,2009,,unknown,,,2026-12-15
+Union,Mountainside,2010,,unknown,,,2026-12-15
+Union,New Providence,2011,,unknown,,,2026-12-15
+Union,Plainfield,2012,,unknown,,,2026-12-15
+Union,Rahway,2013,,unknown,,,2026-12-15
+Union,Roselle,2014,,unknown,,,2026-12-15
+Union,Roselle Park,2015,,unknown,,,2026-12-15
+Union,Scotch Plains,2016,,unknown,,,2026-12-15
+Union,Springfield Twp,2017,,unknown,,,2026-12-15
+Union,Summit,2018,,unknown,,,2026-12-15
+Union,Union Twp,2019,,unknown,,,2026-12-15
+Union,Westfield,2020,,unknown,,,2026-12-15
+Union,Winfield,2021,,unknown,,,2026-12-15
+Warren,Allamuchy,2101,,unknown,,,2026-12-15
+Warren,Alpha,2102,,unknown,,,2026-12-15
+Warren,Belvidere,2103,,unknown,,,2026-12-15
+Warren,Blairstown,2104,,unknown,,,2026-12-15
+Warren,Franklin Twp,2105,,unknown,,,2026-12-15
+Warren,Frelinghuysen,2106,,unknown,,,2026-12-15
+Warren,Greenwich Twp,2107,,unknown,,,2026-12-15
+Warren,Hackettstown,2108,,unknown,,,2026-12-15
+Warren,Hardwick,2109,,unknown,,,2026-12-15
+Warren,Harmony,2110,,unknown,,,2026-12-15
+Warren,Hope,2111,,unknown,,,2026-12-15
+Warren,Independence,2112,,unknown,,,2026-12-15
+Warren,Knowlton,2113,,unknown,,,2026-12-15
+Warren,Liberty,2114,,unknown,,,2026-12-15
+Warren,Lopatcong,2115,,unknown,,,2026-12-15
+Warren,Mansfield Twp,2116,,unknown,,,2026-12-15
+Warren,Oxford,2117,,unknown,,,2026-12-15
+Warren,Phillipsburg,2119,,unknown,,,2026-12-15
+Warren,Pohatcong,2120,,unknown,,,2026-12-15
+Warren,Washington Borough,2121,,unknown,,,2026-12-15
+Warren,Washington Twp,2122,,unknown,,,2026-12-15
+Warren,White,2123,,unknown,,,2026-12-15
