@@ -1,0 +1,62 @@
+name: Board activity
+
+# Reads every council / planning board / zoning board agenda and minutes on towns' CivicPlus
+# AgendaCenters (data/town_portals.csv) and ties them to sites (data/site_activity.csv), then
+# publishes them to each site's Documents list. Only new documents are read each run.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      towns:
+        description: "Towns per run"
+        default: "60"
+concurrency:
+  group: board-activity
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Read agendas and minutes
+        run: timeout 125m python -u pipeline/board_docs.py --towns ${{ github.event.inputs.towns || '60' }} --docs 80 || true
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/keep && cp data/site_activity.csv data/board_seen.json /tmp/keep/
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python - <<'PY'
+          import csv
+          # Merge: rows on main (e.g. added by the activity tracker task) plus this run's rows, no duplicates.
+          f = "site_id,county,municipality,date,body,kind,title,url,applicant,status,found_on,notes".split(",")
+          rows, seen = [], set()
+          for p in ("data/site_activity.csv", "/tmp/keep/site_activity.csv"):
+              try:
+                  for r in csv.DictReader(open(p, newline="", encoding="utf-8")):
+                      k = (r["site_id"], r["url"])
+                      if k not in seen:
+                          seen.add(k); rows.append(r)
+              except FileNotFoundError:
+                  pass
+          w = csv.DictWriter(open("data/site_activity.csv", "w", newline="", encoding="utf-8"), fieldnames=f, lineterminator="\n")
+          w.writeheader(); w.writerows(rows)
+          PY
+            cp /tmp/keep/board_seen.json data/
+            python pipeline/site_docs.py
+            git add data/site_activity.csv data/board_seen.json docs/data/site_docs.json
+            git diff --cached --quiet && echo "No changes" && exit 0
+            git commit -q -m "Board activity: agendas and minutes matched to sites"
+            git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
