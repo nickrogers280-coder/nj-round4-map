@@ -317,3 +317,28 @@ or redevelopment plan, and `zones.csv` should carry its standards.
   (`permitted_uses`, `max_density_du_ac`, `max_units`, `set_aside`, `min_lot_area`, `min_frontage`,
   `max_height`, `max_building_coverage`, `max_impervious_coverage`, `setbacks`, `parking`,
   `other_standards`, and `ordinance_status` with its number and adoption date).
+
+## 7. Board and council activity (Nick 2026-12-14)
+
+A Round 4 site with no adopted zoning ordinance is usually still being negotiated at the council,
+planning board, zoning board or redevelopment agency. Track it there, and link every document an
+applicant has filed (applications, site plans, architectural plans, traffic studies, resolutions of
+approval) so a user can open them from the site panel.
+
+Record each item as one row in `data/site_activity.csv`:
+`site_id,county,municipality,date,body,kind,title,url,applicant,status,found_on,notes`
+
+- `site_id`: the site it concerns (several joined with ` | `); blank for a town-wide item (e.g. a council
+  agenda adopting the HEFSP or introducing the overlay ordinance for several sites).
+- `date`: YYYY-MM-DD of the meeting, filing or approval. `body`: "Township Council", "Planning Board",
+  "Zoning Board", "Redevelopment Agency", "Land Use Board".
+- `kind`: one of Application, Site plan, Hearing, Approval, Resolution, Ordinance introduced, Agenda,
+  Minutes, Redevelopment.
+- `title`: plain words, e.g. "PB #2025-14 preliminary and final major site plan, 240 units".
+- `url`: a direct link to the document (PDF) or the posting page. `applicant`: the applicant or
+  redeveloper named. `status`: e.g. "Carried to Jan. 8, 2026", "Approved with conditions", "Introduced
+  first reading", "Adopted". `found_on`: the page where you found it.
+
+An ordinance introduced or adopted for a site also goes in `data/ordinances_web.csv` so it joins the
+zoning layer. Never guess: only record items whose documents or agenda text name the site (address,
+block/lot, owner/applicant or the plan's site name).

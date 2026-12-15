@@ -124,7 +124,23 @@ def main():
         for sid in [x for x in (o.get("site_ids") or "").split(" | ") if x]:
             zs[sid].append([i, int(pages[sid]) if pages.get(sid, "").isdigit() else 0])
 
-    out = {"generated": time.strftime("%Y-%m-%d"), "towns": towns, "sites": sites_out, "zt": zt, "zs": zs}
+    # Board and council activity (data/site_activity.csv, filled by the activity tracker): agendas, minutes,
+    # applications, site plans and resolutions for each site, newest first. Blank site_id = whole town.
+    act: dict[str, list] = defaultdict(list)
+    tact: dict[str, list] = defaultdict(list)
+    path = ROOT / "data" / "site_activity.csv"
+    for a in sorted(read(path) if path.exists() else [], key=lambda r: r.get("date", ""), reverse=True):
+        if not a.get("url"):
+            continue
+        item = [a.get("date", ""), a.get("body", ""), a.get("kind", ""), a.get("title", ""), a["url"],
+                a.get("applicant", ""), a.get("status", "")]
+        for sid in [x.strip() for x in (a.get("site_id") or "").split("|") if x.strip()]:
+            act[sid].append(item)
+        if not (a.get("site_id") or "").strip():
+            tact[f"{a['county']}|{a['municipality']}"].append(item)
+
+    out = {"generated": time.strftime("%Y-%m-%d"), "towns": towns, "sites": sites_out, "zt": zt, "zs": zs,
+           "act": act, "tact": tact}
     (ROOT / "docs" / "data" / "site_docs.json").write_text(json.dumps(out, separators=(",", ":")))
     print(f"{len(towns)} towns with filings; {len(sites_out)} sites linked to court documents; "
           f"{sum(len(v) for v in zt.values())} zoning ordinances, {len(zs)} sites linked to one")
