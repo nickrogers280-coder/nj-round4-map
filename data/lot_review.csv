@@ -2632,3 +2632,27 @@ Gloucester,Mantua,273,4,not mapped,2025 plan Appendix 3 draft AH-1 ordinance for
 Gloucester,Mantua,273,5,not mapped,"2025 plan Appendix 4 draft AH-2 ordinance for the 96-unit 100% affordable/townhouse site; the plan text, Ord. 6-2026 and the compliance order call it Block 273 Lot 25 (mapped as mantua-ah1-273-25)","Mantua 2025 HEFSP (adopted 6/17/2025, base plan); Amended HEFSP 2/16/2026 p.20"
 Mercer,East Windsor,87,28,not mapped,Old number: the 2025 plan's 250 Windsor Center Drive parcel is Block 87 Lot 28.02 in the 2026 MOU and Ord. 2026-14 redevelopment plan (mapped as east-windsor-windsor-center-drive),Ord. 2026-14; Res. R2026-041 MOU
 Mercer,East Windsor,87,1A,not a lot,"OCR misreading of ""Lots 11, 12, 13"" in the Ord. 2026-14 redevelopment plan introduction (Windsor Castle, mapped)",Ord. 2026-14
+Bergen,Montvale,12.01,10,not mapped,"Program obligation (land capacity) decision only, not a compliance mechanism","Program Recommendation Statement of Reasons (4/23/2025), BER-L-750-25"
+Bergen,Montvale,2204,23,not mapped,"Program obligation (land capacity) decision only, not a compliance mechanism","Program Recommendation Statement of Reasons (4/23/2025), BER-L-750-25"
+Bergen,Montvale,2204,28,not mapped,"Program obligation (land capacity) decision only, not a compliance mechanism","Program Recommendation Statement of Reasons (4/23/2025), BER-L-750-25"
+Bergen,Montvale,108,6,not mapped,"Tax sale certificate refund, unrelated to housing plan",Council agenda packet 1/8/2026
+Bergen,Montvale,1901,14,not mapped,"Corrective deed ordinance, unrelated to housing plan",Council agenda packet 12/30/2025
+Bergen,Montvale,403,4,not mapped,"Planning Board minutes item (use permit), not a compliance mechanism",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,1901,3,not mapped,"Planning Board minutes item (donut shop variance), not a compliance mechanism",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,1903,6,not mapped,"Planning Board minutes item (use permit), not a compliance mechanism",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,2602,1,not mapped,"Planning Board minutes item (use permit), not a compliance mechanism",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,2701,4,not mapped,"Planning Board minutes item (use permit), not a compliance mechanism",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,3101,1,not mapped,"Planning Board minutes item (shopping center variance), not a compliance mechanism",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,3103,2,not mapped,"Planning Board minutes item (Philips Parkway LLC light-manufacturing site plan), not a compliance mechanism",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,403,72,not mapped,"Parser artifact: street number read as a lot, not a real lot",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,1901,121,not mapped,"Parser artifact: street number read as a lot, not a real lot",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,1903,136,not mapped,"Parser artifact: street number read as a lot, not a real lot",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,2602,210,not mapped,"Parser artifact: street number read as a lot, not a real lot",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,2701,95,not mapped,"Parser artifact: street number read as a lot, not a real lot",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,3101,30,not mapped,"Parser artifact: street number read as a lot, not a real lot",Planning Board minutes 1/20/2026 and 3/17/2026
+Bergen,Montvale,3102,1,not mapped,Parser artifact,"Res. 44-2026 text ""Lot 1. 01"" (OCR spacing); the lot is 1.01, mapped as montvale-kpmg"
+Bergen,Montvale,3102,3,not mapped,Parser artifact,Street number (3 and 51 Chestnut Ridge Road) read as a lot; KPMG is Lot 1.01
+Bergen,Montvale,3102,51,not mapped,Parser artifact,Street number (3 and 51 Chestnut Ridge Road) read as a lot; KPMG is Lot 1.01
+Bergen,Montvale,3102,8,not mapped,Parser artifact,"OCR artifact in PILOT table (""Lot 1.01, 8 ...""); KPMG is Lot 1.01"
+Bergen,Montvale,3201,25,not mapped,Parser artifact,"Street number (25 Philips Parkway) read as a lot; that is Lot 5, mapped in montvale-glenview"
+Bergen,Montvale,2702,1.01,not mapped,Top of the Point: 35 market-rate townhomes with 0 affordable units in the SHG settlement package; not an affordable housing compliance mechanism,Montvale SHG/THG settlement agreement (filed 5/6/2026)
