@@ -757,11 +757,6 @@ warren-prior-arc-warrenville-rd,Prior-round rental bonus,4,4,Table B (p.27-28),P
 warren-prior-nj-cerebral-palsy,Prior-round rental bonus,6,6,Table B (p.27-28),Prior Round rental bonus (135 in all).
 warren-prior-camp-jontoni,Prior-round rental bonus,10,10,Table B (p.27-28),Prior Round rental bonus (135 in all).
 warren-prior-mt-bethel-village,Prior-round rental bonus,22,22,Table B (p.27-28),Prior Round rental bonus (135 in all).
-palisades-park-r3-fan,Prior-round rental bonus,35,35,27,Family rental
-palisades-park-r3-leems,Prior-round rental bonus,102,33,27,
-palisades-park-route5-senior,Age-restricted,18,,28-30,"Table 17 total is 23 (18 + 5); the text says up to 9, capped at 10% of age-restricted units"
-palisades-park-14th-edsall,100% affordable with municipal contribution,118,30,28,Table 17
-palisades-park-bellview,100% affordable with municipal contribution,20,20,28,Table 17
 saddle-river-r3-choctau,Other,111,32,3,Third Round bonus credits listed in Table 3; type not stated
 saddle-river-prior-sr-properties,Prior-round rental bonus,19,6,2,Senior rental bonus
 bordentown-city-clare-estates,Supportive / special needs,12,8,25,Fourth Round; capped at 8
@@ -1638,7 +1633,7 @@ delanco-r3-creekside,Prior-round rental bonus,3,3,Compliance order 4/29/2026 par
 delanco-living-springs,Supportive / special needs,20,5,Compliance order 4/29/2026 para. 7,"Third Round: Living Springs Manor special needs rentals, 20 credits + 5 bonus (cap)"
 delanco-cornerstone,Prior-round rental bonus,26,26,Compliance order 4/29/2026 para. 7,Third Round family rental bonus: 26 of 63 units + 26 bonus
 delanco-cornerstone,Other,17,7,Compliance order 4/29/2026 para. 8,"Fourth Round: 17 of 63 family rentals + 7 bonus (cap), total 24. The order does not name the statutory category. Township donated the land and $605,000 of trust funds, so it is likely 100% affordable with municipal contribution; the plan text could not be fetched this run to confirm"
-riverton-prior-1005-beechwood-rd,Prior-round rental bonus,4,1,"plan p. 43 (Prior Round table); order para. 5","Prior Round rental bonus on the group homes, 1 (cap); applied to 1005 Beechwood per the order table"
+riverton-prior-1005-beechwood-rd,Prior-round rental bonus,4,1,plan p. 43 (Prior Round table); order para. 5,"Prior Round rental bonus on the group homes, 1 (cap); applied to 1005 Beechwood per the order table"
 willingboro-prior-willingboro-associates,Prior-round rental bonus,70,67,order para. 6,Prior Round: 70 family rental units + 67 bonus credits
 willingboro-gh-serv-creekview,Supportive / special needs,19,19,plan p. 22 (Prospective Need Summary); order para. 7,"Fourth Round: 19 supportive/special needs bedroom credits + 19 bonus, taken across the township's group homes (60 bedrooms; 41 surplus). The plan does not assign the bonus to a particular home; recorded on one group home row"
 mantua-ah1-273-25,100% affordable with municipal contribution,96,30,21-22,Township funds 3% of project costs ($1.02M) from the trust fund. Compliance order 7/17/2026 lists 30 bonus; the amended plan's Fourth Round table shows 34 (the 25% cap) while its text says 30
@@ -1662,3 +1657,6 @@ east-windsor-prior-windsor-meadows,Extended controls (municipal funding),36,18,o
 east-windsor-arc-group-homes,Supportive / special needs,17,8,order ¶8,Fourth Round: proposed ARC group home bedrooms (MOU)
 east-windsor-r3-wheaton-pointe,Other,70,3,order ¶8,Fourth Round: 70 remaining credits + 3 bonus; category not stated
 east-windsor-the-place,100% affordable with municipal contribution,56,56,order ¶8,Fourth Round: 56 units + 56 bonus; Township-purchased parcel (category inferred; the plan does not name it)
+palisades-park-r3-fan,Former retail / office / commercial,35,17,34,Table 18 (amended plan); replaces the 2025 plan's prior-round rental bonus
+palisades-park-r3-leems,Former retail / office / commercial,102,26,35,Table 18 (amended plan)
+palisades-park-tamares,Former retail / office / commercial,108,46,35,Table 18 (amended plan)
