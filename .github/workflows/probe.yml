@@ -1,0 +1,22 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          cat > p.py <<'PY'
+          import json, urllib.request, urllib.parse
+          U="https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0/query"
+          def q(where):
+              d=urllib.parse.urlencode({"where":where,"outFields":"PAMS_PIN,PCLBLOCK,PCLLOT,PROP_LOC,PROP_CLASS,CALC_ACRE,ST_ADDRESS,CITY_STATE,LAND_DESC,BLDG_DESC,DEED_DATE,SALE_PRICE","returnGeometry":"true","returnCentroid":"true","outSR":4326,"f":"json","resultRecordCount":400}).encode()
+              return json.load(urllib.request.urlopen(U,d,timeout=90))
+          r=q("PCL_MUN='1508' AND (PROP_LOC LIKE '%RT 70%' OR PROP_LOC LIKE '%ROUTE 70%' OR PROP_LOC LIKE '%RT. 70%' OR PROP_LOC LIKE '%HWY 70%' OR PROP_LOC LIKE '%MASSACHUSETTS%') AND CALC_ACRE > 2")
+          print("error", r.get("error"))
+          rows=[]
+          for f in r.get("features",[]):
+              a=f["attributes"]; c=f.get("centroid") or {}
+              rows.append((a["CALC_ACRE"] or 0, a["PCLBLOCK"], a["PCLLOT"], a["PROP_LOC"], a["PROP_CLASS"], a["ST_ADDRESS"], a["CITY_STATE"], round(c.get("y",0),5), round(c.get("x",0),5), a.get("LAND_DESC"), a.get("DEED_DATE")))
+          for x in sorted(rows, reverse=True): print(" | ".join(map(str,x)))
+          PY
+          python3 p.py
