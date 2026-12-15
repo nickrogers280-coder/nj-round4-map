@@ -47,7 +47,7 @@ VENDORS = [
 
 SPARQL = """
 SELECT ?item ?itemLabel ?countyLabel ?site WHERE {
-  ?county wdt:P31 wd:Q47168; wdt:P131 wd:Q1408 .
+  ?county wdt:P131 wd:Q1408; wdt:P31/wdt:P279* wd:Q47168 .
   ?item wdt:P131 ?county; wdt:P856 ?site .
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }"""
@@ -82,10 +82,15 @@ def get(url: str, timeout=20) -> tuple[int, str, str]:
 
 def wikidata_sites() -> dict[tuple, list[str]]:
     """(county, name, type) -> official websites, from Wikidata."""
-    url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": SPARQL, "format": "json"})
-    req = urllib.request.Request(url, headers={**UA, "Accept": "application/sparql-results+json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        data = json.load(r)
+    cache = ROOT / "data" / "wikidata_towns.json"   # Wikidata rate-limits hard; query once, keep the answer
+    if cache.exists():
+        data = json.loads(cache.read_text())
+    else:
+        url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": SPARQL, "format": "json"})
+        req = urllib.request.Request(url, headers={**UA, "Accept": "application/sparql-results+json"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            data = json.load(r)
+        cache.write_text(json.dumps(data))
     out: dict[tuple, list[str]] = {}
     for b in data["results"]["bindings"]:
         county = b["countyLabel"]["value"].replace(" County", "").strip()
@@ -140,7 +145,8 @@ def main() -> None:
         if code in keep:
             return keep[code]
         name, kind = norm(mod4.get(code, t["municipality"]))
-        sites = wd.get((t["county"], name, kind)) or wd.get((t["county"], norm(t["municipality"])[0], "*")) or []
+        sites = (wd.get((t["county"], name, kind)) or wd.get((t["county"], name, "*"))
+                 or wd.get((t["county"], norm(t["municipality"])[0], "*")) or [])
         site = sorted(sites, key=lambda s: (".gov" not in s, len(s)))[0] if sites else ""
         plat, portal = probe(site)
         return {"county": t["county"], "municipality": t["municipality"], "mun_code": code, "website": site,
