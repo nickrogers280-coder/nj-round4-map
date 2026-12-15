@@ -1646,3 +1646,19 @@ mantua-royal-oaks-usda,Prior-round rental bonus,46,46,13,Prior Round obligation 
 mantua-prior-royal-oaks-cis,Prior-round rental bonus,58,46,13-14,"27 bonus on 39 units in the Prior Round, 19 bonus on 19 units in the Third Round"
 mantua-r3-white-oaks,Prior-round rental bonus,72,72,14,Third Round obligation table: 72 units + 72 bonus = 144
 mantua-r3-mangel-tract,Prior-round rental bonus,178,15,14,Third Round obligation table: Route 55 Redevelopment (Mangel Tract) 178 units + 15 bonus = 193
+east-windsor-prior-windsor-meadows,Prior-round rental bonus,36,36,order ¶6,Prior Round table
+east-windsor-prior-wyncrest,Prior-round rental bonus,17,13,order ¶6; plan p.53,Prior Round bonus cap reached (OCR of the order reads 47/43/30; plan: 17 units)
+east-windsor-prior-cifa,Prior-round rental bonus,6,6,order ¶6,Prior Round table
+east-windsor-prior-serv,Prior-round rental bonus,5,5,order ¶6,Prior Round table
+east-windsor-prior-enable,Prior-round rental bonus,4,4,order ¶6,Prior Round table
+east-windsor-prior-eden-old-york,Prior-round rental bonus,12,11,order ¶6,Eden group homes together: 11 credits + 11 bonus (12 bedrooms); recorded once here for all Eden homes
+east-windsor-prior-co-perrineville,Prior-round rental bonus,12,12,order ¶6,"Community Options group homes together (Dutch Neck, Clark Ct, Perrineville); OCR of the order reads 42/42/24, i.e. 12 + 12 = 24; recorded once here"
+east-windsor-r3-dakota,Prior-round rental bonus,1,1,order ¶7,Third Round table
+east-windsor-r3-wheaton-pointe,Prior-round rental bonus,14,14,order ¶7,Third Round table (senior cap)
+east-windsor-r3-otr,Prior-round rental bonus,38,38,order ¶7,Third Round table
+east-windsor-r3-zaitz,Prior-round rental bonus,65,65,order ¶7,Third Round table
+east-windsor-windsor-castle,Prior-round rental bonus,118,6,order ¶7,Third Round: the order adds a bonus the Township is eligible for; bonuses total 124 (OCR of the Windsor Castle row is unclear)
+east-windsor-prior-windsor-meadows,Extended controls (municipal funding),36,18,order ¶8,"Fourth Round: proposed extension of controls, 36 units + 18 bonus"
+east-windsor-arc-group-homes,Supportive / special needs,17,8,order ¶8,Fourth Round: proposed ARC group home bedrooms (MOU)
+east-windsor-r3-wheaton-pointe,Other,70,3,order ¶8,Fourth Round: 70 remaining credits + 3 bonus; category not stated
+east-windsor-the-place,100% affordable with municipal contribution,56,56,order ¶8,Fourth Round: 56 units + 56 bonus; Township-purchased parcel (category inferred; the plan does not name it)
