@@ -46,6 +46,33 @@ the court posting), use the newer one and say so in the log. Record the court UR
 
 Where to find them, in order:
 
+### Cross-reference every source; the newest wins (Nick 2026-12-14)
+
+NJ Courts is not always current. Toms River's amended Fourth Round plan (Feb. 26, 2026) sat in Nick's
+Drive but was never posted to NJ Courts, so the map missed two Round 4 sites (Beacon Estates on Route 70,
+229 lots, and the Route 9 municipal site) and showed an old Third Round placeholder instead. For EVERY
+town, check all four sources before deciding which documents are current:
+
+1. **NJ Courts** (data/court_status.csv, court-texts branch): newest plan, amendments, compliance order,
+   ordinances and resolutions.
+2. **Nick's Drive** "HEFSP 2026 Project" (`1JtzRft5m9lTz2l_i4ibE1uGRpUO_CoL8`): search
+   `'1JtzRft5m9lTz2l_i4ibE1uGRpUO_CoL8' in ancestors and title contains '<Town>'` (also try the short
+   name, e.g. "Washington" for Washington Twp). Read the cover/date of every hit.
+3. **The town's website**: Affordable Housing / Fourth Round / Planning Board / Council agendas and
+   minutes. Look for an amended or 2026 HEFSP, adopting resolutions, and implementing ordinances
+   (introduced or adopted), and any site added, dropped or renamed since the plan.
+4. **Ordinances and resolutions**: ecode360 laws (data/ordinances.csv, data/ordinances_web.csv), the
+   town site, and the court filings. Every Round 4 zone should have its ordinance.
+
+Use the newest adopted document as the operative plan (a newer amendment supplements its base plan).
+Compare its site list with the town's rows in data/sites.csv: add sites that are new, update units,
+zoning, status and lots that changed, and mark dropped sites in site_status ("Removed in the Feb. 2026
+amended plan"). Keep `plan_url` on the court copy when the court has the same document; otherwise use
+the Drive or town-website link. Record what you checked in data/xref_log.csv (one row per town per check):
+`county,municipality,checked_on,court_newest,drive_newest,website_newest,ordinances,operative_plan,result,changes`
+where each *_newest is "YYYY-MM-DD title" or "none", result is `no change`, `updated` or `needs follow-up`,
+and changes says plainly what was added or corrected.
+
 ### Account for every block/lot (Nick 2026-12-08)
 
 Only map sites the plan uses to meet its obligation (compliance mechanisms) and prior-round sites.
