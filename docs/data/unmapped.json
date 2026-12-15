@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "items": [
   {
    "build_status": "Under construction",
@@ -30734,6 +30734,35 @@
    "units_estimate": false,
    "blocks_lots": "145.01:1.02",
    "unmapped_reason": "Lot not found on block"
+  },
+  {
+   "build_status": "Not developed yet",
+   "bonus": [],
+   "site_id": "toms-river-r3-tas-krupnick",
+   "county": "Ocean",
+   "municipality": "Toms River",
+   "round": "Round 3",
+   "site_name": "TAS/Krupnick (Site No. 42, Route 9)",
+   "address": "Route 9",
+   "site_acres": null,
+   "mechanism": "100% affordable",
+   "total_units": 60,
+   "affordable_units": 60,
+   "set_aside": "",
+   "max_density_du_ac": null,
+   "zoning": "",
+   "site_status": "Not developed yet; kept in the plan by the FSHC agreement, no Third Round credit",
+   "existing_conditions": "Proposed 60-unit 100% affordable family rental within a mixed-use redevelopment on Route 9 (2017 plan: to be studied as an area in need of redevelopment)",
+   "plan_doc": "Toms River 2025 HEFSP (adopted June 6, 2025; NJ Courts ADOPTEDHEFSP.pdf)",
+   "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/ocean/toms-river-twp/ADOPTEDHEFSP.pdf?VersionId=zhuFy4_tsfvbZ7OnZlSSB3W5XtiBVk.o",
+   "plan_page": "33, 45",
+   "notes": "Listed in both Third Round tables at 0 credits (\"FSHC agree req plan incl, no third round credit\"). Neither the 2025 plan nor the 2017 amended plan (Site No. 42) gives a block/lot or street address, so it is not on the map yet.",
+   "zone": null,
+   "units_total": 60,
+   "units_basis": "from the plan",
+   "units_estimate": false,
+   "blocks_lots": "",
+   "unmapped_reason": "No block/lot listed"
   },
   {
    "build_status": "Developed (affordable built)",
