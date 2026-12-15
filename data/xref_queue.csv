@@ -92,347 +92,473 @@ priority,county,municipality,court_status,reason
 1,Warren,Independence,"2025 plan, no compliance order yet","court has 2025 plan, no compliance order yet; a newer amended plan likely exists"
 1,Warren,Knowlton,"2025 plan, no compliance order yet","court has 2025 plan, no compliance order yet; a newer amended plan likely exists"
 1,Warren,Phillipsburg,No plan on NJ Courts,court has no plan on nj courts; a newer amended plan likely exists
-2,Atlantic,Absecon,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Brigantine,2026 / amended plan,Drive and town website never checked
-2,Atlantic,Buena,2026 / amended plan,Drive and town website never checked
-2,Atlantic,Buena Vista,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Corbin City,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Egg Harbor Twp,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Folsom,2026 / amended plan,Drive and town website never checked
-2,Atlantic,Galloway,2026 / amended plan,Drive and town website never checked
-2,Atlantic,Hamilton Twp,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Hammonton,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Linwood,2026 / amended plan,Drive and town website never checked
-2,Atlantic,Mullica,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Northfield,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Somers Point,"2025 plan, compliant",Drive and town website never checked
-2,Atlantic,Ventnor,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Allendale,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Bergenfield,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Carlstadt,2026 / amended plan,Drive and town website never checked
-2,Bergen,Cliffside Park,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Closter,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Cresskill,2026 / amended plan,Drive and town website never checked
-2,Bergen,Demarest,2026 / amended plan,Drive and town website never checked
-2,Bergen,Englewood,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Englewood Cliffs,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Fairview,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Garfield,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Hasbrouck Heights,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Haworth,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Hillsdale,2026 / amended plan,Drive and town website never checked
-2,Bergen,Ho-Ho-Kus,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Leonia,2026 / amended plan,Drive and town website never checked
-2,Bergen,Little Ferry,2026 / amended plan,Drive and town website never checked
-2,Bergen,Lodi,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Maywood,2026 / amended plan,Drive and town website never checked
-2,Bergen,Midland Park,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,New Milford,2026 / amended plan,Drive and town website never checked
-2,Bergen,Old Tappan,2026 / amended plan,Drive and town website never checked
-2,Bergen,Park Ridge,2026 / amended plan,Drive and town website never checked
-2,Bergen,Ramsey,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Ridgefield Park,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Rockleigh,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Rutherford,2026 / amended plan,Drive and town website never checked
-2,Bergen,Saddle Brook,2026 / amended plan,Drive and town website never checked
-2,Bergen,South Hackensack,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Teaneck,2026 / amended plan,Drive and town website never checked
-2,Bergen,Waldwick,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Washington Twp,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Wood-Ridge,"2025 plan, compliant",Drive and town website never checked
-2,Bergen,Woodcliff Lake,2026 / amended plan,Drive and town website never checked
-2,Bergen,Wyckoff,2026 / amended plan,Drive and town website never checked
-2,Burlington,Bordentown Twp,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Burlington City,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Burlington Twp,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Chesterfield,2026 / amended plan,Drive and town website never checked
-2,Burlington,Cinnaminson,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Delran,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Eastampton,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Florence,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Hainesport,2026 / amended plan,Drive and town website never checked
-2,Burlington,Lumberton,2026 / amended plan,Drive and town website never checked
-2,Burlington,Mansfield Twp,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Maple Shade,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Medford,2026 / amended plan,Drive and town website never checked
-2,Burlington,Moorestown,2026 / amended plan,Drive and town website never checked
-2,Burlington,North Hanover,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Palmyra,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Pemberton Twp,"2025 plan, compliant",Drive and town website never checked
-2,Burlington,Southampton,2026 / amended plan,Drive and town website never checked
-2,Burlington,Willingboro,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Audubon,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Barrington,2026 / amended plan,Drive and town website never checked
-2,Camden,Berlin Borough,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Cherry Hill,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Collingswood,2026 / amended plan,Drive and town website never checked
-2,Camden,Gibbsboro,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Haddon,2026 / amended plan,Drive and town website never checked
-2,Camden,Haddon Heights,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Haddonfield,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Magnolia,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Pine Hill,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Runnemede,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Stratford,2026 / amended plan,Drive and town website never checked
-2,Camden,Voorhees,2026 / amended plan,Drive and town website never checked
-2,Camden,Waterford,"2025 plan, compliant",Drive and town website never checked
-2,Camden,Winslow,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,Avalon,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,Cape May,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,Cape May Point,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,Middle Twp,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,North Wildwood,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,Ocean City,2026 / amended plan,Drive and town website never checked
-2,Cape May,Sea Isle City,2026 / amended plan,Drive and town website never checked
-2,Cape May,Upper Twp,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,Wildwood,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,Wildwood Crest,"2025 plan, compliant",Drive and town website never checked
-2,Cape May,Woodbine,2026 / amended plan,Drive and town website never checked
-2,Cumberland,Bridgeton,"2025 plan, compliant",Drive and town website never checked
-2,Cumberland,Hopewell Twp,"2025 plan, compliant",Drive and town website never checked
-2,Cumberland,Maurice River,2026 / amended plan,Drive and town website never checked
-2,Cumberland,Upper Deerfield,"2025 plan, compliant",Drive and town website never checked
-2,Cumberland,Vineland,"2025 plan, compliant",Drive and town website never checked
-2,Essex,Caldwell,"2025 plan, compliant",Drive and town website never checked
-2,Essex,Fairfield Twp,"2025 plan, compliant",Drive and town website never checked
-2,Essex,North Caldwell,"2025 plan, compliant",Drive and town website never checked
-2,Essex,Verona,2026 / amended plan,Drive and town website never checked
-2,Essex,West Orange,2026 / amended plan,Drive and town website never checked
-2,Gloucester,Elk,2026 / amended plan,Drive and town website never checked
-2,Gloucester,Harrison Twp,2026 / amended plan,Drive and town website never checked
-2,Gloucester,Mantua,2026 / amended plan,Drive and town website never checked
-2,Gloucester,Swedesboro,"2025 plan, compliant",Drive and town website never checked
-2,Gloucester,Wenonah,"2025 plan, compliant",Drive and town website never checked
-2,Gloucester,Woodbury Heights,"2025 plan, compliant",Drive and town website never checked
-2,Hudson,Bayonne,"2025 plan, compliant",Drive and town website never checked
-2,Hudson,East Newark,2026 / amended plan,Drive and town website never checked
-2,Hudson,Guttenberg,"2025 plan, compliant",Drive and town website never checked
-2,Hudson,Harrison,"2025 plan, compliant",Drive and town website never checked
-2,Hudson,Kearny,"2025 plan, compliant",Drive and town website never checked
-2,Hudson,Union City,"2025 plan, compliant",Drive and town website never checked
-2,Hunterdon,Alexandria,2026 / amended plan,Drive and town website never checked
-2,Hunterdon,Bethlehem,"2025 plan, compliant",Drive and town website never checked
-2,Hunterdon,Califon,2026 / amended plan,Drive and town website never checked
-2,Hunterdon,Delaware,"2025 plan, compliant",Drive and town website never checked
-2,Hunterdon,East Amwell,2026 / amended plan,Drive and town website never checked
-2,Hunterdon,Flemington,"2025 plan, compliant",Drive and town website never checked
-2,Hunterdon,Frenchtown,2026 / amended plan,Drive and town website never checked
-2,Hunterdon,High Bridge,"2025 plan, compliant",Drive and town website never checked
-2,Hunterdon,Lebanon Twp,"2025 plan, compliant",Drive and town website never checked
-2,Hunterdon,Milford,2026 / amended plan,Drive and town website never checked
-2,Hunterdon,Stockton,2026 / amended plan,Drive and town website never checked
-2,Hunterdon,Union Twp,"2025 plan, compliant",Drive and town website never checked
-2,Hunterdon,West Amwell,2026 / amended plan,Drive and town website never checked
-2,Mercer,East Windsor,"2025 plan, compliant",Drive and town website never checked
-2,Mercer,Hamilton Twp,"2025 plan, compliant",Drive and town website never checked
-2,Mercer,Hopewell Borough,2026 / amended plan,Drive and town website never checked
-2,Mercer,Hopewell Twp,"2025 plan, compliant",Drive and town website never checked
-2,Mercer,Pennington,2026 / amended plan,Drive and town website never checked
-2,Mercer,Princeton,"2025 plan, compliant",Drive and town website never checked
-2,Mercer,Robbinsville,"2025 plan, compliant",Drive and town website never checked
-2,Mercer,West Windsor,2026 / amended plan,Drive and town website never checked
-2,Middlesex,Dunellen,"2025 plan, compliant",Drive and town website never checked
-2,Middlesex,East Brunswick,2026 / amended plan,Drive and town website never checked
-2,Middlesex,Middlesex,"2025 plan, compliant",Drive and town website never checked
-2,Middlesex,North Brunswick,"2025 plan, compliant",Drive and town website never checked
-2,Middlesex,Piscataway,2026 / amended plan,Drive and town website never checked
-2,Middlesex,South Plainfield,2026 / amended plan,Drive and town website never checked
-2,Monmouth,Atlantic Highlands,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Avon-by-the-Sea,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Bradley Beach,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Eatontown,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Fair Haven,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Freehold Borough,2026 / amended plan,Drive and town website never checked
-2,Monmouth,Freehold Twp,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Hazlet,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Highlands,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Holmdel,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Keansburg,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Keyport,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Lake Como,2026 / amended plan,Drive and town website never checked
-2,Monmouth,Little Silver,2026 / amended plan,Drive and town website never checked
-2,Monmouth,Manasquan,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Millstone,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Red Bank,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Sea Bright,"2025 plan, compliant",Drive and town website never checked
-2,Monmouth,Tinton Falls,"2025 plan, compliant",Drive and town website never checked
-2,Morris,Chester Borough,"2025 plan, compliant",Drive and town website never checked
-2,Morris,Denville,"2025 plan, compliant",Drive and town website never checked
-2,Morris,Lincoln Park,"2025 plan, compliant",Drive and town website never checked
-2,Morris,Madison,2026 / amended plan,Drive and town website never checked
-2,Morris,Mendham Twp,"2025 plan, compliant",Drive and town website never checked
-2,Morris,Mine Hill,2026 / amended plan,Drive and town website never checked
-2,Morris,Morris Plains,"2025 plan, compliant",Drive and town website never checked
-2,Morris,Netcong,2026 / amended plan,Drive and town website never checked
-2,Morris,Rockaway Borough,2026 / amended plan,Drive and town website never checked
-2,Morris,Wharton,2026 / amended plan,Drive and town website never checked
-2,Ocean,Barnegat,2026 / amended plan,Drive and town website never checked
-2,Ocean,Beachwood,"2025 plan, compliant",Drive and town website never checked
-2,Ocean,Lacey,"2025 plan, compliant",Drive and town website never checked
-2,Ocean,Ocean Twp,2026 / amended plan,Drive and town website never checked
-2,Ocean,Pine Beach,2026 / amended plan,Drive and town website never checked
-2,Ocean,Plumsted,2026 / amended plan,Drive and town website never checked
-2,Ocean,Stafford,2026 / amended plan,Drive and town website never checked
-2,Passaic,Bloomingdale,"2025 plan, compliant",Drive and town website never checked
-2,Passaic,Hawthorne,"2025 plan, compliant",Drive and town website never checked
-2,Passaic,Little Falls,2026 / amended plan,Drive and town website never checked
-2,Passaic,North Haledon,"2025 plan, compliant",Drive and town website never checked
-2,Passaic,Pompton Lakes,2026 / amended plan,Drive and town website never checked
-2,Passaic,Ringwood,"2025 plan, compliant",Drive and town website never checked
-2,Passaic,Totowa,"2025 plan, compliant",Drive and town website never checked
-2,Passaic,West Milford,"2025 plan, compliant",Drive and town website never checked
-2,Passaic,Woodland Park,2026 / amended plan,Drive and town website never checked
-2,Salem,Carneys Point,"2025 plan, compliant",Drive and town website never checked
-2,Salem,Mannington,"2025 plan, compliant",Drive and town website never checked
-2,Salem,Oldmans,2026 / amended plan,Drive and town website never checked
-2,Salem,Pennsville,"2025 plan, compliant",Drive and town website never checked
-2,Salem,Pilesgrove,"2025 plan, compliant",Drive and town website never checked
-2,Salem,Pittsgrove,"2025 plan, compliant",Drive and town website never checked
-2,Somerset,Bound Brook,"2025 plan, compliant",Drive and town website never checked
-2,Somerset,Branchburg,"2025 plan, compliant",Drive and town website never checked
-2,Somerset,Bridgewater,"2025 plan, compliant",Drive and town website never checked
-2,Somerset,Far Hills,"2025 plan, compliant",Drive and town website never checked
-2,Somerset,Manville,2026 / amended plan,Drive and town website never checked
-2,Somerset,Montgomery,2026 / amended plan,Drive and town website never checked
-2,Somerset,North Plainfield,2026 / amended plan,Drive and town website never checked
-2,Somerset,Peapack-Gladstone,"2025 plan, compliant",Drive and town website never checked
-2,Somerset,Rocky Hill,"2025 plan, compliant",Drive and town website never checked
-2,Somerset,South Bound Brook,"2025 plan, compliant",Drive and town website never checked
-2,Somerset,Watchung,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Andover Twp,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Branchville,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Byram,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Frankford,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Franklin,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Fredon,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Green,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Hardyston,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Lafayette,2026 / amended plan,Drive and town website never checked
-2,Sussex,Montague,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Newton,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Stanhope,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Vernon,"2025 plan, compliant",Drive and town website never checked
-2,Sussex,Wantage,"2025 plan, compliant",Drive and town website never checked
-2,Union,Fanwood,2026 / amended plan,Drive and town website never checked
-2,Union,Kenilworth,"2025 plan, compliant",Drive and town website never checked
-2,Union,Roselle Park,"2025 plan, compliant",Drive and town website never checked
-2,Union,Springfield Twp,"2025 plan, compliant",Drive and town website never checked
-2,Union,Union Twp,"2025 plan, compliant",Drive and town website never checked
-2,Union,Westfield,2026 / amended plan,Drive and town website never checked
-2,Warren,Alpha,2026 / amended plan,Drive and town website never checked
-2,Warren,Greenwich Twp,2026 / amended plan,Drive and town website never checked
-2,Warren,Hackettstown,2026 / amended plan,Drive and town website never checked
-2,Warren,Lopatcong,2026 / amended plan,Drive and town website never checked
-2,Warren,Mansfield Twp,"2025 plan, compliant",Drive and town website never checked
-2,Warren,Pohatcong,2026 / amended plan,Drive and town website never checked
-2,Warren,Washington Borough,2026 / amended plan,Drive and town website never checked
-2,Warren,White,2026 / amended plan,Drive and town website never checked
-3,Bergen,Alpine,"2025 plan, compliant",routine cross-check
-3,Bergen,Bogota,"2025 plan, compliant",routine cross-check
-3,Bergen,Dumont,"2025 plan, compliant",routine cross-check
-3,Bergen,East Rutherford,"2025 plan, compliant",routine cross-check
-3,Bergen,Elmwood Park,2026 / amended plan,routine cross-check
-3,Bergen,Glen Rock,"2025 plan, compliant",routine cross-check
-3,Bergen,Harrington Park,2026 / amended plan,routine cross-check
-3,Bergen,Mahwah,"2025 plan, compliant",routine cross-check
-3,Bergen,Northvale,"2025 plan, compliant",routine cross-check
-3,Bergen,Oakland,2026 / amended plan,routine cross-check
-3,Bergen,Paramus,2026 / amended plan,routine cross-check
-3,Bergen,Ridgefield,2026 / amended plan,routine cross-check
-3,Bergen,River Edge,"2025 plan, compliant",routine cross-check
-3,Bergen,River Vale,"2025 plan, compliant",routine cross-check
-3,Bergen,Rochelle Park,2026 / amended plan,routine cross-check
-3,Bergen,Tenafly,2026 / amended plan,routine cross-check
-3,Bergen,Upper Saddle River,"2025 plan, compliant",routine cross-check
-3,Burlington,Beverly,"2025 plan, compliant",routine cross-check
-3,Burlington,Delanco,"2025 plan, compliant",routine cross-check
-3,Burlington,Edgewater Park,"2025 plan, compliant",routine cross-check
-3,Burlington,Evesham,2026 / amended plan,routine cross-check
-3,Burlington,Mount Holly,"2025 plan, compliant",routine cross-check
-3,Burlington,Mount Laurel,2026 / amended plan,routine cross-check
-3,Burlington,Riverton,"2025 plan, compliant",routine cross-check
-3,Burlington,Springfield Twp,2026 / amended plan,routine cross-check
-3,Burlington,Westampton,2026 / amended plan,routine cross-check
-3,Camden,Gloucester Twp,"2025 plan, compliant",routine cross-check
-3,Cape May,Stone Harbor,"2025 plan, compliant",routine cross-check
-3,Cape May,West Cape May,"2025 plan, compliant",routine cross-check
-3,Cape May,West Wildwood,"2025 plan, compliant",routine cross-check
-3,Essex,Belleville,2026 / amended plan,routine cross-check
-3,Essex,Bloomfield,"2025 plan, compliant",routine cross-check
-3,Essex,Cedar Grove,"2025 plan, compliant",routine cross-check
-3,Essex,Glen Ridge,"2025 plan, compliant",routine cross-check
-3,Essex,Livingston,"2025 plan, compliant",routine cross-check
-3,Essex,Montclair,2026 / amended plan,routine cross-check
-3,Essex,South Orange,"2025 plan, compliant",routine cross-check
-3,Essex,West Caldwell,2026 / amended plan,routine cross-check
-3,Gloucester,Deptford,2026 / amended plan,routine cross-check
-3,Gloucester,East Greenwich,"2025 plan, compliant",routine cross-check
-3,Gloucester,Logan,2026 / amended plan,routine cross-check
-3,Gloucester,Monroe Twp,"2025 plan, compliant",routine cross-check
-3,Gloucester,Paulsboro,"2025 plan, compliant",routine cross-check
-3,Gloucester,Washington Twp,"2025 plan, compliant",routine cross-check
-3,Gloucester,West Deptford,"2025 plan, compliant",routine cross-check
-3,Hudson,Hoboken,"2025 plan, compliant",routine cross-check
-3,Hudson,Secaucus,2026 / amended plan,routine cross-check
-3,Hunterdon,Clinton Twp,2026 / amended plan,routine cross-check
-3,Hunterdon,Holland,2026 / amended plan,routine cross-check
-3,Hunterdon,Lambertville,2026 / amended plan,routine cross-check
-3,Hunterdon,Lebanon Borough,2026 / amended plan,routine cross-check
-3,Hunterdon,Raritan Twp,"2025 plan, compliant",routine cross-check
-3,Hunterdon,Readington,2026 / amended plan,routine cross-check
-3,Mercer,Hightstown,"2025 plan, compliant",routine cross-check
-3,Middlesex,Cranbury,2026 / amended plan,routine cross-check
-3,Middlesex,Highland Park,"2025 plan, compliant",routine cross-check
-3,Middlesex,Metuchen,2026 / amended plan,routine cross-check
-3,Middlesex,Milltown,"2025 plan, compliant",routine cross-check
-3,Middlesex,Old Bridge,2026 / amended plan,routine cross-check
-3,Middlesex,Plainsboro,"2025 plan, compliant",routine cross-check
-3,Middlesex,Sayreville,2026 / amended plan,routine cross-check
-3,Middlesex,South Amboy,"2025 plan, compliant",routine cross-check
-3,Monmouth,Allenhurst,"2025 plan, compliant",routine cross-check
-3,Monmouth,Allentown,"2025 plan, compliant",routine cross-check
-3,Monmouth,Asbury Park,"2025 plan, compliant",routine cross-check
-3,Monmouth,Belmar,2026 / amended plan,routine cross-check
-3,Monmouth,Englishtown,2026 / amended plan,routine cross-check
-3,Monmouth,Farmingdale,"2025 plan, compliant",routine cross-check
-3,Monmouth,Matawan,"2025 plan, compliant",routine cross-check
-3,Monmouth,Monmouth Beach,2026 / amended plan,routine cross-check
-3,Monmouth,Neptune City,"2025 plan, compliant",routine cross-check
-3,Monmouth,Neptune Twp,2026 / amended plan,routine cross-check
-3,Monmouth,Ocean Twp,"2025 plan, compliant",routine cross-check
-3,Monmouth,Oceanport,"2025 plan, compliant",routine cross-check
-3,Monmouth,Rumson,"2025 plan, compliant",routine cross-check
-3,Monmouth,Sea Girt,2026 / amended plan,routine cross-check
-3,Monmouth,Shrewsbury Borough,"2025 plan, compliant",routine cross-check
-3,Monmouth,Spring Lake,2026 / amended plan,routine cross-check
-3,Monmouth,Union Beach,"2025 plan, compliant",routine cross-check
-3,Monmouth,Upper Freehold,"2025 plan, compliant",routine cross-check
-3,Morris,Chatham Borough,"2025 plan, compliant",routine cross-check
-3,Morris,Dover,2026 / amended plan,routine cross-check
-3,Morris,East Hanover,2026 / amended plan,routine cross-check
-3,Morris,Harding,"2025 plan, compliant",routine cross-check
-3,Morris,Jefferson,"2025 plan, compliant",routine cross-check
-3,Morris,Long Hill,2026 / amended plan,routine cross-check
-3,Morris,Mount Arlington,"2025 plan, compliant",routine cross-check
-3,Morris,Mount Olive,"2025 plan, compliant",routine cross-check
-3,Morris,Mountain Lakes,2026 / amended plan,routine cross-check
-3,Morris,Parsippany-Troy Hills,2026 / amended plan,routine cross-check
-3,Morris,Randolph,"2025 plan, compliant",routine cross-check
-3,Morris,Rockaway Twp,"2025 plan, compliant",routine cross-check
-3,Ocean,Beach Haven,"2025 plan, compliant",routine cross-check
-3,Ocean,Manchester,2026 / amended plan,routine cross-check
-3,Salem,Salem,2026 / amended plan,routine cross-check
-3,Somerset,Bedminster,"2025 plan, compliant",routine cross-check
-3,Somerset,Bernards,"2025 plan, compliant",routine cross-check
-3,Somerset,Bernardsville,2026 / amended plan,routine cross-check
-3,Somerset,Green Brook,2026 / amended plan,routine cross-check
-3,Somerset,Somerville,"2025 plan, compliant",routine cross-check
-3,Somerset,Warren,"2025 plan, compliant",routine cross-check
-3,Union,Berkeley Heights,"2025 plan, compliant",routine cross-check
-3,Union,Clark,"2025 plan, compliant",routine cross-check
-3,Union,Cranford,2026 / amended plan,routine cross-check
-3,Union,Garwood,2026 / amended plan,routine cross-check
-3,Union,Scotch Plains,2026 / amended plan,routine cross-check
-3,Warren,Allamuchy,2026 / amended plan,routine cross-check
-3,Warren,Frelinghuysen,2026 / amended plan,routine cross-check
-3,Warren,Washington Twp,"2025 plan, compliant",routine cross-check
+2,Atlantic,Atlantic City,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Atlantic,Egg Harbor City,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Atlantic,Estell Manor,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Atlantic,Longport,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Atlantic,Margate City,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Atlantic,Pleasantville,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Atlantic,Port Republic,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Atlantic,Weymouth,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Bergen,Fair Lawn,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Bergen,Moonachie,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Bass River,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Fieldsboro,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Medford Lakes,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,New Hanover,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Pemberton Borough,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Shamong,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Tabernacle,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Washington Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Woodland,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Burlington,Wrightstown,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Audubon Park,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Bellmawr,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Berlin Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Brooklawn,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Camden,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Chesilhurst,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Clementon,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Gloucester City,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Hi-Nella,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Laurel Springs,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Lawnside,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Lindenwold,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Mount Ephraim,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Pennsauken,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Somerdale,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Tavistock,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Camden,Woodlynne,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cape May,Dennis,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cape May,Lower Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Commercial,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Deerfield,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Downe,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Fairfield Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Greenwich Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Lawrence Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Millville,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Shiloh,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Cumberland,Stow Creek,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Essex,Essex Fells,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Essex,Irvington,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Essex,Newark,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Essex,Nutley,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Essex,Orange,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Gloucester,Glassboro,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Gloucester,Greenwich Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Gloucester,National Park,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Gloucester,Newfield,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Gloucester,Pitman,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Gloucester,South Harrison,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Gloucester,Westville,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Hudson,North Bergen,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Hudson,Weehawken,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Hudson,West New York,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Hunterdon,Bloomsbury,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Hunterdon,Glen Gardner,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Hunterdon,Tewksbury,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Mercer,Trenton,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Middlesex,Carteret,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Middlesex,Helmetta,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Middlesex,Jamesburg,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Middlesex,New Brunswick,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Middlesex,Perth Amboy,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Middlesex,South River,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Middlesex,Spotswood,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Middlesex,Woodbridge,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Monmouth,Deal,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Monmouth,Interlaken,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Monmouth,Loch Arbour,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Monmouth,Long Branch,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Monmouth,Middletown,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Monmouth,Roosevelt,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Monmouth,Shrewsbury Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Monmouth,West Long Branch,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Morris,Butler,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Morris,Chester Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Morris,Pequannock,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Morris,Riverdale,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Morris,Victory Gardens,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Bay Head,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Eagleswood,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Island Heights,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Lakewood,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Lavallette,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Mantoloking,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Ocean Gate,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Point Pleasant Beach,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Ocean,Tuckerton,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Passaic,Haledon,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Passaic,Passaic,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Passaic,Paterson,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Passaic,Prospect Park,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Salem,Alloway,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Salem,Elmer,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Salem,Elsinboro,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Salem,Lower Alloway Creek,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Salem,Penns Grove,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Salem,Quinton,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Salem,Upper Pittsgrove,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Salem,Woodstown,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Sussex,Andover Borough,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Sussex,Hamburg,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Sussex,Ogdensburg,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Sussex,Sandyston,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Sussex,Sussex,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Sussex,Walpack,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Union,Elizabeth,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Union,Hillside,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Union,Plainfield,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Union,Rahway,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Union,Roselle,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Union,Winfield,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Warren,Belvidere,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Warren,Blairstown,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Warren,Franklin Twp,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Warren,Liberty,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+2,Warren,Oxford,No plan on NJ Courts,never extracted: no plan on NJ Courts; find the plan in Drive or on the town website and extract every site (create its extraction_log row)
+3,Atlantic,Absecon,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Brigantine,2026 / amended plan,Drive and town website never checked
+3,Atlantic,Buena,2026 / amended plan,Drive and town website never checked
+3,Atlantic,Buena Vista,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Corbin City,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Egg Harbor Twp,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Folsom,2026 / amended plan,Drive and town website never checked
+3,Atlantic,Galloway,2026 / amended plan,Drive and town website never checked
+3,Atlantic,Hamilton Twp,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Hammonton,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Linwood,2026 / amended plan,Drive and town website never checked
+3,Atlantic,Mullica,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Northfield,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Somers Point,"2025 plan, compliant",Drive and town website never checked
+3,Atlantic,Ventnor,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Allendale,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Bergenfield,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Carlstadt,2026 / amended plan,Drive and town website never checked
+3,Bergen,Cliffside Park,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Closter,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Cresskill,2026 / amended plan,Drive and town website never checked
+3,Bergen,Demarest,2026 / amended plan,Drive and town website never checked
+3,Bergen,Englewood,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Englewood Cliffs,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Fairview,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Garfield,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Hasbrouck Heights,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Haworth,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Hillsdale,2026 / amended plan,Drive and town website never checked
+3,Bergen,Ho-Ho-Kus,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Leonia,2026 / amended plan,Drive and town website never checked
+3,Bergen,Little Ferry,2026 / amended plan,Drive and town website never checked
+3,Bergen,Lodi,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Maywood,2026 / amended plan,Drive and town website never checked
+3,Bergen,Midland Park,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,New Milford,2026 / amended plan,Drive and town website never checked
+3,Bergen,Old Tappan,2026 / amended plan,Drive and town website never checked
+3,Bergen,Park Ridge,2026 / amended plan,Drive and town website never checked
+3,Bergen,Ramsey,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Ridgefield Park,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Rockleigh,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Rutherford,2026 / amended plan,Drive and town website never checked
+3,Bergen,Saddle Brook,2026 / amended plan,Drive and town website never checked
+3,Bergen,South Hackensack,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Teaneck,2026 / amended plan,Drive and town website never checked
+3,Bergen,Waldwick,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Washington Twp,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Wood-Ridge,"2025 plan, compliant",Drive and town website never checked
+3,Bergen,Woodcliff Lake,2026 / amended plan,Drive and town website never checked
+3,Bergen,Wyckoff,2026 / amended plan,Drive and town website never checked
+3,Burlington,Bordentown Twp,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Burlington City,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Burlington Twp,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Chesterfield,2026 / amended plan,Drive and town website never checked
+3,Burlington,Cinnaminson,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Delran,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Eastampton,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Florence,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Hainesport,2026 / amended plan,Drive and town website never checked
+3,Burlington,Lumberton,2026 / amended plan,Drive and town website never checked
+3,Burlington,Mansfield Twp,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Maple Shade,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Medford,2026 / amended plan,Drive and town website never checked
+3,Burlington,Moorestown,2026 / amended plan,Drive and town website never checked
+3,Burlington,North Hanover,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Palmyra,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Pemberton Twp,"2025 plan, compliant",Drive and town website never checked
+3,Burlington,Southampton,2026 / amended plan,Drive and town website never checked
+3,Burlington,Willingboro,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Audubon,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Barrington,2026 / amended plan,Drive and town website never checked
+3,Camden,Berlin Borough,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Cherry Hill,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Collingswood,2026 / amended plan,Drive and town website never checked
+3,Camden,Gibbsboro,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Haddon,2026 / amended plan,Drive and town website never checked
+3,Camden,Haddon Heights,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Haddonfield,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Magnolia,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Pine Hill,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Runnemede,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Stratford,2026 / amended plan,Drive and town website never checked
+3,Camden,Voorhees,2026 / amended plan,Drive and town website never checked
+3,Camden,Waterford,"2025 plan, compliant",Drive and town website never checked
+3,Camden,Winslow,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,Avalon,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,Cape May,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,Cape May Point,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,Middle Twp,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,North Wildwood,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,Ocean City,2026 / amended plan,Drive and town website never checked
+3,Cape May,Sea Isle City,2026 / amended plan,Drive and town website never checked
+3,Cape May,Upper Twp,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,Wildwood,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,Wildwood Crest,"2025 plan, compliant",Drive and town website never checked
+3,Cape May,Woodbine,2026 / amended plan,Drive and town website never checked
+3,Cumberland,Bridgeton,"2025 plan, compliant",Drive and town website never checked
+3,Cumberland,Hopewell Twp,"2025 plan, compliant",Drive and town website never checked
+3,Cumberland,Maurice River,2026 / amended plan,Drive and town website never checked
+3,Cumberland,Upper Deerfield,"2025 plan, compliant",Drive and town website never checked
+3,Cumberland,Vineland,"2025 plan, compliant",Drive and town website never checked
+3,Essex,Caldwell,"2025 plan, compliant",Drive and town website never checked
+3,Essex,Fairfield Twp,"2025 plan, compliant",Drive and town website never checked
+3,Essex,North Caldwell,"2025 plan, compliant",Drive and town website never checked
+3,Essex,Verona,2026 / amended plan,Drive and town website never checked
+3,Essex,West Orange,2026 / amended plan,Drive and town website never checked
+3,Gloucester,Elk,2026 / amended plan,Drive and town website never checked
+3,Gloucester,Harrison Twp,2026 / amended plan,Drive and town website never checked
+3,Gloucester,Mantua,2026 / amended plan,Drive and town website never checked
+3,Gloucester,Swedesboro,"2025 plan, compliant",Drive and town website never checked
+3,Gloucester,Wenonah,"2025 plan, compliant",Drive and town website never checked
+3,Gloucester,Woodbury Heights,"2025 plan, compliant",Drive and town website never checked
+3,Hudson,Bayonne,"2025 plan, compliant",Drive and town website never checked
+3,Hudson,East Newark,2026 / amended plan,Drive and town website never checked
+3,Hudson,Guttenberg,"2025 plan, compliant",Drive and town website never checked
+3,Hudson,Harrison,"2025 plan, compliant",Drive and town website never checked
+3,Hudson,Kearny,"2025 plan, compliant",Drive and town website never checked
+3,Hudson,Union City,"2025 plan, compliant",Drive and town website never checked
+3,Hunterdon,Alexandria,2026 / amended plan,Drive and town website never checked
+3,Hunterdon,Bethlehem,"2025 plan, compliant",Drive and town website never checked
+3,Hunterdon,Califon,2026 / amended plan,Drive and town website never checked
+3,Hunterdon,Delaware,"2025 plan, compliant",Drive and town website never checked
+3,Hunterdon,East Amwell,2026 / amended plan,Drive and town website never checked
+3,Hunterdon,Flemington,"2025 plan, compliant",Drive and town website never checked
+3,Hunterdon,Frenchtown,2026 / amended plan,Drive and town website never checked
+3,Hunterdon,High Bridge,"2025 plan, compliant",Drive and town website never checked
+3,Hunterdon,Lebanon Twp,"2025 plan, compliant",Drive and town website never checked
+3,Hunterdon,Milford,2026 / amended plan,Drive and town website never checked
+3,Hunterdon,Stockton,2026 / amended plan,Drive and town website never checked
+3,Hunterdon,Union Twp,"2025 plan, compliant",Drive and town website never checked
+3,Hunterdon,West Amwell,2026 / amended plan,Drive and town website never checked
+3,Mercer,East Windsor,"2025 plan, compliant",Drive and town website never checked
+3,Mercer,Hamilton Twp,"2025 plan, compliant",Drive and town website never checked
+3,Mercer,Hopewell Borough,2026 / amended plan,Drive and town website never checked
+3,Mercer,Hopewell Twp,"2025 plan, compliant",Drive and town website never checked
+3,Mercer,Pennington,2026 / amended plan,Drive and town website never checked
+3,Mercer,Princeton,"2025 plan, compliant",Drive and town website never checked
+3,Mercer,Robbinsville,"2025 plan, compliant",Drive and town website never checked
+3,Mercer,West Windsor,2026 / amended plan,Drive and town website never checked
+3,Middlesex,Dunellen,"2025 plan, compliant",Drive and town website never checked
+3,Middlesex,East Brunswick,2026 / amended plan,Drive and town website never checked
+3,Middlesex,Middlesex,"2025 plan, compliant",Drive and town website never checked
+3,Middlesex,North Brunswick,"2025 plan, compliant",Drive and town website never checked
+3,Middlesex,Piscataway,2026 / amended plan,Drive and town website never checked
+3,Middlesex,South Plainfield,2026 / amended plan,Drive and town website never checked
+3,Monmouth,Atlantic Highlands,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Avon-by-the-Sea,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Bradley Beach,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Eatontown,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Fair Haven,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Freehold Borough,2026 / amended plan,Drive and town website never checked
+3,Monmouth,Freehold Twp,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Hazlet,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Highlands,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Holmdel,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Keansburg,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Keyport,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Lake Como,2026 / amended plan,Drive and town website never checked
+3,Monmouth,Little Silver,2026 / amended plan,Drive and town website never checked
+3,Monmouth,Manasquan,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Millstone,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Red Bank,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Sea Bright,"2025 plan, compliant",Drive and town website never checked
+3,Monmouth,Tinton Falls,"2025 plan, compliant",Drive and town website never checked
+3,Morris,Chester Borough,"2025 plan, compliant",Drive and town website never checked
+3,Morris,Denville,"2025 plan, compliant",Drive and town website never checked
+3,Morris,Lincoln Park,"2025 plan, compliant",Drive and town website never checked
+3,Morris,Madison,2026 / amended plan,Drive and town website never checked
+3,Morris,Mendham Twp,"2025 plan, compliant",Drive and town website never checked
+3,Morris,Mine Hill,2026 / amended plan,Drive and town website never checked
+3,Morris,Morris Plains,"2025 plan, compliant",Drive and town website never checked
+3,Morris,Netcong,2026 / amended plan,Drive and town website never checked
+3,Morris,Rockaway Borough,2026 / amended plan,Drive and town website never checked
+3,Morris,Wharton,2026 / amended plan,Drive and town website never checked
+3,Ocean,Barnegat,2026 / amended plan,Drive and town website never checked
+3,Ocean,Beachwood,"2025 plan, compliant",Drive and town website never checked
+3,Ocean,Lacey,"2025 plan, compliant",Drive and town website never checked
+3,Ocean,Ocean Twp,2026 / amended plan,Drive and town website never checked
+3,Ocean,Pine Beach,2026 / amended plan,Drive and town website never checked
+3,Ocean,Plumsted,2026 / amended plan,Drive and town website never checked
+3,Ocean,Stafford,2026 / amended plan,Drive and town website never checked
+3,Passaic,Bloomingdale,"2025 plan, compliant",Drive and town website never checked
+3,Passaic,Hawthorne,"2025 plan, compliant",Drive and town website never checked
+3,Passaic,Little Falls,2026 / amended plan,Drive and town website never checked
+3,Passaic,North Haledon,"2025 plan, compliant",Drive and town website never checked
+3,Passaic,Pompton Lakes,2026 / amended plan,Drive and town website never checked
+3,Passaic,Ringwood,"2025 plan, compliant",Drive and town website never checked
+3,Passaic,Totowa,"2025 plan, compliant",Drive and town website never checked
+3,Passaic,West Milford,"2025 plan, compliant",Drive and town website never checked
+3,Passaic,Woodland Park,2026 / amended plan,Drive and town website never checked
+3,Salem,Carneys Point,"2025 plan, compliant",Drive and town website never checked
+3,Salem,Mannington,"2025 plan, compliant",Drive and town website never checked
+3,Salem,Oldmans,2026 / amended plan,Drive and town website never checked
+3,Salem,Pennsville,"2025 plan, compliant",Drive and town website never checked
+3,Salem,Pilesgrove,"2025 plan, compliant",Drive and town website never checked
+3,Salem,Pittsgrove,"2025 plan, compliant",Drive and town website never checked
+3,Somerset,Bound Brook,"2025 plan, compliant",Drive and town website never checked
+3,Somerset,Branchburg,"2025 plan, compliant",Drive and town website never checked
+3,Somerset,Bridgewater,"2025 plan, compliant",Drive and town website never checked
+3,Somerset,Far Hills,"2025 plan, compliant",Drive and town website never checked
+3,Somerset,Manville,2026 / amended plan,Drive and town website never checked
+3,Somerset,Montgomery,2026 / amended plan,Drive and town website never checked
+3,Somerset,North Plainfield,2026 / amended plan,Drive and town website never checked
+3,Somerset,Peapack-Gladstone,"2025 plan, compliant",Drive and town website never checked
+3,Somerset,Rocky Hill,"2025 plan, compliant",Drive and town website never checked
+3,Somerset,South Bound Brook,"2025 plan, compliant",Drive and town website never checked
+3,Somerset,Watchung,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Andover Twp,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Branchville,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Byram,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Frankford,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Franklin,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Fredon,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Green,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Hardyston,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Lafayette,2026 / amended plan,Drive and town website never checked
+3,Sussex,Montague,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Newton,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Stanhope,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Vernon,"2025 plan, compliant",Drive and town website never checked
+3,Sussex,Wantage,"2025 plan, compliant",Drive and town website never checked
+3,Union,Fanwood,2026 / amended plan,Drive and town website never checked
+3,Union,Kenilworth,"2025 plan, compliant",Drive and town website never checked
+3,Union,Roselle Park,"2025 plan, compliant",Drive and town website never checked
+3,Union,Springfield Twp,"2025 plan, compliant",Drive and town website never checked
+3,Union,Union Twp,"2025 plan, compliant",Drive and town website never checked
+3,Union,Westfield,2026 / amended plan,Drive and town website never checked
+3,Warren,Alpha,2026 / amended plan,Drive and town website never checked
+3,Warren,Greenwich Twp,2026 / amended plan,Drive and town website never checked
+3,Warren,Hackettstown,2026 / amended plan,Drive and town website never checked
+3,Warren,Lopatcong,2026 / amended plan,Drive and town website never checked
+3,Warren,Mansfield Twp,"2025 plan, compliant",Drive and town website never checked
+3,Warren,Pohatcong,2026 / amended plan,Drive and town website never checked
+3,Warren,Washington Borough,2026 / amended plan,Drive and town website never checked
+3,Warren,White,2026 / amended plan,Drive and town website never checked
+4,Bergen,Alpine,"2025 plan, compliant",routine cross-check
+4,Bergen,Bogota,"2025 plan, compliant",routine cross-check
+4,Bergen,Dumont,"2025 plan, compliant",routine cross-check
+4,Bergen,East Rutherford,"2025 plan, compliant",routine cross-check
+4,Bergen,Elmwood Park,2026 / amended plan,routine cross-check
+4,Bergen,Glen Rock,"2025 plan, compliant",routine cross-check
+4,Bergen,Harrington Park,2026 / amended plan,routine cross-check
+4,Bergen,Mahwah,"2025 plan, compliant",routine cross-check
+4,Bergen,Northvale,"2025 plan, compliant",routine cross-check
+4,Bergen,Oakland,2026 / amended plan,routine cross-check
+4,Bergen,Paramus,2026 / amended plan,routine cross-check
+4,Bergen,Ridgefield,2026 / amended plan,routine cross-check
+4,Bergen,River Edge,"2025 plan, compliant",routine cross-check
+4,Bergen,River Vale,"2025 plan, compliant",routine cross-check
+4,Bergen,Rochelle Park,2026 / amended plan,routine cross-check
+4,Bergen,Tenafly,2026 / amended plan,routine cross-check
+4,Bergen,Upper Saddle River,"2025 plan, compliant",routine cross-check
+4,Burlington,Beverly,"2025 plan, compliant",routine cross-check
+4,Burlington,Delanco,"2025 plan, compliant",routine cross-check
+4,Burlington,Edgewater Park,"2025 plan, compliant",routine cross-check
+4,Burlington,Evesham,2026 / amended plan,routine cross-check
+4,Burlington,Mount Holly,"2025 plan, compliant",routine cross-check
+4,Burlington,Mount Laurel,2026 / amended plan,routine cross-check
+4,Burlington,Riverton,"2025 plan, compliant",routine cross-check
+4,Burlington,Springfield Twp,2026 / amended plan,routine cross-check
+4,Burlington,Westampton,2026 / amended plan,routine cross-check
+4,Camden,Gloucester Twp,"2025 plan, compliant",routine cross-check
+4,Cape May,Stone Harbor,"2025 plan, compliant",routine cross-check
+4,Cape May,West Cape May,"2025 plan, compliant",routine cross-check
+4,Cape May,West Wildwood,"2025 plan, compliant",routine cross-check
+4,Essex,Belleville,2026 / amended plan,routine cross-check
+4,Essex,Bloomfield,"2025 plan, compliant",routine cross-check
+4,Essex,Cedar Grove,"2025 plan, compliant",routine cross-check
+4,Essex,Glen Ridge,"2025 plan, compliant",routine cross-check
+4,Essex,Livingston,"2025 plan, compliant",routine cross-check
+4,Essex,Montclair,2026 / amended plan,routine cross-check
+4,Essex,South Orange,"2025 plan, compliant",routine cross-check
+4,Essex,West Caldwell,2026 / amended plan,routine cross-check
+4,Gloucester,Deptford,2026 / amended plan,routine cross-check
+4,Gloucester,East Greenwich,"2025 plan, compliant",routine cross-check
+4,Gloucester,Logan,2026 / amended plan,routine cross-check
+4,Gloucester,Monroe Twp,"2025 plan, compliant",routine cross-check
+4,Gloucester,Paulsboro,"2025 plan, compliant",routine cross-check
+4,Gloucester,Washington Twp,"2025 plan, compliant",routine cross-check
+4,Gloucester,West Deptford,"2025 plan, compliant",routine cross-check
+4,Hudson,Hoboken,"2025 plan, compliant",routine cross-check
+4,Hudson,Secaucus,2026 / amended plan,routine cross-check
+4,Hunterdon,Clinton Twp,2026 / amended plan,routine cross-check
+4,Hunterdon,Holland,2026 / amended plan,routine cross-check
+4,Hunterdon,Lambertville,2026 / amended plan,routine cross-check
+4,Hunterdon,Lebanon Borough,2026 / amended plan,routine cross-check
+4,Hunterdon,Raritan Twp,"2025 plan, compliant",routine cross-check
+4,Hunterdon,Readington,2026 / amended plan,routine cross-check
+4,Mercer,Hightstown,"2025 plan, compliant",routine cross-check
+4,Middlesex,Cranbury,2026 / amended plan,routine cross-check
+4,Middlesex,Highland Park,"2025 plan, compliant",routine cross-check
+4,Middlesex,Metuchen,2026 / amended plan,routine cross-check
+4,Middlesex,Milltown,"2025 plan, compliant",routine cross-check
+4,Middlesex,Old Bridge,2026 / amended plan,routine cross-check
+4,Middlesex,Plainsboro,"2025 plan, compliant",routine cross-check
+4,Middlesex,Sayreville,2026 / amended plan,routine cross-check
+4,Middlesex,South Amboy,"2025 plan, compliant",routine cross-check
+4,Monmouth,Allenhurst,"2025 plan, compliant",routine cross-check
+4,Monmouth,Allentown,"2025 plan, compliant",routine cross-check
+4,Monmouth,Asbury Park,"2025 plan, compliant",routine cross-check
+4,Monmouth,Belmar,2026 / amended plan,routine cross-check
+4,Monmouth,Englishtown,2026 / amended plan,routine cross-check
+4,Monmouth,Farmingdale,"2025 plan, compliant",routine cross-check
+4,Monmouth,Matawan,"2025 plan, compliant",routine cross-check
+4,Monmouth,Monmouth Beach,2026 / amended plan,routine cross-check
+4,Monmouth,Neptune City,"2025 plan, compliant",routine cross-check
+4,Monmouth,Neptune Twp,2026 / amended plan,routine cross-check
+4,Monmouth,Ocean Twp,"2025 plan, compliant",routine cross-check
+4,Monmouth,Oceanport,"2025 plan, compliant",routine cross-check
+4,Monmouth,Rumson,"2025 plan, compliant",routine cross-check
+4,Monmouth,Sea Girt,2026 / amended plan,routine cross-check
+4,Monmouth,Shrewsbury Borough,"2025 plan, compliant",routine cross-check
+4,Monmouth,Spring Lake,2026 / amended plan,routine cross-check
+4,Monmouth,Union Beach,"2025 plan, compliant",routine cross-check
+4,Monmouth,Upper Freehold,"2025 plan, compliant",routine cross-check
+4,Morris,Chatham Borough,"2025 plan, compliant",routine cross-check
+4,Morris,Dover,2026 / amended plan,routine cross-check
+4,Morris,East Hanover,2026 / amended plan,routine cross-check
+4,Morris,Harding,"2025 plan, compliant",routine cross-check
+4,Morris,Jefferson,"2025 plan, compliant",routine cross-check
+4,Morris,Long Hill,2026 / amended plan,routine cross-check
+4,Morris,Mount Arlington,"2025 plan, compliant",routine cross-check
+4,Morris,Mount Olive,"2025 plan, compliant",routine cross-check
+4,Morris,Mountain Lakes,2026 / amended plan,routine cross-check
+4,Morris,Parsippany-Troy Hills,2026 / amended plan,routine cross-check
+4,Morris,Randolph,"2025 plan, compliant",routine cross-check
+4,Morris,Rockaway Twp,"2025 plan, compliant",routine cross-check
+4,Ocean,Beach Haven,"2025 plan, compliant",routine cross-check
+4,Ocean,Manchester,2026 / amended plan,routine cross-check
+4,Salem,Salem,2026 / amended plan,routine cross-check
+4,Somerset,Bedminster,"2025 plan, compliant",routine cross-check
+4,Somerset,Bernards,"2025 plan, compliant",routine cross-check
+4,Somerset,Bernardsville,2026 / amended plan,routine cross-check
+4,Somerset,Green Brook,2026 / amended plan,routine cross-check
+4,Somerset,Somerville,"2025 plan, compliant",routine cross-check
+4,Somerset,Warren,"2025 plan, compliant",routine cross-check
+4,Union,Berkeley Heights,"2025 plan, compliant",routine cross-check
+4,Union,Clark,"2025 plan, compliant",routine cross-check
+4,Union,Cranford,2026 / amended plan,routine cross-check
+4,Union,Garwood,2026 / amended plan,routine cross-check
+4,Union,Scotch Plains,2026 / amended plan,routine cross-check
+4,Warren,Allamuchy,2026 / amended plan,routine cross-check
+4,Warren,Frelinghuysen,2026 / amended plan,routine cross-check
+4,Warren,Washington Twp,"2025 plan, compliant",routine cross-check
