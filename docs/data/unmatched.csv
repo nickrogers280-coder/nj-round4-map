@@ -2322,29 +2322,7 @@ emerson-r3-161-kinderkamack,Bergen,Emerson,161 Kinderkamack Road,616,1,Lot not f
 emerson-r3-161-kinderkamack,Bergen,Emerson,161 Kinderkamack Road,616,2,Lot not found on block
 emerson-r3-group-homes,Bergen,Emerson,Two group homes,,,No block/lot listed
 fort-lee-r3-69-main,Bergen,Fort Lee,69 Main Street,4355,13.02,Lot not found on block
-montvale-reckitt,Bergen,Montvale,"Reckitt Benckiser site, 1 Philips Parkway",,,No block/lot listed
-montvale-r3-mi3,Bergen,Montvale,"MI-3 overlay, downtown east of the tracks",,,No block/lot listed
-montvale-r3-village-springs,Bergen,Montvale,Village Springs at Montvale,1903,7,Lot not found on block
-montvale-prior-greenway,Bergen,Montvale,Greenway (Summit Ridge),,,No block/lot listed
-montvale-prior-bear-brook,Bergen,Montvale,Bear Brook / US Cable,,,No block/lot listed
-montvale-prior-charlestowne,Bergen,Montvale,Charlestowne Court (Baldanza),,,No block/lot listed
-montvale-prior-nottingham,Bergen,Montvale,Nottingham Manor,,,No block/lot listed
-montvale-prior-valley-view,Bergen,Montvale,Valley View (Axxin / K. Hovnanian),,,No block/lot listed
-oradell-r3-fey-place,Bergen,Oradell,"New Milford Avenue, 2-12 Fey Place",,,No block/lot listed
-oradell-r3-387-kinderkamack,Bergen,Oradell,387-393 Kinderkamack Road,,,No lot found at '387 KINDERKAMACK'
-oradell-r3-420-kinderkamack,Bergen,Oradell,420 Kinderkamack Road,,,No lot found at '420 KINDERKAMACK'
-oradell-r3-white-beeches,Bergen,Oradell,White Beeches overlay,,,No block/lot listed
-oradell-r3-habitat-westervelt,Bergen,Oradell,"Habitat for Humanity, Westervelt Place",,,No block/lot listed
 hackensack-io-1,Bergen,Hackensack,IO-1 Inclusionary Overlay Zone,,,No block/lot listed
-palisades-park-route5-senior,Bergen,Palisades Park,Route 5 Senior Housing Project,,,No block/lot listed
-palisades-park-r3-555-10th,Bergen,Palisades Park,555 10th Street,,,No lot found at '555 10TH'
-palisades-park-r3-fan,Bergen,Palisades Park,Fan Associates,,,No block/lot listed
-palisades-park-r3-leems,Bergen,Palisades Park,Leem's Corp.,,,No block/lot listed
-palisades-park-r3-drc,Bergen,Palisades Park,DRC Development Corp.,,,No lot found at '35-39 W COLUMBIA'
-palisades-park-r3-hillcrest,Bergen,Palisades Park,"Hillcrest Builders, LLC",,,No block/lot listed
-palisades-park-r3-broad-edsall,Bergen,Palisades Park,"Broad & Edsall, LLC",,,No block/lot listed
-palisades-park-r3-hj-lee,Bergen,Palisades Park,"HJ Lee Holdings, LLC",,,No block/lot listed
-palisades-park-r3-mockler,Bergen,Palisades Park,Mockler Site (municipal complex),,,No block/lot listed
 north-arlington-ah-o-165-166,Bergen,North Arlington,"AH-O overlay, Blocks 165 and 166",165,4.01,Lot not found on block
 north-arlington-165-173-ridge,Bergen,North Arlington,165-173 Ridge Road,23,24.01,Lot not found on block
 rutherford-williams-center,Bergen,Rutherford,Williams Center Redevelopment,,,No block/lot listed
@@ -2895,3 +2873,19 @@ northfield-r3-mgs-cresson-ave,Atlantic,Northfield,MGS Development (Cresson Avenu
 northfield-prior-butterfly-116-oakcrest,Atlantic,Northfield,Butterfly Properties (116 Oakcrest),,,No lot found at '116 OAKCREST'
 willingboro-prior-willingboro-associates,Burlington,Willingboro,Willingboro Associates LLC,,,No block/lot listed
 willingboro-prior-campbell-towers,Burlington,Willingboro,Campbell Towers,,,No block/lot listed
+montvale-r3-mi3,Bergen,Montvale,"MI-3 overlay, downtown east of the tracks",,,No block/lot listed
+montvale-r3-village-springs,Bergen,Montvale,Village Springs at Montvale,1903,7,Lot not found on block
+montvale-prior-greenway,Bergen,Montvale,Greenway (Summit Ridge),,,No block/lot listed
+montvale-prior-bear-brook,Bergen,Montvale,Bear Brook / US Cable,,,No block/lot listed
+montvale-prior-charlestowne,Bergen,Montvale,Charlestowne Court (Baldanza),,,No block/lot listed
+montvale-prior-nottingham,Bergen,Montvale,Nottingham Manor,,,No block/lot listed
+montvale-prior-valley-view,Bergen,Montvale,Valley View (Axxin / K. Hovnanian),,,No block/lot listed
+oradell-r3-fey-place,Bergen,Oradell,"New Milford Avenue, 2-12 Fey Place",,,No block/lot listed
+oradell-r3-387-kinderkamack,Bergen,Oradell,387-393 Kinderkamack Road,,,No lot found at '387 KINDERKAMACK'
+oradell-r3-420-kinderkamack,Bergen,Oradell,420 Kinderkamack Road,,,No lot found at '420 KINDERKAMACK'
+oradell-r3-white-beeches,Bergen,Oradell,White Beeches overlay,,,No block/lot listed
+oradell-r3-habitat-westervelt,Bergen,Oradell,"Habitat for Humanity, Westervelt Place",,,No block/lot listed
+palisades-park-r3-fan,Bergen,Palisades Park,Fan Associates,505,3,Lot not found on block
+palisades-park-r3-fan,Bergen,Palisades Park,Fan Associates,505,5,Lot not found on block
+palisades-park-r3-mockler,Bergen,Palisades Park,Mockler Site (municipal complex),,,No block/lot listed
+palisades-park-r3-555-10th,Bergen,Palisades Park,555 10th Street,,,No lot found at '555 10TH'
