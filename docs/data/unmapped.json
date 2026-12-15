@@ -5856,7 +5856,7 @@
     "permitted_uses": "Mixed-use with inclusionary multi-family",
     "max_density_du_ac": 20,
     "max_units": null,
-    "set_aside": "20% rental and for-sale",
+    "set_aside": "20% regardless of tenure",
     "min_lot_area": "",
     "min_frontage": "",
     "max_height": "",
@@ -5864,9 +5864,9 @@
     "max_impervious_coverage": "",
     "setbacks": "",
     "parking": "",
-    "other_standards": "Density 18 -> 20 du/ac (2025 plan) and 24 du/ac on ~2.2 ac along South Broad St (2026 FSHC mediation). Set-aside raised from 15% rental. Complementary bulk changes such as FAR.",
+    "other_standards": "Ord. 4074 (190-124.R(3)-(4)): max 20 du/ac in B-1/B-2, except 24 du/ac for lots fronting the west side of South Broad Street that are not in the Historic Preservation District or a historic site (was 18 du/ac). Set-aside 20% for any development (was 15% rental / 20% sale); 13% very low income; 40-yr rental / 30-yr sale controls.",
     "ordinance_status": "Ord. 4074, introduced 12/17/2025, adopted 2/11/2026 (per Citizen Portal report of the Council vote)",
-    "plan_doc": "Ridgewood 2026 Amendment to the 2025 Fourth Round Housing Plan (DRAFT 3/3/2026, PB adoption line blank); Ridgewood 2025 Fourth Round Housing Plan (Kyle + McManus, adopted by Planning Board 6/23/2025)",
+    "plan_doc": "Ord. 4074 (Code 190-124.R), published notice 12/26/2025; Ridgewood 2026 Amendment (DRAFT 3/3/2026); Ridgewood 2025 Fourth Round Housing Plan (adopted by PB 6/23/2025)",
     "plan_page": "Amendment p. 2; base pp. 20-21, 27"
    },
    "units_total": 1565,
@@ -39757,7 +39757,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Under construction",
+   "build_status": "Developed (affordable built)",
    "bonus": [
     {
      "category": "Other",
@@ -39780,12 +39780,12 @@
    "set_aside": "100%",
    "max_density_du_ac": null,
    "zoning": "AH-3",
-   "site_status": "Under construction",
+   "site_status": "Built (listed \"Completed\" in the 12/31/2025 FSHC mediation agreement)",
    "existing_conditions": "111-unit 100% affordable project under construction (June 2025)",
    "plan_doc": "Saddle River Fourth Round HEFSP (PB adopted June 25, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/bergen/saddle-river-boro/20250625SaddleRiverHEFSPAdopted.pdf?VersionId=eCq8U0DyXa8H79PcBByQu9Z2lFnuFp7R",
    "plan_page": "3-4, 34-35, 40",
-   "notes": "79 units credited to the Third Round and 32 to Fourth Round unmet need (one passage says 88). Approved September 2021. Michaels Organization.",
+   "notes": "79 units credited to the Third Round and 32 to Fourth Round unmet need (one passage says 88). Approved September 2021. Michaels Organization. Mediation agreement approved by the Court Decision and Order approving the HEFSP and FSHC mediation agreement, 3/16/2026 (BER-L-517-25) lists it as completed.",
    "zone": {
     "zone_id": "saddle-river-ah-3",
     "county": "Bergen",
@@ -39846,7 +39846,7 @@
    "plan_doc": "Saddle River Fourth Round HEFSP (PB adopted June 25, 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/bergen/saddle-river-boro/20250625SaddleRiverHEFSPAdopted.pdf?VersionId=eCq8U0DyXa8H79PcBByQu9Z2lFnuFp7R",
    "plan_page": "2",
-   "notes": "",
+   "notes": "Mediation agreement (approved by Court Decision and Order approving the HEFSP and FSHC mediation agreement, 3/16/2026 (BER-L-517-25)) adds a Fourth Round mechanism: extension of affordability controls on the 57 family sale and 19 senior rental units (up to $25,000 per unit from the trust fund).",
    "zone": null,
    "units_total": 76,
    "units_basis": "all units affordable",
