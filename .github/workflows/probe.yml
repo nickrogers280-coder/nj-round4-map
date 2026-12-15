@@ -11,7 +11,18 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: python -u pipeline/town_portals.py
+      - uses: actions/upload-artifact@v4
+        with: {name: town_portals, path: data/town_portals.csv}
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp data/town_portals.csv /tmp/tp.csv
-          for i in 1 2 3; do git fetch -q origin main && git reset -q --hard origin/main; cp /tmp/tp.csv data/; git add data/town_portals.csv; git commit -qm "Town meeting portals" || exit 0; git push -q origin HEAD:main && exit 0; sleep 5; done
+          cp data/town_portals.csv /tmp/tp.csv; grep -c civicplus /tmp/tp.csv
+          for i in 1 2 3 4; do
+            git fetch -q origin main; git reset -q --hard origin/main; cp /tmp/tp.csv data/town_portals.csv
+            git status --short
+            git add data/town_portals.csv
+            if git diff --cached --quiet; then echo "no diff"; exit 0; fi
+            git commit -qm "Town meeting portals"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          exit 1
