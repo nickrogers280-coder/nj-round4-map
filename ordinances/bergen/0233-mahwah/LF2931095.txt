@@ -1,0 +1,401 @@
+                                  TOWNSHIP OF MAHWAH
+                                    ORDINANCE NO. 2105
+
+
+       AN ORDINANCE OF THE TOWNSHIP OF MAHWAH, AMENDING AND
+       SUPPLEMENTING CHAPTER 24, ENTITLED " ZONING", SECTION 1. 5
+       ENTITLED " DEFINITIONS AND WORD USAGE'                       TO DEFINE DATA
+       CENTER AND           HYPERSCALE        DATA     CENTER AND         SECTION        3. 8
+       ENTITLED " SUPPLEMENTAL USE REGULATIONS."                         TO PROHIBIT
+       HIGH-DENSITY (" HYPERSCALE") DATA CENTERS IN ALL ZONING
+
+       DISTRICTS       OF   THE    TOWNSHIP          PENDING    COMPLETION          OF    A
+       PLANNING BOARD STUDY AND MASTER PLAN REEXAMINATION
+       ADDRESSING LAND USE, UTILITY CAPACITY, WATER, NOISE, AND
+       ENVIRONMENTAL IMPACTS
+
+
+       WHEREAS, the Township of Mahwah ( the " Township") is a municipal corporation of the
+
+State of New Jersey vested with authority to adopt and amend land use and zoning regulations
+pursuant to the Municipal Land Use Law, N.J. S. A. 40: 55D- 1 et seq. ( the " MLUL"), and with the
+
+general police power conferred by N.J. S. A. 40: 48- 2 to enact ordinances necessary and proper for
+the good government, order and protection of persons and property and for the preservation of the
+public health, safety and welfare; and
+
+       WHEREAS, there has emerged, both nationally and within the State of New Jersey, a
+rapid expansionin the development of very large- scale data processing and computing facilities,
+commonly referred to as " hyperscale" data centers, which are characterized by electric demand,
+water consumption, and backup fuel storage at intensities that differ in kind, and not merely in
+degree, from the warehouse, office, research and light industrial uses contemplated by the
+Township' s existing zoning scheme; and
+
+
+      WHEREAS, the Township's 2013 Comprehensive Master Plan was adopted without
+contemplation of a single land use or structure capable of drawing an electric load in excess of
+fifty (50) megawatts, a magnitude that may approach or exceed a material fraction of the aggregate
+electric demand of the entire Township; and
+
+        WHEREAS, the Township has not been furnished with, and does not presently possess, a
+current engineering determination of the available capacity or " headroom" on the circuits, feeders
+and substations serving the Township, of the transfer capability available to RECO at its
+
+interconnections, or of the effect that one or more large -load interconnections would have upon
+distribution and transmission reliability or upon the rates paid by the residential and small
+commercial ratepayers of the Township and of neighboring municipalities sharing the same
+distribution system; and
+
+
+
+                                                 1
+       WHEREAS, hyperscale data centers may require substantial volumes of potable or non -
+potable water for evaporative cooling, may discharge blowdown to sanitary or storm systems, and
+may site large arrays of emergency and standby generation together with associated diesel or
+natural gas fuel storage, each of which implicates the adequacy of the Township' s water supply,
+sewer capacity, stormwater management, emergency response capability, and air quality; and
+
+
+        WHEREAS, the Township presently hosts one or more lawfully established data center
+and          facilities, which facilities are compatible with the Township' s commercial
+      colocation
+
+
+development pattern, contribute to its ratable base, and are not the subject of this Ordinance; and
+the Township Council finds that the existence of such facilities demonstrates that the Township is
+not hostile to this category of use, and that the concern addressed herein is one of magnitude and
+of concentration rather than of use; and
+
+
+
+        WHEREAS, on July 14, 2026, the Governor of the State of New York issued Executive
+Order No. 62, establishing the first statewide moratorium in the nation upon new hyperscale data
+centers, directing the New York State Department of Environmental Conservation to hold pending
+discretionary permits andapprovals for the construction or expansion of data centers in abeyance
+pending completion of a Generic Environmental Impact Statement, and directing the New York
+State Department of Public Service to examine interconnection impacts, to convene transmission
+owners, and to consider a grid acceleration fund under which large loads would make capital
+
+contributions so as to avoid shifting infrastructure costs to general ratepayers; and
+
+        WHEREAS,       Executive Order No. 62 cites concerns regarding the development of
+hyperscale data centers including impacts to energy use, water use, water quality, air quality, noise,
+lighting, quality of life, and the clean energy targets of New York State; and
+
+        WHEREAS, the Township of Mahwah lies immediately adjacent to the New York State
+line, is served by an electric utility whose corporate affiliate operates within the New York
+Independent System Operator area while the Township itself lies within PJM Interconnection,
+L.L.C. area, and shares the labor market, highway network and telecommunications infrastructure
+of the lower Hudson Valley, and due to the suspension of hyperscale data center permitting in the
+State of New York it creates a present and specific incentive for the redirection of such projects
+
+into the Township and its immediate vicinity, and renders the risk addressed by this Ordinance
+neither speculative nor remote; and
+
+
+
+
+       WHEREAS, the Township Council finds that the absence of tailored regulation, coupled
+with the speed at which applications of this type are presently being filed in New Jersey and
+neighboring states, presents a substantial and imminent risk that development inconsistent with
+the public health, safety and welfare will be commenced and vested before the Township is able
+to complete the study and adopt the regulations necessary to address it, and that such development
+would be, as a practical matter, irreversible; and
+
+
+        WHEREAS, the Township Council desires that the Planning Board undertake a study of
+hyperscale data centers, including a reexamination of the Master Plan pursuant to N.J. S. A. 40: 55D-
+89 to the extent the Planning Board deems appropriate, and report its findings and
+
+recommendations to the Township Council for the purpose of adopting permanent land use
+regulations governing such facilities; and
+
+        WHEREAS, the Legislature of the State of New Jersey and the New Jersey Board of
+Public Utilities are presently considering measures addressing the siting of large -load facilities and
+the allocation of the costs of serving them, and the Township Council intends that any prohibition
+imposed hereunder shall yield immediately to any superseding State legislation or regulation; and
+
+         WHEREAS, the Township' s 2013 Comprehensive Master Plan (" 2013 Master Plan") and
+
+Zoning Ordinance were last reexamined in 2020 without contemplation of a single land use,
+including data centers of any kind, capable of drawing an electric load in excess of fifty ( 50)
+megawatts; and
+
+
+
+
+         WHEREAS, Goal 1 of the Land Use Goals and Policies of the Township' s 2013 Master
+Plan   states, "   To    encourage   a proper   distribution of land uses"   and   its   objective   states, "   The
+
+Township seeks to restrict incompatible land uses from established areas, and limit the type and
+intensities of use to the levels, and locations, prescribed herein."; and
+
+
+         WHEREAS, Goal 5 of the Land Use Goals and Policies of the Township' s 2013 Master
+Plan         To ensure that any prospective development is responsive to the Township' s
+       states, "
+
+environmental           features,   and   can   be   accommodated _ while     preserving       these      physical
+
+characteristics."
+                  The objective seeks to limit development that is harmful to the Township' s
+physical characteristics and to preserve steeply sloped areas, wetlands, flood plains, water features
+such as rivers, brooks, and aquifer recharge areas, and the retention of vegetation; and
+
+
+         WHEREAS, Goal 9 of the Land Use Goals and Policies of the Township' s 2013 Master
+Plan states, " To encourage new development, and redevelopment, to take into account the aesthetic
+
+character of the community, in an effort to enhance the aesthetic appearance of the municipality.";
+and
+
+
+
+
+      WHEREAS, the entire Township of Mahwah is located within the New Jersey Highlands
+Region in both the Planning and the Preservation Areas; and
+
+
+
+
+                                                         3
+          WHEREAS, the Highlands Region provides more than 70% of New Jersey residents some
+
+or all of their drinking water and as a result, the Highlands Act was adopted to regulate excessive
+development and prevent environmental degradation; and
+
+
+          WHEREAS, Mahwah is fully conforming to the Highlands Regional Master Plan and
+accordingly must abide the standards and regulations outlined therein; and
+
+
+       WHEREAS, the Township wishes to review the findings of the Planning Board' s study
+and land use regulation recommendations prior to enacting permanent land use regulations
+regarding hyperscale data centers to ensure the use is consistent with the Goals and Objectives of
+the 2013 Master Plan.
+
+
+          NOW, THEREFORE, BE IT ORDAINED by the Township Council of the Township
+of Mahwah, County of Bergen, State of New Jersey, as follows:
+
+          SECTION 1. Chapter 24, " Zoning", § 24- 1. 5, " Definitions and Word Usage.",            is hereby
+amended and supplemented to add the following new underlined text alphabetically:
+
+DATA CENTER
+
+          Shall mean a facility primarily used for the storage, management, distribution, and/ or
+          processing of digital or electronic data, which houses computer and network systems and
+          associated    equipment,    and   accessory infrastructure   such   as   cooling   systems,   power
+
+          generators,   electrical   substations   and network   hardware.    This use shall also include
+          cryptocurrency mining, blockchain transaction processing, and server farms. A data center
+          may also be referred to as a computation center.
+
+DATA CENTER, HYPERSCALE
+
+          Shall mean a data center that has a total electric load greater than fifty (50) megawatts of
+          energy. Classification hereunder is determined solely by total electric load and by the
+          physical characteristics of the facility,
+
+          SECTION 2. Chapter 24, " Zoning", § 24- 3. 8, " Supplemental Use Regulations.", is hereby
+
+amended and supplemented to add the following new underlined text:
+
+1.   Hyperscale data centers are a prohibited use in all zone districts.
+
+
+     1.   Purpose and Limitation.
+
+
+          a) This prohibition is directed solely at the concentration of extraordinary electrical
+              demand, and water consumption, at a single site, and is not directed at data processing,
+
+
+                                                        4
+           computing or telecommunications activity as such. Nothing in this prohibition shall be
+           construed to prohibit, restrict, delay or render nonconforming any office, financial
+           services, banking, insurance, corporate headquarters, back-office, research, laboratory,
+           educational, medical, warehouse, distribution, telecommunications or coloration use,
+           or any data processing or computing operation associated therewith, that does not meet
+           the definition of hyperscale data center.
+
+
+  2.    Definitions. As used in this section:
+
+
+AGGREGATION
+
+  Shall mean, for purposes of determining whether a fifty (50) megawatt threshold is exceeded,
+  the Total Electric Load of two or more buildings, structures or facilities aggregated and treated
+  as a single   facility where such buildings, structures or facilities are: ( i) located on the same lot;
+   ii) located on contiguous lots, or on lots separated only by a street, right-of-way, easement or
+  watercourse, and are functionally integrated or share electrical, cooling, water or security
+  infrastructure; or ( iii) part of a common scheme or plan of development, including any phased
+  development, whether or not the phases are the subject of separate applications, separate
+  approvals     or   separate     ownership. In
+                                     determining whether clause ( iii) applies, common
+  ownership or common control of the buildings, structures or facilities, whether direct or
+  indirect and whether through parent, subsidiary or affiliated entities, shall be evidence of a
+  common        scheme      or   plan   of   development. No division,   subdivision,   phasing,   leasing,
+  condominium regime, entity structure or sequence of applications undertaken for the purpose
+  of avoiding the threshold shall be effective to avoid the application of this Ordinance.
+
+TOTAL ELECTRIC LOAD
+
+  Shall mean the greatest of: (i) the total connected electrical load of the facility at full build -out
+  as shown on the plans, specifications or electrical drawings submitted or as reasonably
+  projected; ( ii) the load requested, reserved or contracted for in any interconnection request,
+
+  service agreement, letter of intent, capacity reservation or similar instrument submitted to or
+  executed      with   an    electric   public   utility, transmission owner   or   regional   transmission
+
+  organization; or ( iii) the nameplate rating of the primary electrical service equipment serving
+  the  facility. Emergency and standby generating capacity shall not be included in the
+  computation of Total Electric Load, but the nameplate capacity, number, fuel type and fuel
+  storage volume of all such generating equipment shall be disclosed in any application.
+
+  3.    Exemptions.
+
+
+         a) The following shall be exempt from the prohibition:
+
+
+
+
+                                                       5
+            11] Computer, server, data processing or telecommunications rooms or areas that are
+                 accessory and clearly subordinate to a principal permitted use on the same lot,
+                 including without limitation offices, hospitals, educational institutions, laboratories
+                 and warehouses, and that do not independently or in the aggregate meet or exceed
+                 the Total Electric Load threshold as defined in §24- 3. 81. 2.
+
+
+             21 Facilities, equipment or activities to the extent that municipal regulation thereof is
+                  reem ted by federal lawby State law, or by the jurisdiction of the New Jersey
+                 Board of Public Utilities, including personal wireless service facilities to the extent
+                 governed by 47 U. S. C. §     332( c)( 7), and public utility facilities to the extent
+
+                 governed by N.J. S. A. 40: 55D- 19.
+
+
+
+         SECTION 3. This Ordinance shall be referred to the Planning Board of the Township of
+Mahwah for review and report in accordance with N.J. S. A. 40: 55D- 26 and N.J. S. A. 40: 55D- 64.
+The Planning Board is hereby requested and directed to undertake, with such professional and
+technical assistance as the Township Council shall authorize, a study of Hyperscale Data Centers
+and to report its findings and recommendations for permanent land use regulations to the Township
+Council not later than June 30, 2027. The study shall address, at a minimum:
+
+A. Whether Hyperscale Data Centers should be permitted in any zoning district of the Township
+   and, if so, in which districts and upon what conditions, including whether such use should be
+     designated a conditional use.
+
+
+B.   Appropriate lot area, coverage, height, setback, buffer and screening standards, and standards
+     governing the location of cooling, electrical and generating equipment relative to lot lines and
+     residential uses.
+
+
+
+
+C. Noise performance standards expressed in both A -weighted and C -weighted or octave -band
+
+     terms, measured at the property line and at the nearest residential receptor, sufficient to address
+     continuous and low -frequency mechanical noise, and consistent with N.J.A.C. 7: 29.
+
+D.   Water supply, consumption, reuse and discharge standards, including consideration of closed-
+     loop or air-cooled systems, restrictions on the use of potable water for cooling, and the effect
+     of projected demand upon the Township's water supply and upon the Ramapo River basin.
+
+E.   Electric capacity and reliability, including the available headroom on the Rockland Electric
+     Company distribution and transmission facilities serving the Township, the transfer capability
+     and seam constraints arising from RECO' s position as a discrete PJM transmission zone
+     affiliated with a New York system planned through the New York Independent System
+
+
+
+
+                                                     6
+     Operator, the interconnection study and cost -allocation implications of large -load service
+     within a service territory of RECO' s size, and the potential effect upon rates paid by Township
+     residents and businesses.
+
+
+F.   Emergency and standby generation, fuel type and storage, air emissions, spill containment,
+     testing schedules and emergency response requirements.
+
+
+G. Stormwater management, impervious coverage, heat island effect, tree removal, steep slopes,
+   and impacts upon environmentally sensitive lands, scenic corridors and the Highlands Region
+     to the extent applicable.
+
+
+
+H. Traffic and circulation during construction and operation, including construction staging and
+     truck routing.
+
+
+I.   Fiscal impact upon the Township, including the appropriate treatment of any request for a
+     payment in lieu of taxes or other tax abatement, host community benefits, and the assessment
+     and valuation of such facilities.
+
+
+J.   Decommissioning,     abandonment,     performance       guarantees,   maintenance   guarantees   and
+
+     financial assurance for site restoration.
+
+
+K. Such other matters as the Planning Board shall deem relevant.
+
+        SECTION 4. If any section, paragraph, sub -section, clause or provision of this ordinance
+shall be declared invalid by a court of competent jurisdiction, such decision shall not affect the
+validity of this ordinance as a whole or any part thereof.
+
+
+        SECTION 5. All ordinances or parts of ordinances of the Township heretofore adopted
+that are inconsistent with any of the terms and provisions of this ordinance are hereby repealed to
+the extent of such inconsistency.
+
+         SECTION 6. This Ordinance         shall   take   effect
+                                                                   twenty ( 20) days after final passage,
+adoption and publication according to law.
+
+
+
+
+                                                     7
+Ordinance No. 2105
+Introduced:   10/ 12/ 26
+Adopted:          10/ 26/ 26
+Effective date:     11/ 16/ 26
+
+
+
+
+ ATTEST:                                                       SHIP OF             AH
+
+
+
+
+                      G-e-evtC
+ Carolyn Geo ge, RMC                                    Robert M. Fera' son, III
+ Municipal Clerk                                        Council President
+
+
+
+
+I, Carolyn George, Municipal Clerk of the Township of Mahwah, hereby certify that the within
+                                                                                    26th
+Ordinance was passed and adopted at a meeting of the Township Council held on the          day of
+October, 2026.
+
+
+                                                      @AAA9-+
+                                                    Carolyn George, RMC
+                                                    Municipal Clerk
+
+
+
+
+                                             8
+
