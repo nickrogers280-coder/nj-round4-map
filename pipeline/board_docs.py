@@ -100,13 +100,22 @@ north south east west upper lower new old main lake spring park hill hills river
 veterans budget plaza center centre village square commons corner station site sites parcel parcels tract
 lot lots block blocks area zone overlay district redevelopment inclusionary affordable housing senior family
 apartments apartment homes home house residential estates gardens garden manor court woods meadows farm farms
-the and for with prior round third fourth phase""".split())
+the and for with prior round third fourth phase mixed use supportive special needs group habitat humanity
+homes affordable units unit rental rentals sale market rate age restricted overlay""".split()) | set("""x""".split())
 
 
 def site_anchors(site: dict, towns: set[str]) -> list[re.Pattern]:
     """Strong anchors only: block/lot, street address, and a site name of 2+ distinctive words.
     (Single words like "Veterans" or "Budget", and place names like "Spring Lake", match too much.)"""
-    out = [rx for rx in anchors(site) if "block" in rx.pattern.lower() or re.match(r"\\b\d", rx.pattern)]
+    out = [rx for rx in anchors(site) if rx.pattern.startswith("block")]
+    # Street address: the number and the first two street words ("1 Oak Ridge", "1550 Bergen Blvd").
+    m = re.match(r"\s*(\d+[A-Za-z-]*)\s+([A-Za-z][A-Za-z.']+)(?:\s+([A-Za-z][A-Za-z.']+))?", site.get("address") or "")
+    if m:
+        num, w1, w2 = m.group(1), m.group(2), m.group(3)
+        if w2 and w2.lower().rstrip(".") not in ("and", "&"):
+            out.append(re.compile(rf"\b{re.escape(num)}\s+{re.escape(w1)}\s+{re.escape(w2[:1])}", re.I))
+        elif len(w1) >= 5 and len(num) >= 2:
+            out.append(re.compile(rf"\b{re.escape(num)}\s+{re.escape(w1)}\b", re.I))
     words = [w for w in re.findall(r"[A-Za-z][A-Za-z'&]{2,}", site.get("site_name") or "")
              if w.lower() not in GENERIC and w.lower() not in towns]
     if len(words) >= 2:
