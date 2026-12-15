@@ -38,6 +38,7 @@ PORTALS = ROOT / "data" / "town_portals.csv"
 SITES = ROOT / "data" / "sites.csv"
 ACT = ROOT / "data" / "site_activity.csv"
 SEEN = ROOT / "data" / "board_seen.json"
+TOWN_WORDS: set[str] = set()
 ACT_FIELDS = ["site_id", "county", "municipality", "date", "body", "kind", "title", "url", "applicant", "status",
               "found_on", "notes"]
 UA = {"User-Agent": "Mozilla/5.0 (nj-round4-map board tracker; +https://github.com/nickrogers280-coder/nj-round4-map)"}
@@ -91,6 +92,28 @@ def meetings(portal: str) -> list[dict]:
     return out
 
 
+GENERIC = set("""county ocean monmouth bergen morris essex union hudson passaic middlesex somerset mercer burlington
+camden gloucester atlantic cape salem cumberland sussex warren hunterdon township borough city town village
+associates associate group partners company properties property holdings realty development developers llc inc
+road avenue street highway route lane drive boulevard place court parkway pike turnpike way
+north south east west upper lower new old main lake spring park hill hills river creek brook mill mills
+veterans budget plaza center centre village square commons corner station site sites parcel parcels tract
+lot lots block blocks area zone overlay district redevelopment inclusionary affordable housing senior family
+apartments apartment homes home house residential estates gardens garden manor court woods meadows farm farms
+the and for with prior round third fourth phase""".split())
+
+
+def site_anchors(site: dict, towns: set[str]) -> list[re.Pattern]:
+    """Strong anchors only: block/lot, street address, and a site name of 2+ distinctive words.
+    (Single words like "Veterans" or "Budget", and place names like "Spring Lake", match too much.)"""
+    out = [rx for rx in anchors(site) if "block" in rx.pattern.lower() or re.match(r"\\b\d", rx.pattern)]
+    words = [w for w in re.findall(r"[A-Za-z][A-Za-z'&]{2,}", site.get("site_name") or "")
+             if w.lower() not in GENERIC and w.lower() not in towns]
+    if len(words) >= 2:
+        out.append(re.compile(rf"\b{re.escape(words[0])}\W+(?:\w+\W+)?{re.escape(words[1])}\b", re.I))
+    return out
+
+
 def pdf_pages(data: bytes) -> list[str]:
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(data)
@@ -138,12 +161,15 @@ def main():
     for s in csv.DictReader(open(SITES, newline="", encoding="utf-8")):
         sites[(s["county"], s["municipality"])].append(s)
     act = list(csv.DictReader(open(ACT, newline="", encoding="utf-8"))) if ACT.exists() else []
+    global TOWN_WORDS
+    TOWN_WORDS = {w.lower() for r in csv.DictReader(open(ROOT / "data" / "municipalities.csv", newline="", encoding="utf-8"))
+                  for w in re.findall(r"[A-Za-z]+", r["municipality"])}
     have = {(a["site_id"], a["url"]) for a in act}
     added = 0
 
     for t in portals[: args.towns]:
         key = (t["county"], t["municipality"])
-        towns_sites = [(s, anchors(s)) for s in sites.get(key, [])]
+        towns_sites = [(s, site_anchors(s, TOWN_WORDS)) for s in sites.get(key, [])]
         zone_rx = []
         for s in sites.get(key, []):
             z = (s.get("zone_id") or "").strip()
