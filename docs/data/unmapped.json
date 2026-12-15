@@ -20400,6 +20400,67 @@
   {
    "build_status": "Not developed yet",
    "bonus": [],
+   "site_id": "east-windsor-windsor-center-drive",
+   "county": "Mercer",
+   "municipality": "East Windsor",
+   "round": "Round 4",
+   "site_name": "Windsor Center Drive R-M3 redevelopment (Windsor Castle new construction)",
+   "address": "250 Windsor Center Drive",
+   "site_acres": null,
+   "mechanism": "Redevelopment",
+   "total_units": 195,
+   "affordable_units": null,
+   "set_aside": "Affordable obligation met by the Windsor Castle conversion (153 units)",
+   "max_density_du_ac": 11,
+   "zoning": "R-M3 Residential Multifamily Zone District (Ord. 2026-14 redevelopment plan)",
+   "site_status": "Redevelopment plan adopted (Ord. 2026-14); not built",
+   "existing_conditions": "Vacant Township-acquired parcel (plan: 23.7 acres, ~20.7 developable; over 4.72 acres restricted per the redevelopment plan), to be transferred to Windsor Castle Associates",
+   "plan_doc": "Ord. 2026-14 Redevelopment Plan Block 87 Lots 11, 12, 13 and 28.02 (Burgis, 9/25/2026); Res. R2026-041 MOU; 2025 HEFSP",
+   "plan_url": "https://www.east-windsor.nj.us/media/Township%20Ordinance/2026/Ordinance%202026-14.pdf",
+   "plan_page": "Ord. 2026-14 Sec. 4.2, 4.5e-f; HEFSP Pg 58-60",
+   "notes": "Up to 195 market-rate multifamily units at up to 11 du/ac, tied to the Windsor Castle market-to-affordable conversion (MOU: 1.7 market units per affordable unit). The 2025 plan calls the parcel Block 87 Lot 28; the 2026 MOU and redevelopment plan use Lot 28.02.",
+   "zone": {
+    "zone_id": "east-windsor-windsor-castle",
+    "county": "Mercer",
+    "municipality": "East Windsor",
+    "zone_code": "R-M3",
+    "zone_name": "R-M3 Residential Multifamily Zone District (Windsor Center Drive / Windsor Castle Redevelopment Plan)",
+    "round": "Round 4",
+    "mechanism": "Redevelopment",
+    "applies_to": "Block 87 Lot 28.02 (250 Windsor Center Drive); Block 87 Lots 11-13 (Windsor Castle Apartments) are in the redevelopment area but stay under R-M zoning",
+    "permitted_uses": "Multifamily residential; municipal utilities; accessory parking, recreation, clubhouse, leasing/management offices",
+    "max_density_du_ac": 11,
+    "max_units": 195,
+    "set_aside": "Tied to Windsor Castle conversion: 153 qualifying affordable units (MOU 3/10/2026)",
+    "min_lot_area": "18-acre tract; 500 ft tract width",
+    "min_frontage": "",
+    "max_height": "3 stories / 42 ft",
+    "max_building_coverage": "25%",
+    "max_impervious_coverage": "50%",
+    "setbacks": "Front 20 ft from ROW; side 30 ft (2-story) / 50 ft (3-story); rear 30 ft; 20 ft buffer to R-3, 15 ft other lines; 10 ft from internal roads and parking; building spacing 60/40/15/40/60 ft",
+    "parking": "Per Sec. 19A-2.3 and RSIS; no drive/parking within 20 ft of tract boundary; EV charging",
+    "other_standards": "Max building length 225 ft. 30% of tract open space (no more than half wetlands/floodplain/steep slopes); 3,000 sf clubhouse, 2 pickleball courts, play areas, 4,000 sf community garden, jogging/bike paths. MOU: 1.7 new market units (or 1 unit + $40,000) per affordable unit; 5-year PILOT; 40-year deed restrictions.",
+    "ordinance_status": "Adopted Ord. 2026-14 (Redevelopment Plan Block 87 Lots 11, 12, 13 and 28.02, Burgis 9/25/2026; area designated by Res. R2026-044 3/10/2026); exact adoption date not shown on the posted copy",
+    "plan_doc": "Ord. 2026-14 (east-windsor.nj.us); Windsor Castle MOU Res. R2026-041",
+    "plan_page": "Sec. 4.2-4.5"
+   },
+   "units_total": 195,
+   "units_basis": "from the plan",
+   "units_estimate": false,
+   "blocks_lots": "87:28.02",
+   "unmapped_reason": "Lot not found on block"
+  },
+  {
+   "build_status": "Not developed yet",
+   "bonus": [
+    {
+     "category": "Supportive / special needs",
+     "credits": 8,
+     "units": 17,
+     "page": "order \u00b68",
+     "notes": "Fourth Round: proposed ARC group home bedrooms (MOU)"
+    }
+   ],
    "site_id": "east-windsor-arc-group-homes",
    "county": "Mercer",
    "municipality": "East Windsor",
@@ -20428,7 +20489,22 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 36,
+     "units": 36,
+     "page": "order \u00b66",
+     "notes": "Prior Round table"
+    },
+    {
+     "category": "Extended controls (municipal funding)",
+     "credits": 18,
+     "units": 36,
+     "page": "order \u00b68",
+     "notes": "Fourth Round: proposed extension of controls, 36 units + 18 bonus"
+    }
+   ],
    "site_id": "east-windsor-prior-windsor-meadows",
    "county": "Mercer",
    "municipality": "East Windsor",
