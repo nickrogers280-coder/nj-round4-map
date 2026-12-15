@@ -1,0 +1,17 @@
+name: probe
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -u pipeline/town_portals.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp data/town_portals.csv /tmp/tp.csv
+          for i in 1 2 3; do git fetch -q origin main && git reset -q --hard origin/main; cp /tmp/tp.csv data/; git add data/town_portals.csv; git commit -qm "Town meeting portals" || exit 0; git push -q origin HEAD:main && exit 0; sleep 5; done
