@@ -18513,7 +18513,15 @@
   },
   {
    "build_status": "Not developed yet",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 46,
+     "units": 46,
+     "page": "13",
+     "notes": "Prior Round obligation table (Royal Oaks USDA 46 units + 46 bonus = 92). The Fourth Round credit for the gut rehab (46) takes no bonus"
+    }
+   ],
    "site_id": "mantua-royal-oaks-usda",
    "county": "Gloucester",
    "municipality": "Mantua",
@@ -18532,7 +18540,7 @@
    "plan_doc": "Mantua Amended Fourth Round HEFSP (Feb 16, 2026; adopted 3/3/26)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/gloucester/mantua-twp/Segment001ofMantuaAmendedHousingPlan.pdf?VersionId=_MKsX1faNnljezoFmdjf1ScYYhnekvYb",
    "plan_page": "22",
-   "notes": "Also credited 46 units + 46 bonus to the Prior Round. Order requires the 45-year deed restriction within 30 days of recording. The plan gives no block/lot or address.",
+   "notes": "Also credited 46 units + 46 bonus to the Prior Round. Order requires the 45-year deed restriction within 30 days of recording. The plan gives no block/lot or address. Compliance order 7/17/2026: Township to provide the 45-year deed restriction within 30 days of recording.",
    "zone": null,
    "units_total": 46,
    "units_basis": "all units affordable",
@@ -18629,7 +18637,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 46,
+     "units": 58,
+     "page": "13-14",
+     "notes": "27 bonus on 39 units in the Prior Round, 19 bonus on 19 units in the Third Round"
+    }
+   ],
    "site_id": "mantua-prior-royal-oaks-cis",
    "county": "Gloucester",
    "municipality": "Mantua",
@@ -18687,7 +18703,15 @@
   },
   {
    "build_status": "Developed (affordable built)",
-   "bonus": [],
+   "bonus": [
+    {
+     "category": "Prior-round rental bonus",
+     "credits": 72,
+     "units": 72,
+     "page": "14",
+     "notes": "Third Round obligation table: 72 units + 72 bonus = 144"
+    }
+   ],
    "site_id": "mantua-r3-white-oaks",
    "county": "Gloucester",
    "municipality": "Mantua",
@@ -59148,7 +59172,7 @@
    "set_aside": "20%",
    "max_density_du_ac": null,
    "zoning": "\u00a7230-71",
-   "site_status": "Ord. 5-2026 (introduced 2/9/2026; filed with the court 3/10/2026)",
+   "site_status": "Adopted Ord. 5-2026 (3/9/2026; filed with the court 3/10/2026; compliance order 7/17/2026)",
    "existing_conditions": "Town-wide",
    "plan_doc": "Mantua Ord. 5-2026",
    "plan_url": "",
@@ -59175,7 +59199,7 @@
     "setbacks": "",
     "parking": "",
     "other_standards": "",
-    "ordinance_status": "Ord. 5-2026 (introduced 2/9/2026; filed with the court 3/10/2026)",
+    "ordinance_status": "Adopted Ord. 5-2026 (3/9/2026; filed with the court 3/10/2026; compliance order 7/17/2026)",
     "plan_doc": "Mantua Ord. 5-2026",
     "plan_page": "1"
    },
