@@ -1,28 +1,22 @@
 name: probe
 on: workflow_dispatch
-permissions:
-  contents: write
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python -u pipeline/town_portals.py
-      - uses: actions/upload-artifact@v4
-        with: {name: town_portals, path: data/town_portals.csv}
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - run: |
-          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp data/town_portals.csv /tmp/tp.csv; grep -c civicplus /tmp/tp.csv
-          for i in 1 2 3 4; do
-            git fetch -q origin main; git reset -q --hard origin/main; cp /tmp/tp.csv data/town_portals.csv
-            git status --short
-            git add data/town_portals.csv
-            if git diff --cached --quiet; then echo "no diff"; exit 0; fi
-            git commit -qm "Town meeting portals"
-            if git push origin HEAD:main; then exit 0; fi
-            sleep 5
+          for t in "Wall|Monmouth" "Jackson|Ocean" "Toms River|Ocean"; do
+            python -u pipeline/board_docs.py --town "${t%%|*}" --county "${t##*|}" --docs 40
           done
-          exit 1
+          python - <<'PY'
+          import csv
+          rows=[r for r in csv.DictReader(open("data/site_activity.csv"))]
+          print("ROWS", len(rows))
+          for r in rows[:60]:
+              print("ROW", r["municipality"], "|", r["site_id"], "|", r["date"], "|", r["kind"], "|", r["body"][:30], "|", r["notes"], "|", r["url"])
+          PY
