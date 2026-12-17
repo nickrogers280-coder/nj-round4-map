@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "items": [
   {
    "build_status": "Under construction",
@@ -39405,7 +39405,7 @@
    "set_aside": "",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Under construction",
+   "site_status": "Under construction but stalled: Council revoked the ERUR redeveloper designation and moved toward condemnation 2025-09-02 (Pascack Press); litigation into 2026; no affordable units completed",
    "existing_conditions": "Mixed-use building with retail and 147 apartments, under construction in June 2025",
    "plan_doc": "Emerson Round 4 HEFSP (June 2025)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/bergen/emerson-boro/EmersonHEFSPpart1.pdf?VersionId=joSKhH2O0YHj0ZYKpSA4sKnJQUgBihzV",
@@ -45224,7 +45224,7 @@
    "set_aside": "100% affordable family rental phase",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Planned, not built",
+   "site_status": "Final major subdivision approved for Phases 5 & 6 incl. 96 affordable apartments (PB Res. 2026-24, memorialized 2026-11-04); not built",
    "existing_conditions": "Planned 100-unit affordable family rental phase of the Villages at Still Run redevelopment",
    "plan_doc": "Elk Twp Amended Fourth Round HEFSP (Feb 2026, endorsed R-52-2026 3/5/2026); Final Compliance Certification order (June 2026, filed 6/15/2026)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/gloucester/elk-twp/AdoptedAmendedElkTownshipFourthRoundHousingElementFeb2026withAppendicesPORTRAIT8.5x11reducedPart1.pdf?VersionId=xcijAbTGFMeIpfG4x5Rxj5.9dhQ4GnGA",
@@ -45262,7 +45262,7 @@
    "unmapped_reason": "No block/lot listed"
   },
   {
-   "build_status": "Not developed yet",
+   "build_status": "Approved, not built",
    "bonus": [
     {
      "category": "Prior-round rental bonus",
@@ -45285,7 +45285,7 @@
    "set_aside": "100% affordable family rental phase",
    "max_density_du_ac": null,
    "zoning": "",
-   "site_status": "Planned, not built; redevelopment plan due to court by 8/7/2026",
+   "site_status": "D.R. Horton named redeveloper (R-107-2026, 2026-08-06), 262 apartments with 50 affordable, Block 62 Lot 3.01, 555 Whig Lane; site plan SP-26-03 incomplete 2026-06-17; amended redevelopment plan O-15-2026 heard 2026-10-01",
    "existing_conditions": "Planned affordable family rental phase of Villages at Still Run (area projected at 150 affordable and 999 market units)",
    "plan_doc": "Elk Twp Amended Fourth Round HEFSP (Feb 2026, endorsed R-52-2026 3/5/2026); Final Compliance Certification order (June 2026, filed 6/15/2026)",
    "plan_url": "https://library.njcourts.gov/files/civil/affordable-housing/gloucester/elk-twp/AdoptedAmendedElkTownshipFourthRoundHousingElementFeb2026withAppendicesPORTRAIT8.5x11reducedPart1.pdf?VersionId=xcijAbTGFMeIpfG4x5Rxj5.9dhQ4GnGA",
