@@ -1,0 +1,234 @@
+                                                                      September 17, 2026
+
+
+                                  Ordinance #506.2026
+
+
+   AN ORDINANCE OF THE TOWNSHIP OF BETHLEHEM, COUNTY OF
+       HUNTERDON, STATE OF NEW JERSEY, AMENDING AND
+ SUPPLEMENTING CHAPTER 102 (LAND DEVELOPMENT) OF THE CODE
+   OF THE TOWNSHIP OF BETHLEHEM TO DEFINE AND EXPLICITLY
+ PROHIBIT DATA CENTERS AND RELATED FACILITIES IN ALL ZONING
+                         DISTRICTS
+
+
+WHEREAS, pursuant to the Municipal Land Use Law (MLUL), N.J.S.A. 40:55D-1 et
+seq., specifically N.J.S.A. 40:55D-62, the Township Committee of the Township of
+Bethlehem is empowered to enact and amend zoning ordinances to regulate the nature
+and extent of the uses of land and buildings within the Township; and
+WHEREAS, the Township of Bethlehem is characterized by environmentally sensitive
+agricultural lands, steep slopes, critical headwaters, Highlands preservation and planning
+areas, and residential neighborhoods largely dependent upon groundwater aquifers and
+individual on-site wells; and
+WHEREAS, commercial and industrial data centers, hyperscale computing facilities, and
+digital asset mining operations require extraordinary amounts of electrical energy, often
+drawing tens to hundreds of megawatts of continuous baseload power, thereby placing
+unprecedented strain on the regional electrical transmission grid, localized substation
+capacity, and existing distribution infrastructure; and
+WHEREAS, such high-demand electrical loads threaten grid stability, risk brownouts or
+blackouts, and have been documented across the State of New Jersey to trigger
+substantial utility infrastructure surcharges and rate increases borne by residential and
+small business ratepayers; and
+WHEREAS, the continuous thermal dissipation required by commercial and hyperscale
+data centers necessitates massive cooling infrastructures, either through evaporative water
+cooling that consumes hundreds of thousands to millions of gallons of water daily,
+thereby endangering local aquifers, or through massive air-chilled condenser arrays that
+generate incessant, low-frequency acoustic noise and thermal emissions that carry
+significant distances; and
+WHEREAS, data centers frequently utilize large banks of heavy-duty industrial diesel
+backup generators, multi-thousand-gallon above-ground fuel storage facilities, and high-
+density lithium-ion battery energy storage systems (BESS), presenting heightened risks
+
+
+                                             1
+of catastrophic battery fires, toxic chemical off-gassing, hazardous runoff, and diesel
+exhaust emissions incompatible with the rural-residential character and emergency
+response capabilities of Bethlehem Township; and
+WHEREAS, data centers yield disproportionately minimal permanent on-site
+employment relative to their vast physical footprints, high impervious surface coverage,
+and intensive resource consumption; and
+WHEREAS, developers across the State of New Jersey have attempted to classify data
+centers under generic land use definitions such as "warehouses," "distribution centers,"
+"business and professional offices," "light industrial uses," "research laboratories,"
+"essential services," or "public utility uses"; and
+WHEREAS, the Township Committee finds that data centers constitute an intensive,
+distinct industrial land use with unique external impacts that are inherently incompatible
+with all existing zoning districts, conservation goals, and the Master Plan of Bethlehem
+Township; and
+WHEREAS, the Township Committee desires to proactively amend the Township Code
+to explicitly define data centers as an independent use, classify them as prohibited in all
+municipal zoning districts, and ensure that standard accessory business computer
+operations remain unimpeded;
+NOW, THEREFORE, BE IT ORDAINED by the Township Committee of the
+Township of Bethlehem, County of Hunterdon, State of New Jersey, as follows:
+
+SECTION 1. DEFINITIONS
+The Bethlehem Township Code, Chapter 102, Section 102-4 (Definitions and Word
+Usage), is hereby amended and supplemented by adding the following definitions in
+alphabetical order:
+
+          DATA CENTER
+
+          A building, structure, facility, or dedicated portion thereof, whose
+          primary or substantial purpose is the housing, operation, and
+          maintenance of interconnected computer servers, data storage
+          systems, network routers, switches, and associated
+          telecommunications equipment for the processing, routing,
+          storage, management, computing, or retrieval of digital data,
+          artificial intelligence (AI) workloads, cloud computing services,
+          high-performance computing, colocation, or digital
+          asset/cryptocurrency mining.
+
+
+
+                                             2
+A Data Center typically includes dedicated, large-scale support
+infrastructure, including but not limited to specialized high-
+capacity heating, ventilation, and air-conditioning (HVAC)
+cooling systems; chilled water loops; evaporative cooling towers;
+heavy-duty industrial backup diesel, natural gas, or turbine
+electric generators; substantial bulk fuel storage tanks; electrical
+substations and transformers; and centralized uninterruptible
+power supply (UPS) systems and Battery Energy Storage Systems
+(BESS).
+
+Classification Rule: A Data Center shall constitute a separate,
+distinct, and independent principal land use. Under no
+circumstances shall a Data Center be categorized, construed,
+interpreted, or deemed to constitute a warehouse, distribution
+facility, logistics center, storage facility, wholesale trade
+establishment, business or professional office, research and
+development facility, laboratory, light manufacturing use,
+industrial use, public utility use, essential service, or
+telecommunications facility, unless expressly provided by
+ordinance.
+
+DATA CENTER, HYPERSCALER OR ENTERPRISE
+
+A large-scale commercial or enterprise data center facility,
+whether configured as a single building or a multi-building
+campus, characterized by high server density, an electrical
+demand typically exceeding five (5) megawatts (MW), or an
+aggregate gross floor area exceeding twenty thousand (20,000)
+square feet dedicated to server operations and cooling apparatus.
+
+DIGITAL ASSET OR CRYPTOCURRENCY MINING
+FACILITY
+
+Any facility, building, structure, container, or trailer containing
+computer systems, application-specific integrated circuit (ASIC)
+devices, or graphics processing units (GPUs) operated primarily
+or exclusively to perform computational verification, proof-of-
+work, or cryptographic processing to generate, mine, or maintain
+blockchain-based digital assets or virtual currencies.
+
+
+
+                                 3
+         ACCESSORY BUSINESS DATA EQUIPMENT (EXEMPT USE)
+
+         Routine computer servers, electronic filing systems,
+         telecommunications closets, local network switches, desktop
+         equipment, and incidental backup battery power devices located
+         entirely within a building housing a permitted principal use (such
+         as a standard commercial office, retail shop, school, healthcare
+         facility, or municipal building), provided that such computer
+         equipment:
+
+         Serves solely and directly the operational needs of the permitted
+         principal business, professional, or governmental occupant on
+         that same lot;
+
+         Occupies less than ten percent (10%) of the gross floor area of the
+         principal building or 1,000 square feet, whichever is less;
+
+         Does not provide colocation, third-party hosting, digital asset
+         mining, or off-site commercial cloud-computing services; and
+
+         Does not require dedicated utility substations, high-voltage
+         electrical interconnect upgrades, cooling towers, or external
+         industrial generator arrays beyond standard emergency power
+         for the building.
+
+SECTION 2. GENERAL PROHIBITION OF DATA CENTERS
+
+Chapter 102, Section 102-12 (General Regulations and Prohibited Uses), of the
+Code of the Township of Bethlehem is hereby amended and supplemented by
+adding a new subsection to read as follows:
+
+         § 102-12._ Prohibited Land Uses: Data Centers and Related
+         Infrastructure.
+
+A. Township-Wide Prohibition. Data Centers, Hyperscale or Enterprise Data Centers,
+Colocation Facilities, and Digital Asset or Cryptocurrency Mining Facilities, as defined
+herein, are expressly prohibited uses of land, buildings, and structures in all zoning
+districts within the Township of Bethlehem.
+B. Prohibition as Accessory Uses. A Data Center shall not be permitted, approved, or
+maintained as an accessory use, secondary use, or conditional use to any principal
+permitted use in any zoning district within the Township.
+
+                                            4
+C. Redevelopment and Rehabilitation Plans. No redevelopment plan, rehabilitation
+plan, conditional use standard, or overlay zoning district adopted pursuant to the Local
+Redevelopment and Housing Law (N.J.S.A. 40A:12A-1 et seq.) or the Municipal Land
+Use Law shall be construed to permit a Data Center unless such use is explicitly,
+specifically, and unequivocally authorized by an affirmative amendment to said
+redevelopment plan enacted by the Township Committee.
+D. Exemption for Accessory Business Data Equipment. Nothing in this section shall
+be construed to prohibit standard Accessory Business Data Equipment as defined in §
+102-4, provided that such equipment complies with all applicable noise, building, fire,
+and safety codes of the Township of Bethlehem.
+
+SECTION 3. AMENDMENTS TO SPECIFIC ZONING DISTRICTS
+The use regulations for all individual zoning districts set forth in Chapter 102 of the Code
+of the Township of Bethlehem, including, but not limited to, the Rural Residential (RR),
+Agricultural/Residential (AR), Planned Industrial/Commercial (I/C), Commercial (C),
+and Light Industrial (LI) districts, are hereby amended to confirm:
+1. Data Centers are NOT permitted principal uses.
+2. Data Centers are NOT permitted accessory uses.
+3. Data Centers are NOT permitted conditional uses.
+
+SECTION 4. SEVERABILITY
+If any section, subsection, paragraph, sentence, clause, phrase, or word of this Ordinance
+is for any reason declared or adjudicated by a court of competent jurisdiction to be
+unconstitutional, invalid, or unenforceable, such judgment or decision shall not affect,
+impair, or invalidate the remaining portions of this Ordinance, but shall be confined in its
+operation to the section, subsection, paragraph, sentence, clause, phrase, or word directly
+involved in the controversy in which such judgment was rendered.
+
+SECTION 5. REPEALER
+All ordinances, resolutions, or parts of ordinances or resolutions inconsistent with the
+provisions of this Ordinance are hereby repealed to the extent of such inconsistency.
+
+SECTION 6. REFERRAL TO PLANNING BOARD
+Prior to final adoption on second reading, this Ordinance shall be referred to the
+Bethlehem Township Planning Board for review and comment in accordance with
+N.J.S.A. 40:55D-26 and N.J.S.A. 40:55D-64. The Planning Board shall prepare and
+transmit its report to the Township Committee within thirty-five (35) days of referral,
+identifying any inconsistencies with the Bethlehem Township Master Plan.
+
+
+                                             5
+SECTION 7. FILING WITH HUNTERDON COUNTY PLANNING BOARD
+Pursuant to N.J.S.A. 40:55D-16, a copy of this Ordinance, once finally adopted, shall be
+filed with the Hunterdon County Planning Board within thirty (30) days of its adoption.
+
+SECTION 8. EFFECTIVE DATE
+This Ordinance shall take effect immediately upon final passage, adoption, and
+publication in the manner provided by law.
+
+NOTICE OF INTRODUCTION
+Notice is hereby given that the foregoing Ordinance was introduced and passed on first
+reading at a regular meeting of the Township Committee of the Township of Bethlehem,
+County of Hunterdon, State of New Jersey, held on the 17th day of September 2026, and
+that said Ordinance will be taken up for further consideration for final passage at a public
+meeting of the Township Committee to be held at the Municipal Building, 405 Mine
+Road, Asbury, New Jersey, tentatively scheduled for the 5th day of November, 2026, at
+7:30 P.M., or as soon thereafter as the matter may be reached, at which time and place all
+persons interested will be given an opportunity to be heard concerning the same.
+
+
+
+
+                                             6
+
