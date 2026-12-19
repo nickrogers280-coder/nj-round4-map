@@ -119,7 +119,7 @@ Camden,Cherry Hill,0409,2,48,48,100,,yes,yes
 Camden,Collingswood,0412,4,33,33,100,,yes,yes
 Camden,Gibbsboro,0413,2,9,9,100,,,yes
 Camden,Gloucester Twp,0415,2,6,6,100,,,yes
-Camden,Haddon,0416,3,16,16,100,,yes,yes
+Camden,Haddon,0416,4,16,16,100,,yes,yes
 Camden,Haddon Heights,0418,3,36,36,100,,yes,yes
 Camden,Haddonfield,0417,5,43,43,100,,yes,yes
 Camden,Magnolia,0423,1,1,1,100,,yes,yes
@@ -258,7 +258,7 @@ Monmouth,Freehold Twp,1317,5,26,26,100,,yes,yes
 Monmouth,Hazlet,1318,2,14,14,100,,yes,yes
 Monmouth,Highlands,1319,3,5,5,100,,yes,yes
 Monmouth,Holmdel,1320,6,5,5,100,,,yes
-Monmouth,Howell,1321,7,88,88,100,,,yes
+Monmouth,Howell,1321,8,89,88,99,183:74,,yes
 Monmouth,Keansburg,1323,4,2,2,100,,,yes
 Monmouth,Keyport,1324,2,2,2,100,,yes,yes
 Monmouth,Lake Como,1346,3,8,8,100,,yes,
